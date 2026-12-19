@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;thi_threshold_range&quot;:[70,75],&quot;physiological_cascade&quot;:[&quot;no sweat glands&quot;,&quot;panting&quot;,&quot;respiratory alkalosis&quot;,&quot;low HCO3- and free Ca2+&quot;],&quot;model&quot;:&quot;THI reaction norm&quot;}">
+  <title id="title">无汗腺蛋鸡热应激困局：呼吸性碱中毒软壳蛋与 THI 反应规范模型</title>
+  <desc id="desc">温湿指数 THI &gt; 75 后鸡靠喘息排出过量 CO₂ 引爆呼吸性碱中毒，切断血浆 HCO₃⁻ 与钙供应；用 THI 斜率选耐热稳产系。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无汗腺蛋鸡热应激困局：呼吸性碱中毒软壳蛋与 THI 反应规范模型</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">温湿指数 THI &gt; 75 后鸡靠喘息排出过量 CO₂ 引爆呼吸性碱中毒，切断血浆 HCO₃⁻ 与钙供应；用 THI 斜率选耐热稳产系</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">热天突发批量薄壳/无壳软蛋生理连锁链</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">喘息 → CO₂ 狂丢 → 碱中毒 → HCO₃⁻ 暴跌与游离 Ca²⁺ 被白蛋白螯合</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">环境温湿指数 THI 反应规范（Reaction Norm）选育</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分解舒适区基准高产值（截距）vs 高热浪掉蛋缓急斜率（耐热力）</text>
+  <rect x="78" y="268" width="678" height="126" rx="12" fill="#F6F0E3" id="g18" />
+  <text id="t9" x="98" y="300" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 环境触发：无汗腺蛋鸡 THI 突破 70–75 舒适上限</text>
+  <text id="t10" x="98" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全身覆羽且无汗腺散热，气温叠加高湿时只能张口急促喘息（Panting）加快肺部</text>
+  <text id="t11" x="98" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蒸发散失热量。</text>
+  <rect x="78" y="412" width="678" height="126" rx="12" fill="#F7ECE8" id="g22" />
+  <text id="t12" x="98" y="444" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 生化塌方：呼吸性碱中毒（血液 CO₂ 排空、pH 升）</text>
+  <text id="t13" x="98" y="472" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">肺通气过度排出海量二氧化碳打破酸碱平衡，不仅耗竭血液 HCO₃⁻，高 pH 更</text>
+  <text id="t14" x="98" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">导致血钙紧密绑在蛋白上失效！</text>
+  <rect x="78" y="556" width="678" height="126" rx="12" fill="#F7ECE8" id="g26" />
+  <text id="t15" x="98" y="588" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 壳腺断供：子宫碳酸钙原料骤断引爆批量软壳蛋</text>
+  <text id="t16" x="98" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">叠加采食量减退双重夹击，当日及次日立刻表现为蛋壳厚度变薄、破蛋率倍增与</text>
+  <text id="t17" x="98" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">产蛋滑坡。</text>
+  <rect x="78" y="698" width="678" height="116" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t18" x="98" y="730" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4. 伴生指标提示</text>
+  <text id="t19" x="98" y="758" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">夏季高产蛋场监测应将鸡舍精确小时级 THI 与蛋重/壳厚日报并轨，严防拿热应</text>
+  <text id="t20" x="98" y="784" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">激周次混算常规遗传力。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g34" />
+  <text id="t21" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">反应规范（Reaction Norm）模型下蛋鸡耐热分化曲线</text>
+  <text id="t22" x="940" y="322" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对蛋壳强/产蛋 (%)</text>
+  <line x1="940" y1="462.0" x2="1400" y2="462.0" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t23" x="925" y="468.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="940" y1="409.22222222222223" x2="1400" y2="409.22222222222223" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t24" x="925" y="415.22222222222223" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="940" y1="356.44444444444446" x2="1400" y2="356.44444444444446" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t25" x="925" y="362.44444444444446" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="974.0740740740741" y1="462" x2="974.0740740740741" y2="468" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <text id="t26" x="974.0740740740741" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">60</text>
+  <line x1="1144.4444444444443" y1="462" x2="1144.4444444444443" y2="468" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t27" x="1144.4444444444443" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">70</text>
+  <line x1="1314.8148148148148" y1="462" x2="1314.8148148148148" y2="468" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t28" x="1314.8148148148148" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">80</text>
+  <line x1="940" y1="348" x2="940" y2="462" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <line x1="940" y1="462" x2="1400" y2="462" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t29" x="1170.0" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">环境温湿指数 THI</text>
+  <path d="M 974.074,361.722 L 1110.370,361.722 L 1195.556,364.889 L 1280.741,370.167 L 1365.926,376.500" stroke="#287F80" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g52" />
+  <path d="M 974.074,360.667 L 1110.370,361.722 L 1195.556,371.222 L 1280.741,390.222 L 1365.926,411.333" stroke="#BE6F60" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5" id="g53" />
+  <line x1="980" y1="428.55555555555554" x2="1007" y2="428.55555555555554" stroke="#287F80" stroke-width="3.5" id="g54" />
+  <text id="t30" x="1018" y="434.55555555555554" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">耐热稳产型（小抗逆负斜率）</text>
+  <line x1="980" y1="445.44444444444446" x2="1007" y2="445.44444444444446" stroke="#BE6F60" stroke-width="3.5" id="g56" />
+  <text id="t31" x="1018" y="451.44444444444446" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">热敏崩溃型（THI&gt;75 陡跌）</text>
+  <rect x="842" y="568" width="678" height="246" rx="12" fill="#E8F3F0" id="g58" />
+  <text id="t32" x="862" y="600" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">THI 反应规范随机回归选育落地方案</text>
+  <text id="t33" x="862" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将每只母鸡记录期匹配实测 THI，把表型对标准化 THI_j 做一阶随机回归：</text>
+  <text id="t34" x="862" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 截距遗传值：保证常温适温环境下（THI ≈ 65）的基准超高产蛋性能；</text>
+  <text id="t35" x="862" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 热斜率遗传值：直接选拔遇高温高湿仅微降甚至稳产的抗热应激个体，联合</text>
+  <text id="t36" x="862" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HSP70 / 微血管通路位点定向改良！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">THI 超过 70–75 进入蛋鸡中重度热应激区；反应规范结合温度协变量实现常温高产与抗热稳产两全。</text>
+</svg>

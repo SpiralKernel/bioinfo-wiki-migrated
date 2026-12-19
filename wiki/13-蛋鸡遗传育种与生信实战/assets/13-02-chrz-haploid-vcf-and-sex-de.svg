@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;plink_chr_set&quot;:38,&quot;female_chrz_depth_ratio&quot;:0.5,&quot;male_chrz_depth_ratio&quot;:1.0,&quot;safeguards&quot;:[&quot;Sex Check depth/het&quot;,&quot;-ploidy 1 non-PAR female&quot;,&quot;~ sex + group design&quot;]}">
+  <title id="title">鸡 chrZ 生信防坑流：母鸡 0.5× 半倍体 VCF 过滤、Sex Check 与混性别 DE</title>
+  <desc id="desc">直接用二倍体默认 HWE 筛选母鸡 chrZ 会剃光全部变异；混性别差异表达不加性别协变量整条 Z 立刻全线假阳性。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">鸡 chrZ 生信防坑流：母鸡 0.5× 半倍体 VCF 过滤、Sex Check 与混性别 DE</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">直接用二倍体默认 HWE 筛选母鸡 chrZ 会剃光全部变异；混性别差异表达不加性别协变量整条 Z 立刻全线假阳性</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DNA 层面：chrZ 半倍体倍性 Call 变与性别质控核对</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">公鸡深度 1.0× 有正常杂合；母鸡 0.5× 近零杂合且高覆盖 W</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">转录组 / GWAS / GRM 层面：隔离性别剂量混淆</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">设 --chr-set 38 与 ~ sex + group 防Z基因霸屏假差异</text>
+  <rect x="78" y="270" width="678" height="66" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="158.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心环节</text>
+  <text id="t10" x="367.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">误套哺乳类流程事故</text>
+  <text id="t11" x="626.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">蛋鸡专有合规处理模板</text>
+  <rect x="78" y="338" width="678" height="66" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="158.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">母鸡 chrZ SNP</text>
+  <text id="t13" x="367.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">默认二倍体导致 HWE 剃光</text>
+  <text id="t14" x="626.0" y="375.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">母鸡 non-PAR 用 -ploidy 1；仅用公鸡测 HWE</text>
+  <rect x="78" y="406" width="678" height="66" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="158.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PLINK/GRM 阵</text>
+  <text id="t16" x="367.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">chrZ 未声明致方差矩阵失真</text>
+  <text id="t17" x="626.0" y="443.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">加 --chr-set 38，母鸡 chrZ 编码 {0, 1}</text>
+  <rect x="78" y="474" width="678" height="66" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="158.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">混性别 RNA-seq</text>
+  <text id="t19" x="367.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Top50 DE 基因被 chrZ 霸榜</text>
+  <text id="t20" x="626.0" y="511.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">强制 ~ sex + phenotype 或仅分析纯母鸡</text>
+  <rect x="78" y="542" width="678" height="66" rx="5" fill="#FAFCFC" id="g34" />
+  <text id="t21" x="158.0" y="580.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">采样登记质检</text>
+  <text id="t22" x="367.0" y="580.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">混入错标公母样品拉歪 GWAS</text>
+  <text id="t23" x="626.0" y="579.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">算 chrZ/常染深度比（0.5 vs 1.0）秒剔错标</text>
+  <rect x="78" y="608" width="678" height="206" rx="12" fill="#F7ECE8" id="g38" />
+  <text id="t24" x="98" y="640" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么牧场蛋鸡采样千万要做第一步 Sex Check？</text>
+  <text id="t25" x="98" y="668" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鸡只幼龄外貌极近且动辄万只采样，偶发公雏错录为母鸡若带入产蛋零表型或混</text>
+  <text id="t26" x="98" y="694" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">入纯母鸡组，</text>
+  <text id="t27" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">凭借 chrZ 实测深度（0.5× vs 1.0×）或芯片 chrZ 杂合率分布可在 5 分钟内精</text>
+  <text id="t28" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">确清洗 100% 错录个体。</text>
+  <rect x="842" y="268" width="678" height="126" rx="12" fill="#EBF1F7" id="g44" />
+  <text id="t29" x="862" y="300" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 1：WGS 深度与芯片杂合率分离检验</text>
+  <text id="t30" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计算每只鸡 chrZ 平均深度 / chr1–5 深度，连同 chrW 比对读段比例联合裁定</text>
+  <text id="t31" x="862" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因型性别。</text>
+  <rect x="842" y="412" width="678" height="126" rx="12" fill="#E8F3F0" id="g48" />
+  <text id="t32" x="862" y="444" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 2：非伪常染色体区（non-PAR chrZ）拆倍体分型</text>
+  <text id="t33" x="862" y="472" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GATK 对公鸡 -ploidy 2、母鸡 -ploidy 1 独立调用 gVCF，随后再统一跨性别联</text>
+  <text id="t34" x="862" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合分型合并。</text>
+  <rect x="842" y="556" width="678" height="126" rx="12" fill="#F6F0E3" id="g52" />
+  <text id="t35" x="862" y="588" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 3：GWAS / GBLUP 构建独立 chrZ 关联分量</text>
+  <text id="t36" x="862" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在产蛋等母鸡限性性状中把母鸡 chrZ 作单倍体剂量注入模型；公母共同性状（</text>
+  <text id="t37" x="862" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">抗病/生长）须控性别主效。</text>
+  <rect x="842" y="698" width="678" height="116" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t38" x="862" y="730" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 4：防 W 读段吸附污染</text>
+  <text id="t39" x="862" y="758" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比对索引绝对禁止只用单 Z 缺 W 的组装去帖母鸡测序文件，确保 W-特异性同源</text>
+  <text id="t40" x="862" y="784" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">序列安全落盘。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PLINK 鸡常染色体标志：--chr-set 38；母鸡非 PAR chrZ 覆盖约 0.5×，实测杂合率趋近于 0。</text>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;chm13_added_mb&quot;:200,&quot;telomere_motifs&quot;:{&quot;vertebrate&quot;:&quot;TTAGGG&quot;,&quot;plant&quot;:&quot;TTTAGGG&quot;},&quot;ns_count&quot;:0}">
+  <title id="title">CHM13v2.0 填补 GRCh38 约 200 Mb 暗区与 tidk 端粒双端闭环核验</title>
+  <desc id="desc">近 8% 被线性参考丢弃或留 N 缺口的卫星重复、近端短臂与 Y 异染色质得以现身，并用端粒基序检出端到端。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CHM13v2.0 填补 GRCh38 约 200 Mb 暗区与 tidk 端粒双端闭环核验</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">近 8% 被线性参考丢弃或留 N 缺口的卫星重复、近端短臂与 Y 异染色质得以现身，并用端粒基序检出端到端</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">T2T-CHM13v2.0 新解锁约 200 Mb 真暗区版图（Nurk 2022）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">填满 GRCh38 长达 20 年全部着丝粒、p-arm rDNA 阵与段重复缺口</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">tidk（Telomere Identification Toolkit）实操端到端核验</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从端粒 TTAGGG（脊椎动物）到植物 TTTAGGG 验证真无间隙</text>
+  <rect x="78" y="266" width="678" height="174" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">T2T-CHM13 填补 GRCh38 约 200 Mb（~8%）未解析区域构成</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 1–22 号染色体的全部着丝粒 α-卫星高阶重复阵与臂间大异染色质块（如</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chr9 巨型异染色质）；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 5 条近端着丝粒染色体（chr13/14/15/21/22）整段短臂 rDNA 阵与随体区域（</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">+ CHM13v2.0 配对完整 T2T-Y）。</text>
+  <rect x="78" y="458" width="678" height="174" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t14" x="98" y="490" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么完全闭合的“Ns = 0”远不止美观数字？</text>
+  <text id="t15" x="98" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以前大量致病关联基因簇（如免疫拷贝数变异与神经发育重复基座）就埋藏在这</text>
+  <text id="t16" x="98" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">些断头序列与人造假拼接内，</text>
+  <text id="t17" x="98" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完整闭合意味着每条染色体成为一条物理连续碱基链，终结参考缺失诱导的比对</text>
+  <text id="t18" x="98" y="596" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">假阴性。</text>
+  <rect x="78" y="650" width="678" height="164" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t19" x="98" y="682" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">工程基准对比</text>
+  <text id="t20" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GRCh38.p14 仍残存上百 Mb 未定位锚段及大量 N 间隙；CHM13v2.0 实现全部常/</text>
+  <text id="t21" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">性染色体 Ns = 0 全通。</text>
+  <rect x="842" y="270" width="678" height="64" rx="5" fill="#EBF1F7" id="g34" />
+  <text id="t22" x="920.0" y="307.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">进化类群</text>
+  <text id="t23" x="1116.0" y="307.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">经典端粒重复基序</text>
+  <text id="t24" x="1377.0" y="307.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">tidk search 关键查验标准</text>
+  <rect x="842" y="336" width="678" height="64" rx="5" fill="#E8F3F0" id="g38" />
+  <text id="t25" x="920.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">脊椎动物 / 人类</text>
+  <text id="t26" x="1116.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5'-TTAGGG-3' (CCCTAA)</text>
+  <text id="t27" x="1377.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">左端密集 CCCTAA，右端密集 TTAGGG</text>
+  <rect x="842" y="402" width="678" height="64" rx="5" fill="#E8F3F0" id="g42" />
+  <text id="t28" x="920.0" y="439.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">绝大多数植物</text>
+  <text id="t29" x="1116.0" y="439.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5'-TTTAGGG-3' (拟南芥/水稻)</text>
+  <text id="t30" x="1377.0" y="439.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">用 tidk search -s TTTAGGG 验双端簇</text>
+  <rect x="842" y="468" width="678" height="64" rx="5" fill="#F2F6F7" id="g46" />
+  <text id="t31" x="920.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">间隙与假端排查</text>
+  <text id="t32" x="1116.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">核查非末端内部残留 (ITS)</text>
+  <text id="t33" x="1377.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">双端均见成簇端粒信号且内部 Ns = 0</text>
+  <rect x="842" y="594" width="678" height="220" rx="12" fill="#F6F0E3" id="g50" />
+  <text id="t34" x="862" y="626" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防虚假“假 T2T”自查：仅双端出现 1–2 个基序不算端粒闭合</text>
+  <text id="t35" x="862" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">真实哺乳动物端粒在断点处通常延伸数 kb 至 10+ kb 连续阵列且伴随明确覆盖阶</text>
+  <text id="t36" x="862" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">梯下降；</text>
+  <text id="t37" x="862" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合 tidk explore / tidk search 高峰值定位并用染色质原位锚点核对两端确</text>
+  <text id="t38" x="862" y="732" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实抵达染色体物理极点！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Nurk et al., Science 2022 (CHM13 +200 Mb); Rhie et al., Nature 2023 (T2T-Y); tidk 端粒检测。</text>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;blue_egg&quot;:{&quot;chr&quot;:&quot;chr1&quot;,&quot;gene&quot;:&quot;SLCO1B3&quot;,&quot;insertion&quot;:&quot;EAV-HP&quot;,&quot;size_kb&quot;:4.2},&quot;fishy_taint&quot;:{&quot;chr&quot;:&quot;chr8&quot;,&quot;gene&quot;:&quot;FMO3&quot;,&quot;mutation&quot;:&quot;T329S&quot;,&quot;inheritance&quot;:&quot;autosomal recessive&quot;}}">
+  <title id="title">蛋壳色素与典型缺陷：蓝壳蛋 SLCO1B3 (EAV-HP) 与鱼腥味 FMO3 (T329S)</title>
+  <desc id="desc">Chr1 上 ~4.2 kb EAV-HP 插入激活 SLCO1B3 促胆绿素沉积；Chr8 FMO3 T329S 隐性突变引发三甲胺蓄积臭味。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋壳色素与典型缺陷：蓝壳蛋 SLCO1B3 (EAV-HP) 与鱼腥味 FMO3 (T329S)</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Chr1 上 ~4.2 kb EAV-HP 插入激活 SLCO1B3 促胆绿素沉积；Chr8 FMO3 T329S 隐性突变引发三甲胺蓄积臭味</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蓝/绿壳蛋因果结构：SLCO1B3 启动子 4.2 kb EAV-HP 插入</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">普通 SNP 芯片看不见大插入断点，须借助长读长或断点引物</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">褐壳蛋鱼腥味缺陷：FMO3 (T329S) 隐性错义精确剔除</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">菜籽饼日粮阻塞 TMA → TMAO 氧化，芯片可单代清零</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Chr1 蓝壳蛋位点（Oocyan）：4.2 kb 内源逆转录病毒插入</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 因果结构：在 SLCO1B3（有机阴离子转运体）5′ 上游插入一段 ~4.2 kb 的 EAV-HP 逆转</text>
+  <text id="t11" x="98" y="360" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">录元件；</text>
+  <text id="t12" x="98" y="394" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 分子开关：EAV-HP 自带 LTR 强增强子劫持 SLCO1B3 在母鸡子宫壳腺上皮高表达，</text>
+  <text id="t13" x="98" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  把大量胆绿素（Biliverdin）泵入形成纯正蓝壳（与褐壳原卟啉 IX 叠加即成绿壳蛋）。</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#F6F0E3" id="g24" />
+  <text id="t14" x="98" y="500" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生信关联定位大坑：为什么 GWAS 芯片只能打在“邻近区域”？</text>
+  <text id="t15" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">标准微阵列与常规 GATK 短读 SNP 无法把 4.2 kb 大片段插入直接当作一个 SNP</text>
+  <text id="t16" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">读出；</text>
+  <text id="t17" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">锁定高峰 SNP 后必须调取配对末端软剪切断点（Split-reads）或用三代组装核</text>
+  <text id="t18" x="98" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实插入型。</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t19" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">褐壳 vs 蓝壳遗传属性</text>
+  <text id="t20" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蓝壳（O）属于典型常染色体显性（绿壳鸡杂合亦显蓝绿底）；而褐壳色深由</text>
+  <text id="t21" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ALAS1/CPOX 等微效多基因叠加。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g34" />
+  <text id="t22" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Chr8 褐壳鱼腥味缺陷：FMO3 (T329S) 常染色体隐性突变</text>
+  <text id="t23" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 生化受阻：日粮菜籽饼/高胆碱在肠道菌代谢产生有恶臭的三甲胺（TMA）；</text>
+  <text id="t24" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 正常肝脏黄素单加氧酶 FMO3 将 TMA 氧化成无味 TMAO；</text>
+  <text id="t25" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 纯合携带 FMO3 T329S（c.984A&gt;T）母鸡酶彻底失活，TMA 渗入蛋黄散发浓重</text>
+  <text id="t26" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鱼腥味！</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g40" />
+  <text id="t27" x="862" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">商业育种精准分子清除红利</text>
+  <text id="t28" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">正因为 T329S 是高度外显的单一错义点突变，只需在核心纯系选种前用 KASP 分</text>
+  <text id="t29" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">子探针或</text>
+  <text id="t30" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定制芯片专设断点一次筛除所有纯合与携带杂合种鸡，即可彻底杜绝鱼腥蛋！</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g45" />
+  <text id="t31" x="862" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">饮食与基因交互（G×Diet）教训</text>
+  <text id="t32" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无菜籽饼玉米豆粕纯饲料下携带者往往看起来“正常”，一旦切换低成本高胆碱/</text>
+  <text id="t33" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">杂粕配方立刻暴露缺陷！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Oocyan 蓝壳见 Wang et al. / Wragg et al., 2013 (SLCO1B3 + 4.2 kb EAV-HP); FMO3 T329S 见 Honkatukia et al., 2005。</text>
+</svg>

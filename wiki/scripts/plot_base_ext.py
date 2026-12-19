@@ -284,6 +284,117 @@ def git_nextflow_testing():
     ))
 
 
+def orthology_and_graph_formats():
+    s = BaseSVG('00-orthology-and-graph-formats.svg',
+                '跨物种直系同源映射（1-to-many 稀释防线）与 GFA/rGFA/GAF 图格式规范',
+                '非模式物种 1 对多映射直接展开会人为膨胀富集显著性；非线性变异图依靠 GFA (S/L/W) 与 rGFA (SR=0) 兼容参考定位', 920)
+    pair(s, 678,
+         ('直系同源 Ortholog vs 1-to-many 富集分母污染', '1 个差异基因展开成 4 个人类旁系会把命中计数翻 4 倍导致假阳性'),
+         ('非线性图泛基因组规范：GFA / rGFA / GAF 容器族', 'S 节点、L 反向边与 W 单倍型路网；rGFA 用 SN/SO/SR=0 回溯参考'))
+
+    smart_card(s, 78, 266, 678, 184, ROSE, '致命常见误操作：把 1-to-many 旁系全部摊平送入人类 GO/KEGG 检验',
+               ('非模式/畜禽基因 X 往往对应人类基因库中 4 个同源符号 {X1, X2, X3, X4}；',
+                '直接展开送检会让单一差异信号被重复计作 4 次命中！并误用 20,000 人类全集当作检验分母！'), CORAL)
+    smart_card(s, 78, 468, 678, 174, MINT, '跨物种注释双保险纠偏操作规范',
+               ('1. 借助 OrthoFinder / BioMart 仅保留 1-to-1 高置信同源或统计前按“原基因唯一保留 1 份”归并；',
+                '2. 用 eggNOG-mapper 直接注释原生物种序列做原生 GO/Pfam 富集，避免转 ID 掉信号。'), TEAL)
+    smart_card(s, 78, 660, 678, 154, PALE, '农业动物与跨版本库铁律',
+               ('使用 Animal QTLdb / OMIA / FarmGTEx 前必锁具体参考版本，历史坐标查重必经 liftOver 统一。',), MUTED)
+
+    smart_table(s, (842, 994, 1244, 1520), 270, 60,
+                ('图泛格式标签', '语法载体内容', '全生态关键兼容性规则'),
+                [('GFA S / L', 'S 存片段碱基；L 存 + / - 边', '反向连接天然表示大型染色体倒位重排'),
+                 ('GFA W / P', '记录样本完整单倍型行走路径', '缺少 W/P 的纯拓扑图会引起比对路径指数爆炸'),
+                 ('rGFA SN/SO/SR', '附着主参考源名、偏移与秩', 'SR=0 标定主参考主干，无缝互转坐标'),
+                 ('GAF 图比对', '记录读段遍历 >n1<n2>n3 序列轨迹', '类比线性 PAF；vg giraffe 与 GraphAligner 原生输出')],
+                color=BLUE, highlights=(1, 2), font_size=15)
+
+    smart_card(s, 842, 594, 678, 220, SKY, 'Ensembl VEP 离线锁版交付规范',
+               ('批量注释变异 HIGH / MODERATE 影响时严禁临时联网拉取不稳定远端库，',
+                '必须在工作流内冻结与参考基因组完全匹配的离线 cache 发布号（如 Ensembl release 112）。',), BLUE)
+
+    s.foot('跨物种映射须防 1-to-many 富集稀释；图泛格式 GFA/rGFA/GAF 是非线性组装与群体分型通用数据总线。')
+    return s.save(dict(
+        example_1to4_inflation=4,
+        gfa_tags=['S', 'L', 'W/P', 'rGFA_SN_SO_SR'],
+    ))
+
+
+def longitudinal_rrm_and_skew():
+    s = BaseSVG('00-longitudinal-rrm-and-skew-norm.svg',
+                '纵向随机回归（Legendre RRM）与极高分泌蛋白引起的组分偏斜假下调',
+                '正交 Legendre 基消除高次时间共线性并必加永久环境 pe；分泌蛋白暴涨占 60% 深度会令普通标准化制造 0.444× 假下调', 920)
+    pair(s, 678,
+         ('正交 Legendre 多项式 RRM 与环境反应规范建模', '映射 t* ∈ [−1, 1]，分离基准 φ₀ 与衰减/耐逆斜率 φ₁'),
+         ('固定总深 40M 下“分泌基因暴涨压榨看家基因”假下调算例', '其余基因真实表达 1.0×，仅因占比 90%→40% 看似暴跌 0.444×'))
+
+    smart_card(s, 78, 266, 678, 184, SKY, 'Legendre 多项式纵向随机回归核心公式（2–3 阶最稳）',
+               ('先归一至 t* ∈ [−1, 1] 消除 t 与 t² 强共线矩阵病态；再拟合：',
+                '• φ₀ 截距项：评估全周期均值；  • φ₁ 斜率项：量化老化持久力或随环境恶化（如 THI）变化斜率；',
+                '• 警示：5 阶以上边缘端（Runge 振荡）方差暴走，死淘未来时间严禁填 0 必须留空 NA！'), BLUE)
+    smart_card(s, 78, 468, 678, 174, ROSE, '致命常见漏项：纵向模型忘记加“永久环境随机回归 pe”！',
+               ('同一个体跨时间重复记录共享固有的非遗传体制，若漏掉永久环境项 pe，',
+                '这部分个体间持久方差会被迫全数坍进遗传组分，令估计出的遗传力 h² 严重虚高！'), CORAL)
+    smart_card(s, 78, 660, 678, 154, PALE, '跨领域通用场景',
+               ('适用全生命周期生长/产蛋曲线、微生物纵向跟踪与多温度梯度环境反应规范分析。',), MUTED)
+
+    smart_card(s, 842, 266, 678, 286, ROSE, '文库总深固定 40M 下“非分泌背景基因”被挤压假象', (), CORAL)
+    xp, yp = axes(s, 960, 342, 440, 124, (), [0, 20, 120], 3, 132, '', '非分泌背景占文库比例 (%)', xmin=0)
+    s.rect(xp(0.8) - 44, yp(90), 88, yp(0) - yp(90), TEAL, r=4)
+    center(s, xp(0.8), yp(90) - 9, '90% 占比 (基准 1.0×)', 15, TEAL, 700)
+    center(s, xp(0.8), yp(0) + 22, '对照稳态组', 15, INK, 700)
+    s.rect(xp(2.2) - 44, yp(40), 88, yp(0) - yp(40), CORAL, r=5)
+    center(s, xp(2.2), yp(40) - 9, '40% ⇒ 0.444× (log₂FC −1.17)', 15, CORAL, 700)
+    center(s, xp(2.2), yp(0) + 22, '分泌暴发组 (60%被占)', 15, INK, 700)
+
+    smart_card(s, 842, 568, 678, 246, MINT, '极偏斜转录组标准化双路纠偏准则',
+               ('当极少数高表达基因（如肝卵黄 VTG、乳腺酪蛋白、血红蛋白）吞掉 >40–60% 总测序深度时：',
+                '1. 湿实验配等细胞外源 ERCC Spike-in 追踪绝对倍数扩增；',
+                '2. 纯生信剔除 Top 高表达巨头后用剩余稳态背景基因集重算 DESeq2 controlGenes 校正因子！'), TEAL)
+
+    s.foot('定量算例：其余基因实则保持 1.0x 未跌，但比例由 90% 缩至 40% ⇒ 40/90 = 0.444x（log2FC ≈ -1.17）假显著下调。')
+    return s.save(dict(
+        legendre_interval=[-1, 1],
+        skew_example=dict(ctrl_other_pct=90, active_other_pct=40, fake_fc=0.444, fake_log2fc=-1.17),
+    ))
+
+
+def gpu_pipeline_and_leakage():
+    s = BaseSVG('00-gpu-pipeline-and-leakage-audit.svg',
+                'GPU 混合精度显存、零拷贝 I/O 喂数与生物机器学习防泄漏切分基准',
+                '全参训练静态显存约达推理的 8–9 倍；GPU-Util 抖动源自碎文件随机读；序列模型须执行 MMseqs2 ≤30% 或整染色体防泄漏', 920)
+    pair(s, 678,
+         ('GPU 显存估算（BF16 vs 激活爆炸）与防饿死 I/O 管线', '训练静态占 ~8–9× 推理；长序列 O(L²) 必靠 FlashAttention 降维'),
+         ('生物信息防作弊：拒绝行随机切分，严守聚类/染色体留出', '蛋白按 MMseqs2 ≤30% 聚类；DNA 按整染色体留出；群按供体整块'))
+
+    smart_card(s, 78, 266, 678, 174, SKY, '显存构成真账：全参数训练占用 ≈ 8–9 倍于仅前向推理',
+               ('• 7B 参数 BF16 推理权重仅约 14 GB；开启 AdamW 训练需保存权重、梯度及 FP32 优化器副本约 16–18 GB / 1B！',
+                '• 强烈首选 BF16（保持 8 位指数域）取代易梯度溢出的 FP16；结合 LoRA（仅训 <1%）与梯度检查点可极大瘦身。'), BLUE)
+    smart_card(s, 78, 458, 678, 174, ROSE, '为什么 16,384 bp 长序列会炸出 CUDA OOM 显存溢出？',
+               ('标准自注意力矩阵规模呈 O(L²) 膨胀（长度翻 16 倍 ⇒ 256× 显存！）；',
+                '长序列生信建模务必启用 FlashAttention-2 / torch.sdpa 将显存物化复杂度削回 O(L) 线性边界！'), CORAL)
+    smart_card(s, 78, 650, 678, 164, SAND, '拒绝百万碎文件把显卡饿死：GPU-Util 锯齿归零诊断',
+               ('把零碎 FASTA/CSV 提前打包为顺序 WebDataset (.tar) / 分块 Zarr / Parquet + $TMPDIR 预缓存并设 pin_memory=True！',), GOLD_INK)
+
+    smart_table(s, (842, 996, 1236, 1520), 270, 74,
+                ('模型输入对象', '随机切分为什么假高分作弊', '合规无泄漏黄金留出规范'),
+                [('蛋白质序列', '同源家族 85% 相似等于背题', 'MMseqs2 / CD-HIT ≤ 30% 聚簇严格分离'),
+                 ('基因组 DNA', '邻近滑窗片段互相重合并保守', '按整条染色体（如留出 chr8/chr9）留出测试'),
+                 ('单细胞 / 群体', '同一病人细胞或姐妹被拆两侧', '按独立病人/供体 GroupKFold 或世代前瞻切分')],
+                color=TEAL, highlights=(0, 1), font_size=15)
+
+    smart_card(s, 842, 588, 678, 226, MINT, '复现性锁闭与计算审计四要素',
+               ('模型训练脚本与下游验证分离：固定随机种子并核查多卡规约同步，',
+                '绝不允许拿预训练语料已见过的验证蛋白结构或未去重家族去刷 SOTA 榜单误导湿实验立项！',), TEAL)
+
+    s.foot('L 增 16× 致注意力条目 256×；训练静态开销约为推理 8–9x；蛋白防泄漏通用基准门槛 MMseqs2 ≤30%。')
+    return s.save(dict(
+        gpu_multiplier=[8, 9],
+        attention_blowup=256,
+        mmseqs_cutoff_pct=30,
+    ))
+
+
 FIGURES = (
     bedtools_and_sort,
     sparse_and_parquet,
@@ -291,6 +402,9 @@ FIGURES = (
     pca_umap_geometry,
     hpc_slurm_containers,
     git_nextflow_testing,
+    orthology_and_graph_formats,
+    longitudinal_rrm_and_skew,
+    gpu_pipeline_and_leakage,
 )
 
 

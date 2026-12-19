@@ -1,0 +1,72 @@
+# 04｜图泛基因组构建：`Minigraph-Cactus` vs `PGGB` 与图拓扑
+
+> **本篇定位**：就算人类拼出了完美的单人 T2T `CHM13v2.0`，它本质上依然只是一份“一维单线参考基因组”。当某个个体或农作物品种携带着参考基因组里完全缺失的 `10 kb` 插入、大片重排或高度发散免疫多态簇（如 `HLA / KIR` 或作物抗病基因簇）时，拿标准短读长回帖到线性参考只会遭遇**参考偏倚（Reference Bias）**——非参考序列的读段根本贴不上去而被系统性丢弃！图泛基因组（Pangenome Graph）将几十甚至上百份高保真二倍体组装编织为统一的可变分支图结构。
+>
+> **前置衔接**：单倍型组装架构见[第 01 篇](01-T2T超长组装架构Verkko与hifiasm单倍型定相.md)；结构变异基础概念见[专题一第 05 篇](../01-测序技术与基因组变异/05-结构变异CNV与PAV.md)。
+
+---
+
+## 一、告别单线参考偏倚：泛基因组图格式（`GFA v1` 与 `rGFA`）解码
+
+在序列变异图（Sequence Variation Graph / Bidirected Graph）中，一条染色体不再是一条笔直的单行线，而是一张由节点（碱基序列片段）与有向连边组成的铁路网：同源共享区间走同一段公共铁轨，遇到 SNP、缺失（DEL）或几万 bp 大插入（INS）则分化出平行的“气泡（Bubble）”分支（图 12-04-1）：
+
+![线性参考偏倚与GFA(S/L/W/P)和rGFA图坐标系编码图解](assets/12-04-pangenome-gfa-rgfa-and-refbias.svg)
+
+| `GFA / rGFA` 核心记录行 | 内部字段与表达语义 | 工程级关键价值与陷阱 |
+|---|---|---|
+| **`S`（Segment 节点）** | `S  <node_id>  <sequence>`：一段无分叉的具体核苷酸序列 | 图越细碎节点越多，`rGFA` 额外附加 **`SN`（源参考染色体名）、`SO`（偏移坐标）与 `SR`（秩 rank，`0` 为主参考）** 实现向主参考线性坐标回溯！ |
+| **`L`（Link 有向边）** | `L  u  +  v  -  0M`：表示节点正链/负链（`+/-`）如何首尾顺接 | 带负链反转相连允许直接表达染色体**倒位（Inversion）与回环复制** |
+| **`W`（Walk）与 `P`（Path）** | 完整记录“某特定单倍型（如 `HG002#1#chr1`）从头到尾究竟踩过哪些有序节点” | 没有 `Walk / Path` 的纯拓扑图只剩散乱碎片，失去了构建单倍型索引（`GBWT`）和分型先验的骨架！ |
+
+---
+
+## 二、两大主流建图架构正面交锋：`Minigraph-Cactus` vs `PGGB`
+
+人类泛基因组参考联盟（HPRC，Liao 等, *Nature*, 2023）基于 **`47` 份分相二倍体基因组**发布了首版人类图泛基因组草案（新增约 **`119 Mb`** 原 `GRCh38` 所缺的常染色体常染色质多态序列，且其中 **`~90 Mb` 来自结构变异**）。当前建图路线形成了两大旗舰体系（图 12-04-2）：
+
+![Minigraph-Cactus参考渐进有向无环图 vs PGGB全对全无偏构建拓扑对比图](assets/12-04-minigraph-cactus-vs-pggb-topology.svg)
+
+| 比较维度 | **`Minigraph-Cactus`**（Hickey 等, *Nat Biotechnol*, 2024） | **`PGGB` (`PanGenome Graph Builder`)**（Garrison 等, *Nat Methods*, 2024） |
+|---|---|---|
+| **建图指导原则** | **参考引导渐进式（Reference-anchored）**：先由 `minigraph` 从核心参考骨架逐步只挂载大型 `SV`（`≥ 50 bp`），再用 `Cactus` 填入碱基级全部 `SNP / Indel` | **完全无参考全对全互比（All-to-all Reference-free）**：借助 `wfmash` 全两两映射 $\to$ `seqwish` 无损诱导出变图 $\to$ `smoothxg` + `GFAffix` 局部多序列重排整理（`1D` 拓扑压平） |
+| **环路（Cycles）处理策略** | **刻意阻断倒位等长环回流（强制生成 DAG / 有向无环图，常见剪掉着丝粒极致串联区）**，确保坐标系可单向线性排序推进 | **原生忠实保留有向倒位环路与多拷贝复杂串联收缩（Cycle-capable）**，任何一段真实序列均按全同源对称平等对待 |
+| **参考偏倚与坐标兼容性** | 轻度继承锚定参考骨架的选择顺序影响；但完美兼容下游传统 `vg giraffe`、直接坐标 `surject` 回 `GRCh38/CHM13` 与大规模人群 VCF 投射 | 理论彻底零参考偏倚（不会漏掉脱离主干的极端异质区）；但在高度纠缠微环处部分仅支持 DAG 的旧式映射/投影工具会报错崩溃 |
+
+---
+
+## 三、图复杂度权衡：`odgi` 拓扑梳理、倒位环与着丝粒“毛球坍塌”
+
+把几十份包含未简化着丝粒高阶重复或复杂倒位的组装一股脑喂进 `PGGB` 时，常常看到局部区域像乱麻一样拧成一团缠绕极紧的“毛球（Hairball）”（图 12-04-3）：
+
+![复杂倒位有环节点与odgi图拓扑整理及片段截取边界](assets/12-04-graph-cycles-and-coordinate-anchoring.svg)
+
+1. **为什么“完美无损保留所有重复环”反而会摧毁实用比对速度？**
+   如果在着丝粒里几千份 `99.9%` 相同的单体全都塌缩成图上一个短短 `171 bp` 的高重入自环节点，比对器顺着环绕转路径搜索的组合数量呈指数级爆炸，既极慢又毫无唯一定位价值！
+2. **现代泛基因组工程务实分区策略**：
+   - **按染色体/直系区间切分建图**：人类（`HPRC`）在跑 `PGGB` 或 `Minigraph-Cactus` 前先用主同源锚定分群（Partition into communities by chromosome），防止非同源近端着丝粒短臂互相打结；
+   - **屏蔽/单独处理着丝粒卫星阵列**：常染色体功能基因区与一般 SV 放进泛基因组图做人群高频比对与基因分型；超高同质着丝粒 `HOR` 则结合第 02 篇 `StainedGlass` 与独立单体拷贝序列作专病分析；
+   - **依托 `odgi` 进行拓扑梳理与质量检查**：用 `odgi sort` 按 1D 图排序优化访问局部性，并用 `odgi stats` / `odgi viz` 扫描是否存在断裂孤岛组件或反常高入度死结节点。
+
+```bash
+# 1. Minigraph-Cactus 参考锚定建图极简示例 (推荐面向人群重测序比对与传统坐标映射主干)
+cactus-pangenome ./js ./samples.seqfile \
+  --outDir ./mc_out --outName hprc_chr20 --reference CHM13 \
+  --vcf --giraffe --gfa --gbz
+
+# 2. PGGB 全无偏泛基因组图构建 (配合 odgi 查看 1D 拓扑分布与统计信息)
+pggb -i all_haplotypes_chr20.fa.gz -o pggb_out -n 10 -t 32 -p 95 -s 5000
+odgi stats -i pggb_out/*.og -S
+```
+
+---
+
+## 延伸阅读与参考文献
+
+* **本篇新增关键词卡片**：
+  * [泛基因组图拓扑 GFA 格式与 rGFA 坐标系](../关键词库/T2T与泛基因组/泛基因组图拓扑GFA格式与rGFA坐标系.md)
+  * [建图流程 Minigraph_Cactus 与 PGGB 无参对比](../关键词库/T2T与泛基因组/建图流程Minigraph_Cactus与PGGB无参对比.md)
+  * [参考偏倚消除与单倍型路径压缩边界](../关键词库/T2T与泛基因组/参考偏倚消除与单倍型路径压缩边界.md)
+* **核心文献**：
+  1. **Liao WW, Asri M, Ebler J, et al. (2023).** *A draft human pangenome reference (HPRC, 47 phased diploid genomes).* Nature 617:312–324.
+  2. **Hickey G, Monlong J, Ebler J, et al. (2024).** *Pangenome graph construction from genome alignments with Minigraph-Cactus.* Nature Biotechnology 42:663–673.
+  3. **Garrison E, Guarracino A, Heumos S, et al. (2024).** *Building pangenome graphs (PGGB).* Nature Methods 21:2008–2012.

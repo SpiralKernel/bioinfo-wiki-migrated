@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;heaps_models&quot;:{&quot;open&quot;:&quot;P(N) grows continuously (gamma &gt; 0)&quot;,&quot;closed&quot;:&quot;saturates rapidly&quot;},&quot;false_pav_rate_example_pct&quot;:[30,70],&quot;verification_gates&quot;:[&quot;Liftoff_or_miniprot_realignment&quot;,&quot;raw_reads_depth_check&quot;]}">
+  <title id="title">泛基因增长 Heaps 定律曲线与“注释漏标伪装成的假 PAV 缺失”排查</title>
+  <desc id="desc">严防把各自独立运行 BRAKER/Augustus 的漏注释差异吹成基因丢失；必经 Liftoff + 原始深度二重验证。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">泛基因增长 Heaps 定律曲线与“注释漏标伪装成的假 PAV 缺失”排查</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">严防把各自独立运行 BRAKER/Augustus 的漏注释差异吹成基因丢失；必经 Liftoff + 原始深度二重验证</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Heaps 定律泛基因扩张曲线（开放 γ &gt; 0 vs 闭合）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Δn ∝ N^(-α)，绘制必须配多轮顺序置换随机分布包络带</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">泛基因 PAV 统计头号大坑：注释漏预测冒充遗传缺失</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Liftoff 同源映射与原始测序深度交集双重排查铁律</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Heaps 定律曲线：开放泛基因组（γ&gt;0）vs 闭合趋饱</text>
+  <text id="t10" x="178" y="322" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因数量 (千)</text>
+  <line x1="178" y1="462.0" x2="638" y2="462.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="468.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="411.70588235294116" x2="638" y2="411.70588235294116" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="417.70588235294116" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
+  <line x1="178" y1="361.4117647058823" x2="638" y2="361.4117647058823" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="367.4117647058823" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">60</text>
+  <line x1="261.6363636363636" y1="462" x2="261.6363636363636" y2="468" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="261.6363636363636" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="428.9090909090909" y1="462" x2="428.9090909090909" y2="468" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="428.9090909090909" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">30</text>
+  <line x1="596.1818181818182" y1="462" x2="596.1818181818182" y2="468" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="596.1818181818182" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="178" y1="348" x2="178" y2="462" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="178" y1="462" x2="638" y2="462" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="408.0" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">纳入组装基因组样本数 N</text>
+  <path d="M 186.364,420.088 L 203.091,408.629 L 219.818,402.281 L 236.545,397.693 L 253.273,394.038 L 270.000,390.970 L 286.727,388.311 L 303.455,385.954 L 320.182,383.831 L 336.909,381.895 L 353.636,380.111 L 370.364,378.456 L 387.091,376.909 L 403.818,375.456 L 420.545,374.085 L 437.273,372.785 L 454.000,371.550 L 470.727,370.371 L 487.455,369.244 L 504.182,368.164 L 520.909,367.126 L 537.636,366.126 L 554.364,365.163 L 571.091,364.232 L 587.818,363.331" stroke="#BE6F60" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g36" />
+  <path d="M 186.364,417.574 L 203.091,413.619 L 219.818,410.762 L 236.545,408.698 L 253.273,407.207 L 270.000,406.129 L 286.727,405.350 L 303.455,404.788 L 320.182,404.382 L 336.909,404.088 L 353.636,403.876 L 370.364,403.723 L 387.091,403.612 L 403.818,403.532 L 420.545,403.474 L 437.273,403.432 L 454.000,403.402 L 470.727,403.380 L 487.455,403.365 L 504.182,403.353 L 520.909,403.345 L 537.636,403.339 L 554.364,403.335 L 571.091,403.332 L 587.818,403.329" stroke="#287F80" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g37" />
+  <line x1="355" y1="425.8235294117647" x2="382" y2="425.8235294117647" stroke="#BE6F60" stroke-width="3.5" id="g38" />
+  <text id="t18" x="393" y="431.8235294117647" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">开放 (γ &gt; 0)：持续扩张</text>
+  <line x1="355" y1="445.94117647058823" x2="382" y2="445.94117647058823" stroke="#287F80" stroke-width="3.5" id="g40" />
+  <text id="t19" x="393" y="451.94117647058823" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">闭合 (趋平)：核心趋于饱和</text>
+  <rect x="78" y="568" width="678" height="122" rx="12" fill="#E8F3F0" id="g42" />
+  <text id="t20" x="98" y="600" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">泛基因结构三分法</text>
+  <text id="t21" x="98" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Core（100% / ≥95% 样本共有） · Shell（中频可变） · Cloud（极稀有个体/株</text>
+  <text id="t22" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">系特异）。</text>
+  <rect x="78" y="704" width="678" height="110" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t23" x="98" y="736" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">抽样置乱要求</text>
+  <text id="t24" x="98" y="764" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必须随机置换样本加入次序几十至数百次汇报均值包络带，禁止按某种手工偏好</text>
+  <text id="t25" x="98" y="790" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">排列作图。</text>
+  <rect x="842" y="266" width="678" height="198" rx="12" fill="#F7ECE8" id="g50" />
+  <text id="t26" x="862" y="298" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低级灾变案例：拿“软件从头漏注释”当作真实抗病基因丢失（PAV）</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将 20 个品种各自独立运行 BRAKER/Augustus 后直丢进 OrthoFinder 比对蛋白集：</text>
+  <text id="t28" x="862" y="363" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">表面竟报出“品种 B 丢失了 1,200 个核心基因”！实测排查却往往发现 30%–70% 是品种</text>
+  <text id="t29" x="862" y="400" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">B</text>
+  <text id="t30" x="862" y="437" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">局部微组装或 RNA-seq 证据略微偏薄导致基因结构预测模型没把该外显子切出来而已！</text>
+  <rect x="842" y="482" width="678" height="168" rx="12" fill="#E8F3F0" id="g56" />
+  <text id="t31" x="862" y="514" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第一道纠偏门：用 Liftoff / miniprot 反向重投射泛基因编码序列</text>
+  <text id="t32" x="862" y="542" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把全套泛基因 CDS 重新强比对回品种 B 裸露 DNA 组装上：只要序列存在且</text>
+  <text id="t33" x="862" y="568" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">&gt;90% 覆盖保持完整 ORF，</text>
+  <text id="t34" x="862" y="594" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即坐实属于“注释遗漏”而非“遗传丢失”，必须从缺失 PAV 中剔除恢复！</text>
+  <rect x="842" y="666" width="678" height="148" rx="12" fill="#F6F0E3" id="g61" />
+  <text id="t35" x="862" y="698" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第二道纠偏门：回查未组装原始短/长读段深度</text>
+  <text id="t36" x="862" y="726" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即便是品种 B 组装恰巧在此有裂口丢段，只要其原生 Illumina 深度能满盖该编</text>
+  <text id="t37" x="862" y="752" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">码外显子，仍非真缺失！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g65" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Tettelin et al., 2008 (Heaps law); Shumate &amp; Salzberg, Bioinformatics 2021 (Liftoff)。</text>
+</svg>

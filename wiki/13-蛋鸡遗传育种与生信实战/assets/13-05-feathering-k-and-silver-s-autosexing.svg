@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;k_locus&quot;:{&quot;chr&quot;:&quot;chrZ&quot;,&quot;duplication_bp&quot;:176324,&quot;genes&quot;:[&quot;PRLR&quot;,&quot;SPEF2&quot;],&quot;companion&quot;:&quot;ev21&quot;},&quot;s_locus&quot;:{&quot;chr&quot;:&quot;chrZ&quot;,&quot;gene&quot;:&quot;SLC45A2&quot;,&quot;autosexing_accuracy_pct&quot;:99}}">
+  <title id="title">孵化场一日龄自别雌雄：chrZ 慢羽 K (176.3 kb) 与银羽 S (SLC45A2)</title>
+  <desc id="desc">依托“父隐 × 母显”chrZ 伴性定向杂交，出壳当日实现 98–99.5%+ 秒级看羽分公母，省去人工翻肛成本与感染。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">孵化场一日龄自别雌雄：chrZ 慢羽 K (176.3 kb) 与银羽 S (SLC45A2)</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依托“父隐 × 母显”chrZ 伴性定向杂交，出壳当日实现 98–99.5%+ 秒级看羽分公母，省去人工翻肛成本与感染</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">白壳系主力：慢羽 K 位点（176,324 bp PRLR/SPEF2 串联重复）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">快羽公 k+/k+ × 慢羽母 K/W → 公雏全慢羽、母雏全快羽</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">褐壳红羽主力：银羽 S 位点（SLC45A2 色素转运体）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">金羽公 s+/s+ × 银羽母 S/W → 公雏全银白绒、母雏全红褐绒</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">慢羽 K 分子本质（Elferink 等, 2008）：高达 176,324 bp 局部复制</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 精确结构：并不是单一 SNP，而是 chrZ 上一段长达 176,324 bp 的大规模串联重复（CNV</text>
+  <text id="t11" x="98" y="360" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">），</text>
+  <text id="t12" x="98" y="394" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  引发邻接基因 PRLR（催乳素受体）与 SPEF2（精子鞭毛蛋白 2）发生部分编码融合复制；</text>
+  <text id="t13" x="98" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 共整合标记：在绝大多数商用慢羽系内紧邻串联边界伴生内源逆转录病毒 ev21 整合。</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t14" x="98" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正确伴性杂交方向（必须父隐配母显！方向不可颠倒）</text>
+  <text id="t15" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">祖代/父母代组配：快羽公鸡（k+/k+）× 慢羽母鸡（K/W）：</text>
+  <text id="t16" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 雄雏 (K/k+) 得母本 Z 显性 K → 主翼羽短于覆主翼羽（慢羽）；</text>
+  <text id="t17" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 雌雏 (k+/W) 单倍直显父本隐性 k+ → 主翼羽明显超出覆主翼羽（快羽）。</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F7ECE8" id="g29" />
+  <text id="t18" x="98" y="692" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生信高危警戒：严防慢羽 K 回复突变株（Revertants）</text>
+  <text id="t19" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若核心系出现串联重复丢失退回快羽，会导致孵化场自别误差飙升！可用重测序</text>
+  <text id="t20" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chrZ 2× 深度台阶验证。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F6F0E3" id="g33" />
+  <text id="t21" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">褐壳红羽自别雌雄核心：银羽 S / 金羽 s+（SLC45A2）</text>
+  <text id="t22" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 因果基因：定位在 chrZ 的黑色素体跨膜转运蛋白 SLC45A2（AIM1）；</text>
+  <text id="t23" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 组配公式：红褐金羽公（s+/s+）× 银白母（S/W）→ 出壳公雏全为白/银色（</text>
+  <text id="t24" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">S/s+）、</text>
+  <text id="t25" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  母雏全为红/金棕色（s+/W），1 秒内肉眼精准拣出全部下蛋母雏（准确度</text>
+  <text id="t26" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">99%+）。</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t27" x="862" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么不拿芯片单点 SNP 代替 K 位点结构诊断？</text>
+  <text id="t28" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">K 是大结构串联重复且偶有单拷贝重排失活；仅看附近两枚伴随 SNP 易在少数重</text>
+  <text id="t29" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组单株上脱链误判，</text>
+  <text id="t30" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纯系入库审计务必采用跨越复制断点的特异接头 PCR 引物或直接检出局部 2× 测</text>
+  <text id="t31" x="862" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">序深度。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t32" x="862" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">历史串联注意 ev21</text>
+  <text id="t33" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">选择慢羽系纯系母本前须核对基因组内部是否携带完整活跃转录的 ev21（关联第</text>
+  <text id="t34" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10 篇禽白血病抗性背景）。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Elferink et al., BMC Genomics 2008 (K locus 176,324 bp PRLR/SPEF2); Gunnarsson et al., 2007 (SLC45A2 S locus)。</text>
+</svg>

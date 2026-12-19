@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;feed_cost_share_pct&quot;:[60,70],&quot;rfi_covariates&quot;:[&quot;metabolic BW^0.75&quot;,&quot;delta BW&quot;,&quot;egg mass EM&quot;],&quot;max_delta_f_pct&quot;:0.5}">
+  <title id="title">蛋鸡降本之王与防近交刹车：剩余采食量 RFI 与 OCS 最优贡献选配</title>
+  <desc id="desc">饲料占养殖总成本 60%–70%；RFI 从采食中剥离蛋重与代谢体重实现正交省料，OCS 压低纯系每代 ΔF ≤ 0.5%。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋鸡降本之王与防近交刹车：剩余采食量 RFI 与 OCS 最优贡献选配</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">饲料占养殖总成本 60%–70%；RFI 从采食中剥离蛋重与代谢体重实现正交省料，OCS 压低纯系每代 ΔF ≤ 0.5%</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">剩余采食量 RFI（饲料成本占 60%–70% 的核心抓手）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RFI &lt; 0 即同等蛋重下省料高效鸡；必纳入 ΔBW 防止选出掉膘瘦鸡</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">闭锁纯系人工授精防崩盘护栏：OCS（G 阵共祖管控）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按单代近交增量 ΔF ≤ 0.5% 分配公鸡配种数，禁单一家系垄断</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">剩余采食量 RFI 精准多元回归拆分</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RFI_i = 实测日采食 FI_i − (β₀ + β₁·BW_i^0.75 + β₂·ΔBW_i + β₃·日</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋重 EM_i)</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 相比常规粗暴压“料蛋比 FCR”，RFI 与维持体重 BW 及蛋重 EW 保持独立正</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">交；</text>
+  <text id="t14" x="98" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 负值越小（如 −5 g/天）代表在产出等重优质蛋下生理消化代谢利用率越高！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#F7ECE8" id="g25" />
+  <text id="t15" x="98" y="500" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RFI 测定工程两大地雷：漏记体重增量 ΔBW 与混槽刨料</text>
+  <text id="t16" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 必须精确称量测定前、后体增重变化 ΔBW：如果只看单点体重，那些“拼命消</text>
+  <text id="t17" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">耗自身胸肌储备下蛋”的瘦鸡会被伪装成超级省料冠军；</text>
+  <text id="t18" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 单笼防撒防刨精准投喂装置测定窗口常设于高峰期（32–36w）与持久后期（</text>
+  <text id="t19" x="98" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">68–72w）。</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g31" />
+  <text id="t20" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多性状选择指数权衡</text>
+  <text id="t21" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">综合指数兼顾：产蛋数 φ₀/φ₁ + 蛋壳强度 ESS + RFI 省料系数 − 晚期过大</text>
+  <text id="t22" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋重惩罚。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F6F0E3" id="g35" />
+  <text id="t23" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">人工授精（AI）放大效应下的纯系近交灾难隐患</text>
+  <text id="t24" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡 1 只优质种公鸡一次人工授精轻松配 15–30 只母鸡；闭锁白来航核群本就</text>
+  <text id="t25" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">只有 Ne ≈ 40–100，</text>
+  <text id="t26" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若只顾着拿 ssGBLUP 前 5 名同家系兄弟公鸡大扩繁，两三代内全群近交增量 Δ</text>
+  <text id="t27" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">F 会狂飙至 1.5%+ 引爆弱雏与死胎！</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g41" />
+  <text id="t28" x="862" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">最优贡献选择（OCS）：用基因组矩阵 G 替代系谱 A 控近交</text>
+  <text id="t29" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以最大化群体期望育种值 cᵀû 为目标，强行加上基因组平均共祖上限约束：½</text>
+  <text id="t30" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">cᵀ G c ≤ C_target（锁死 ΔF ≤ 0.5% / 代）；</text>
+  <text id="t31" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">因 G 能穿透系谱看见同胞间实际共享片段重合率，拦截隐性近交远胜纯系谱法！</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t32" x="862" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">保种地方蛋鸡特殊法则</text>
+  <text id="t33" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">针对非商业高选育地方保种鸡群，权重彻底切向最小化 ½ cᵀ G c 共祖（POCS）</text>
+  <text id="t34" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以锁定最大等位基因丰富度。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡饲料占总成本 60%–70%；商业纯系国际通行安全红线要求每世代近交增量 ΔF ≤ 0.5%–1.0% (Ne ≥ 50–100)。</text>
+</svg>

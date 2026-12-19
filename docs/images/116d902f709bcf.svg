@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;liftover_failure_modes&quot;:[&quot;Split in new&quot;,&quot;Duplicated in new&quot;,&quot;Strand flip&quot;,&quot;REF/ALT swap&quot;],&quot;annotation_migration_tool&quot;:&quot;Liftoff&quot;,&quot;gwas_rules&quot;:[&quot;verify_REF_against_target_FASTA&quot;,&quot;flip_BETA_on_strand_or_allele_swap&quot;,&quot;recompute_matching_LD&quot;]}">
+  <title id="title">跨参考坐标迁移陷阱：GRCh38 ↔ CHM13 的 LiftOver 分裂与符号翻转</title>
+  <desc id="desc">简单 UCSC liftOver 面对重排与倒位会产生区间裂解丢弃；严禁未核验 REF/ALT 倒换直接照搬 GWAS BETA。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨参考坐标迁移陷阱：GRCh38 ↔ CHM13 的 LiftOver 分裂与符号翻转</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">简单 UCSC liftOver 面对重排与倒位会产生区间裂解丢弃；严禁未核验 REF/ALT 倒换直接照搬 GWAS BETA</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何 UCSC liftOver 经常把关键结构/基因悄悄放进 unMapped？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">当 GRCh38 塌陷副本在 CHM13 展平为多份或倒位时区间断裂</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">迁移 GWAS 汇总统计与注释的两大安全规范</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">注释放行用 Liftoff；关联结果必核链向翻转与重算当地 LD</text>
+  <rect x="78" y="266" width="678" height="174" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">陷阱 1：结构纠偏引起的 Split in new / Duplicated in new 丢弃</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">老参考原本把一段倒位拼反、或将三拷贝片段塌陷成一拷贝；跨越这些复杂区的</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">旧坐标 BED 块</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在转入 CHM13 后直接被 liftOver 报错打入 unMapped 垃圾箱——分析者容易误</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以为该基因丢了！</text>
+  <rect x="78" y="458" width="678" height="174" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t14" x="98" y="490" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正解：迁移基因注释 GTF/GFF3 改用序列对齐器 Liftoff</text>
+  <text id="t15" x="98" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">放弃按坐标文件一刀切搬家，使用 Liftoff 直接提取转录体核酸全长以</text>
+  <text id="t16" x="98" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">minimap2 贴往新组装并复核</text>
+  <text id="t17" x="98" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全部剪接位点与起始终止密码子读码框是否依然闭合！</text>
+  <rect x="78" y="650" width="678" height="164" rx="12" fill="#F4F7F8" id="g29" />
+  <text id="t18" x="98" y="682" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全基因组重排图转化工具备选：halLiftover</text>
+  <text id="t19" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">当拥有 Cactus 多基因组全序列比对图（.hal）时，halLiftover 对跨越复拷贝</text>
+  <text id="t20" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">边界的映射精度远胜窄链文件。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g33" />
+  <text id="t21" x="862" y="298" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">陷阱 2：盲目搬迁 GWAS Summary Stats 不检验 REF/ALT 翻转！</text>
+  <text id="t22" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若目标 SNP 所处片段在 CHM13 纠偏中发生了“参考链反转”，或者 CHM13 携带</text>
+  <text id="t23" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">了相反常见等位碱基</text>
+  <text id="t24" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">（如 GRCh38 为 REF=A/ALT=G，而 CHM13 为 REF=G/ALT=A）：不重新校验对齐</text>
+  <text id="t25" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即照搬 BETA 符号会全盘颠倒 180°！</text>
+  <rect x="842" y="468" width="678" height="166" rx="12" fill="#F6F0E3" id="g39" />
+  <text id="t26" x="862" y="500" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">陷阱 3：精细定位（SuSiE）不可混用新旧参考 LD 矩阵</text>
+  <text id="t27" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把转成 CHM13 坐标后的 Z-score 却配回原先用 GRCh38 算好的样本 LD 矩阵，</text>
+  <text id="t28" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">遇到微调排序位点即引发收敛假峰！</text>
+  <rect x="842" y="652" width="678" height="162" rx="12" fill="#EBF1F7" id="g43" />
+  <text id="t29" x="862" y="684" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">核心重点区间黄金处置：原生 FASTQ 重映射调用</text>
+  <text id="t30" x="862" y="712" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">针对锁定的重要精确定位候选区域，直接在 CHM13 或泛基因组图上用原始测序文</text>
+  <text id="t31" x="862" y="738" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">件重走比对关联最彻底。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考 Nurk et al., Science 2022 (CHM13 修正数千处 GRCh38 虚假结构重排); Shumate &amp; Salzberg 2021 (Liftoff)。</text>
+</svg>

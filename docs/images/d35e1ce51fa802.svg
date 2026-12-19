@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;assemblies&quot;:[&quot;GRCg6a&quot;,&quot;GRCg7b&quot;,&quot;GRCg7w&quot;,&quot;GGswu1&quot;],&quot;ggswu1_recovered_dot_chromosomes&quot;:6,&quot;grcg7w_missing_chrW&quot;:true}">
+  <title id="title">蛋鸡参考基因组演进：GRCg7w 白来航参考与 GGswu1 T2T 找回 6 条点染色体</title>
+  <desc id="desc">GRCg7w 贴合白壳蛋鸡父系；Huang 等 (PNAS 2023) 胡须鸡 GGswu1 补全 6 条失踪微/点染色体并揭开失踪基因之谜。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋鸡参考基因组演进：GRCg7w 白来航参考与 GGswu1 T2T 找回 6 条点染色体</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GRCg7w 贴合白壳蛋鸡父系；Huang 等 (PNAS 2023) 胡须鸡 GGswu1 补全 6 条失踪微/点染色体并揭开失踪基因之谜</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从 GRCg6a 到 GRCg7w / GRCg7b 双亲分相基准</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">白来航父本 GRCg7w 极适合蛋鸡比对，但原生缺 chrW！</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GGswu1 胡须鸡 T2T 突破（PNAS 2023）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">补齐 chr16 等 6 条点染色体，证伪鸟类基因大面积丢失</text>
+  <rect x="78" y="270" width="678" height="62" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="151.0" y="306.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">参考版本</text>
+  <text id="t10" x="355.0" y="306.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">来源品系与核心特性</text>
+  <text id="t11" x="621.0" y="306.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">蛋鸡分析选型与注意事项</text>
+  <rect x="78" y="334" width="678" height="62" rx="5" fill="#F2F6F7" id="g22" />
+  <text id="t12" x="151.0" y="370.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GRCg6a (2018)</text>
+  <text id="t13" x="355.0" y="370.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">红原鸡母本旧组装多碎片缺口</text>
+  <text id="t14" x="621.0" y="369.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">微染色体大量丢失；老 QTL 需 Liftoff 迁</text>
+  <rect x="78" y="398" width="678" height="62" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="151.0" y="434.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GRCg7b (2021)</text>
+  <text id="t16" x="355.0" y="434.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">肉鸡母本（bGalGal1 主参考）</text>
+  <text id="t17" x="621.0" y="433.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">含完整 ZW 序列；NCBI/Ensembl 主线基准</text>
+  <rect x="78" y="462" width="678" height="62" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="151.0" y="498.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GRCg7w (2021)</text>
+  <text id="t19" x="355.0" y="498.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">白来航蛋鸡父系（ZZ 雄株）</text>
+  <text id="t20" x="621.0" y="497.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">极贴合蛋鸡插入结构，但须补配 W 再测母鸡</text>
+  <rect x="78" y="526" width="678" height="62" rx="5" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="151.0" y="562.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GGswu1 (2023)</text>
+  <text id="t22" x="355.0" y="562.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">中国胡须鸡近完整 T2T 组装</text>
+  <text id="t23" x="621.0" y="562.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">新补全 6 条点染色体与密集端粒着丝粒</text>
+  <rect x="78" y="608" width="678" height="206" rx="12" fill="#F7ECE8" id="g38" />
+  <text id="t24" x="98" y="640" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">致命选库失误：直接拿原生 GRCg7w 跑母鸡（ZW）测序或 RNA-seq</text>
+  <text id="t25" x="98" y="668" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">由于 GRCg7w 源自白来航父本分相单倍体，其官方 FASTA 原生没有 chrW 序列</text>
+  <text id="t26" x="98" y="694" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <text id="t27" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若直接比对含母鸡样本，W 上同源读段（如 HINTW/ATP5A1W）会被强吸至 chrZ</text>
+  <text id="t28" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">伪造假杂合与假表达。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t29" x="862" y="298" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">科学悬案破案：所谓的“鸟类失踪基因（Avian missing genes）”去哪了？</text>
+  <text id="t30" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">早年拿人类对比 GRCg6a 总觉得鸡神秘丢失了几百个必需看家基因；</text>
+  <text id="t31" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GGswu1 用超长 HiFi + ONT 一次性把 6 条长期缺席的高 GC 点染色体拼出后，大</text>
+  <text id="t32" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">量基因重现天日！</text>
+  <rect x="842" y="458" width="678" height="174" rx="12" fill="#EBF1F7" id="g49" />
+  <text id="t33" x="862" y="490" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">微点染色体高频扩增序列真相</text>
+  <text id="t34" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">新解锁的点染色体不仅含看家必需蛋白基因，更分布着成串扩增的嗅觉受体簇、</text>
+  <text id="t35" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">精巢偏向簇及 chr16 MHC 关键免疫区。</text>
+  <rect x="842" y="650" width="678" height="164" rx="12" fill="#F6F0E3" id="g53" />
+  <text id="t36" x="862" y="682" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">老文献坐标转移规范</text>
+  <text id="t37" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把 Galgal5/GRCg6a 的产蛋与蛋品质 QTL 搬到 GRCg7b/w 时，对准序列注释用</text>
+  <text id="t38" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Liftoff 重投，严防坐标链向错位。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Reference: GRCg7b (GCA_016699485.1), GRCg7w (GCA_016700215.2); Huang et al., PNAS 2023 (GGswu1)。</text>
+</svg>

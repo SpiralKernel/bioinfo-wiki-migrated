@@ -1,0 +1,77 @@
+# 03｜长读长原生表观修饰：`5mC / 6mA` 与 `Fiber-seq` 解码
+
+> **本篇定位**：过去测全基因组 DNA 甲基化依赖亚硫酸氢盐处理（WGBS / RRBS），一方面会把脆弱的 DNA 打断得支离破碎并引发强烈的 GC 扩增偏倚，另一方面几十 bp 的短读长面对基因重复区、着丝粒 `HOR` 和片段重复时完全**比对不上去（UNMappable）**，导致人类约 10% 基因组及整个活跃着丝粒甲基化图谱长期是一片盲区。三代长读长凭借原生电信号/聚合酶动力学直接在单分子读段里读出 **`5mC`、`5hmC` 与 `6mA`**，甚至通过 **`Fiber-seq`** 把“单分子染色质核小体可及性”直接映照进了着丝粒深处。
+>
+> **前置衔接**：传统 `RRBS / Beta-binomial` 甲基化定量边界见[专题四第 05 篇](../04-转录组与多组学定量/05-表观基因组与蛋白代谢微生物组定量.md)；`PacBio HiFi IPD` 与 `ONT Squiggle` 物理信号原理见[专题一第 02 篇](../01-测序技术与基因组变异/02-三代单分子长读长测序原理.md)。
+
+---
+
+## 一、跳过化学损伤：长读长直接读表观与 `MM / ML` BAM 编码规则
+
+只要使用**未经 PCR 扩增的原生基因组 DNA（Native DNA）**直接上机：
+* **Nanopore (`ONT Dorado`)**：碱基携带的甲基基团会轻微改变穿过蛋白纳米孔时的离子阻塞电流波形（Squiggle）。官方识别器 **`Dorado`** 联合专门修饰基座模型（如 `5mCG_5hmCG` 或 `6mA`）可在不损伤 DNA 的前提下实现原位碱基+修饰并行解码；
+* **PacBio (`HiFi kinetics`)**：聚合酶合成遇到 `5mC` 或 `6mA` 时，脉冲间隔时间（**IPD**, Inter-Pulse Duration）与脉冲宽度会产生特征延迟，多圈环绕共识（`CCS`）同样可直接输出每条 HiFi 读段的 CpG 修饰概率（`jasmine / pbmm2`）。
+
+![Dorado直接读出修饰编码入标准BAM MM与ML(0-255)标签规范](assets/12-03-nanopore-dorado-mm-ml-0to255.svg)
+
+为了不破坏标准 `FASTQ / SAM / BAM` 文件里的常规四字母序列 `SEQ`（`ACGT`），SAMtools 规范将全部表观修饰结果统一写入两条伴随比对标签（图 12-03-1）：
+
+1. **`MM` 标签（Modified Base Positions）**：记录“哪类基准碱基发生了何种修饰”，以及沿着读段顺序**每两次潜在目标碱基之间跳过了多少个未修饰的同种碱基**（Skip counts，例如 `MM:Z:C+m?,2,0,5;` 表示 `C` 链正链上发生的 5mC，`2,0,5` 分别代表跳过 2 个 `C`、0 个 `C`、5 个 `C` 后命中一个位点）；
+2. **`ML` 标签（Modification Likelihoods，`0–255` 整数尺度）**：与 `MM` 序列严格一一对应的无符号 8 位整数概率数组 **`ML:B:C,...`**，取值范围严格限定为 **`0` 到 `255`**：
+
+$$p_{\text{mod}} \approx \frac{\text{ML}}{255} \quad \text{（例如软件过滤阈值 } p \ge 0.80 \implies \text{ML} \ge 204\text{）}$$
+
+> [!WARNING]
+> **极易踩坑的两类格式失落事故**：
+> 1. 早年部分旧版本或未指定 `--mm` / `--tags` 保留参数运行的转码工具（例如某些老旧 `samtools fastq` 转换后再比对如果忘了加 **`-T MM,ML`**），会把辛苦跑出来的全部修饰标签 **`MM / ML` 在转格式瞬间剥离丢光**！因此从 `Dorado` 输出 `unaligned modBAM` 起，向参考比对务必经 **`samtools fastq -T "*" | minimap2 -y ...`**（`-y` 专门把 FASTQ comment 里的标签无损抄进输出 BAM！）全链保留；
+> 2. **`5mC` 与 `5hmC`（羟甲基胞嘧啶）不要混为一谈**：运行 `Dorado 5mCG_5hmCG` 联合模型会同时报告 `C+m`（5mC）与 `C+h`（5hmC）；下游汇总若不显式分拆计数，在脑神经元等高 `5hmC` 组织中会把活跃去甲基化中间态错误当成普通抑制态 `5mC`！
+
+---
+
+## 二、`modkit pileup` 阈值汇总与单倍型分相甲基化（`ASM`）
+
+从对齐好的单分子 `modBAM` 统计出基因组全长每位点甲基化水平（`bedMethyl` 格式）通常采用 ONT 官方工具 **`modkit`**：
+
+```bash
+# 1. 预先对单倍型分相 (whatshap / hiphase 写入 HP:i:1 与 HP:i:2 标签) 后分别汇总！
+modkit pileup aligned_haptagged.bam out_prefix/ \
+  --ref T2T_CHM13v2.0.fa \
+  --cpg --combine-strands \
+  --partition-tag HP \
+  --filter-threshold 0.80 \
+  --threads 16
+```
+
+![modkit概率阈值筛选与携带HP标签穿透重复区解码等位特异甲基化ASM](assets/12-03-modkit-pileup-and-phased-asm.svg)
+
+* **单倍型解析（`--partition-tag HP`）与印记基因直读**：只要几十 kb 长的单个读段锚定住相邻仅几十 kb 的一个杂合 SNP，整条读段在远距离印记控制区（ICR）甚至纯合串联片段里的所有 CpG 就能全部归入 **`HP=1`（父源）或 `HP=2`（母源）**——轻松直测等位基因特异甲基化（Allele-Specific Methylation, **`ASM`**）及 X 染色体失活规律（图 12-03-2）；
+* **T2T 着丝粒表观地标（CDR）发现**：正是借助原生超长修饰测序，T2T 联盟得以第一次看到人类活跃着丝粒核心 `HOR` 内部存在一片特征性的低甲基化凹陷谷（Centromere Dip Region, **CDR**），恰恰标定着着丝粒动粒蛋白 `CENP-A` 物理组装的真正功能落点！
+
+---
+
+## 三、`Fiber-seq`：一条分子同时测出内源 `5mC` 与 `6mA` 染色质开放足迹
+
+常规 `ATAC-seq`（见[专题七第 03 篇](../07-转录调控网络剪接与因果推断/03-顺式调控模体PWM富集与染色质足迹分析.md)）把开放染色质切碎成一两百 bp 短片段，既分不清邻近调控元件究竟是在同一条 DNA 分子上协同打开还是分别出自不同细胞，也完全失明于结构重复序列内部。
+
+由 Stergachis 实验室发展的 **`Fiber-seq`**（*Science* 2020 及后续单分子多维拓展）上演了令人惊叹的分子级“一鱼两吃”（图 12-03-3）：
+
+![Fiber-seq体外6mA非特异酶盖章与单分子长读长同测5mC沉默+6mA核小体开放足迹](assets/12-03-fiberseq-6ma-and-5mc-cooccupancy.svg)
+
+1. **体外“染色质印章”**：在细胞核完整保留状态，用外源非特异性 **`6mA` 腺嘌呤甲基转移酶（如 `Hia5`）** 温和处理染色质；凡是被核小体（Nucleosome, ~147 bp）或转录因子紧密压盖裹住的 DNA 区域酶进不去，**而裸露的开放连接 DNA 与调节元件上的 `A` 碱基就会密密麻麻被盖上 `6mA` 印记**；
+2. **同一分子双向读取**：洗去酶和蛋白、提取纯裸长 DNA 直接上 PacBio HiFi 或 ONT 测序；**同一条几万碱基长的单分子读段上，既读出细胞体内天然存在的抑制性 `5mC`（CpG），又读出体外盖章留下的开放染色质 `6mA` 足迹**！
+3. **颠覆性科学分辨率**：甚至能穿过完全一模一样的多个旁系复制片段与 `CHM13` 着丝粒重复体，直接看清同一条单拷贝染色体上**两个顺式增强子是否在同一个细胞同一瞬间协同开放（Co-occupancy）**，彻底超越基于短读段碎片平均统计的传统表观图谱。
+
+> [!CAUTION]
+> **阴性背景对照铁律**：生物软件调用非哺乳动物内源极其罕见的 `6mA`（或非 CpG `5mC`）极易受到测序电信号邻近碱基上下文噪声导致的 **`1%–2%` 背景假阳性**干扰！在研究真核生物低丰度内源 `6mA` 或校验 `Fiber-seq` 特异性时，必须同步加测 **PCR 全基因组扩增阴性对照（WGA, 物理上绝对不含任何真修饰的纯合成 DNA）** 来扣除平台背景假阳率！
+
+---
+
+## 延伸阅读与参考文献
+
+* **本篇新增关键词卡片**：
+  * [长读长原生修饰 5mCG 与 Dorado_MM_ML 标签](../关键词库/T2T与泛基因组/长读长原生修饰5mCG与Dorado_MM_ML标签.md)
+  * [碱基修饰堆积 modkit 阈值与单倍型 ASM](../关键词库/T2T与泛基因组/碱基修饰堆积modkit阈值与单倍型ASM.md)
+  * [染色质纤维 Fiber_seq 的 6mA 足迹与暗区可及](../关键词库/T2T与泛基因组/染色质纤维Fiber_seq的6mA足迹与暗区可及.md)
+* **核心文献**：
+  1. **Gershman A, Sauria MEG, Guitart X, et al. (2022).** *Epigenetic patterns in a complete human genome (CHM13 centromere methylation / CDR).* Science 376:eabj5089.
+  2. **Stergachis AB, Debo BM, Haugen E, Churchman LS, Stamatoyannopoulos JA (2020).** *Single-molecule regulatory architectures captured by chromatin fiber sequencing (Fiber-seq).* Science 368:1449–1454.

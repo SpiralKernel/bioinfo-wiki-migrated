@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;example_1to4_inflation&quot;:4,&quot;gfa_tags&quot;:[&quot;S&quot;,&quot;L&quot;,&quot;W/P&quot;,&quot;rGFA_SN_SO_SR&quot;]}">
+  <title id="title">跨物种直系同源映射（1-to-many 稀释防线）与 GFA/rGFA/GAF 图格式规范</title>
+  <desc id="desc">非模式物种 1 对多映射直接展开会人为膨胀富集显著性；非线性变异图依靠 GFA (S/L/W) 与 rGFA (SR=0) 兼容参考定位。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨物种直系同源映射（1-to-many 稀释防线）与 GFA/rGFA/GAF 图格式规范</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非模式物种 1 对多映射直接展开会人为膨胀富集显著性；非线性变异图依靠 GFA (S/L/W) 与 rGFA (SR=0) 兼容参考定位</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">直系同源 Ortholog vs 1-to-many 富集分母污染</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1 个差异基因展开成 4 个人类旁系会把命中计数翻 4 倍导致假阳性</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非线性图泛基因组规范：GFA / rGFA / GAF 容器族</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">S 节点、L 反向边与 W 单倍型路网；rGFA 用 SN/SO/SR=0 回溯参考</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">致命常见误操作：把 1-to-many 旁系全部摊平送入人类 GO/KEGG 检验</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非模式/畜禽基因 X 往往对应人类基因库中 4 个同源符号 {X1, X2, X3, X4}；</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">直接展开送检会让单一差异信号被重复计作 4 次命中！并误用 20,000 人类全集</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">当作检验分母！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g23" />
+  <text id="t13" x="98" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨物种注释双保险纠偏操作规范</text>
+  <text id="t14" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 借助 OrthoFinder / BioMart 仅保留 1-to-1 高置信同源或统计前按“原基因</text>
+  <text id="t15" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">唯一保留 1 份”归并；</text>
+  <text id="t16" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 用 eggNOG-mapper 直接注释原生物种序列做原生 GO/Pfam 富集，避免转 ID</text>
+  <text id="t17" x="98" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">掉信号。</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g29" />
+  <text id="t18" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">农业动物与跨版本库铁律</text>
+  <text id="t19" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">使用 Animal QTLdb / OMIA / FarmGTEx 前必锁具体参考版本，历史坐标查重必</text>
+  <text id="t20" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">经 liftOver 统一。</text>
+  <rect x="842" y="270" width="678" height="58" rx="5" fill="#EBF1F7" id="g33" />
+  <text id="t21" x="918.0" y="304.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">图泛格式标签</text>
+  <text id="t22" x="1119.0" y="304.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">语法载体内容</text>
+  <text id="t23" x="1382.0" y="304.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">全生态关键兼容性规则</text>
+  <rect x="842" y="330" width="678" height="58" rx="5" fill="#F2F6F7" id="g37" />
+  <text id="t24" x="918.0" y="364.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GFA S / L</text>
+  <text id="t25" x="1119.0" y="364.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">S 存片段碱基；L 存 + / - 边</text>
+  <text id="t26" x="1382.0" y="364.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">反向连接天然表示大型染色体倒位重排</text>
+  <rect x="842" y="390" width="678" height="58" rx="5" fill="#E8F3F0" id="g41" />
+  <text id="t27" x="918.0" y="424.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GFA W / P</text>
+  <text id="t28" x="1119.0" y="424.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">记录样本完整单倍型行走路径</text>
+  <text id="t29" x="1382.0" y="423.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">缺少 W/P 的纯拓扑图会引起比对路径指数爆炸</text>
+  <rect x="842" y="450" width="678" height="58" rx="5" fill="#E8F3F0" id="g45" />
+  <text id="t30" x="918.0" y="484.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">rGFA SN/SO/SR</text>
+  <text id="t31" x="1119.0" y="484.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">附着主参考源名、偏移与秩</text>
+  <text id="t32" x="1382.0" y="484.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">SR=0 标定主参考主干，无缝互转坐标</text>
+  <rect x="842" y="510" width="678" height="58" rx="5" fill="#FAFCFC" id="g49" />
+  <text id="t33" x="918.0" y="544.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GAF 图比对</text>
+  <text id="t34" x="1119.0" y="544.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">记录读段遍历 &gt;n1&lt;n2&gt;n3 序列轨迹</text>
+  <text id="t35" x="1382.0" y="543.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">类比线性 PAF；vg giraffe 与 GraphAligner 原生输出</text>
+  <rect x="842" y="594" width="678" height="220" rx="12" fill="#EBF1F7" id="g53" />
+  <text id="t36" x="862" y="626" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Ensembl VEP 离线锁版交付规范</text>
+  <text id="t37" x="862" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">批量注释变异 HIGH / MODERATE 影响时严禁临时联网拉取不稳定远端库，</text>
+  <text id="t38" x="862" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必须在工作流内冻结与参考基因组完全匹配的离线 cache 发布号（如 Ensembl</text>
+  <text id="t39" x="862" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">release 112）。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t40" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨物种映射须防 1-to-many 富集稀释；图泛格式 GFA/rGFA/GAF 是非线性组装与群体分型通用数据总线。</text>
+</svg>

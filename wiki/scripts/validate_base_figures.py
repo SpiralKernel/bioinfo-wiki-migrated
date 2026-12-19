@@ -38,6 +38,9 @@ ARTICLE_MAP = {
     '00-visualization-encoding-and-traps': TOPIC / '生信计算与工程规范/生信数据可视化与出版级制图规范.md',
     '00-hpc-slurm-memory-io-and-containers': TOPIC / '生信计算与工程规范/容器化Apptainer_Docker与HPC调度SLURM工程.md',
     '00-git-nextflow-and-pipeline-testing': TOPIC / '生信计算与工程规范/生信代码工程化Git版本控制、Nextflow与单元测试.md',
+    '00-orthology-and-graph-formats': TOPIC / '格式与数据资源/跨物种直系同源映射与图格式GFA.md',
+    '00-longitudinal-rrm-and-skew-norm': TOPIC / '实验设计与统计基础/纵向随机回归RRM、反应规范与极偏斜转录校正.md',
+    '00-gpu-pipeline-and-leakage-audit': TOPIC / '生信计算与工程规范/GPU加速计算、深度学习数据管线与基准防泄漏.md',
 }
 
 
@@ -220,6 +223,31 @@ def check_git_nextflow(c, m):
     c.contains('article', '.gitignore', '-resume', 'symlink', 'copy', 'pytest')
 
 
+def check_orthology_gfa(c, m):
+    c.equal('1-to-4 paralog expansion factor and GFA tags',
+            [m['example_1to4_inflation'], len(m['gfa_tags'])], [4, 4])
+    c.contains('labels', '1-to-many', 'GFA', 'rGFA', 'GAF', 'SR=0')
+    c.contains('article', '1-to-many', 'GFA', 'rGFA', 'GAF', 'SR')
+
+
+def check_longitudinal_rrm_skew(c, m):
+    se = m['skew_example']
+    c.close('Skew math 40 / 90 = 0.444 and log2(40/90) = -1.17',
+            [round(se['active_other_pct'] / se['ctrl_other_pct'], 3),
+             round(math.log2(se['active_other_pct'] / se['ctrl_other_pct']), 2)],
+            [se['fake_fc'], se['fake_log2fc']])
+    c.contains('labels', 'Legendre', '0.444×', 'ERCC', 'pe')
+    c.contains('article', 'Legendre', '0.444×', '-1.17', 'ERCC', 'pe')
+
+
+def check_gpu_leakage(c, m):
+    c.equal('GPU training 8-9x inference, 16x->256x attention, MMseqs2 <=30%',
+            [m['gpu_multiplier'], m['attention_blowup'], m['mmseqs_cutoff_pct']],
+            [[8, 9], 256, 30])
+    c.contains('labels', 'BF16', '8–9', '256×', 'MMseqs2', '30%')
+    c.contains('article', 'BF16', '8–9', '256×', 'MMseqs2', '30%')
+
+
 AUDITS = {
     '00-coordinate-0based-vs-1based': check_coordinates,
     '00-bedtools-intersect-and-sort-trap': check_bedtools_sort,
@@ -232,6 +260,9 @@ AUDITS = {
     '00-visualization-encoding-and-traps': check_visualization,
     '00-hpc-slurm-memory-io-and-containers': check_hpc_slurm,
     '00-git-nextflow-and-pipeline-testing': check_git_nextflow,
+    '00-orthology-and-graph-formats': check_orthology_gfa,
+    '00-longitudinal-rrm-and-skew-norm': check_longitudinal_rrm_skew,
+    '00-gpu-pipeline-and-leakage-audit': check_gpu_leakage,
 }
 
 

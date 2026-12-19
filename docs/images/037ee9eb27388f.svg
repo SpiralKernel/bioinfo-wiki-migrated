@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;monomer_bp&quot;:171,&quot;tools&quot;:[&quot;HumAS-HMMER&quot;,&quot;StainedGlass&quot;],&quot;structure_hierarchy&quot;:[&quot;171 bp monomer&quot;,&quot;HOR array&quot;,&quot;Live vs Divergent HOR&quot;]}">
+  <title id="title">着丝粒重复暗区解码：171 bp 单体阶梯、HOR 分层与 StainedGlass 热图</title>
+  <desc id="desc">从 α-卫星 171 bp 基本单位串联跃迁至几千 bp 高阶重复（HOR），再用 StainedGlass 与 HumAS-HMMER 剖解。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">着丝粒重复暗区解码：171 bp 单体阶梯、HOR 分层与 StainedGlass 热图</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从 α-卫星 171 bp 基本单位串联跃迁至几千 bp 高阶重复（HOR），再用 StainedGlass 与 HumAS-HMMER 剖解</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">人类着丝粒多级自相似结构解剖</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">171 bp 单体 → 多种单体拼成高阶重复单元 HOR → 数百万 bp 串联阵</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何必须选用 StainedGlass + HumAS-HMMER 剖析着丝粒？</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">普通小窗口 Dot plot 面对几百万 bp 全黑成片完全失明！</text>
+  <rect x="78" y="268" width="678" height="124" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="300" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第 1 级结构：171 bp α-卫星基本重复单体（Monomer）</text>
+  <text id="t10" x="98" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每片约 171 bp 组成着丝粒 DNA 的基本积木块，单体之间序列分歧度通常在 10%</text>
+  <text id="t11" x="98" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">–40% 左右。</text>
+  <rect x="78" y="410" width="678" height="126" rx="12" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="98" y="442" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第 2 级结构：高阶重复单元（HOR, Higher-Order Repeat）</text>
+  <text id="t13" x="98" y="470" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4 至 30+ 个有区别的 171 bp 单体首尾定序串成一个周期大模块（如 D1Z7 活跃阵</text>
+  <text id="t14" x="98" y="496" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">），HOR 与下一套 HOR 之间相似度高达 98%–99.9%！</text>
+  <rect x="78" y="554" width="678" height="126" rx="12" fill="#F6F0E3" id="g26" />
+  <text id="t15" x="98" y="586" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第 3 级结构：活跃 HOR 核心与两侧老旧散落单体系（Monomeric）</text>
+  <text id="t16" x="98" y="614" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">中央最年轻高一致性活跃 HOR 阵负责招募动粒 CENP-A 蛋白与纺锤丝，边缘逐级</text>
+  <text id="t17" x="98" y="640" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">演化退化为分歧大的古老单体区。</text>
+  <rect x="78" y="696" width="678" height="118" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t18" x="98" y="728" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨物种提示</text>
+  <text id="t19" x="98" y="756" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非人灵长类、小鼠 minor/major 卫星及植物着丝粒遵循相似“核心高度均质串联</text>
+  <text id="t20" x="98" y="782" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">+ 边缘散裂”分级建筑律。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#EBF1F7" id="g34" />
+  <text id="t21" x="862" y="298" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">StainedGlass（Vollger 等, Bioinformatics 2022）：全尺度彩色一致性三角热图</text>
+  <text id="t22" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按固定分窗（如 2–5 kb）把整段数兆碱基着丝粒自两两比对，并用红-黄-绿-蓝</text>
+  <text id="t23" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">渐变色编码百分比相似度，</text>
+  <text id="t24" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">一眼看清最新近高均一扩增子核心（深红高一致三角块）、倒位反转带及两侧老</text>
+  <text id="t25" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">旧分层！</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g40" />
+  <text id="t26" x="862" y="500" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HumAS-HMMER（Altemose 等, Science 2022）：单体亚家族精准分层标注</text>
+  <text id="t27" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">借助隐马尔可夫模型自动为每一个 171 bp 单体打上超家族（SF1–SF5）与特定染</text>
+  <text id="t28" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">色体特异 HOR 编号标签，</text>
+  <text id="t29" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">精准切分“活跃功能 HOR 阵（Live HOR）”与周缘“灭活假同源层（Divergent</text>
+  <text id="t30" x="862" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HOR）”。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F7ECE8" id="g46" />
+  <text id="t31" x="862" y="692" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">严禁沿用普通无分层短读 Dot plot 解读着丝粒</text>
+  <text id="t32" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">几百万 bp 中如果按单核苷酸画常规黑白 Dot plot，整屏立刻糊成一块全黑，毫</text>
+  <text id="t33" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无周期与演化层次信息。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Altemose et al., Science 2022 (CHM13 着丝粒 &amp; HumAS-HMMER); Vollger et al., Bioinformatics 2022 (StainedGlass)。</text>
+</svg>

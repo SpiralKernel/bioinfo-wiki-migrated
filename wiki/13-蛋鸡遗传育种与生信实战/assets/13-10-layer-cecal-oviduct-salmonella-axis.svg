@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;transit_hours&quot;:[2,4],&quot;host_dna_pct&quot;:[85,98],&quot;pathogen&quot;:&quot;Salmonella Enteritidis&quot;,&quot;gates&quot;:[&quot;Include chrW + MT in host index&quot;,&quot;Blank controls + decontam&quot;,&quot;SCFA caecal calcium axis&quot;]}">
+  <title id="title">蛋鸡“盲肠–输卵管–蛋壳”微生物组：钙吸收、有核宿主去污染与沙门氏菌防线</title>
+  <desc id="desc">短链脂肪酸促老龄鸡高产钙吸收；输卵管鸟枪测序中高达 85–98% reads 为有核宿主 DNA，需全剔除并严防肠炎沙门氏菌。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋鸡“盲肠–输卵管–蛋壳”微生物组：钙吸收、有核宿主去污染与沙门氏菌防线</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">短链脂肪酸促老龄鸡高产钙吸收；输卵管鸟枪测序中高达 85–98% reads 为有核宿主 DNA，需全剔除并严防肠炎沙门氏菌</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">盲肠微生物组与产蛋后期钙代谢 / 蛋壳硬度轴</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">极短肠道靠成对盲肠产生 SCFA 降 pH 提高膳食钙利用</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低生物量输卵管–蛋品鸟枪法除污与沙门氏菌垂直拦截</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必含 chrW+MT 去核宿主 85–98% DNA 与空白控防 Kitome 假菌</text>
+  <rect x="78" y="266" width="678" height="174" rx="12" fill="#E8F3F0" id="g18" />
+  <text id="t9" x="98" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第一站：成对盲肠（Ceca）发酵与老龄蛋鸡壳质增益</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡小肠排空极快（2–4 小时），发酵主力退守成对盲肠；</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">厚壁菌/拟杆菌生成丁酸、乙酸等短链脂肪酸（SCFA）酸化肠腔，提高 70–100</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">周龄高产母鸡的钙离子主动吸收！</text>
+  <rect x="78" y="458" width="678" height="174" rx="12" fill="#EBF1F7" id="g23" />
+  <text id="t13" x="98" y="490" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第二站：输卵管–泄殖腔生态位与“生物量极低 + 高宿主背景”冲突</text>
+  <text id="t14" x="98" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输卵管峡部/子宫粘膜菌群生物量比盲肠低数个数量级，而刮拭脱落上皮连带鸡有</text>
+  <text id="t15" x="98" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核红细胞</text>
+  <text id="t16" x="98" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">让原始全基因组鸟枪法 reads 中高达 85%–98% 全是鸡本身 DNA！</text>
+  <rect x="78" y="650" width="678" height="164" rx="12" fill="#F7ECE8" id="g28" />
+  <text id="t17" x="98" y="682" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋品公共卫生死敌：肠炎沙门氏菌（S. Enteritidis）垂直定植</text>
+  <text id="t18" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不同于壳表沾粪污染，S. Enteritidis 可直接长期定植于输卵管上皮进而垂直包</text>
+  <text id="t19" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">裹入完好无损鲜蛋内部！</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F6F0E3" id="g32" />
+  <text id="t20" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">输卵管 / 蛋壳微生物组防伪四步流程</text>
+  <text id="t21" x="862" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 湿实验采用微量微生物特异性宿主脱除试剂并必加无菌空气/缓冲液空白对照（Blank</text>
+  <text id="t22" x="862" y="353" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Control）；</text>
+  <text id="t23" x="862" y="380" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 干实验利用 Bowtie2/minimap2 对准完整鸡基因组（务必纳入 chrW + 线粒体 MT 与最</text>
+  <text id="t24" x="862" y="407" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">新点染色体）双端彻底斩除宿主；</text>
+  <text id="t25" x="862" y="434" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 低丰度 16S/鸟枪跑 decontam 剥离试剂盒污染源“Kitome”，防伪造虚高菌属关联。</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g39" />
+  <text id="t26" x="862" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">联合宿主的微生物全基因组关联（MWAS）闭环</text>
+  <text id="t27" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把盲肠丁酸合成通路丰度、输卵管定植抗性表型连同宿主抗病通路（SLC11A1 /</text>
+  <text id="t28" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TLR4）SNP 合并入模，</text>
+  <text id="t29" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">筛选“既抗沙门氏菌定植又支撑后期硬壳钙稳态”的蛋鸡核心微生态组合！</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g44" />
+  <text id="t30" x="862" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">环境变量必控项</text>
+  <text id="t31" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">日粮钙磷比、笼养 vs 地面垫料散养与采血/采拭日龄强影响菌群β多样性，不可</text>
+  <text id="t32" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">遗漏协变量。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g48" />
+  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输卵管等低生物量禽类样本宿主比例常达 85%–98%，漏除 chrW 或点染色体易诱发 Kraken2 跨界误标。</text>
+</svg>

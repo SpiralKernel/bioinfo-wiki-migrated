@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;avian_nrbc_markers&quot;:[&quot;HBA1&quot;,&quot;HBAD&quot;,&quot;HBE1&quot;,&quot;HBBA&quot;],&quot;decontamination_tools&quot;:[&quot;Ficoll gradient&quot;,&quot;SoupX&quot;,&quot;DecontX&quot;,&quot;pct_counts_hb QC&quot;],&quot;snrna_also_affected&quot;:true}">
+  <title id="title">全鸟类单细胞第一杀手：鸡红细胞有核导致的 ACK 裂解失效与 HBA1/HBAD 污染</title>
+  <desc id="desc">哺乳成熟红细胞无核，而鸡成熟红细胞终身有核且满载血红蛋白 mRNA；未除红与不去 Soup 将直接毁灭 10x scRNA/snRNA 数据。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全鸟类单细胞第一杀手：鸡红细胞有核导致的 ACK 裂解失效与 HBA1/HBAD 污染</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">哺乳成熟红细胞无核，而鸡成熟红细胞终身有核且满载血红蛋白 mRNA；未除红与不去 Soup 将直接毁灭 10x scRNA/snRNA 数据</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生物学鸿沟：鸡红细胞保留完整细胞核与活跃转录组！</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">传统哺乳类 ACK 裂解失败；连 snRNA-seq 抽核也会被红细胞核挤爆</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从湿实验 Ficoll 到干实验 SoupX 四步标准化排雷闭环</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">强制监控 pct_counts_hb (HBA1/HBAD/HBE1) 并数学洗脱背景“汤”</text>
+  <rect x="78" y="270" width="678" height="66" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="155.0" y="308.8" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">环节特征</text>
+  <text id="t10" x="362.0" y="308.8" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">哺乳动物（人 / 鼠）</text>
+  <text id="t11" x="624.0" y="308.8" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">蛋鸡 / 鸟类实战现实</text>
+  <rect x="78" y="338" width="678" height="66" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="155.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">成熟红细胞状态</text>
+  <text id="t13" x="362.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">完全脱核且残余 RNA 极少</text>
+  <text id="t14" x="624.0" y="376.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">终身保有完整细胞核与活跃血红蛋白基因</text>
+  <rect x="78" y="406" width="678" height="66" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="155.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ACK 红细胞裂解</text>
+  <text id="t16" x="362.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">数分钟高效裂解清除干净</text>
+  <text id="t17" x="624.0" y="444.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">常规 ACK 裂解常失效或反伤免疫白细胞</text>
+  <rect x="78" y="474" width="678" height="66" rx="5" fill="#F2F6F7" id="g30" />
+  <text id="t18" x="155.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">组织 / 血液 10x</text>
+  <text id="t19" x="362.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">极少数红系残留易过滤</text>
+  <text id="t20" x="624.0" y="511.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">可抢占 50%–85% 液滴并破损泄海量 Soup</text>
+  <rect x="78" y="542" width="678" height="66" rx="5" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="155.0" y="580.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">冻存抽核 snRNA</text>
+  <text id="t22" x="362.0" y="580.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">几乎彻底规避成熟红细胞</text>
+  <text id="t23" x="624.0" y="580.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">因红细胞有核，照样连核一起抽进上机！</text>
+  <rect x="78" y="594" width="678" height="220" rx="12" fill="#F7ECE8" id="g38" />
+  <text id="t24" x="98" y="626" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">破损“RNA 汤”（Ambient Soup）污染机制</text>
+  <text id="t25" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">卵巢/肝脏解离时极脆的有核红细胞破裂，将海量 HBA1、HBAD、HBE1 mRNA 播撒</text>
+  <text id="t26" x="98" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">到细胞悬液中；</text>
+  <text id="t27" x="98" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10x 凝胶珠把这些游离 RNA 装入每一颗正常的颗粒细胞与巨噬细胞液滴，引发全</text>
+  <text id="t28" x="98" y="732" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">局假共表达，甚至伪造跨细胞沟通假象！</text>
+  <rect x="842" y="268" width="678" height="126" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t29" x="862" y="300" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线 1：湿实验改用禽源 Ficoll 密度梯度离心 + 死细胞磁性去除</text>
+  <text id="t30" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">血液或富血组织制备悬液优先通过调配密度的 Ficoll 精准分离白细胞/实质细胞</text>
+  <text id="t31" x="862" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">层与沉底有核红细胞。</text>
+  <rect x="842" y="412" width="678" height="126" rx="12" fill="#EBF1F7" id="g48" />
+  <text id="t32" x="862" y="444" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线 2：单细胞 QC 增加鸡血红蛋白占比强制门槛 pct_counts_hb</text>
+  <text id="t33" x="862" y="472" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">与 pct_counts_mt 并列计算 HBA1/HBAD/HBE1/HBBA 总占比，高于红线（如</text>
+  <text id="t34" x="862" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">&gt;10%–20%）即标出预警！</text>
+  <rect x="842" y="556" width="678" height="126" rx="12" fill="#527DA6" id="g52" />
+  <text id="t35" x="862" y="588" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线 3：数学去环境污染汤 —— SoupX / DecontX / CellBender</text>
+  <text id="t36" x="862" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依据空液滴（Empty droplets）中漂浮的 HBA1/HBAD 比例模型反推并从每个真</text>
+  <text id="t37" x="862" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实细胞计数矩阵扣除残留背景！</text>
+  <rect x="842" y="698" width="678" height="116" rx="12" fill="#F6F0E3" id="g56" />
+  <text id="t38" x="862" y="730" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线 4：显式剔除红系簇并做 SVA/RUV 协变量检查</text>
+  <text id="t39" x="862" y="758" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非造血研究应在初步聚类后完整隔离红系细胞簇；作细胞通讯与发育拟时序前复</text>
+  <text id="t40" x="862" y="784" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核无血红蛋白残留驱动假分裂。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">禽类 nRBC 高表达 HBA1 / HBAD / HBE1；snRNA-seq 在鸡同样会捕获大量红细胞核，必须靠梯度+SoupX清洗。</text>
+</svg>

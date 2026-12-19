@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;rooster_maturity_weeks&quot;:[20,24],&quot;traditional_wait_weeks&quot;:[60,72],&quot;accuracy_boost_pct&quot;:[35,70],&quot;required_method&quot;:&quot;ssGBLUP with APY for &gt;25k genotyped birds&quot;}">
+  <title id="title">破解公鸡“零产蛋”限性瓶颈：幼龄公鸡 ssGBLUP 早期选留与世代间隔减半</title>
+  <desc id="desc">公鸡无法产蛋导致传统全同胞兄弟 EBV 完全无差别且周期冗长；出壳即跑 ssGBLUP 可在 20 周性成熟前精确选留。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">破解公鸡“零产蛋”限性瓶颈：幼龄公鸡 ssGBLUP 早期选留与世代间隔减半</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">公鸡无法产蛋导致传统全同胞兄弟 EBV 完全无差别且周期冗长；出壳即跑 ssGBLUP 可在 20 周性成熟前精确选留</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统 PBLUP 死结：同窝 10 只亲兄弟公鸡 EBV 完全相同！</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">只能靠半/全同胞姊妹平均值，白白等 1 年才看到产蛋成绩</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ssGBLUP 破局：出壳抽血分型 → 20–24 周性成熟即配种</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">清晰识别孟德尔随机抽样优胜者，世代间隔 L 近乎腰斩</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">幼龄候选公鸡产蛋育种值早期预测准确度（r）与世代间隔比较</text>
+  <text id="t10" x="196" y="322" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">早期产蛋评估准确度 (r)</text>
+  <line x1="196" y1="462.0" x2="636" y2="462.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="181" y="468.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.0</text>
+  <line x1="196" y1="407.7142857142857" x2="636" y2="407.7142857142857" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="181" y="413.7142857142857" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="196" y1="353.42857142857144" x2="636" y2="353.42857142857144" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="181" y="359.42857142857144" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.0</text>
+  <line x1="196" y1="348" x2="196" y2="462" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <line x1="196" y1="462" x2="636" y2="462" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="416.0" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="269.3333333333333" y="438.1142857142857" width="88" height="23.8857142857143" rx="4" fill="#596B79" id="g30" />
+  <text id="t15" x="313.3333333333333" y="428.1142857142857" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">~0.25–0.35 (PBLUP)</text>
+  <text id="t16" x="313.3333333333333" y="484.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">传统系谱 (等姊妹)</text>
+  <rect x="474.66666666666674" y="391.42857142857144" width="88" height="70.57142857142856" rx="5" fill="#287F80" id="g33" />
+  <text id="t17" x="518.6666666666667" y="381.42857142857144" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">提升 35%–70%+ (ssGBLUP)</text>
+  <text id="t18" x="518.6666666666667" y="484.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">幼龄分型 (20周选配)</text>
+  <rect x="78" y="568" width="678" height="120" rx="12" fill="#EBF1F7" id="g36" />
+  <text id="t19" x="98" y="600" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么 ssGBLUP 能把全同胞亲兄弟拉开差距？</text>
+  <text id="t20" x="98" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同胞兄弟平均共享 50% 相同片段但具体继承哪半条染色体完全随机（孟德尔抽样</text>
+  <text id="t21" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）；基因型把这些片段实实在在照了出来！</text>
+  <rect x="78" y="702" width="678" height="112" rx="12" fill="#F4F7F8" id="g40" />
+  <text id="t22" x="98" y="734" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">世代间隔（L）红利</text>
+  <text id="t23" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">公鸡 20–24 周性成熟即凭早期 GEBV 采精配种，不必熬过 60–72 周同胞测蛋</text>
+  <text id="t24" x="98" y="788" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">周期，代间隔缩至近半。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t25" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么蛋鸡评估绝对不能丢弃未测序母鸡去只跑 GBLUP？</text>
+  <text id="t26" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡场常有几十万只留了产蛋记录但未抽血分型的历代母鸡，而只挑选精英小公</text>
+  <text id="t27" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鸡分型；</text>
+  <text id="t28" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">强行丢弃未测序群体只跑 GBLUP 会产生极度严重的 Pre-selection Bias 选择偏</text>
+  <text id="t29" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">倚！必须用 H⁻¹ 单步法！</text>
+  <rect x="842" y="458" width="678" height="174" rx="12" fill="#EBF1F7" id="g50" />
+  <text id="t30" x="862" y="490" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">突破十万级大系谱计算壁垒：BLUPF90 / HIBLUP 的 APY 算法</text>
+  <text id="t31" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">当核群累积分型蛋鸡突破 2.5–3 万只后直接对稠密 G 求逆速度慢；</text>
+  <text id="t32" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依托高代表性核心动物集（Core animals, 约等于有效独立片段数）执行 APY 稀</text>
+  <text id="t33" x="862" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">疏逆近似使求解保持线性耗时！</text>
+  <rect x="842" y="650" width="678" height="164" rx="12" fill="#F6F0E3" id="g55" />
+  <text id="t34" x="862" y="682" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防模型过拟合验证准则</text>
+  <text id="t35" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">验证早期 GEBV 时严禁随机打乱年代做 5 折交叉！必须把最近 1–2 个完整新世</text>
+  <text id="t36" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">代公鸡留出作时间前瞻校准检验（LR 法）。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">育种公式 ΔG = (i · r · σ_A) / L；蛋鸡行业靠幼龄公鸡早期分型把 L 减半并明显提升早期选种准确度 r。</text>
+</svg>

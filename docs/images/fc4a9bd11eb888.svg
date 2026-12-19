@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;platforms&quot;:[&quot;Affymetrix Axiom 600K&quot;,&quot;Chinese 55K&quot;,&quot;1x lcWGS + GLIMPSE2/STITCH&quot;],&quot;imputation_accuracy_pct&quot;:98,&quot;pureline_ne_range&quot;:[40,100]}">
+  <title id="title">蛋鸡分型与纯系质控：600K / 国产 55K 芯片、1× 低深度填补与纯系低 Ne 规则</title>
+  <desc id="desc">商业纯系有效群体 Ne 常仅 40–100；1× lcWGS 配 GLIMPSE2/STITCH 可实现 &gt;98% 填补精度并消除芯片确认偏倚。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋鸡分型与纯系质控：600K / 国产 55K 芯片、1× 低深度填补与纯系低 Ne 规则</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">商业纯系有效群体 Ne 常仅 40–100；1× lcWGS 配 GLIMPSE2/STITCH 可实现 &gt;98% 填补精度并消除芯片确认偏倚</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋鸡分型平台选择：600K vs 55K vs 1× 低深度填补</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">兼具百万级精细分辨率与规模化万只级育种成本压控</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">商业闭锁蛋鸡纯系群（Ne=40–100）质控修正红线</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分长短片段监控 ROH 与放宽极严 HWE 避免误删强选育位点</text>
+  <rect x="78" y="270" width="678" height="66" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="152.0" y="308.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因分型策略</text>
+  <text id="t10" x="350.0" y="308.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心代表与规格</text>
+  <text id="t11" x="615.0" y="308.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">优势与蛋鸡工程避坑点</text>
+  <rect x="78" y="338" width="678" height="66" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="152.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">高密度芯片</text>
+  <text id="t13" x="350.0" y="376.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Affymetrix 600K (Kranis 2013)</text>
+  <text id="t14" x="615.0" y="376.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">精细 GWAS 基准；对中国地方鸡有确认偏倚</text>
+  <rect x="78" y="406" width="678" height="66" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="152.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">国产定制芯片</text>
+  <text id="t16" x="350.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">中芯一号 55K 等育种面板</text>
+  <text id="t17" x="615.0" y="443.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">兼顾本土地方鸡与商业位点，性价高适配 GBLUP</text>
+  <rect x="78" y="474" width="678" height="66" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="152.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1× 测序+填补</text>
+  <text id="t19" x="350.0" y="512.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5–1× WGS + STITCH/GLIMPSE2</text>
+  <text id="t20" x="615.0" y="511.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">无偏倚得千万 SNP，纯系填补准确率常 &gt;98%</text>
+  <rect x="78" y="560" width="678" height="254" rx="12" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="98" y="592" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">商业蛋鸡“1× 低深度测序 + 面板填补”为什么格外精准（&gt;98%）？</text>
+  <text id="t22" x="98" y="620" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 商业纯系有效群体规模小（Ne ≈ 40–100），群体里活跃的长段共有单倍型种</text>
+  <text id="t23" x="98" y="646" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">类极其有限；</text>
+  <text id="t24" x="98" y="672" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 若拥有该纯系主要老祖宗公鸡的 20× 高深度核心面板，用 GLIMPSE2 /</text>
+  <text id="t25" x="98" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Beagle5 仅需 0.5×–1× 读段就能</text>
+  <text id="t26" x="98" y="724" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   几乎无差错还原全套数百万位点！如无高深面板则可凭借大群样本运行</text>
+  <text id="t27" x="98" y="750" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">STITCH 自推单倍型填补。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#F7ECE8" id="g42" />
+  <text id="t28" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">质控坑 1：把人类 HWE p &lt; 1e-4 严规硬套在闭锁蛋鸡纯系上</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">商业蛋鸡经过数十代极强单向产蛋选育与漂变，真实高产或免疫位点自然略微偏</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">离哈迪–温伯格平衡；</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">强行设严阈值会误删选育目标核心区！商业纯系应放宽至 1e-6 至 1e-8（优先剥</text>
+  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">除母鸡 chrZ 后执行）。</text>
+  <rect x="842" y="458" width="678" height="174" rx="12" fill="#F6F0E3" id="g48" />
+  <text id="t33" x="862" y="490" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">质控坑 2：只报一个模糊 F_ROH 均值忽略长短片段拆分</text>
+  <text id="t34" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">来航纯系整体 ROH 动辄 15%–25%，真正威胁近期育种场活力的是 &gt; 8–10 Mb</text>
+  <text id="t35" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">长段近期近交 ROH；</text>
+  <text id="t36" x="862" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分出 1–2 Mb（历史瓶颈）与 &gt;8 Mb（近期亲配）是 OCS 配种预警的关键。</text>
+  <rect x="842" y="650" width="678" height="164" rx="12" fill="#EBF1F7" id="g53" />
+  <text id="t37" x="862" y="682" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">填补后门控指标（DR2 / INFO ≥ 0.8）</text>
+  <text id="t38" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">任何低深度填补流入 GWAS/GBLUP 前须剔除 DR2 &lt; 0.8 与跨性别错误混填的</text>
+  <text id="t39" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chrZ 假位点。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t40" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Affymetrix 600K 见 Kranis et al., BMC Genomics 2013; 低深度填补精准度依赖纯系真实单倍型库厚度。</text>
+</svg>

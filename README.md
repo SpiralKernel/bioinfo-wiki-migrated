@@ -1,6 +1,6 @@
 # BioWiki · 中文生物信息学
 
-[专题目录](wiki/README.md)　·　[关键词库](wiki/关键词库/README.md)　·　[离线阅读包](https://github.com/SpiralKernel/bioinfo-wiki-migrated/archive/refs/heads/main.zip)
+[在线阅读](https://spiralkernel.github.io/bioinfo-wiki-migrated/)　·　[专题目录](wiki/README.md)　·　[关键词库](wiki/关键词库/README.md)　·　[离线阅读包](https://github.com/SpiralKernel/bioinfo-wiki-migrated/archive/refs/heads/main.zip)
 
 从测序信号、遗传变异到多组学和生物基础模型，按专题读长文，也可以按术语查定义、公式和算例。
 
@@ -14,7 +14,7 @@
 
 | 专题 | 文章 | 插图 |
 | --- | ---: | ---: |
-| [00 · 公共基座](wiki/00-公共基座/README.md) | 15 | 11 |
+| [00 · 公共基座](wiki/00-公共基座/README.md) | 18 | 14 |
 | [01 · 测序技术与基因组变异](wiki/01-测序技术与基因组变异/README.md) | 7 | 28 |
 | [02 · 群体遗传与选择信号](wiki/02-群体遗传与选择信号/README.md) | 6 | 19 |
 | [03 · GWAS与Post-GWAS](wiki/03-GWAS与Post-GWAS/README.md) | 6 | 18 |
@@ -26,6 +26,8 @@
 | [09 · 宏基因组与微生物组全流程](wiki/09-宏基因组与微生物组全流程/README.md) | 6 | 18 |
 | [10 · 空间组学与单细胞多模态整合](wiki/10-空间组学与单细胞多模态整合/README.md) | 6 | 18 |
 | [11 · 生物基础模型与Transformer应用](wiki/11-生物基础模型与Transformer应用/README.md) | 6 | 18 |
+| [12 · T2T基因组与图泛基因组](wiki/12-T2T基因组与图泛基因组/README.md) | 6 | 18 |
+| [13 · 蛋鸡遗传育种与生信实战](wiki/13-蛋鸡遗传育种与生信实战/README.md) | 15 | 30 |
 
 ## 维护
 
