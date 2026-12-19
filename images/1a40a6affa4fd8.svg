@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1185" viewBox="0 0 1600 1185" role="img" aria-labelledby="title desc" data-model="{&quot;false_psm&quot;:2,&quot;new_false_proteins&quot;:2,&quot;target_decoy&quot;:{&quot;target&quot;:100,&quot;decoy&quot;:2,&quot;ratio&quot;:0.02},&quot;fixed_imputation&quot;:0.001,&quot;metabolite_samples&quot;:[[1,1000],[2,1100],[3,1200]],&quot;sample_sd&quot;:[1.0,100.0],&quot;endpoint_delta&quot;:{&quot;raw&quot;:[2,200],&quot;UV&quot;:[2.0,2.0],&quot;Pareto&quot;:[2.0,20.0]},&quot;plot_scores_schematic&quot;:[[[-2.2,0.3],[-1.9,0.6],[-1.6,0.2],[-1.4,0.8],[-1.1,0.5],[-0.8,0.4]],[[0.7,0.5],[1.1,0.3],[1.4,0.8],[1.6,0.4],[1.9,0.6],[2.2,0.3]]],&quot;samples_per_group&quot;:6,&quot;pool_balance&quot;:&quot;dM/dt = vin - vout&quot;}">
+  <title id="title">蛋白质组与代谢组｜鉴定、缺失和权重</title>
+  <desc id="desc">鉴定错误会跨层累积；检测限、特征缩放和监督投影会改变下游推断。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1185" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白质组与代谢组｜鉴定、缺失和权重</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鉴定错误会跨层累积；检测限、特征缩放和监督投影会改变下游推断</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="912" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="912" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白质组｜分层 FDR 与缺失机制</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PSM → 肽段 → 蛋白组，每一层均需独立控制 FDR</text>
+  <rect x="812" y="162" width="740" height="912" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="912" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">代谢组｜特征冗余、缩放与监督投影</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Feature（m/z @ RT）可来自同一分子的加合离子、同位素或碎片</text>
+  <text id="t9" x="86" y="287" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">少数假 PSM 可落入不同的新假蛋白</text>
+  <text id="t10" x="157" y="332" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PSM</text>
+  <text id="t11" x="407" y="332" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">肽段</text>
+  <text id="t12" x="660" y="332" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">蛋白组</text>
+  <line x1="169" y1="373" x2="395" y2="384" stroke="#527DA6" stroke-width="1.9" id="g22" />
+  <circle cx="157" cy="373" r="6" fill="#527DA6" stroke-width="1.5" id="g23" />
+  <line x1="169" y1="395" x2="395" y2="384" stroke="#527DA6" stroke-width="1.9" id="g24" />
+  <circle cx="157" cy="395" r="6" fill="#527DA6" stroke-width="1.5" id="g25" />
+  <line x1="169" y1="417" x2="395" y2="418" stroke="#527DA6" stroke-width="1.9" id="g26" />
+  <circle cx="157" cy="417" r="6" fill="#527DA6" stroke-width="1.5" id="g27" />
+  <line x1="169" y1="441" x2="395" y2="407" stroke="#527DA6" stroke-width="1.9" id="g28" />
+  <circle cx="157" cy="441" r="6" fill="#527DA6" stroke-width="1.5" id="g29" />
+  <line x1="169" y1="466" x2="395" y2="451" stroke="#527DA6" stroke-width="1.9" id="g30" />
+  <circle cx="157" cy="466" r="6" fill="#527DA6" stroke-width="1.5" id="g31" />
+  <line x1="169" y1="491" x2="395" y2="469" stroke="#527DA6" stroke-width="1.9" id="g32" />
+  <circle cx="157" cy="491" r="6" fill="#527DA6" stroke-width="1.5" id="g33" />
+  <line x1="169" y1="524" x2="395" y2="524" stroke="#BE6F60" stroke-width="1.9" id="g34" />
+  <circle cx="157" cy="524" r="6" fill="#BE6F60" stroke-width="1.5" id="g35" />
+  <line x1="169" y1="557" x2="395" y2="557" stroke="#BE6F60" stroke-width="1.9" id="g36" />
+  <circle cx="157" cy="557" r="6" fill="#BE6F60" stroke-width="1.5" id="g37" />
+  <circle cx="407" cy="384" r="6" fill="#527DA6" stroke-width="1.5" id="g38" />
+  <line x1="419" y1="384" x2="648" y2="398" stroke="#527DA6" stroke-width="1.9" id="g39" />
+  <circle cx="407" cy="407" r="6" fill="#527DA6" stroke-width="1.5" id="g40" />
+  <line x1="419" y1="407" x2="648" y2="398" stroke="#527DA6" stroke-width="1.9" id="g41" />
+  <circle cx="407" cy="418" r="6" fill="#527DA6" stroke-width="1.5" id="g42" />
+  <line x1="419" y1="418" x2="648" y2="398" stroke="#527DA6" stroke-width="1.9" id="g43" />
+  <circle cx="407" cy="451" r="6" fill="#527DA6" stroke-width="1.5" id="g44" />
+  <line x1="419" y1="451" x2="648" y2="459" stroke="#527DA6" stroke-width="1.9" id="g45" />
+  <circle cx="407" cy="469" r="6" fill="#527DA6" stroke-width="1.5" id="g46" />
+  <line x1="419" y1="469" x2="648" y2="459" stroke="#527DA6" stroke-width="1.9" id="g47" />
+  <circle cx="407" cy="524" r="6" fill="#BE6F60" stroke-width="1.5" id="g48" />
+  <line x1="419" y1="524" x2="648" y2="524" stroke="#BE6F60" stroke-width="1.9" id="g49" />
+  <circle cx="407" cy="557" r="6" fill="#BE6F60" stroke-width="1.5" id="g50" />
+  <line x1="419" y1="557" x2="648" y2="557" stroke="#BE6F60" stroke-width="1.9" id="g51" />
+  <circle cx="660" cy="398" r="9" fill="#527DA6" stroke-width="1.5" id="g52" />
+  <circle cx="660" cy="459" r="9" fill="#527DA6" stroke-width="1.5" id="g53" />
+  <circle cx="660" cy="524" r="9" fill="#BE6F60" stroke-width="1.5" id="g54" />
+  <circle cx="660" cy="557" r="9" fill="#BE6F60" stroke-width="1.5" id="g55" />
+  <text id="t13" x="86" y="598" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蓝：真匹配重复聚集    红：2 个假匹配 → 2 个新假蛋白</text>
+  <text id="t14" x="86" y="626" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">聚合后蛋白层 FDR 可高于 PSM 层，须独立控制。</text>
+  <line x1="86" y1="647" x2="750" y2="647" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t15" x="86" y="682" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MNAR 左截尾｜低丰度更易落入缺失区</text>
+  <rect x="112" y="735" width="188" height="95" rx="0" fill="#F7ECE8" id="g60" />
+  <line x1="112" y1="830" x2="716" y2="830" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g61" />
+  <line x1="300" y1="724" x2="300" y2="830" stroke="#BE6F60" stroke-width="2" stroke-dasharray="6 4" id="g62" />
+  <path d="M 119.000,823.099 L 123.000,822.462 L 127.000,821.780 L 131.000,821.048 L 135.000,820.265 L 139.000,819.430 L 143.000,818.539 L 147.000,817.591 L 151.000,816.585 L 155.000,815.517 L 159.000,814.388 L 163.000,813.194 L 167.000,811.936 L 171.000,810.612 L 175.000,809.221 L 179.000,807.762 L 183.000,806.235 L 187.000,804.641 L 191.000,802.978 L 195.000,801.249 L 199.000,799.453 L 203.000,797.592 L 207.000,795.668 L 211.000,793.681 L 215.000,791.636 L 219.000,789.535 L 223.000,787.380 L 227.000,785.175 L 231.000,782.925 L 235.000,780.634 L 239.000,778.306 L 243.000,775.947 L 247.000,773.562 L 251.000,771.157 L 255.000,768.739 L 259.000,766.314 L 263.000,763.889 L 267.000,761.472 L 271.000,759.068 L 275.000,756.687 L 279.000,754.336 L 283.000,752.023 L 287.000,749.756 L 291.000,747.543 L 295.000,745.391 L 299.000,743.309 L 303.000,741.305 L 307.000,739.386 L 311.000,737.559 L 315.000,735.833 L 319.000,734.213 L 323.000,732.707 L 327.000,731.321 L 331.000,730.060 L 335.000,728.929 L 339.000,727.934 L 343.000,727.079 L 347.000,726.367 L 351.000,725.802 L 355.000,725.385 L 359.000,725.119 L 363.000,725.005 L 367.000,725.043 L 371.000,725.233 L 375.000,725.575 L 379.000,726.066 L 383.000,726.705 L 387.000,727.489 L 391.000,728.415 L 395.000,729.478 L 399.000,730.674 L 403.000,731.999 L 407.000,733.446 L 411.000,735.009 L 415.000,736.683 L 419.000,738.460 L 423.000,740.334 L 427.000,742.297 L 431.000,744.341 L 435.000,746.458 L 439.000,748.642 L 443.000,750.883 L 447.000,753.175 L 451.000,755.508 L 455.000,757.875 L 459.000,760.268 L 463.000,762.679 L 467.000,765.101 L 471.000,767.527 L 475.000,769.950 L 479.000,772.362 L 483.000,774.757 L 487.000,777.130 L 491.000,779.474 L 495.000,781.784 L 499.000,784.056 L 503.000,786.284 L 507.000,788.464 L 511.000,790.592 L 515.000,792.666 L 519.000,794.682 L 523.000,796.638 L 527.000,798.531 L 531.000,800.359 L 535.000,802.122 L 539.000,803.818 L 543.000,805.447 L 547.000,807.007 L 551.000,808.500 L 555.000,809.925 L 559.000,811.282 L 563.000,812.573 L 567.000,813.799 L 571.000,814.960 L 575.000,816.059 L 579.000,817.095 L 583.000,818.072 L 587.000,818.991 L 591.000,819.854 L 595.000,820.663 L 599.000,821.420 L 603.000,822.127 L 607.000,822.786 L 611.000,823.400 L 615.000,823.970 L 619.000,824.499 L 623.000,824.988 L 627.000,825.441 L 631.000,825.859 L 635.000,826.244 L 639.000,826.598 L 643.000,826.924 L 647.000,827.222 L 651.000,827.495 L 655.000,827.744 L 659.000,827.972 L 663.000,828.179 L 667.000,828.367 L 671.000,828.538 L 675.000,828.693 L 679.000,828.834 L 683.000,828.960 L 687.000,829.075 L 691.000,829.178 L 695.000,829.270 L 699.000,829.353 L 703.000,829.428 L 707.000,829.494 L 711.000,829.554" stroke="#527DA6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g63" />
+  <text id="t16" x="199" y="714" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">低于检测限</text>
+  <text id="t17" x="300" y="863" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">示意检测限</text>
+  <text id="t18" x="623" y="863" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">丰度</text>
+  <rect x="86" y="902" width="664" height="123" rx="12" fill="#F7ECE8" id="g67" />
+  <text id="t19" x="107" y="937" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统一填 0.001 可制造虚高倍数</text>
+  <text id="t20" x="107" y="969" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区分随机漏采与左截尾；删除缺失也可抬高低丰度组均值。</text>
+  <text id="t21" x="107" y="1000" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 MSstats 或分层模型表达运行/供体效应，按机制处理缺失。</text>
+  <text id="t22" x="850" y="286" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">原始尺度 → UV → Pareto</text>
+  <text id="t23" x="850" y="326" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">(1, 1000)  →  (2, 1100)  →  (3, 1200)</text>
+  <rect x="850" y="365" width="664" height="47" rx="8" fill="#EBF1F7" id="g73" />
+  <text id="t24" x="869" y="396" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">原始尺度</text>
+  <text id="t25" x="1290" y="396" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">端点 Δ = (2, 200)</text>
+  <rect x="850" y="421" width="664" height="47" rx="8" fill="#E8F3F0" id="g76" />
+  <text id="t26" x="869" y="452" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">UV ÷ SD</text>
+  <text id="t27" x="1290" y="452" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">端点 Δ = (2, 2)</text>
+  <rect x="850" y="477" width="664" height="47" rx="8" fill="#F6F0E3" id="g79" />
+  <text id="t28" x="869" y="508" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pareto ÷ √SD</text>
+  <text id="t29" x="1290" y="508" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">端点 Δ = (2, 20)</text>
+  <text id="t30" x="850" y="561" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">样本 SD = (1, 100)；UV 等权，Pareto 保留部分尺度差。</text>
+  <line x1="850" y1="590" x2="1514" y2="590" stroke="#DFE7EC" stroke-width="1.5" id="g83" />
+  <text id="t31" x="850" y="631" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PLS-DA / OPLS-DA｜p ≫ n 的训练分群</text>
+  <text id="t32" x="850" y="671" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每组 6 个样本时，纯噪声也可呈现清晰分群（示意）。</text>
+  <line x1="927" y1="839" x2="1441" y2="839" stroke="#DFE7EC" stroke-width="2" id="g86" />
+  <line x1="927" y1="706" x2="927" y2="839" stroke="#DFE7EC" stroke-width="2" id="g87" />
+  <circle cx="977.2" cy="794.0" r="7" fill="#527DA6" stroke-width="1.5" id="g88" />
+  <circle cx="1005.4" cy="752.0" r="7" fill="#527DA6" stroke-width="1.5" id="g89" />
+  <circle cx="1033.6" cy="808.0" r="7" fill="#527DA6" stroke-width="1.5" id="g90" />
+  <circle cx="1052.4" cy="724.0" r="7" fill="#527DA6" stroke-width="1.5" id="g91" />
+  <circle cx="1080.6" cy="766.0" r="7" fill="#527DA6" stroke-width="1.5" id="g92" />
+  <circle cx="1108.8" cy="780.0" r="7" fill="#527DA6" stroke-width="1.5" id="g93" />
+  <circle cx="1249.8" cy="766.0" r="7" fill="#BE6F60" stroke-width="1.5" id="g94" />
+  <circle cx="1287.4" cy="794.0" r="7" fill="#BE6F60" stroke-width="1.5" id="g95" />
+  <circle cx="1315.6" cy="724.0" r="7" fill="#BE6F60" stroke-width="1.5" id="g96" />
+  <circle cx="1334.4" cy="780.0" r="7" fill="#BE6F60" stroke-width="1.5" id="g97" />
+  <circle cx="1362.6" cy="752.0" r="7" fill="#BE6F60" stroke-width="1.5" id="g98" />
+  <circle cx="1390.8" cy="794.0" r="7" fill="#BE6F60" stroke-width="1.5" id="g99" />
+  <text id="t33" x="1184" y="872" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">监督得分（示意）</text>
+  <rect x="850" y="900" width="664" height="92" rx="12" fill="#E8F3F0" id="g101" />
+  <text id="t34" x="871" y="935" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">验证｜交叉验证 Q² + 置换检验</text>
+  <text id="t35" x="871" y="967" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">复查单变量多重校正 FDR；按 MSI 等级报告鉴定置信度。</text>
+  <text id="t36" x="850" y="1038" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">dM/dt = v<tspan baseline-shift="sub" font-size="72%">in</tspan> − v<tspan baseline-shift="sub" font-size="72%">out</tspan>   ｜   池浓度稳定时，流入与流出仍可同时增大。</text>
+  <line x1="48" y1="1117" x2="1552" y2="1117" stroke="#DFE7EC" stroke-width="1.5" id="g105" />
+  <text id="t37" x="54" y="1151" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">连线与监督投影为机制示意；代谢端点位移由正文三个样本直接计算。</text>
+</svg>

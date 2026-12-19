@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc" data-model="{&quot;d&quot;:1,&quot;h_range&quot;:[0.05,12],&quot;x_scale&quot;:&quot;log10&quot;,&quot;kernel&quot;:&quot;exp(-d^2/(2*h^2))&quot;,&quot;kernel_at_h&quot;:[{&quot;h&quot;:0.1,&quot;similarity&quot;:1.9287498479639315e-22,&quot;display&quot;:&quot;1.93 × 10⁻²²&quot;,&quot;gamma&quot;:49.99999999999999},{&quot;h&quot;:1.0,&quot;similarity&quot;:0.6065306597126334,&quot;display&quot;:&quot;0.60653&quot;,&quot;gamma&quot;:0.5},{&quot;h&quot;:10,&quot;similarity&quot;:0.9950124791926823,&quot;display&quot;:&quot;0.99501&quot;,&quot;gamma&quot;:0.005}],&quot;bglr_parameter&quot;:&quot;gamma = 1/(2*h^2)&quot;,&quot;multikernel&quot;:{&quot;model&quot;:&quot;y = Xb + u_A + u_nl + e&quot;,&quot;additive_kernel&quot;:&quot;ZZ^T / s&quot;,&quot;nonlinear_kernel&quot;:&quot;exp(-gamma * d^2)&quot;,&quot;template_gamma&quot;:[0.5,2.0],&quot;parental_selection&quot;:&quot;u_A_linear_component_only&quot;,&quot;phenotype_prediction&quot;:&quot;Xb + u_A + u_nl&quot;}}">
+  <title id="title">RKHS｜高斯核带宽与可传递的加性成分</title>
+  <desc id="desc">高斯核带宽决定个体间借用信息的范围；多核模型可分别提取加性育种值和生产端预测。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1080" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RKHS｜高斯核带宽与可传递的加性成分</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高斯核带宽决定个体间借用信息的范围；多核模型可分别提取加性育种值和生产端预测。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="807" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="807" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高斯核带宽｜固定距离 d = 1</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">K(d = 1) = exp[−1/(2h²)]，横轴以 10 为底取对数。</text>
+  <rect x="812" y="162" width="740" height="807" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="807" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Multi-kernel RKHS｜线性核 + 高斯核</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分开的协方差结构支持加性育种值提取与表型预测。</text>
+  <text id="t9" x="151" y="284" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核相似度 K</text>
+  <line x1="151" y1="621.04" x2="720" y2="621.04" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="136" y="627.04" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="151" y1="549.04" x2="720" y2="549.04" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="136" y="555.04" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.25</text>
+  <line x1="151" y1="477.03999999999996" x2="720" y2="477.03999999999996" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="136" y="483.03999999999996" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="151" y1="405.03999999999996" x2="720" y2="405.03999999999996" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="136" y="411.03999999999996" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.75</text>
+  <line x1="151" y1="333.04" x2="720" y2="333.04" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="136" y="339.04" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="151" y1="310" x2="151" y2="634" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <line x1="151" y1="634" x2="720" y2="634" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t15" x="435.5" y="699" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">带宽 h（log₁₀ 刻度）</text>
+  <line x1="151.0" y1="634" x2="151.0" y2="640" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t16" x="151.0" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.05</text>
+  <line x1="222.96254875665312" y1="634" x2="222.96254875665312" y2="640" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="222.96254875665312" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.1</text>
+  <line x1="294.92509751330624" y1="634" x2="294.92509751330624" y2="640" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="294.92509751330624" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.2</text>
+  <line x1="390.05441249442754" y1="634" x2="390.05441249442754" y2="640" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="390.05441249442754" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="462.01696125108066" y1="634" x2="462.01696125108066" y2="640" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t20" x="462.01696125108066" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="533.9795100077338" y1="634" x2="533.9795100077338" y2="640" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t21" x="533.9795100077338" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="629.1088249888551" y1="634" x2="629.1088249888551" y2="640" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t22" x="629.1088249888551" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="701.0713737455083" y1="634" x2="701.0713737455083" y2="640" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t23" x="701.0713737455083" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <path d="M 151.000,621.040 L 153.371,621.040 L 155.742,621.040 L 158.113,621.040 L 160.483,621.040 L 162.854,621.040 L 165.225,621.040 L 167.596,621.040 L 169.967,621.040 L 172.338,621.040 L 174.708,621.040 L 177.079,621.040 L 179.450,621.040 L 181.821,621.040 L 184.192,621.040 L 186.562,621.040 L 188.933,621.040 L 191.304,621.040 L 193.675,621.040 L 196.046,621.040 L 198.417,621.040 L 200.787,621.040 L 203.158,621.040 L 205.529,621.040 L 207.900,621.040 L 210.271,621.040 L 212.642,621.040 L 215.013,621.040 L 217.383,621.040 L 219.754,621.040 L 222.125,621.040 L 224.496,621.040 L 226.867,621.040 L 229.238,621.040 L 231.608,621.040 L 233.979,621.040 L 236.350,621.040 L 238.721,621.040 L 241.092,621.040 L 243.462,621.040 L 245.833,621.040 L 248.204,621.040 L 250.575,621.040 L 252.946,621.040 L 255.317,621.040 L 257.688,621.040 L 260.058,621.040 L 262.429,621.040 L 264.800,621.040 L 267.171,621.040 L 269.542,621.040 L 271.913,621.040 L 274.283,621.040 L 276.654,621.040 L 279.025,621.040 L 281.396,621.040 L 283.767,621.040 L 286.137,621.040 L 288.508,621.040 L 290.879,621.040 L 293.250,621.039 L 295.621,621.039 L 297.992,621.038 L 300.362,621.036 L 302.733,621.034 L 305.104,621.030 L 307.475,621.024 L 309.846,621.016 L 312.217,621.003 L 314.587,620.985 L 316.958,620.959 L 319.329,620.923 L 321.700,620.875 L 324.071,620.809 L 326.442,620.723 L 328.812,620.610 L 331.183,620.465 L 333.554,620.281 L 335.925,620.051 L 338.296,619.766 L 340.667,619.417 L 343.038,618.995 L 345.408,618.489 L 347.779,617.890 L 350.150,617.187 L 352.521,616.368 L 354.892,615.424 L 357.262,614.345 L 359.633,613.121 L 362.004,611.743 L 364.375,610.203 L 366.746,608.494 L 369.117,606.610 L 371.488,604.547 L 373.858,602.300 L 376.229,599.869 L 378.600,597.252 L 380.971,594.451 L 383.342,591.467 L 385.712,588.304 L 388.083,584.967 L 390.454,581.461 L 392.825,577.794 L 395.196,573.974 L 397.567,570.009 L 399.938,565.910 L 402.308,561.687 L 404.679,557.351 L 407.050,552.913 L 409.421,548.384 L 411.792,543.777 L 414.163,539.102 L 416.533,534.372 L 418.904,529.599 L 421.275,524.793 L 423.646,519.967 L 426.017,515.130 L 428.387,510.292 L 430.758,505.465 L 433.129,500.656 L 435.500,495.876 L 437.871,491.131 L 440.242,486.431 L 442.612,481.782 L 444.983,477.190 L 447.354,472.662 L 449.725,468.203 L 452.096,463.818 L 454.467,459.512 L 456.837,455.287 L 459.208,451.148 L 461.579,447.097 L 463.950,443.137 L 466.321,439.270 L 468.692,435.496 L 471.062,431.818 L 473.433,428.237 L 475.804,424.751 L 478.175,421.363 L 480.546,418.071 L 482.917,414.875 L 485.287,411.775 L 487.658,408.770 L 490.029,405.859 L 492.400,403.041 L 494.771,400.314 L 497.142,397.676 L 499.512,395.127 L 501.883,392.665 L 504.254,390.288 L 506.625,387.993 L 508.996,385.780 L 511.367,383.646 L 513.737,381.589 L 516.108,379.607 L 518.479,377.699 L 520.850,375.861 L 523.221,374.093 L 525.592,372.392 L 527.962,370.755 L 530.333,369.182 L 532.704,367.670 L 535.075,366.217 L 537.446,364.820 L 539.817,363.479 L 542.188,362.192 L 544.558,360.956 L 546.929,359.769 L 549.300,358.630 L 551.671,357.538 L 554.042,356.490 L 556.412,355.485 L 558.783,354.521 L 561.154,353.597 L 563.525,352.712 L 565.896,351.863 L 568.267,351.049 L 570.637,350.270 L 573.008,349.523 L 575.379,348.808 L 577.750,348.123 L 580.121,347.466 L 582.492,346.838 L 584.862,346.236 L 587.233,345.660 L 589.604,345.109 L 591.975,344.581 L 594.346,344.076 L 596.717,343.592 L 599.087,343.129 L 601.458,342.687 L 603.829,342.263 L 606.200,341.858 L 608.571,341.470 L 610.942,341.099 L 613.312,340.744 L 615.683,340.404 L 618.054,340.080 L 620.425,339.769 L 622.796,339.472 L 625.167,339.188 L 627.538,338.916 L 629.908,338.656 L 632.279,338.408 L 634.650,338.171 L 637.021,337.943 L 639.392,337.726 L 641.762,337.519 L 644.133,337.320 L 646.504,337.131 L 648.875,336.949 L 651.246,336.776 L 653.617,336.610 L 655.987,336.452 L 658.358,336.300 L 660.729,336.155 L 663.100,336.017 L 665.471,335.885 L 667.842,335.758 L 670.212,335.638 L 672.583,335.522 L 674.954,335.412 L 677.325,335.306 L 679.696,335.206 L 682.067,335.109 L 684.438,335.017 L 686.808,334.929 L 689.179,334.845 L 691.550,334.765 L 693.921,334.688 L 696.292,334.615 L 698.663,334.544 L 701.033,334.477 L 703.404,334.413 L 705.775,334.352 L 708.146,334.294 L 710.517,334.238 L 712.887,334.185 L 715.258,334.134 L 717.629,334.085 L 720.000,334.038" stroke="#287F80" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g48" />
+  <line x1="222.96254875665312" y1="612.04" x2="222.96254875665312" y2="585" stroke="#BE6F60" stroke-width="1.4" id="g49" />
+  <circle cx="222.96254875665312" cy="621.04" r="6.5" fill="#BE6F60" stroke="white" stroke-width="2" id="g50" />
+  <text id="t24" x="173" y="575" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">h = 0.1 → 1.93 × 10⁻²²</text>
+  <circle cx="462.01696125108066" cy="446.3591700027615" r="6.5" fill="#287F80" stroke="white" stroke-width="2" id="g52" />
+  <text id="t25" x="486" y="502" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">h = 1.0 → 0.60653</text>
+  <circle cx="701.0713737455083" cy="334.4764059925075" r="6.5" fill="#AA853D" stroke="white" stroke-width="2" id="g54" />
+  <text id="t26" x="551" y="376" fill="#AA853D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">h = 10 → 0.99501</text>
+  <text id="t27" x="86" y="738" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">窄核近似孤立；中等带宽保留梯度；过宽则个体难区分。</text>
+  <rect x="86" y="777" width="664" height="116" rx="12" fill="#F7ECE8" id="g57" />
+  <text id="t28" x="107" y="816" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BGLR 参数 h<tspan baseline-shift="sub" font-size="72%">BGLR</tspan> = γ = 1/(2h²)</text>
+  <text id="t29" x="107" y="860" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">h 增大时核更宽；γ 增大时核更局部。</text>
+  <rect x="850" y="279" width="664" height="66" rx="11" fill="#EBF1F7" id="g60" />
+  <text id="t30" x="1182" y="320" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">y = Xb + u<tspan baseline-shift="sub" font-size="72%">A</tspan> + u<tspan baseline-shift="sub" font-size="72%">nl</tspan> + e</text>
+  <rect x="850" y="401" width="308" height="123" rx="12" fill="#E8F3F0" id="g62" />
+  <text id="t31" x="871" y="436" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">线性成分 u<tspan baseline-shift="sub" font-size="72%">A</tspan>
+  </text>
+  <text id="t32" x="871" y="468" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">线性 G 核 = ZZᵀ / s</text>
+  <text id="t33" x="871" y="499" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对应给定设定下的线性分量</text>
+  <rect x="1186" y="401" width="328" height="123" rx="12" fill="#F6F0E3" id="g66" />
+  <text id="t34" x="1207" y="436" fill="#AA853D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非线性成分 u<tspan baseline-shift="sub" font-size="72%">nl</tspan>
+  </text>
+  <text id="t35" x="1207" y="468" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高斯核使用多个 γ 尺度</text>
+  <text id="t36" x="1207" y="499" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Kernel Averaging（与 G 核可重叠）</text>
+  <path d="M 1182 355 L 1182 370 L 1004 370 L 1004 391" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g70" />
+  <path d="M 1182 370 L 1350 370 L 1350 391" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g71" />
+  <line x1="1004" y1="538" x2="1004" y2="576" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g72" />
+  <line x1="1350" y1="538" x2="1350" y2="576" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g73" />
+  <rect x="850" y="590" width="308" height="123" rx="12" fill="#E8F3F0" id="g74" />
+  <text id="t37" x="871" y="625" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">亲本选留</text>
+  <text id="t38" x="871" y="657" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">提取线性分量 u_A 留种；</text>
+  <text id="t39" x="871" y="688" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两核信号不保证严格正交。</text>
+  <rect x="1186" y="590" width="328" height="123" rx="12" fill="#EBF1F7" id="g78" />
+  <text id="t40" x="1207" y="625" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生产端表型预测</text>
+  <text id="t41" x="1207" y="657" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合并线性与非线性核</text>
+  <text id="t42" x="1207" y="688" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">预测总遗传表型值。</text>
+  <rect x="850" y="741" width="664" height="123" rx="12" fill="#F7ECE8" id="g82" />
+  <text id="t43" x="871" y="776" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">有性繁殖｜减数分裂与重组可打散非加性组合</text>
+  <text id="t44" x="871" y="808" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单高斯核预测含非线性模式；留种切忌直接拿总分选亲。</text>
+  <text id="t45" x="871" y="839" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若须拆解显性/上位方差，须配合专门编码与可识别核。</text>
+  <line x1="48" y1="1012" x2="1552" y2="1012" stroke="#DFE7EC" stroke-width="1.5" id="g86" />
+  <text id="t46" x="54" y="1046" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高斯核曲线按正文公式计算；BGLR() 仅收预计算 K，h_BGLR 为构核记号。</text>
+</svg>

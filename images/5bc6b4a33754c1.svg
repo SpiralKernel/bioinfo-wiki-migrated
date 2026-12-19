@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;control_counts&quot;:{&quot;A&quot;:100,&quot;B&quot;:100},&quot;treated_counts&quot;:{&quot;A&quot;:100,&quot;B&quot;:50},&quot;totals&quot;:[200,150],&quot;proportions&quot;:[[0.5,0.5],[0.6666666666666666,0.3333333333333333]],&quot;a_change_percentage_points&quot;:16.666666666666664,&quot;fixed_clusters&quot;:2,&quot;schematic_graph_nodes&quot;:31,&quot;illustrative_neighborhoods&quot;:7,&quot;local_signal_node_indices&quot;:[12,13,14,15,16,17,18]}">
+  <title id="title">差异丰度｜分母变化与局部邻域信号</title>
+  <desc id="desc">比例取决于捕获总数；连续状态中的差异可跨越固定分群边界。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">差异丰度｜分母变化与局部邻域信号</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比例取决于捕获总数；连续状态中的差异可跨越固定分群边界</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A 的捕获数不变，占比却上升</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">堆叠柱高为捕获细胞数；段内同时标出计数和组内比例</text>
+  <rect x="812" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Milo｜相互重叠的局部邻域</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一流形与同一局部信号；圆环表示重叠邻域</text>
+  <text id="t9" x="146" y="285" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">捕获细胞数</text>
+  <line x1="146" y1="656.0" x2="713" y2="656.0" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="131" y="662.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="146" y1="576.1388888888889" x2="713" y2="576.1388888888889" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="131" y="582.1388888888889" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="146" y1="496.27777777777777" x2="713" y2="496.27777777777777" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="131" y="502.27777777777777" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="146" y1="416.41666666666663" x2="713" y2="416.41666666666663" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="131" y="422.41666666666663" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">150</text>
+  <line x1="146" y1="336.55555555555554" x2="713" y2="336.55555555555554" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="131" y="342.55555555555554" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">200</text>
+  <line x1="146" y1="311" x2="146" y2="656" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <line x1="146" y1="656" x2="713" y2="656" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t15" x="429.5" y="721" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">捕获条件</text>
+  <rect x="191.5" y="496.27777777777777" width="206" height="159.72222222222223" rx="0" fill="#287F80" id="g32" />
+  <text id="t16" x="294.5" y="602.1388888888889" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A  100  /  50.0%</text>
+  <rect x="191.5" y="336.55555555555554" width="206" height="159.72222222222223" rx="0" fill="#527DA6" id="g34" />
+  <text id="t17" x="294.5" y="442.41666666666663" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B  100  /  50.0%</text>
+  <text id="t18" x="294.5" y="321.55555555555554" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合计 200</text>
+  <text id="t19" x="294.5" y="686" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">对照</text>
+  <rect x="461.5" y="496.27777777777777" width="206" height="159.72222222222223" rx="0" fill="#287F80" id="g38" />
+  <text id="t20" x="564.5" y="602.1388888888889" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A  100  /  66.7%</text>
+  <rect x="461.5" y="416.41666666666663" width="206" height="79.86111111111114" rx="0" fill="#527DA6" id="g40" />
+  <text id="t21" x="564.5" y="482.34722222222223" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B  50  /  33.3%</text>
+  <text id="t22" x="564.5" y="401.41666666666663" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合计 150</text>
+  <text id="t23" x="564.5" y="686" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">处理</text>
+  <line x1="399.5" y1="496.27777777777777" x2="458.5" y2="496.27777777777777" stroke="#287F80" stroke-width="2" stroke-dasharray="6 5" id="g44" />
+  <rect x="86" y="747" width="664" height="113" rx="12" fill="#E8F3F0" id="g45" />
+  <text id="t24" x="105" y="779" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A = 100 → 100  ｜  A 占比 50.0% → 66.7%</text>
+  <text id="t25" x="105" y="809" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">B 减半使分母由 200 变为 150；A 的捕获量没有变化。</text>
+  <text id="t26" x="106" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">scCODA：用相对稳定的细胞类型作对数比参照。</text>
+  <text id="t27" x="850" y="280" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">整簇汇总｜局部变化被两边分别稀释</text>
+  <rect x="850" y="301" width="331" height="151" rx="0" fill="#EBF1F7" id="g50" />
+  <rect x="1181" y="301" width="331" height="151" rx="0" fill="#E8F3F0" id="g51" />
+  <text id="t28" x="968" y="333" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">固定簇 1</text>
+  <text id="t29" x="1387" y="333" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">固定簇 2</text>
+  <line x1="1181" y1="315" x2="1181" y2="432" stroke="#596B79" stroke-width="1.8" stroke-dasharray="6 5" id="g54" />
+  <text id="t30" x="850" y="491" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Milo｜跨过旧边界的重叠邻域保留局部信号</text>
+  <ellipse cx="941" cy="598.9312755504344" rx="62" ry="43" fill="#527DA6" fill-opacity="0.095" stroke="#527DA6" stroke-width="2.1" stroke-dasharray="5 4" id="g56" />
+  <ellipse cx="1021" cy="607.879481698102" rx="62" ry="43" fill="#527DA6" fill-opacity="0.095" stroke="#527DA6" stroke-width="2.1" stroke-dasharray="5 4" id="g57" />
+  <ellipse cx="1101" cy="602.3491861605027" rx="62" ry="43" fill="#BE6F60" fill-opacity="0.095" stroke="#BE6F60" stroke-width="2.1" id="g58" />
+  <ellipse cx="1181" cy="586.0" rx="62" ry="43" fill="#BE6F60" fill-opacity="0.095" stroke="#BE6F60" stroke-width="2.1" id="g59" />
+  <ellipse cx="1261" cy="569.6508138394973" rx="62" ry="43" fill="#BE6F60" fill-opacity="0.095" stroke="#BE6F60" stroke-width="2.1" id="g60" />
+  <ellipse cx="1341" cy="564.120518301898" rx="62" ry="43" fill="#527DA6" fill-opacity="0.095" stroke="#527DA6" stroke-width="2.1" stroke-dasharray="5 4" id="g61" />
+  <ellipse cx="1421" cy="573.0687244495656" rx="62" ry="43" fill="#527DA6" fill-opacity="0.095" stroke="#527DA6" stroke-width="2.1" stroke-dasharray="5 4" id="g62" />
+  <path d="M 881.000,390.000 L 901.000,394.574 L 921.000,398.948 L 941.000,402.931 L 961.000,406.349 L 981.000,409.053 L 1001.000,410.923 L 1021.000,411.879 L 1041.000,411.879 L 1061.000,410.923 L 1081.000,409.053 L 1101.000,406.349 L 1121.000,402.931 L 1141.000,398.948 L 1161.000,394.574 L 1181.000,390.000 L 1201.000,385.426 L 1221.000,381.052 L 1241.000,377.069 L 1261.000,373.651 L 1281.000,370.947 L 1301.000,369.077 L 1321.000,368.121 L 1341.000,368.121 L 1361.000,369.077 L 1381.000,370.947 L 1401.000,373.651 L 1421.000,377.069 L 1441.000,381.052 L 1461.000,385.426 L 1481.000,390.000" stroke="#596B79" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g63" />
+  <circle cx="881" cy="390.0" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g64" />
+  <circle cx="901" cy="394.5740571979907" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g65" />
+  <circle cx="921" cy="398.9482061476676" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g66" />
+  <circle cx="941" cy="402.9312755504344" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g67" />
+  <circle cx="961" cy="406.34918616050265" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g68" />
+  <circle cx="981" cy="409.05255888325763" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g69" />
+  <circle cx="1001" cy="410.9232433584934" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g70" />
+  <circle cx="1021" cy="411.87948169810204" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g71" />
+  <circle cx="1041" cy="411.87948169810204" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g72" />
+  <circle cx="1061" cy="410.9232433584934" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g73" />
+  <circle cx="1081" cy="409.05255888325763" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g74" />
+  <circle cx="1101" cy="406.34918616050265" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g75" />
+  <polygon points="1121,396.9312755504344 1127,402.9312755504344 1121,408.9312755504344 1115,402.9312755504344" fill="#BE6F60" stroke="white" stroke-width="1" id="g76" />
+  <polygon points="1141,392.9482061476676 1147,398.9482061476676 1141,404.9482061476676 1135,398.9482061476676" fill="#BE6F60" stroke="white" stroke-width="1" id="g77" />
+  <polygon points="1161,388.5740571979907 1167,394.5740571979907 1161,400.5740571979907 1155,394.5740571979907" fill="#BE6F60" stroke="white" stroke-width="1" id="g78" />
+  <polygon points="1181,384.0 1187,390.0 1181,396.0 1175,390.0" fill="#BE6F60" stroke="white" stroke-width="1" id="g79" />
+  <polygon points="1201,379.4259428020093 1207,385.4259428020093 1201,391.4259428020093 1195,385.4259428020093" fill="#BE6F60" stroke="white" stroke-width="1" id="g80" />
+  <polygon points="1221,375.05179385233237 1227,381.05179385233237 1221,387.05179385233237 1215,381.05179385233237" fill="#BE6F60" stroke="white" stroke-width="1" id="g81" />
+  <polygon points="1241,371.0687244495656 1247,377.0687244495656 1241,383.0687244495656 1235,377.0687244495656" fill="#BE6F60" stroke="white" stroke-width="1" id="g82" />
+  <circle cx="1261" cy="373.65081383949735" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g83" />
+  <circle cx="1281" cy="370.94744111674237" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g84" />
+  <circle cx="1301" cy="369.0767566415066" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g85" />
+  <circle cx="1321" cy="368.12051830189796" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g86" />
+  <circle cx="1341" cy="368.12051830189796" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g87" />
+  <circle cx="1361" cy="369.0767566415066" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g88" />
+  <circle cx="1381" cy="370.94744111674237" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g89" />
+  <circle cx="1401" cy="373.65081383949735" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g90" />
+  <circle cx="1421" cy="377.0687244495656" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g91" />
+  <circle cx="1441" cy="381.0517938523324" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g92" />
+  <circle cx="1461" cy="385.42594280200933" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g93" />
+  <circle cx="1481" cy="390.0" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g94" />
+  <path d="M 881.000,586.000 L 901.000,590.574 L 921.000,594.948 L 941.000,598.931 L 961.000,602.349 L 981.000,605.053 L 1001.000,606.923 L 1021.000,607.879 L 1041.000,607.879 L 1061.000,606.923 L 1081.000,605.053 L 1101.000,602.349 L 1121.000,598.931 L 1141.000,594.948 L 1161.000,590.574 L 1181.000,586.000 L 1201.000,581.426 L 1221.000,577.052 L 1241.000,573.069 L 1261.000,569.651 L 1281.000,566.947 L 1301.000,565.077 L 1321.000,564.121 L 1341.000,564.121 L 1361.000,565.077 L 1381.000,566.947 L 1401.000,569.651 L 1421.000,573.069 L 1441.000,577.052 L 1461.000,581.426 L 1481.000,586.000" stroke="#596B79" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g95" />
+  <circle cx="881" cy="586.0" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g96" />
+  <circle cx="901" cy="590.5740571979907" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g97" />
+  <circle cx="921" cy="594.9482061476676" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g98" />
+  <circle cx="941" cy="598.9312755504344" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g99" />
+  <circle cx="961" cy="602.3491861605027" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g100" />
+  <circle cx="981" cy="605.0525588832577" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g101" />
+  <circle cx="1001" cy="606.9232433584933" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g102" />
+  <circle cx="1021" cy="607.879481698102" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g103" />
+  <circle cx="1041" cy="607.879481698102" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g104" />
+  <circle cx="1061" cy="606.9232433584934" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g105" />
+  <circle cx="1081" cy="605.0525588832577" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g106" />
+  <circle cx="1101" cy="602.3491861605027" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g107" />
+  <polygon points="1121,592.9312755504344 1127,598.9312755504344 1121,604.9312755504344 1115,598.9312755504344" fill="#BE6F60" stroke="white" stroke-width="1" id="g108" />
+  <polygon points="1141,588.9482061476676 1147,594.9482061476676 1141,600.9482061476676 1135,594.9482061476676" fill="#BE6F60" stroke="white" stroke-width="1" id="g109" />
+  <polygon points="1161,584.5740571979907 1167,590.5740571979907 1161,596.5740571979907 1155,590.5740571979907" fill="#BE6F60" stroke="white" stroke-width="1" id="g110" />
+  <polygon points="1181,580.0 1187,586.0 1181,592.0 1175,586.0" fill="#BE6F60" stroke="white" stroke-width="1" id="g111" />
+  <polygon points="1201,575.4259428020093 1207,581.4259428020093 1201,587.4259428020093 1195,581.4259428020093" fill="#BE6F60" stroke="white" stroke-width="1" id="g112" />
+  <polygon points="1221,571.0517938523324 1227,577.0517938523324 1221,583.0517938523324 1215,577.0517938523324" fill="#BE6F60" stroke="white" stroke-width="1" id="g113" />
+  <polygon points="1241,567.0687244495656 1247,573.0687244495656 1241,579.0687244495656 1235,573.0687244495656" fill="#BE6F60" stroke="white" stroke-width="1" id="g114" />
+  <circle cx="1261" cy="569.6508138394973" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g115" />
+  <circle cx="1281" cy="566.9474411167423" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g116" />
+  <circle cx="1301" cy="565.0767566415067" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g117" />
+  <circle cx="1321" cy="564.120518301898" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g118" />
+  <circle cx="1341" cy="564.120518301898" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g119" />
+  <circle cx="1361" cy="565.0767566415066" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g120" />
+  <circle cx="1381" cy="566.9474411167423" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g121" />
+  <circle cx="1401" cy="569.6508138394973" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g122" />
+  <circle cx="1421" cy="573.0687244495656" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g123" />
+  <circle cx="1441" cy="577.0517938523324" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g124" />
+  <circle cx="1461" cy="581.4259428020093" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g125" />
+  <circle cx="1481" cy="586.0" r="4" fill="#596B79" stroke="white" stroke-width="1" id="g126" />
+  <polygon points="864,658 871,665 864,672 857,665" fill="#BE6F60" stroke="white" stroke-width="1" id="g127" />
+  <text id="t31" x="882" y="672" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">局部示意信号；红实线圈表示同向正 logFC 邻域</text>
+  <rect x="850" y="747" width="664" height="113" rx="12" fill="#EBF1F7" id="g129" />
+  <text id="t32" x="869" y="779" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">邻域 × 供体计数 → 负二项 GLM → SpatialFDR</text>
+  <text id="t33" x="869" y="809" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纳入样本总细胞数尺度；用图重叠权重校正多重检验。</text>
+  <text id="t34" x="870" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">邻域从 PCA／Harmony 的邻居图抽取，可复用同一细胞。</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g133" />
+  <text id="t35" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">这里比较的是捕获细胞数和相对占比；组织中的绝对丰度可用流式或原位定量核查。右图为局部 logFC 信号示意。</text>
+</svg>

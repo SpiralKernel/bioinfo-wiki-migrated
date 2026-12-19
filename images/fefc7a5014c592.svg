@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1440" viewBox="0 0 1600 1440" role="img" aria-labelledby="title desc" data-alleles="[{&quot;label&quot;: &quot;(CAG)6&quot;, &quot;units&quot;: [&quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;], &quot;sequence&quot;: &quot;CAGCAGCAGCAGCAGCAG&quot;, &quot;array_bp&quot;: 18, &quot;cag&quot;: 6, &quot;longest&quot;: 6, &quot;padding&quot;: 0}, {&quot;label&quot;: &quot;(CAG)3 CAA (CAG)2&quot;, &quot;units&quot;: [&quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAA&quot;, &quot;CAG&quot;, &quot;CAG&quot;], &quot;sequence&quot;: &quot;CAGCAGCAGCAACAGCAG&quot;, &quot;array_bp&quot;: 18, &quot;cag&quot;: 5, &quot;longest&quot;: 3, &quot;padding&quot;: 0}, {&quot;label&quot;: &quot;(CAG)3 (CCG)3&quot;, &quot;units&quot;: [&quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CCG&quot;, &quot;CCG&quot;, &quot;CCG&quot;], &quot;sequence&quot;: &quot;CAGCAGCAGCCGCCGCCG&quot;, &quot;array_bp&quot;: 18, &quot;cag&quot;: 3, &quot;longest&quot;: 3, &quot;padding&quot;: 0}, {&quot;label&quot;: &quot;(CAG)3 CA&quot;, &quot;units&quot;: [&quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CA&quot;], &quot;sequence&quot;: &quot;CAGCAGCAGCA&quot;, &quot;array_bp&quot;: 11, &quot;cag&quot;: 3, &quot;longest&quot;: 3, &quot;padding&quot;: 0}, {&quot;label&quot;: &quot;A(CAG)6&quot;, &quot;units&quot;: [&quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;, &quot;CAG&quot;], &quot;sequence&quot;: &quot;ACAGCAGCAGCAGCAGCAG&quot;, &quot;array_bp&quot;: 18, &quot;cag&quot;: 6, &quot;longest&quot;: 6, &quot;padding&quot;: 1}]" data-catalog-lengths="[9, 18]">
+  <title id="title">STR 等位基因：相同长度，不同内部结构</title>
+  <desc id="desc">阵列长度、完整 motif 数与最长纯段分别描述序列；循环移位和目录边界决定等位表示。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1440" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">STR 等位基因：相同长度，不同内部结构</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">阵列长度、完整 motif 数与最长纯段分别描述序列；循环移位和目录边界决定等位表示</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="626" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="626" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三种计数，五种序列结构</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">青绿：CAG；钢蓝：相邻 CCG；珊瑚：中断 / 末端残基 / padding。第 5 行的锚点不计入阵列。</text>
+  <text id="t6" x="88" y="285" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">等位序列</text>
+  <text id="t7" x="427" y="285" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">内部 motif 模块</text>
+  <text id="t8" x="1003" y="285" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">所示总长</text>
+  <text id="t9" x="1202" y="285" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">完整 CAG</text>
+  <text id="t10" x="1401" y="285" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">最长纯段</text>
+  <line x1="85" y1="311" x2="1516" y2="311" stroke="#DFE7EC" stroke-width="1.5" id="g17" />
+  <text id="t11" x="88" y="355" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">(CAG)6</text>
+  <rect x="427" y="329" width="56" height="35" rx="6" fill="#287F80" id="g19" />
+  <text id="t12" x="455.0" y="353.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="488" y="329" width="56" height="35" rx="6" fill="#287F80" id="g21" />
+  <text id="t13" x="516.0" y="353.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="549" y="329" width="56" height="35" rx="6" fill="#287F80" id="g23" />
+  <text id="t14" x="577.0" y="353.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="610" y="329" width="56" height="35" rx="6" fill="#287F80" id="g25" />
+  <text id="t15" x="638.0" y="353.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="671" y="329" width="56" height="35" rx="6" fill="#287F80" id="g27" />
+  <text id="t16" x="699.0" y="353.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="732" y="329" width="56" height="35" rx="6" fill="#287F80" id="g29" />
+  <text id="t17" x="760.0" y="353.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <text id="t18" x="427" y="387" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纯重复</text>
+  <text id="t19" x="1003" y="356" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">18 bp</text>
+  <text id="t20" x="1202" y="356" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">6</text>
+  <text id="t21" x="1401" y="356" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">6 / 18 bp</text>
+  <line x1="85" y1="394" x2="1516" y2="394" stroke="#DFE7EC" stroke-width="1.5" id="g35" />
+  <text id="t22" x="88" y="438" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">(CAG)3 CAA (CAG)2</text>
+  <rect x="427" y="412" width="56" height="35" rx="6" fill="#287F80" id="g37" />
+  <text id="t23" x="455.0" y="436.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="488" y="412" width="56" height="35" rx="6" fill="#287F80" id="g39" />
+  <text id="t24" x="516.0" y="436.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="549" y="412" width="56" height="35" rx="6" fill="#287F80" id="g41" />
+  <text id="t25" x="577.0" y="436.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="610" y="412" width="56" height="35" rx="6" fill="#BE6F60" id="g43" />
+  <text id="t26" x="638.0" y="436.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAA</text>
+  <rect x="671" y="412" width="56" height="35" rx="6" fill="#287F80" id="g45" />
+  <text id="t27" x="699.0" y="436.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="732" y="412" width="56" height="35" rx="6" fill="#287F80" id="g47" />
+  <text id="t28" x="760.0" y="436.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <text id="t29" x="427" y="470" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CAA 中断；最长纯段降至 3</text>
+  <text id="t30" x="1003" y="439" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">18 bp</text>
+  <text id="t31" x="1202" y="439" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">5</text>
+  <text id="t32" x="1401" y="439" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">3 / 9 bp</text>
+  <line x1="85" y1="477" x2="1516" y2="477" stroke="#DFE7EC" stroke-width="1.5" id="g53" />
+  <text id="t33" x="88" y="521" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">(CAG)3 (CCG)3</text>
+  <rect x="427" y="495" width="56" height="35" rx="6" fill="#287F80" id="g55" />
+  <text id="t34" x="455.0" y="519.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="488" y="495" width="56" height="35" rx="6" fill="#287F80" id="g57" />
+  <text id="t35" x="516.0" y="519.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="549" y="495" width="56" height="35" rx="6" fill="#287F80" id="g59" />
+  <text id="t36" x="577.0" y="519.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="610" y="495" width="56" height="35" rx="6" fill="#527DA6" id="g61" />
+  <text id="t37" x="638.0" y="519.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CCG</text>
+  <rect x="671" y="495" width="56" height="35" rx="6" fill="#527DA6" id="g63" />
+  <text id="t38" x="699.0" y="519.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CCG</text>
+  <rect x="732" y="495" width="56" height="35" rx="6" fill="#527DA6" id="g65" />
+  <text id="t39" x="760.0" y="519.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CCG</text>
+  <text id="t40" x="427" y="553" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相邻 CCG 构成复合重复</text>
+  <text id="t41" x="1003" y="522" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">18 bp</text>
+  <text id="t42" x="1202" y="522" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <text id="t43" x="1401" y="522" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">3 / 9 bp</text>
+  <line x1="85" y1="560" x2="1516" y2="560" stroke="#DFE7EC" stroke-width="1.5" id="g71" />
+  <text id="t44" x="88" y="604" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">(CAG)3 CA</text>
+  <rect x="427" y="578" width="56" height="35" rx="6" fill="#287F80" id="g73" />
+  <text id="t45" x="455.0" y="602.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="488" y="578" width="56" height="35" rx="6" fill="#287F80" id="g75" />
+  <text id="t46" x="516.0" y="602.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="549" y="578" width="56" height="35" rx="6" fill="#287F80" id="g77" />
+  <text id="t47" x="577.0" y="602.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="610" y="578" width="56" height="35" rx="6" fill="#BE6F60" id="g79" />
+  <text id="t48" x="638.0" y="602.5" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CA</text>
+  <text id="t49" x="427" y="636" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CA：末端 2 bp 不完整单元</text>
+  <text id="t50" x="1003" y="605" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">11 bp</text>
+  <text id="t51" x="1202" y="605" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <text id="t52" x="1401" y="605" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">3 / 9 bp</text>
+  <line x1="85" y1="643" x2="1516" y2="643" stroke="#DFE7EC" stroke-width="1.5" id="g85" />
+  <text id="t53" x="88" y="687" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">A(CAG)6</text>
+  <rect x="427" y="661" width="56" height="35" rx="6" fill="#287F80" id="g87" />
+  <text id="t54" x="455.0" y="685.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="488" y="661" width="56" height="35" rx="6" fill="#287F80" id="g89" />
+  <text id="t55" x="516.0" y="685.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="549" y="661" width="56" height="35" rx="6" fill="#287F80" id="g91" />
+  <text id="t56" x="577.0" y="685.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="610" y="661" width="56" height="35" rx="6" fill="#287F80" id="g93" />
+  <text id="t57" x="638.0" y="685.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="671" y="661" width="56" height="35" rx="6" fill="#287F80" id="g95" />
+  <text id="t58" x="699.0" y="685.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="732" y="661" width="56" height="35" rx="6" fill="#287F80" id="g97" />
+  <text id="t59" x="760.0" y="685.5" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="383" y="661" width="32" height="35" rx="5" fill="#BE6F60" id="g99" />
+  <text id="t60" x="399" y="686" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t61" x="427" y="719" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">A 为 VCF 锚点；阵列仍为 18 bp</text>
+  <text id="t62" x="1003" y="688" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">19 bp</text>
+  <text id="t63" x="1202" y="688" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">6</text>
+  <text id="t64" x="1401" y="688" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">6 / 18 bp</text>
+  <rect x="48" y="814" width="732" height="520" rx="19" fill="#ECF1F3" id="g105" />
+  <rect x="48" y="810" width="732" height="520" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g106" />
+  <rect x="70" y="832" width="34" height="34" rx="9" fill="#25384B" id="g107" />
+  <text id="t65" x="87" y="857" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t66" x="120" y="857" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同链循环移位 ≠ 新的重复家族</text>
+  <text id="t67" x="72" y="892" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">周期性相同；有限阵列仍需同时核对起止坐标</text>
+  <rect x="174" y="942" width="114" height="52" rx="12" fill="#E1EEEE" id="g111" />
+  <text id="t68" x="231" y="977" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CAG</text>
+  <rect x="537" y="942" width="114" height="52" rx="12" fill="#E1EEEE" id="g113" />
+  <text id="t69" x="594" y="977" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AGC</text>
+  <rect x="356" y="1097" width="114" height="52" rx="12" fill="#E1EEEE" id="g115" />
+  <text id="t70" x="413" y="1132" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GCA</text>
+  <line x1="302" y1="968" x2="520" y2="968" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g117" />
+  <line x1="568" y1="1014" x2="469" y2="1095" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g118" />
+  <line x1="354" y1="1095" x2="255" y2="1014" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g119" />
+  <text id="t71" x="413" y="1048" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">起点平移 1 nt</text>
+  <text id="t72" x="88" y="1213" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">正链：CAGCAGCAG…</text>
+  <text id="t73" x="88" y="1262" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">反向互补：CTGCTGCTG…</text>
+  <text id="t74" x="88" y="1302" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">方向、相位与边界一起定义可比较的位点。</text>
+  <rect x="806" y="814" width="746" height="520" rx="19" fill="#ECF1F3" id="g124" />
+  <rect x="806" y="810" width="746" height="520" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g125" />
+  <rect x="828" y="832" width="34" height="34" rx="9" fill="#25384B" id="g126" />
+  <text id="t75" x="845" y="857" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t76" x="878" y="857" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一序列，两套目录边界</text>
+  <text id="t77" x="830" y="892" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">示例为 0-based 半开区间；AL 仅统计目录内等位长度</text>
+  <rect x="857" y="973" width="95" height="40" rx="6" fill="#287F80" id="g130" />
+  <text id="t78" x="904.5" y="1000.0" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="957" y="973" width="95" height="40" rx="6" fill="#287F80" id="g132" />
+  <text id="t79" x="1004.5" y="1000.0" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="1057" y="973" width="95" height="40" rx="6" fill="#287F80" id="g134" />
+  <text id="t80" x="1104.5" y="1000.0" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CAG</text>
+  <rect x="1157" y="973" width="95" height="40" rx="6" fill="#527DA6" id="g136" />
+  <text id="t81" x="1204.5" y="1000.0" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CCG</text>
+  <rect x="1257" y="973" width="95" height="40" rx="6" fill="#527DA6" id="g138" />
+  <text id="t82" x="1304.5" y="1000.0" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CCG</text>
+  <rect x="1357" y="973" width="95" height="40" rx="6" fill="#527DA6" id="g140" />
+  <text id="t83" x="1404.5" y="1000.0" fill="white" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">CCG</text>
+  <text id="t84" x="857" y="948" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">100</text>
+  <text id="t85" x="1157" y="948" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">109</text>
+  <text id="t86" x="1452" y="948" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">118</text>
+  <path d="M 857 1049 V 1065 H 1152 V 1049" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g145" />
+  <text id="t87" x="857" y="1102" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">目录 1：[100,109) · 仅 CAG</text>
+  <text id="t88" x="1490" y="1145" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">AL = 9 bp</text>
+  <path d="M 857 1167 V 1183 H 1452 V 1167" stroke="#527DA6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g148" />
+  <text id="t89" x="857" y="1220" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">目录 2：[100,118) · CAG + CCG</text>
+  <text id="t90" x="1490" y="1263" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">AL = 18 bp</text>
+  <text id="t91" x="857" y="1302" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比较 AL 前：统一参考版本、目录、motif 与边界。</text>
+  <line x1="48" y1="1372" x2="1552" y2="1372" stroke="#DFE7EC" stroke-width="1.5" id="g152" />
+  <text id="t92" x="54" y="1406" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合成等位序列；最长纯段以完整 CAG 单元计。padding 属于 VCF 表示，不属于重复阵列；AL 的比较必须匹配目录。</text>
+</svg>

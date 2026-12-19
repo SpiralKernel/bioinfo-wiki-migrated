@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc" data-model="{&quot;ora&quot;:{&quot;N&quot;:20,&quot;K&quot;:5,&quot;n&quot;:4,&quot;k&quot;:3,&quot;rows&quot;:[[3,1],[2,14]],&quot;expected_overlap&quot;:1.0,&quot;enrichment_fold&quot;:3.0,&quot;numerator&quot;:155,&quot;denominator&quot;:4845,&quot;p_value&quot;:0.03199174406604747,&quot;background_sizes&quot;:[13000,22000]},&quot;gsea&quot;:{&quot;n_genes&quot;:8,&quot;hit_ranks&quot;:[1,2,6],&quot;hit_step&quot;:0.3333333333333333,&quot;miss_step&quot;:-0.2,&quot;start&quot;:0,&quot;running_scores&quot;:[0.3333333333333333,0.6666666666666666,0.4666666666666667,0.26666666666666666,0.06666666666666667,0.4,0.2,0.0],&quot;peak_rank&quot;:2,&quot;es&quot;:0.6666666666666666,&quot;leading_edge&quot;:[1,2]}}">
+  <title id="title">通路富集：背景全集与全排序游走</title>
+  <desc id="desc">ORA 对入围列表检验重叠，GSEA 沿带符号的全基因排序累积命中和未命中步长。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1050" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">通路富集：背景全集与全排序游走</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ORA 对入围列表检验重叠，GSEA 沿带符号的全基因排序累积命中和未命中步长</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="783" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="783" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ORA  超几何检验与背景宇宙</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">N 为可进入候选列表的背景基因数，K 为其中的通路成员数</text>
+  <rect x="812" y="162" width="740" height="783" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="783" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GSEA  8 基因不加权示例</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">命中 +1/3，未命中 −1/5。由排序起点的 0 开始累积。</text>
+  <rect x="83" y="272" width="669" height="49" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="173.0" y="303.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">筛选结果</text>
+  <text id="t10" x="340.5" y="303.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">通路内</text>
+  <text id="t11" x="491.0" y="303.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">通路外</text>
+  <text id="t12" x="658.0" y="303.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合计</text>
+  <rect x="83" y="323" width="669" height="49" rx="5" fill="#E8F3F0" id="g23" />
+  <text id="t13" x="173.0" y="354.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">入围</text>
+  <text id="t14" x="340.5" y="354.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">k = 3</text>
+  <text id="t15" x="491.0" y="354.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <text id="t16" x="658.0" y="354.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n = 4</text>
+  <rect x="83" y="374" width="669" height="49" rx="5" fill="#FAFCFC" id="g28" />
+  <text id="t17" x="173.0" y="405.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">未入围</text>
+  <text id="t18" x="340.5" y="405.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <text id="t19" x="491.0" y="405.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">14</text>
+  <text id="t20" x="658.0" y="405.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">16</text>
+  <rect x="83" y="425" width="669" height="49" rx="5" fill="#F2F6F7" id="g33" />
+  <text id="t21" x="173.0" y="456.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合计</text>
+  <text id="t22" x="340.5" y="456.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">K = 5</text>
+  <text id="t23" x="491.0" y="456.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">15</text>
+  <text id="t24" x="658.0" y="456.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N = 20</text>
+  <rect x="83" y="498" width="670" height="132" rx="12" fill="#EBF1F7" id="g38" />
+  <text id="t25" x="103" y="531" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单侧精确 P(X ≥ 3) = 155/4845 ≈ 0.0320</text>
+  <text id="t26" x="103" y="563" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随机期望重叠  nK/N = 1 个</text>
+  <text id="t27" x="103" y="593" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">富集倍数  k / (nK/N) = 3.0×</text>
+  <rect x="83" y="661" width="327" height="101" rx="10" fill="#E8F3F0" id="g42" />
+  <text id="t28" x="100" y="698" fill="#287F80" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">13,000</text>
+  <text id="t29" x="100" y="735" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">当前组织实测并进入检验</text>
+  <rect x="426" y="661" width="327" height="101" rx="10" fill="#F7ECE8" id="g45" />
+  <text id="t30" x="443" y="698" fill="#BE6F60" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">22,000</text>
+  <text id="t31" x="443" y="735" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">误用全基因组注释</text>
+  <text id="t32" x="86" y="810" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若 K、n、k 固定，增大 N 会压低期望重叠并夸大显著性。</text>
+  <text id="t33" x="86" y="853" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实际分析需在有效背景中重新统计 K，再计算超几何 P。</text>
+  <text id="t34" x="86" y="894" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背景与候选列表须统一基因 ID 并去重。</text>
+  <text id="t35" x="924" y="313" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">运行富集分数</text>
+  <line x1="937.2307692307693" y1="627" x2="937.2307692307693" y2="633" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <text id="t36" x="937.2307692307693" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1003.3846153846154" y1="627" x2="1003.3846153846154" y2="633" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t37" x="1003.3846153846154" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1069.5384615384617" y1="627" x2="1069.5384615384617" y2="633" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <text id="t38" x="1069.5384615384617" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="1135.6923076923076" y1="627" x2="1135.6923076923076" y2="633" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <text id="t39" x="1135.6923076923076" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="1201.8461538461538" y1="627" x2="1201.8461538461538" y2="633" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t40" x="1201.8461538461538" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="1268.0" y1="627" x2="1268.0" y2="633" stroke="#596B79" stroke-width="1.5" id="g62" />
+  <text id="t41" x="1268.0" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1334.1538461538462" y1="627" x2="1334.1538461538462" y2="633" stroke="#596B79" stroke-width="1.5" id="g64" />
+  <text id="t42" x="1334.1538461538462" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="1400.3076923076924" y1="627" x2="1400.3076923076924" y2="633" stroke="#596B79" stroke-width="1.5" id="g66" />
+  <text id="t43" x="1400.3076923076924" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">7</text>
+  <line x1="1466.4615384615386" y1="627" x2="1466.4615384615386" y2="633" stroke="#596B79" stroke-width="1.5" id="g68" />
+  <text id="t44" x="1466.4615384615386" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <line x1="924" y1="339" x2="924" y2="627" stroke="#596B79" stroke-width="1.5" id="g70" />
+  <line x1="924" y1="627" x2="1483" y2="627" stroke="#596B79" stroke-width="1.5" id="g71" />
+  <text id="t45" x="1203.5" y="692" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全基因排序名次（0 为起点）</text>
+  <line x1="918" y1="604.8461538461538" x2="924" y2="604.8461538461538" stroke="#596B79" stroke-width="1.5" id="g73" />
+  <text id="t46" x="910" y="610.8461538461538" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="918" y1="541.5494505494505" x2="924" y2="541.5494505494505" stroke="#596B79" stroke-width="1.5" id="g75" />
+  <text id="t47" x="910" y="547.5494505494505" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="918" y1="478.2527472527472" x2="924" y2="478.2527472527472" stroke="#596B79" stroke-width="1.5" id="g77" />
+  <text id="t48" x="910" y="484.2527472527472" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.4</text>
+  <line x1="918" y1="414.95604395604397" x2="924" y2="414.95604395604397" stroke="#596B79" stroke-width="1.5" id="g79" />
+  <text id="t49" x="910" y="420.95604395604397" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.6</text>
+  <line x1="918" y1="351.6593406593406" x2="924" y2="351.6593406593406" stroke="#596B79" stroke-width="1.5" id="g81" />
+  <text id="t50" x="910" y="357.6593406593406" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.8</text>
+  <line x1="937.2307692307693" y1="604.8461538461538" x2="1466.4615384615386" y2="604.8461538461538" stroke="#596B79" stroke-width="1.2" stroke-dasharray="5 5" id="g83" />
+  <path d="M 937.231,604.846 L 1003.385,499.352 L 1069.538,393.857 L 1135.692,457.154 L 1201.846,520.451 L 1268.000,583.747 L 1334.154,478.253 L 1400.308,541.549 L 1466.462,604.846" stroke="#527DA6" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g84" />
+  <circle cx="937.2307692307693" cy="604.8461538461538" r="5.5" fill="white" stroke="#527DA6" stroke-width="2" id="g85" />
+  <circle cx="1003.3846153846154" cy="499.35164835164835" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g86" />
+  <text id="t51" x="983.3846153846154" y="480.35164835164835" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.333</text>
+  <circle cx="1069.5384615384617" cy="393.8571428571429" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g88" />
+  <text id="t52" x="1069.5384615384617" y="370.8571428571429" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.667</text>
+  <circle cx="1135.6923076923076" cy="457.15384615384613" r="5.5" fill="white" stroke="#527DA6" stroke-width="2" id="g90" />
+  <text id="t53" x="1145.6923076923076" y="434.15384615384613" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.467</text>
+  <circle cx="1201.8461538461538" cy="520.4505494505495" r="5.5" fill="white" stroke="#527DA6" stroke-width="2" id="g92" />
+  <text id="t54" x="1210.8461538461538" y="497.4505494505495" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.267</text>
+  <circle cx="1268.0" cy="583.7472527472528" r="5.5" fill="white" stroke="#527DA6" stroke-width="2" id="g94" />
+  <text id="t55" x="1263.0" y="548.7472527472528" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.067</text>
+  <circle cx="1334.1538461538462" cy="478.2527472527472" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g96" />
+  <text id="t56" x="1334.1538461538462" y="456.2527472527472" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.400</text>
+  <circle cx="1400.3076923076924" cy="541.5494505494505" r="5.5" fill="white" stroke="#527DA6" stroke-width="2" id="g98" />
+  <text id="t57" x="1410.3076923076924" y="518.5494505494505" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.200</text>
+  <circle cx="1466.4615384615386" cy="604.8461538461538" r="5.5" fill="white" stroke="#527DA6" stroke-width="2" id="g100" />
+  <text id="t58" x="1478.4615384615386" y="584.8461538461538" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <text id="t59" x="1105.5384615384617" y="367.8571428571429" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ES 峰值</text>
+  <line x1="984.3846153846154" y1="719" x2="1088.5384615384617" y2="719" stroke="#287F80" stroke-width="2.5" id="g103" />
+  <line x1="984.3846153846154" y1="712" x2="984.3846153846154" y2="725" stroke="#287F80" stroke-width="2.5" id="g104" />
+  <line x1="1088.5384615384617" y1="712" x2="1088.5384615384617" y2="725" stroke="#287F80" stroke-width="2.5" id="g105" />
+  <text id="t60" x="1104.5384615384617" y="726" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Leading Edge：峰值以前及峰值处的命中（1、2）</text>
+  <rect x="846" y="765" width="672" height="136" rx="12" fill="#E8F3F0" id="g107" />
+  <text id="t61" x="866" y="798" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">NES  标准化富集分数</text>
+  <text id="t62" x="866" y="830" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用置换零分布标准化 ES，便于比较不同大小的基因集。</text>
+  <text id="t63" x="866" y="860" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">第 6 名也是通路成员，位于本例的前沿子集之外。</text>
+  <line x1="48" y1="982" x2="1552" y2="982" stroke="#DFE7EC" stroke-width="1.5" id="g111" />
+  <text id="t64" x="54" y="1016" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ORA 背景规模示例说明分母偏差。GSEA 曲线以精确分数计算，逐步显示值四舍五入至三位小数。</text>
+</svg>

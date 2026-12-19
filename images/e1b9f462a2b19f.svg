@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;seed&quot;:4033,&quot;conceptual_geometry&quot;:true,&quot;pca_variance_example_axis&quot;:1,&quot;umap_dimensions&quot;:2,&quot;projection_cells_per_group&quot;:22,&quot;bridge_cells&quot;:7,&quot;integration_cases&quot;:[{&quot;label&quot;:&quot;欠整合&quot;,&quot;common_batch_centers&quot;:[1168,1384],&quot;disease_center&quot;:1481},{&quot;label&quot;:&quot;合理整合&quot;,&quot;common_batch_centers&quot;:[1240,1250],&quot;disease_center&quot;:1447},{&quot;label&quot;:&quot;过度整合&quot;,&quot;common_batch_centers&quot;:[1240,1250],&quot;disease_center&quot;:1245}],&quot;common_cells_per_batch&quot;:14,&quot;disease_only_cells&quot;:8}">
+  <title id="title">UMAP 几何与批次整合｜回到高维邻居图判断</title>
+  <desc id="desc">二维坐标用于展示；整合应保留跨样本可复核的生物状态。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">UMAP 几何与批次整合｜回到高维邻居图判断</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">二维坐标用于展示；整合应保留跨样本可复核的生物状态</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一邻居图，二维外观可以不同</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同色同形代表同一组细胞；点数固定，布局为示意</text>
+  <rect x="812" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">整合三态｜同时检视批次与生物状态</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">圆／方区分技术批次；菱形代表疾病独有状态</text>
+  <text id="t9" x="87" y="286" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高维邻居图的局部连边</text>
+  <path d="M 329.000,355.000 L 354.333,348.000 L 379.667,342.876 L 405.000,341.000 L 430.333,342.876 L 455.667,348.000 L 481.000,355.000" stroke="#AA853D" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g19" />
+  <polygon points="329.0,350.0 334.0,355.0 329.0,360.0 324.0,355.0" fill="#AA853D" stroke="white" stroke-width="1" id="g20" />
+  <polygon points="354.3333333333333,343.0 359.3333333333333,348.0 354.3333333333333,353.0 349.3333333333333,348.0" fill="#AA853D" stroke="white" stroke-width="1" id="g21" />
+  <polygon points="379.6666666666667,337.87564434701784 384.6666666666667,342.87564434701784 379.6666666666667,347.87564434701784 374.6666666666667,342.87564434701784" fill="#AA853D" stroke="white" stroke-width="1" id="g22" />
+  <polygon points="405.0,336.0 410.0,341.0 405.0,346.0 400.0,341.0" fill="#AA853D" stroke="white" stroke-width="1" id="g23" />
+  <polygon points="430.3333333333333,337.87564434701784 435.3333333333333,342.87564434701784 430.3333333333333,347.87564434701784 425.3333333333333,342.87564434701784" fill="#AA853D" stroke="white" stroke-width="1" id="g24" />
+  <polygon points="455.6666666666667,343.0 460.6666666666667,348.0 455.6666666666667,353.0 450.6666666666667,348.0" fill="#AA853D" stroke="white" stroke-width="1" id="g25" />
+  <polygon points="481.0,350.0 486.0,355.0 481.0,360.0 476.0,355.0" fill="#AA853D" stroke="white" stroke-width="1" id="g26" />
+  <circle cx="261.4381046853882" cy="383.105160154907" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g27" />
+  <circle cx="330.21638592424205" cy="374.57397793427054" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g28" />
+  <circle cx="256.38195736197747" cy="321.71482111262276" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g29" />
+  <circle cx="321.14836454605626" cy="352.5577458035331" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g30" />
+  <circle cx="299.09367973858934" cy="381.64301727357605" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g31" />
+  <circle cx="317.38792343699936" cy="386.99247733765407" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g32" />
+  <circle cx="293.3140591728838" cy="386.1196144491851" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g33" />
+  <circle cx="335.4976336233782" cy="377.2200761371882" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g34" />
+  <circle cx="274.6309751808996" cy="371.06161266373874" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g35" />
+  <circle cx="279.61540927074685" cy="367.37479604094233" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g36" />
+  <circle cx="295.70240216454937" cy="373.10369869763576" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g37" />
+  <circle cx="261.4676508709506" cy="365.36711620695905" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g38" />
+  <circle cx="304.82663895483824" cy="396.11716829673304" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g39" />
+  <circle cx="275.5458716965958" cy="330.8608005748537" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g40" />
+  <circle cx="281.9797749594096" cy="372.5881735527629" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g41" />
+  <circle cx="342.8675909970639" cy="369.99082196619514" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g42" />
+  <circle cx="328.700678903699" cy="356.53396173078715" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g43" />
+  <circle cx="308.8640858871794" cy="364.46132275112734" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g44" />
+  <circle cx="262.5240873914761" cy="382.76689991791795" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g45" />
+  <circle cx="297.9952944483546" cy="328.8750919794682" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g46" />
+  <circle cx="344.20239242876653" cy="335.4515477726183" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g47" />
+  <circle cx="264.99650767069596" cy="339.6733694138003" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g48" />
+  <rect x="490.6834951876721" y="357.4278211668581" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g49" />
+  <rect x="538.6033917000761" y="328.65162618623896" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g50" />
+  <rect x="502.1918297363502" y="358.45162216832927" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g51" />
+  <rect x="558.3408806346872" y="362.16727106007073" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g52" />
+  <rect x="549.3138768482236" y="356.39831542390414" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g53" />
+  <rect x="547.6663144878673" y="381.8594307379957" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g54" />
+  <rect x="561.5361987713637" y="323.19912610545066" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g55" />
+  <rect x="560.5219887971954" y="352.7815094354988" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g56" />
+  <rect x="517.0434099498783" y="344.9650668044715" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g57" />
+  <rect x="569.0279568603245" y="350.18960817788377" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g58" />
+  <rect x="507.97252150039026" y="342.80118792115906" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g59" />
+  <rect x="511.89159040992786" y="314.86400507296696" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g60" />
+  <rect x="472.55291612818456" y="347.82565181965805" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g61" />
+  <rect x="523.1070743726201" y="327.67159002576426" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g62" />
+  <rect x="476.38946763211436" y="375.40916306279865" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g63" />
+  <rect x="549.752767502249" y="341.3068454688392" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g64" />
+  <rect x="496.45836364944154" y="346.82316742853214" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g65" />
+  <rect x="517.9498047461841" y="380.7703260910291" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g66" />
+  <rect x="498.2160143090063" y="374.13882964704925" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g67" />
+  <rect x="560.8351674936417" y="366.8326145560592" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g68" />
+  <rect x="539.9485973658159" y="378.9385501541659" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g69" />
+  <rect x="452.7622714698406" y="358.07481832333315" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g70" />
+  <text id="t10" x="87" y="489" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2D UMAP 外观示意</text>
+  <polygon points="209.5,573 214.5,578 209.5,583 204.5,578" fill="#AA853D" stroke="white" stroke-width="1" id="g72" />
+  <polygon points="224.5,565 229.5,570 224.5,575 219.5,570" fill="#AA853D" stroke="white" stroke-width="1" id="g73" />
+  <polygon points="239.5,557 244.5,562 239.5,567 234.5,562" fill="#AA853D" stroke="white" stroke-width="1" id="g74" />
+  <polygon points="507.5,573 512.5,578 507.5,583 502.5,578" fill="#AA853D" stroke="white" stroke-width="1" id="g75" />
+  <polygon points="524.5,565 529.5,570 524.5,575 519.5,570" fill="#AA853D" stroke="white" stroke-width="1" id="g76" />
+  <polygon points="541.5,557 546.5,562 541.5,567 536.5,562" fill="#AA853D" stroke="white" stroke-width="1" id="g77" />
+  <polygon points="558.5,573 563.5,578 558.5,583 553.5,578" fill="#AA853D" stroke="white" stroke-width="1" id="g78" />
+  <circle cx="207.37544151631522" cy="579.5690763979519" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g79" />
+  <circle cx="257.5945040081767" cy="573.0218900425797" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g80" />
+  <circle cx="203.68365140715818" cy="532.455560388757" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g81" />
+  <circle cx="250.97340903362837" cy="556.1257118957348" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g82" />
+  <circle cx="234.86998838055732" cy="578.4469667448375" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g83" />
+  <circle cx="248.22769012860272" cy="582.5523663288973" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g84" />
+  <circle cx="230.64994796750247" cy="581.8824948098397" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g85" />
+  <circle cx="261.4506531218317" cy="575.0526165704002" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g86" />
+  <circle cx="217.0083310844664" cy="570.3263539047297" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g87" />
+  <circle cx="220.64775915006913" cy="567.4969364965372" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g88" />
+  <circle cx="232.39381745348052" cy="571.8935362098135" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g89" />
+  <circle cx="207.39701492164644" cy="565.9561589495268" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g90" />
+  <circle cx="239.05595860194538" cy="589.555036134702" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g91" />
+  <circle cx="217.67635076259376" cy="539.4745678830272" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g92" />
+  <circle cx="222.374121398934" cy="571.4979006335158" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g93" />
+  <circle cx="266.83189183912606" cy="569.5045842996382" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g94" />
+  <circle cx="256.4877972947644" cy="559.1772264445576" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g95" />
+  <circle cx="242.00393572714688" cy="565.261015134586" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g96" />
+  <circle cx="208.16838126996663" cy="579.3094813323556" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g97" />
+  <circle cx="234.0679927718145" cy="537.950651984243" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g98" />
+  <circle cx="267.80650875751206" cy="542.9976994534047" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g99" />
+  <circle cx="209.97364052146054" cy="546.2377021082654" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g100" />
+  <rect x="543.2253473310022" y="562.6018176059385" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g101" />
+  <rect x="608.1015149170263" y="525.4033216553821" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g102" />
+  <rect x="558.8058617969049" y="563.925267681011" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g103" />
+  <rect x="634.8230383977304" y="568.7284235654573" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g104" />
+  <rect x="622.6018640406719" y="561.2709931089493" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g105" />
+  <rect x="620.371318075882" y="594.1841421735066" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g106" />
+  <rect x="639.1490075673847" y="518.3549678924118" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g107" />
+  <rect x="637.7759232946645" y="556.5956097580838" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g108" />
+  <rect x="578.9126165475275" y="546.4914278204144" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g109" />
+  <rect x="649.2916954416701" y="553.2451032543376" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g110" />
+  <rect x="566.6320291082206" y="543.69421853223" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g111" />
+  <rect x="571.9378454780561" y="507.58029924066466" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g112" />
+  <rect x="518.6793326043114" y="550.1892572302896" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g113" />
+  <rect x="587.1218853044703" y="524.136445643061" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g114" />
+  <rect x="523.8734331019394" y="585.8459912763007" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g115" />
+  <rect x="623.1960544645833" y="541.76250755728" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g116" />
+  <rect x="551.0436307869362" y="548.8933627734683" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g117" />
+  <rect x="580.1397356563723" y="592.7762751908425" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g118" />
+  <rect x="553.4232193721931" y="584.2038529583807" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g119" />
+  <rect x="638.199919068315" y="574.7592334505156" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g120" />
+  <rect x="609.92271643372" y="590.4083697114828" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g121" />
+  <rect x="491.8858444514765" y="563.4381797838209" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g122" />
+  <text id="t11" x="87" y="662" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">图上间距和岛屿面积会失真；二维整体旋转等价。</text>
+  <rect x="86" y="710" width="664" height="75" rx="12" fill="#EBF1F7" id="g124" />
+  <text id="t12" x="105" y="742" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">聚类在 PCA／整合潜空间的邻居图上完成</text>
+  <text id="t13" x="105" y="772" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">禁止在 2D UMAP 坐标上重跑聚类来定义细胞群。</text>
+  <text id="t14" x="89" y="841" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">图上断开时，回查高维图里是否仍有连接路径。</text>
+  <rect x="850" y="259" width="665" height="147" rx="12" fill="#F6F0E3" id="g128" />
+  <text id="t15" x="870" y="307" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">欠整合</text>
+  <circle cx="1148.7504223199537" cy="345.95464289516985" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g130" />
+  <circle cx="1196.786047312169" cy="340.20105488590343" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g131" />
+  <circle cx="1145.2191448242384" cy="304.5518560992107" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g132" />
+  <circle cx="1190.4528260321663" cy="325.3528983326153" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g133" />
+  <circle cx="1175.0495541031419" cy="344.968546533342" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g134" />
+  <circle cx="1187.826486209968" cy="348.5763219253946" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g135" />
+  <circle cx="1171.0129937080458" cy="347.9876469541016" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g136" />
+  <circle cx="1200.4745377687086" cy="341.985632743685" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g137" />
+  <circle cx="1157.964490602533" cy="337.83225040112615" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g138" />
+  <circle cx="1161.4456826652836" cy="335.34579267877507" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g139" />
+  <circle cx="1172.6810427815901" cy="339.2094712146846" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g140" />
+  <circle cx="1148.77105775114" cy="333.99177604655375" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g141" />
+  <circle cx="1179.053525619252" cy="354.7301832698897" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g142" />
+  <circle cx="1158.6034659468287" cy="310.7200748062967" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g143" />
+  <rect x="1361.8626736655012" y="333.2538247277777" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g144" />
+  <rect x="1394.300757458513" y="312.89993071709586" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g145" />
+  <rect x="1369.6529308984525" y="333.9779766556475" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g146" />
+  <rect x="1407.661519198865" y="336.6061185546842" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g147" />
+  <rect x="1401.550932020336" y="332.525637738859" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g148" />
+  <rect x="1400.435659037941" y="350.53471930248475" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g149" />
+  <rect x="1409.8245037836923" y="309.0432843184895" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g150" />
+  <rect x="1409.1379616473323" y="329.96740911291374" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g151" />
+  <rect x="1379.7063082737639" y="324.43870578852864" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g152" />
+  <rect x="1414.895847720835" y="328.13411310143" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g153" />
+  <rect x="1373.5660145541103" y="322.90815731008814" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g154" />
+  <rect x="1376.2189227390281" y="303.1477109052693" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g155" />
+  <rect x="1349.5896663021556" y="326.4620464090264" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g156" />
+  <rect x="1383.810942652235" y="312.2067344084674" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g157" />
+  <polygon points="1468.7502687490614,332.95464289516985 1473.7502687490614,337.95464289516985 1468.7502687490614,342.95464289516985 1463.7502687490614,337.95464289516985" fill="#BE6F60" stroke="white" stroke-width="1" id="g158" />
+  <polygon points="1499.3183937441077,327.20105488590343 1504.3183937441077,332.20105488590343 1499.3183937441077,337.20105488590343 1494.3183937441077,332.20105488590343" fill="#BE6F60" stroke="white" stroke-width="1" id="g159" />
+  <polygon points="1466.5030921608789,291.5518560992107 1471.5030921608789,296.5518560992107 1466.5030921608789,301.5518560992107 1461.5030921608789,296.5518560992107" fill="#BE6F60" stroke="white" stroke-width="1" id="g160" />
+  <polygon points="1495.2881620204694,312.3528983326153 1500.2881620204694,317.3528983326153 1495.2881620204694,322.3528983326153 1490.2881620204694,317.3528983326153" fill="#BE6F60" stroke="white" stroke-width="1" id="g161" />
+  <polygon points="1485.4860798838174,331.968546533342 1490.4860798838174,336.968546533342 1485.4860798838174,341.968546533342 1480.4860798838174,336.968546533342" fill="#BE6F60" stroke="white" stroke-width="1" id="g162" />
+  <polygon points="1493.6168548608887,335.5763219253946 1498.6168548608887,340.5763219253946 1493.6168548608887,345.5763219253946 1488.6168548608887,340.5763219253946" fill="#BE6F60" stroke="white" stroke-width="1" id="g163" />
+  <polygon points="1482.9173596323928,334.9876469541016 1487.9173596323928,339.9876469541016 1482.9173596323928,344.9876469541016 1477.9173596323928,339.9876469541016" fill="#BE6F60" stroke="white" stroke-width="1" id="g164" />
+  <polygon points="1501.6656149437235,328.985632743685 1506.6656149437235,333.985632743685 1501.6656149437235,338.985632743685 1496.6656149437235,333.985632743685" fill="#BE6F60" stroke="white" stroke-width="1" id="g165" />
+  <text id="t16" x="870" y="385" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PCA：PC1 主要反映技术批次</text>
+  <rect x="850" y="435" width="665" height="147" rx="12" fill="#E8F3F0" id="g167" />
+  <text id="t17" x="870" y="483" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">合理整合</text>
+  <circle cx="1220.7504223199537" cy="521.9546428951699" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g169" />
+  <circle cx="1268.786047312169" cy="516.2010548859034" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g170" />
+  <circle cx="1217.2191448242384" cy="480.5518560992107" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g171" />
+  <circle cx="1262.4528260321663" cy="501.3528983326153" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g172" />
+  <circle cx="1247.0495541031419" cy="520.968546533342" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g173" />
+  <circle cx="1259.826486209968" cy="524.5763219253946" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g174" />
+  <circle cx="1243.0129937080458" cy="523.9876469541016" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g175" />
+  <circle cx="1272.4745377687086" cy="517.9856327436851" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g176" />
+  <circle cx="1229.964490602533" cy="513.8322504011261" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g177" />
+  <circle cx="1233.4456826652836" cy="511.34579267877507" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g178" />
+  <circle cx="1244.6810427815901" cy="515.2094712146846" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g179" />
+  <circle cx="1220.77105775114" cy="509.99177604655375" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g180" />
+  <circle cx="1251.053525619252" cy="530.7301832698897" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g181" />
+  <circle cx="1230.6034659468287" cy="486.7200748062967" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g182" />
+  <rect x="1227.8626736655012" y="509.25382472777767" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g183" />
+  <rect x="1260.300757458513" y="488.89993071709586" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g184" />
+  <rect x="1235.6529308984525" y="509.97797665564747" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g185" />
+  <rect x="1273.661519198865" y="512.6061185546841" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g186" />
+  <rect x="1267.550932020336" y="508.525637738859" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g187" />
+  <rect x="1266.435659037941" y="526.5347193024847" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g188" />
+  <rect x="1275.8245037836923" y="485.0432843184895" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g189" />
+  <rect x="1275.1379616473323" y="505.96740911291374" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g190" />
+  <rect x="1245.7063082737639" y="500.43870578852864" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g191" />
+  <rect x="1280.895847720835" y="504.13411310143" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g192" />
+  <rect x="1239.5660145541103" y="498.90815731008814" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g193" />
+  <rect x="1242.2189227390281" y="479.1477109052693" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g194" />
+  <rect x="1215.5896663021556" y="502.4620464090264" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g195" />
+  <rect x="1249.810942652235" y="488.2067344084674" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g196" />
+  <polygon points="1434.7502687490614,508.95464289516985 1439.7502687490614,513.9546428951699 1434.7502687490614,518.9546428951699 1429.7502687490614,513.9546428951699" fill="#BE6F60" stroke="white" stroke-width="1" id="g197" />
+  <polygon points="1465.3183937441077,503.20105488590343 1470.3183937441077,508.20105488590343 1465.3183937441077,513.2010548859034 1460.3183937441077,508.20105488590343" fill="#BE6F60" stroke="white" stroke-width="1" id="g198" />
+  <polygon points="1432.5030921608789,467.5518560992107 1437.5030921608789,472.5518560992107 1432.5030921608789,477.5518560992107 1427.5030921608789,472.5518560992107" fill="#BE6F60" stroke="white" stroke-width="1" id="g199" />
+  <polygon points="1461.2881620204694,488.3528983326153 1466.2881620204694,493.3528983326153 1461.2881620204694,498.3528983326153 1456.2881620204694,493.3528983326153" fill="#BE6F60" stroke="white" stroke-width="1" id="g200" />
+  <polygon points="1451.4860798838174,507.96854653334196 1456.4860798838174,512.968546533342 1451.4860798838174,517.968546533342 1446.4860798838174,512.968546533342" fill="#BE6F60" stroke="white" stroke-width="1" id="g201" />
+  <polygon points="1459.6168548608887,511.5763219253946 1464.6168548608887,516.5763219253946 1459.6168548608887,521.5763219253946 1454.6168548608887,516.5763219253946" fill="#BE6F60" stroke="white" stroke-width="1" id="g202" />
+  <polygon points="1448.9173596323928,510.9876469541016 1453.9173596323928,515.9876469541016 1448.9173596323928,520.9876469541016 1443.9173596323928,515.9876469541016" fill="#BE6F60" stroke="white" stroke-width="1" id="g203" />
+  <polygon points="1467.6656149437235,504.985632743685 1472.6656149437235,509.985632743685 1467.6656149437235,514.9856327436851 1462.6656149437235,509.985632743685" fill="#BE6F60" stroke="white" stroke-width="1" id="g204" />
+  <text id="t18" x="870" y="561" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对齐共同类型，保留疾病独有状态</text>
+  <rect x="850" y="611" width="665" height="147" rx="12" fill="#F7ECE8" id="g206" />
+  <text id="t19" x="870" y="659" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">过度整合</text>
+  <circle cx="1220.7504223199537" cy="697.9546428951699" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g208" />
+  <circle cx="1268.786047312169" cy="692.2010548859034" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g209" />
+  <circle cx="1217.2191448242384" cy="656.5518560992107" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g210" />
+  <circle cx="1262.4528260321663" cy="677.3528983326154" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g211" />
+  <circle cx="1247.0495541031419" cy="696.968546533342" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g212" />
+  <circle cx="1259.826486209968" cy="700.5763219253946" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g213" />
+  <circle cx="1243.0129937080458" cy="699.9876469541016" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g214" />
+  <circle cx="1272.4745377687086" cy="693.9856327436851" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g215" />
+  <circle cx="1229.964490602533" cy="689.8322504011261" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g216" />
+  <circle cx="1233.4456826652836" cy="687.3457926787751" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g217" />
+  <circle cx="1244.6810427815901" cy="691.2094712146846" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g218" />
+  <circle cx="1220.77105775114" cy="685.9917760465538" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g219" />
+  <circle cx="1251.053525619252" cy="706.7301832698897" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g220" />
+  <circle cx="1230.6034659468287" cy="662.7200748062967" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g221" />
+  <rect x="1227.8626736655012" y="685.2538247277777" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g222" />
+  <rect x="1260.300757458513" y="664.8999307170959" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g223" />
+  <rect x="1235.6529308984525" y="685.9779766556475" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g224" />
+  <rect x="1273.661519198865" y="688.6061185546841" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g225" />
+  <rect x="1267.550932020336" y="684.525637738859" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g226" />
+  <rect x="1266.435659037941" y="702.5347193024847" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g227" />
+  <rect x="1275.8245037836923" y="661.0432843184894" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g228" />
+  <rect x="1275.1379616473323" y="681.9674091129137" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g229" />
+  <rect x="1245.7063082737639" y="676.4387057885286" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g230" />
+  <rect x="1280.895847720835" y="680.13411310143" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g231" />
+  <rect x="1239.5660145541103" y="674.9081573100881" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g232" />
+  <rect x="1242.2189227390281" y="655.1477109052694" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g233" />
+  <rect x="1215.5896663021556" y="678.4620464090265" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g234" />
+  <rect x="1249.810942652235" y="664.2067344084674" width="10" height="10" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g235" />
+  <polygon points="1232.7502687490614,684.9546428951699 1237.7502687490614,689.9546428951699 1232.7502687490614,694.9546428951699 1227.7502687490614,689.9546428951699" fill="#BE6F60" stroke="white" stroke-width="1" id="g236" />
+  <polygon points="1263.3183937441077,679.2010548859034 1268.3183937441077,684.2010548859034 1263.3183937441077,689.2010548859034 1258.3183937441077,684.2010548859034" fill="#BE6F60" stroke="white" stroke-width="1" id="g237" />
+  <polygon points="1230.5030921608789,643.5518560992107 1235.5030921608789,648.5518560992107 1230.5030921608789,653.5518560992107 1225.5030921608789,648.5518560992107" fill="#BE6F60" stroke="white" stroke-width="1" id="g238" />
+  <polygon points="1259.2881620204694,664.3528983326154 1264.2881620204694,669.3528983326154 1259.2881620204694,674.3528983326154 1254.2881620204694,669.3528983326154" fill="#BE6F60" stroke="white" stroke-width="1" id="g239" />
+  <polygon points="1249.4860798838174,683.968546533342 1254.4860798838174,688.968546533342 1249.4860798838174,693.968546533342 1244.4860798838174,688.968546533342" fill="#BE6F60" stroke="white" stroke-width="1" id="g240" />
+  <polygon points="1257.6168548608887,687.5763219253946 1262.6168548608887,692.5763219253946 1257.6168548608887,697.5763219253946 1252.6168548608887,692.5763219253946" fill="#BE6F60" stroke="white" stroke-width="1" id="g241" />
+  <polygon points="1246.9173596323928,686.9876469541016 1251.9173596323928,691.9876469541016 1246.9173596323928,696.9876469541016 1241.9173596323928,691.9876469541016" fill="#BE6F60" stroke="white" stroke-width="1" id="g242" />
+  <polygon points="1265.6656149437235,680.9856327436851 1270.6656149437235,685.9856327436851 1265.6656149437235,690.9856327436851 1260.6656149437235,685.9856327436851" fill="#BE6F60" stroke="white" stroke-width="1" id="g243" />
+  <text id="t20" x="870" y="737" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">疾病独有状态被揉入共同类型</text>
+  <circle cx="867" cy="824" r="7" fill="#287F80" stroke="white" stroke-width="1" id="g245" />
+  <text id="t21" x="882" y="831" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">批次 1</text>
+  <rect x="1007" y="817" width="14" height="14" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g247" />
+  <text id="t22" x="1029" y="831" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">批次 2</text>
+  <polygon points="1161,817 1168,824 1161,831 1154,824" fill="#BE6F60" stroke="white" stroke-width="1" id="g249" />
+  <text id="t23" x="1176" y="831" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">疾病独有状态</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g251" />
+  <text id="t24" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">点位仅用于比较几何外观；实际应核查跨供体重现性、标记表达和批次／条件是否混杂。整合坐标用于建图。</text>
+</svg>

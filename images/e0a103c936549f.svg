@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc" data-model="{&quot;cross_validation&quot;:{&quot;total_population&quot;:300,&quot;total_families&quot;:25,&quot;family_size&quot;:12,&quot;cv_pool&quot;:240,&quot;cv_families&quot;:20,&quot;unphenotyped_candidates&quot;:60,&quot;folds&quot;:5,&quot;per_fold_train&quot;:192,&quot;per_fold_test&quot;:48,&quot;grouped_holdout_families_per_fold&quot;:4,&quot;random_individual&quot;:{&quot;cor_y_yhat&quot;:0.3712,&quot;cor_u_uhat&quot;:0.5848,&quot;shared_families&quot;:[17,19],&quot;mse&quot;:2.0083},&quot;family_holdout&quot;:{&quot;cor_y_yhat&quot;:0.0439,&quot;cor_u_uhat&quot;:0.2715,&quot;shared_families&quot;:0,&quot;mse&quot;:2.3866}},&quot;lr&quot;:{&quot;bias&quot;:&quot;mean(u_partial) - mean(u_whole)&quot;,&quot;dispersion&quot;:&quot;cov(u_whole, u_partial) / var(u_partial)&quot;,&quot;ideal_bias&quot;:0,&quot;ideal_slope&quot;:1.0,&quot;inflation_threshold&quot;:0.85,&quot;schematic_stable_slope&quot;:0.95,&quot;schematic_inflated_slope&quot;:0.75,&quot;schematic_seed&quot;:31,&quot;scatter&quot;:{&quot;partial&quot;:[-2.2,-2.0,-1.8,-1.6,-1.4,-1.2,-1.0,-0.8,-0.6,-0.4,-0.2,0.0,0.2,0.4,0.6,0.8,1.0,1.2,1.4,1.6,1.8,2.0,2.2],&quot;whole&quot;:[-1.6261531569869607,-1.5652898589068371,-1.6671343083279284,-1.0640481796495584,-1.0415524020742377,-0.8738855955390978,-0.7568377791907283,-0.29073673972663816,-0.2794409715758815,-0.05578784145530999,-0.2360252619890682,-0.11806631669690096,-0.08907197335219641,0.23840582211608569,-0.15553829340791644,0.9669778504864665,0.7903829204215416,0.9335962551706716,1.26348066781173,1.1417177414960253,1.4354789027404595,1.7091763923618843,1.3403521262743947]},&quot;scatter_bias&quot;:3.982321718764148e-17,&quot;scatter_fit_slope&quot;:0.75}}">
+  <title id="title">育种验证｜家系留出与 Legarra–Reverter 诊断</title>
+  <desc id="desc">交叉验证要匹配拟部署的家系环境；LR 用同一批动物的早期与完整数据评估预测偏差。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1120" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">育种验证｜家系留出与 Legarra–Reverter 诊断</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">交叉验证要匹配拟部署的家系环境；LR 用同一批动物的早期与完整数据评估预测偏差。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="847" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="847" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">随机个体留出与整家系留出</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">300 只（25 家系）中 240 只（20 家系）入 CV · 192 训/48 测</text>
+  <rect x="812" y="162" width="740" height="847" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="847" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LR｜早期预测与完整数据评估</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">p 为局部数据，w 为完整数据；0.85 为经验膨胀警示线示意。</text>
+  <rect x="86" y="271" width="24" height="14" rx="3" fill="#527DA6" id="g18" />
+  <text id="t9" x="122" y="285" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">cor(y, ŷ)  表型预测相关</text>
+  <rect x="414" y="271" width="24" height="14" rx="3" fill="#287F80" id="g20" />
+  <text id="t10" x="450" y="285" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">cor(u, û)  育种值准确度</text>
+  <text id="t11" x="150" y="326" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">测试折相关</text>
+  <line x1="150" y1="667.0" x2="710" y2="667.0" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="135" y="673.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="150" y1="571.5454545454545" x2="710" y2="571.5454545454545" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="135" y="577.5454545454545" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="150" y1="476.0909090909091" x2="710" y2="476.0909090909091" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="135" y="482.0909090909091" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.4</text>
+  <line x1="150" y1="380.6363636363636" x2="710" y2="380.6363636363636" stroke="#DFE7EC" stroke-width="1.5" id="g29" />
+  <text id="t15" x="135" y="386.6363636363636" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.6</text>
+  <line x1="150" y1="352" x2="150" y2="667" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <line x1="150" y1="667" x2="710" y2="667" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t16" x="430.0" y="732" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="194.0" y="489.83636363636367" width="84" height="177.16363636363633" rx="4" fill="#527DA6" id="g34" />
+  <text id="t17" x="236.0" y="466.83636363636367" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.3712</text>
+  <rect x="302.0" y="387.89090909090913" width="84" height="279.10909090909087" rx="4" fill="#287F80" id="g36" />
+  <text id="t18" x="344.0" y="364.89090909090913" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.5848</text>
+  <rect x="474.0" y="646.0477272727272" width="84" height="20.95227272727277" rx="4" fill="#527DA6" id="g38" />
+  <text id="t19" x="516.0" y="623.0477272727272" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.0439</text>
+  <rect x="582.0" y="537.4204545454545" width="84" height="129.5795454545455" rx="4" fill="#287F80" id="g40" />
+  <text id="t20" x="624.0" y="514.4204545454545" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.2715</text>
+  <text id="t21" x="290.0" y="707" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">随机个体 5 折</text>
+  <text id="t22" x="290.0" y="742" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">共享训练家系 17–19 个</text>
+  <text id="t23" x="290.0" y="776" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">表型 MSE = 2.0083</text>
+  <text id="t24" x="570.0" y="707" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">整家系留出 5 折</text>
+  <text id="t25" x="570.0" y="742" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">共享训练家系 0 个</text>
+  <text id="t26" x="570.0" y="776" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">表型 MSE = 2.3866</text>
+  <rect x="86" y="820" width="664" height="123" rx="12" fill="#F7ECE8" id="g48" />
+  <text id="t27" x="107" y="855" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共享家系改变了评估任务</text>
+  <text id="t28" x="107" y="887" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随机切分检验训练家系内的预测；整家系留出检验陌生家系。</text>
+  <text id="t29" x="107" y="918" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">cor(u, û) 用到真实育种值，仅在模拟中已知。</text>
+  <line x1="850" y1="280" x2="879" y2="280" stroke="#25384B" stroke-width="3" stroke-dasharray="9 5" id="g52" />
+  <text id="t30" x="891" y="286" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">理想 b = 1.00</text>
+  <line x1="1045" y1="280" x2="1074" y2="280" stroke="#287F80" stroke-width="3" stroke-dasharray="3 5" id="g54" />
+  <text id="t31" x="1086" y="286" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">接近理想（示意）</text>
+  <line x1="1284" y1="280" x2="1313" y2="280" stroke="#BE6F60" stroke-width="3" id="g56" />
+  <text id="t32" x="1325" y="286" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">膨胀 b &lt; 0.85</text>
+  <text id="t33" x="926" y="332" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400" />
+  <line x1="926" y1="615.4" x2="1458" y2="615.4" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t34" x="911" y="621.4" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-2</text>
+  <line x1="926" y1="558.2" x2="1458" y2="558.2" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t35" x="911" y="564.2" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-1</text>
+  <line x1="926" y1="501.0" x2="1458" y2="501.0" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
+  <text id="t36" x="911" y="507.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="926" y1="443.8" x2="1458" y2="443.8" stroke="#DFE7EC" stroke-width="1.5" id="g65" />
+  <text id="t37" x="911" y="449.8" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="926" y1="386.6" x2="1458" y2="386.6" stroke="#DFE7EC" stroke-width="1.5" id="g67" />
+  <text id="t38" x="911" y="392.6" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="979.2" y1="644" x2="979.2" y2="650" stroke="#596B79" stroke-width="1.5" id="g69" />
+  <text id="t39" x="979.2" y="674" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-2</text>
+  <line x1="1085.6" y1="644" x2="1085.6" y2="650" stroke="#596B79" stroke-width="1.5" id="g71" />
+  <text id="t40" x="1085.6" y="674" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-1</text>
+  <line x1="1192.0" y1="644" x2="1192.0" y2="650" stroke="#596B79" stroke-width="1.5" id="g73" />
+  <text id="t41" x="1192.0" y="674" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1298.4" y1="644" x2="1298.4" y2="650" stroke="#596B79" stroke-width="1.5" id="g75" />
+  <text id="t42" x="1298.4" y="674" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1404.8" y1="644" x2="1404.8" y2="650" stroke="#596B79" stroke-width="1.5" id="g77" />
+  <text id="t43" x="1404.8" y="674" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="926" y1="358" x2="926" y2="644" stroke="#596B79" stroke-width="1.5" id="g79" />
+  <line x1="926" y1="644" x2="1458" y2="644" stroke="#596B79" stroke-width="1.5" id="g80" />
+  <text id="t44" x="1192.0" y="709" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">局部数据的育种值 ûₚ</text>
+  <text id="t45" x="926" y="332" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完整数据的育种值 û<tspan baseline-shift="sub" font-size="72%">w</tspan>
+  </text>
+  <circle cx="957.92" cy="594.0159605796541" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g83" />
+  <circle cx="979.2" cy="590.5345799294711" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g84" />
+  <circle cx="1000.48" cy="596.3600824363575" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g85" />
+  <circle cx="1021.76" cy="561.8635558759547" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g86" />
+  <circle cx="1043.04" cy="560.5767973986464" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g87" />
+  <circle cx="1064.32" cy="550.9862560648364" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g88" />
+  <circle cx="1085.6" cy="544.2911209697097" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g89" />
+  <circle cx="1106.88" cy="517.6301415123637" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g90" />
+  <circle cx="1128.16" cy="516.9840235741405" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g91" />
+  <circle cx="1149.44" cy="504.19106453124374" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g92" />
+  <circle cx="1170.72" cy="514.5006449857747" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g93" />
+  <circle cx="1192.0" cy="507.75339331506274" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g94" />
+  <circle cx="1213.28" cy="506.09491687574564" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g95" />
+  <circle cx="1234.56" cy="487.3631869749599" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g96" />
+  <circle cx="1255.8400000000001" cy="509.8967903829328" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g97" />
+  <circle cx="1277.12" cy="445.6888669521741" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g98" />
+  <circle cx="1298.4" cy="455.7900969518878" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g99" />
+  <circle cx="1319.68" cy="447.59829420423756" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g100" />
+  <circle cx="1340.96" cy="428.72890580116905" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g101" />
+  <circle cx="1362.24" cy="435.69374518642735" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g102" />
+  <circle cx="1383.52" cy="418.8906067632457" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g103" />
+  <circle cx="1404.8" cy="403.23511035690024" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g104" />
+  <circle cx="1426.08" cy="424.3318583771046" r="4.5" fill="#527DA6" stroke="white" stroke-width="1.1" id="g105" />
+  <line x1="941.96" y1="635.42" x2="1442.04" y2="366.58000000000004" stroke="#25384B" stroke-width="2.6" stroke-dasharray="9 5" id="g106" />
+  <line x1="941.96" y1="628.699" x2="1442.04" y2="373.30100000000004" stroke="#287F80" stroke-width="2.6" stroke-dasharray="3 5" id="g107" />
+  <line x1="941.96" y1="601.815" x2="1442.04" y2="400.185" stroke="#BE6F60" stroke-width="2.6" id="g108" />
+  <text id="t46" x="850" y="756" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">均值偏差与离散程度分别检查</text>
+  <text id="t47" x="850" y="795" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Δ<tspan baseline-shift="sub" font-size="72%">p,w</tspan> = mean(ûₚ) − mean(û<tspan baseline-shift="sub" font-size="72%">w</tspan>)；理想 Δ = 0</text>
+  <text id="t48" x="850" y="834" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">b<tspan baseline-shift="sub" font-size="72%">w,p</tspan> = Cov(û<tspan baseline-shift="sub" font-size="72%">w</tspan>, ûₚ) / Var(ûₚ)；理想 b = 1.00</text>
+  <rect x="850" y="862" width="664" height="92" rx="12" fill="#F7ECE8" id="g112" />
+  <text id="t49" x="871" y="897" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">b &lt; 0.85｜早期预测过度离散</text>
+  <text id="t50" x="871" y="929" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">回查 Tau/Omega 校正与选育偏倚，复核极高 GEBV 候选。</text>
+  <line x1="48" y1="1052" x2="1552" y2="1052" stroke="#DFE7EC" stroke-width="1.5" id="g115" />
+  <text id="t51" x="54" y="1086" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左图为正文模拟验证结果。右图散点对应红线，参考线用于区分斜率偏离与均值偏差。</text>
+</svg>

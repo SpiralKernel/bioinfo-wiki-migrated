@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;spark_x&quot;:{&quot;complexity&quot;:&quot;O(N)&quot;,&quot;total_kernels&quot;:11,&quot;kernel_breakdown&quot;:{&quot;linear&quot;:1,&quot;gaussian&quot;:5,&quot;cosine&quot;:5},&quot;pvalue_combination&quot;:&quot;Cauchy combination&quot;,&quot;formula&quot;:&quot;T = tr[(H P_y H)(H P_S H)] / n&quot;},&quot;spatialde&quot;:{&quot;complexity&quot;:&quot;O(N^3)&quot;,&quot;covariance&quot;:&quot;sigma_s^2 * K_l + sigma_e^2 * I&quot;,&quot;requires_preprocessing&quot;:[&quot;NaiveDE.stabilize&quot;,&quot;regress_out_total_UMI&quot;]},&quot;confounders&quot;:[&quot;cell_type_composition&quot;,&quot;sequencing_depth_gradient&quot;]}">
+  <title id="title">空间可变基因（SVG）检测：SPARK-X 无参投影与 SpatialDE 长度尺度</title>
+  <desc id="desc">常规 HVG 忽视物理坐标盲区；SPARK-X 11 核达线性扩展 O(N)，SpatialDE 区分点灶与宏梯度 ℓ。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">空间可变基因（SVG）检测：SPARK-X 无参投影与 SpatialDE 长度尺度</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常规 HVG 忽视物理坐标盲区；SPARK-X 11 核达线性扩展 O(N)，SpatialDE 区分点灶与宏梯度 ℓ</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非空间 HVG 盲区 vs SPARK-X（11 核 O(N) 投影）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">H = I − 11ᵀ/n 中心化；T = tr[(HP_yH)(HP_SH)]/n</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpatialDE 高斯过程长度尺度 ℓ 与测序深度混杂防线</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">特征长度区分局部病灶 vs 梯度条带；须引入 X_in 协变量</text>
+  <rect x="78" y="266" width="678" height="134" rx="12" fill="#F6F0E3" id="g18" />
+  <text id="t9" x="98" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统非空间 HVG 的视觉盲区</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完全相同的一批基因均值与方差，可以随机散布如白噪声（非 SVG），</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">也可以精确聚集在肿瘤侵袭前缘或淋巴滤泡（真 SVG）——HVG 对此完全失明。</text>
+  <rect x="78" y="418" width="678" height="210" rx="12" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="98" y="450" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SPARK-X 核心机制：非参数投影协方差 + 11 核 Cauchy 合并</text>
+  <text id="t13" x="98" y="478" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 构建中心化空间投影阵 P_S = S(SᵀS)⁻¹Sᵀ，复杂度从 O(N³) 降至线性 O</text>
+  <text id="t14" x="98" y="504" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(N)；</text>
+  <text id="t15" x="98" y="530" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 组合 1 个线性核 + 5 个高斯变换核 + 5 个余弦周期核（共 11 个核并行检验）；</text>
+  <text id="t16" x="98" y="556" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 最后以 Cauchy 组合输出单一稳健 P 值，抗零膨胀假阳且支持十万级切片。</text>
+  <rect x="78" y="646" width="678" height="168" rx="12" fill="#F7ECE8" id="g28" />
+  <text id="t17" x="98" y="678" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">最强混杂告警：细胞占比梯度与边缘脱水总 UMI 梯度</text>
+  <text id="t18" x="98" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">只要上皮区集中在右侧、间质集中在左侧，或边缘测序更浅（UMI 少），</text>
+  <text id="t19" x="98" y="732" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即使管家基因也会报成极端 SVG！必须在 X_in 扣除 log_UMI 与细胞组成。</text>
+  <rect x="842" y="266" width="678" height="300" rx="12" fill="#EBF1F7" id="g32" />
+  <text id="t20" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpatialDE 核衰减 K_ℓ = exp(−d² / (2ℓ²)) 物理含义</text>
+  <text id="t21" x="932" y="330" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相关性 K_ℓ</text>
+  <line x1="932" y1="482.0" x2="1442" y2="482.0" stroke="#DFE7EC" stroke-width="1.5" id="g35" />
+  <text id="t22" x="917" y="488.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="932" y1="427.2173913043478" x2="1442" y2="427.2173913043478" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t23" x="917" y="433.2173913043478" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="932" y1="372.4347826086956" x2="1442" y2="372.4347826086956" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t24" x="917" y="378.4347826086956" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.0</text>
+  <line x1="932.0" y1="482" x2="932.0" y2="488" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t25" x="932.0" y="512" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1059.5" y1="482" x2="1059.5" y2="488" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <text id="t26" x="1059.5" y="512" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="1187.0" y1="482" x2="1187.0" y2="488" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t27" x="1187.0" y="512" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="1314.5" y1="482" x2="1314.5" y2="488" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t28" x="1314.5" y="512" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">150</text>
+  <line x1="1442.0" y1="482" x2="1442.0" y2="488" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <text id="t29" x="1442.0" y="512" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <line x1="932" y1="356" x2="932" y2="482" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <line x1="932" y1="482" x2="1442" y2="482" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <text id="t30" x="1187.0" y="547" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <text id="t31" x="1187" y="538" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">空间欧氏距离 d（沿用坐标单位）</text>
+  <path d="M 932.000,372.435 L 944.750,375.806 L 957.500,385.309 L 970.250,399.296 L 983.000,415.545 L 995.750,431.837 L 1008.500,446.429 L 1021.250,458.305 L 1034.000,467.172 L 1046.750,473.283 L 1059.500,477.186 L 1072.250,479.503 L 1085.000,480.783 L 1097.750,481.443 L 1110.500,481.760 L 1123.250,481.903 L 1136.000,481.963 L 1148.750,481.987 L 1161.500,481.996 L 1174.250,481.999 L 1187.000,482.000 L 1199.750,482.000 L 1212.500,482.000 L 1225.250,482.000 L 1238.000,482.000 L 1250.750,482.000 L 1263.500,482.000 L 1276.250,482.000 L 1289.000,482.000 L 1301.750,482.000 L 1314.500,482.000 L 1327.250,482.000 L 1340.000,482.000 L 1352.750,482.000 L 1365.500,482.000 L 1378.250,482.000 L 1391.000,482.000 L 1403.750,482.000 L 1416.500,482.000 L 1429.250,482.000 L 1442.000,482.000" stroke="#BE6F60" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g55" />
+  <path d="M 932.000,372.435 L 944.750,372.604 L 957.500,373.109 L 970.250,373.946 L 983.000,375.107 L 995.750,376.581 L 1008.500,378.356 L 1021.250,380.414 L 1034.000,382.739 L 1046.750,385.309 L 1059.500,388.103 L 1072.250,391.097 L 1085.000,394.267 L 1097.750,397.587 L 1110.500,401.032 L 1123.250,404.576 L 1136.000,408.193 L 1148.750,411.857 L 1161.500,415.545 L 1174.250,419.234 L 1187.000,422.900 L 1199.750,426.523 L 1212.500,430.085 L 1225.250,433.568 L 1238.000,436.956 L 1250.750,440.237 L 1263.500,443.398 L 1276.250,446.429 L 1289.000,449.324 L 1301.750,452.075 L 1314.500,454.680 L 1327.250,457.134 L 1340.000,459.438 L 1352.750,461.591 L 1365.500,463.596 L 1378.250,465.455 L 1391.000,467.172 L 1403.750,468.752 L 1416.500,470.200 L 1429.250,471.522 L 1442.000,472.724" stroke="#287F80" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g56" />
+  <line x1="1245" y1="362" x2="1272" y2="362" stroke="#BE6F60" stroke-width="3.5" id="g57" />
+  <text id="t32" x="1283" y="368" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短 ℓ=20：局部簇灶</text>
+  <line x1="1245" y1="390" x2="1272" y2="390" stroke="#287F80" stroke-width="3.5" id="g59" />
+  <text id="t33" x="1283" y="396" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">长 ℓ=90：皮层梯度</text>
+  <rect x="842" y="578" width="678" height="122" rx="12" fill="#F4F7F8" id="g61" />
+  <text id="t34" x="862" y="610" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpatialDE 运行前提（O(N³) 计算瓶颈）</text>
+  <text id="t35" x="862" y="638" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">须先经 NaiveDE.stabilize() 方差稳定及 regress_out() 剔除总 UMI 后拟合，</text>
+  <text id="t36" x="862" y="675" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">并明确标注长度参数 ℓ 所继承的物理单位（µm vs 像素）。</text>
+  <rect x="842" y="714" width="678" height="100" rx="12" fill="#E8F3F0" id="g65" />
+  <text id="t37" x="862" y="746" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">选型要点：区分“空间诱导可塑性” vs “簇标志基因”</text>
+  <text id="t38" x="862" y="774" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">真正寻找微环境塑造基因时，应在单一主细胞群体内部跑条件 SVG 检验。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SPARK-X 算法见 Zhu et al., Genome Biol 2021；SpatialDE 见 Svensson et al., Nat Methods 2018。</text>
+</svg>

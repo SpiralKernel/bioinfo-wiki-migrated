@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;evalue&quot;:{&quot;formula&quot;:&quot;E=K*m*n*exp(-lambda*S)&quot;,&quot;fixed&quot;:[&quot;K&quot;,&quot;m&quot;,&quot;lambda&quot;,&quot;S&quot;],&quot;databases&quot;:[&quot;small&quot;,&quot;nr&quot;],&quot;n_relative&quot;:[1,100],&quot;E&quot;:[1e-10,1e-08],&quot;bit_score_change&quot;:0},&quot;substitution_matrices&quot;:{&quot;BLOSUM&quot;:{&quot;examples&quot;:[45,62,80],&quot;distant&quot;:&quot;lower&quot;},&quot;PAM&quot;:{&quot;examples&quot;:[1,250],&quot;distant&quot;:&quot;higher&quot;}},&quot;search_tools&quot;:{&quot;BLAST+&quot;:{&quot;speed_range&quot;:[1,1],&quot;sensitivity&quot;:&quot;高&quot;,&quot;schematic_y&quot;:2.0},&quot;DIAMOND&quot;:{&quot;speed_range&quot;:[100,2000],&quot;sensitivity&quot;:&quot;接近 blastp&quot;,&quot;schematic_y&quot;:1.6},&quot;MMseqs2&quot;:{&quot;speed_range&quot;:[1000,10000],&quot;sensitivity&quot;:&quot;较高（敏感模式示例）&quot;,&quot;schematic_y&quot;:3.0},&quot;HMMER3&quot;:{&quot;speed_range&quot;:null,&quot;speed&quot;:&quot;中快&quot;,&quot;sensitivity&quot;:&quot;较高（Profile HMM 示例）&quot;,&quot;schematic_log10_x&quot;:1.1,&quot;schematic_y&quot;:4.0}},&quot;sensitivity_axis&quot;:&quot;qualitative empirical reference&quot;,&quot;speed_axis&quot;:&quot;relative_log10&quot;,&quot;speed_range_context&quot;:&quot;illustrative benchmark reference ranges&quot;,&quot;coverage&quot;:{&quot;full_length&quot;:&quot;bidirectional (query and target)&quot;,&quot;local_domains&quot;:&quot;adjust as needed&quot;}}">
+  <title id="title">搜索空间如何改变 E-value 与远缘同源检索</title>
+  <desc id="desc">固定同一比对和计分体系，库越大，随机出现同等或更高得分的期望次数越多。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">搜索空间如何改变 E-value 与远缘同源检索</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">固定同一比对和计分体系，库越大，随机出现同等或更高得分的期望次数越多。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="735" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="735" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一得分 S，数据库大小相差 100 倍</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">E = K m n exp(−λS)</text>
+  <rect x="812" y="162" width="740" height="735" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="735" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">速度与远缘灵敏度</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">速度为常见基准参考范围，灵敏度为经验性定性参考</text>
+  <text id="t9" x="159" y="292" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">E / E₁（倍）</text>
+  <line x1="159" y1="607.0" x2="694" y2="607.0" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="144" y="613.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="159" y1="540.1018518518518" x2="694" y2="540.1018518518518" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="144" y="546.1018518518518" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">25</text>
+  <line x1="159" y1="473.2037037037037" x2="694" y2="473.2037037037037" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="144" y="479.2037037037037" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="159" y1="406.30555555555554" x2="694" y2="406.30555555555554" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="144" y="412.30555555555554" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">75</text>
+  <line x1="159" y1="339.4074074074074" x2="694" y2="339.4074074074074" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="144" y="345.4074074074074" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="164.0952380952381" y1="607" x2="164.0952380952381" y2="613" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="164.0952380952381" y="637" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="286.3809523809524" y1="607" x2="286.3809523809524" y2="613" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="286.3809523809524" y="637" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="413.76190476190476" y1="607" x2="413.76190476190476" y2="613" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="413.76190476190476" y="637" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="541.1428571428571" y1="607" x2="541.1428571428571" y2="613" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="541.1428571428571" y="637" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="668.5238095238095" y1="607" x2="668.5238095238095" y2="613" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <text id="t19" x="668.5238095238095" y="637" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="159" y1="318" x2="159" y2="607" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <line x1="159" y1="607" x2="694" y2="607" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t20" x="426.5" y="672" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">数据库大小 n / n₁（倍）</text>
+  <line x1="164.0952380952381" y1="604.324074074074" x2="668.5238095238095" y2="339.4074074074074" stroke="#287F80" stroke-width="3.5" id="g42" />
+  <circle cx="164.0952380952381" cy="604.324074074074" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g43" />
+  <circle cx="668.5238095238095" cy="339.4074074074074" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g44" />
+  <text id="t21" x="223.0952380952381" y="590.324074074074" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">小库  ·  1 × 10⁻¹⁰</text>
+  <text id="t22" x="651.5238095238095" y="328.4074074074074" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">全 nr 库  ·  1 × 10⁻⁸</text>
+  <text id="t23" x="87" y="706" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一比对的 Bit-score 保持不变，便于跨库比较。</text>
+  <rect x="86" y="752" width="321" height="110" rx="12" fill="#EBF1F7" id="g48" />
+  <text id="t24" x="106" y="785" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BLOSUM 数字越小越远</text>
+  <text id="t25" x="106" y="817" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">45（远）← 62 → 80（近）</text>
+  <rect x="427" y="752" width="324" height="110" rx="12" fill="#E8F3F0" id="g51" />
+  <text id="t26" x="447" y="785" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PAM 数字越大越远</text>
+  <text id="t27" x="447" y="817" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1（近） → 250（远）</text>
+  <text id="t28" x="919" y="297" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">远缘灵敏度（经验参考）</text>
+  <line x1="919" y1="323" x2="919" y2="689" stroke="#596B79" stroke-width="1.5" id="g55" />
+  <line x1="919" y1="689" x2="1321" y2="689" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <text id="t29" x="1120.0" y="754" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">相对速度（BLAST+ = 1×，对数轴）</text>
+  <line x1="932.0883720930233" y1="689.0" x2="932.0883720930233" y2="695.0" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <text id="t30" x="932.0883720930233" y="718.0" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1×</text>
+  <line x1="1025.5767441860464" y1="689.0" x2="1025.5767441860464" y2="695.0" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t31" x="1025.5767441860464" y="718.0" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10×</text>
+  <line x1="1119.0651162790698" y1="689.0" x2="1119.0651162790698" y2="695.0" stroke="#596B79" stroke-width="1.5" id="g62" />
+  <text id="t32" x="1119.0651162790698" y="718.0" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100×</text>
+  <line x1="1212.553488372093" y1="689.0" x2="1212.553488372093" y2="695.0" stroke="#596B79" stroke-width="1.5" id="g64" />
+  <text id="t33" x="1212.553488372093" y="718.0" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000×</text>
+  <line x1="1306.0418604651163" y1="689.0" x2="1306.0418604651163" y2="695.0" stroke="#596B79" stroke-width="1.5" id="g66" />
+  <text id="t34" x="1306.0418604651163" y="718.0" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10,000×</text>
+  <circle cx="932.0883720930233" cy="552.301204819277" r="6" fill="#25384B" stroke="#FFFFFF" stroke-width="1.5" id="g68" />
+  <text id="t35" x="940.0883720930233" y="530.301204819277" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BLAST+</text>
+  <line x1="1119.0651162790698" y1="587.5783132530121" x2="1240.6962926178885" y2="587.5783132530121" stroke="#527DA6" stroke-width="3.6" stroke-dasharray="7 4" id="g70" />
+  <line x1="1119.0651162790698" y1="581.5783132530121" x2="1119.0651162790698" y2="593.5783132530121" stroke="#527DA6" stroke-width="2" id="g71" />
+  <line x1="1240.6962926178885" y1="581.5783132530121" x2="1240.6962926178885" y2="593.5783132530121" stroke="#527DA6" stroke-width="2" id="g72" />
+  <text id="t36" x="1179.8807044484793" y="560.5783132530121" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">DIAMOND</text>
+  <text id="t37" x="1179.8807044484793" y="615.5783132530121" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100×–2,000×</text>
+  <line x1="1212.553488372093" y1="464.10843373493975" x2="1306.0418604651163" y2="464.10843373493975" stroke="#287F80" stroke-width="3.6" id="g75" />
+  <line x1="1212.553488372093" y1="458.10843373493975" x2="1212.553488372093" y2="470.10843373493975" stroke="#287F80" stroke-width="2" id="g76" />
+  <line x1="1306.0418604651163" y1="458.10843373493975" x2="1306.0418604651163" y2="470.10843373493975" stroke="#287F80" stroke-width="2" id="g77" />
+  <text id="t38" x="1259.2976744186046" y="437.10843373493975" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">MMseqs2</text>
+  <text id="t39" x="1259.2976744186046" y="492.10843373493975" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000×–10,000×</text>
+  <path d="M 1034.926,368.916 L 1041.926,375.916 L 1034.926,382.916 L 1027.926,375.916 L 1034.926,375.916" stroke="#AA853D" stroke-width="2" fill="#F6F0E3" stroke-linecap="round" stroke-linejoin="round" id="g80" />
+  <text id="t40" x="1054.925581395349" y="381.91566265060237" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HMMER3</text>
+  <text id="t41" x="1054.925581395349" y="407.91566265060237" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Profile HMM · 位置示意</text>
+  <rect x="1354" y="365" width="164" height="270" rx="12" fill="#F6F0E3" id="g83" />
+  <text id="t42" x="1436" y="410" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">全长检索</text>
+  <text id="t43" x="1436" y="442" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">用双向覆盖</text>
+  <text id="t44" x="1436" y="472" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">查询与目标</text>
+  <text id="t45" x="1436" y="550" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">局部域检索</text>
+  <text id="t46" x="1436" y="582" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">按需调整覆盖</text>
+  <line x1="1374" y1="505" x2="1498" y2="505" stroke="#DDCFAE" stroke-width="1.5" id="g89" />
+  <text id="t47" x="849" y="818" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HMMER3 的横向位置仅示意「中快」。</text>
+  <text id="t48" x="849" y="851" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">速度与灵敏度随数据、计分体系及运行模式变化。</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g92" />
+  <text id="t49" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左图固定有效查询长度 m 和比对得分。短局部域也可能有高 Bit-score，须结合检索目标解读覆盖度。</text>
+</svg>

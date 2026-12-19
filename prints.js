@@ -1,0 +1,175 @@
+// All plates are drawn from geometry, without external image requests.
+const Prints=(()=>{
+const sea='#546980', navy='#26394f', gray='#a8acb1', pale='#cdc9c0', red='#a13940', rust='#87353c', peach='#d6a393';
+const {sin,cos,exp,abs,sqrt,PI}=Math;
+function tools(canvas,w,h){
+  const c=canvas.getContext('2d');
+  canvas.width=w*2;canvas.height=h*2;c.scale(2,2);
+  let seed=301;
+  function rand(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}
+  function dot(x,y,r,col,a=1){
+    if(r<=0)return;
+    c.globalAlpha=a;c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,PI*2);c.fill()
+  }
+  function line(points,col,width=1,a=1){
+    c.globalAlpha=a;c.beginPath();c.strokeStyle=col;c.lineWidth=width;
+    for(const p of points)c.lineTo(...p);
+    c.stroke()
+  }
+  return {c,rand,dot,line}
+}
+function coast(el){
+  const {c,dot,line,rand}=tools(el,800,380);
+  // A screen-printed shoreline with layers of breaking waves.
+  for(let j=0;j<150;j++){
+    let y=219+j*1.22;
+    for(let i=0;i<110;i++){
+      let x=rand()*800;
+      const roll=4*sin(x/51+j/16)+1.9*sin(x/15+j/5);
+      const near=y>342-0.065*x+7*sin(x/80)+rand()*9;
+      const color=near?[rust,red,red,'#bb5150',peach]:[sea,'#7e8fa5',navy,'#a1acb9',peach];
+      const yy=y+roll*(j/150+.03), len=rand()*(4+j*.13);
+      const a=Math.min(1,(x/610)**1.7)*(.13+rand()*.64)*(near?1:.7);
+      line([[x,yy],[x+len,yy+rand()*1.6-.8]],color[Math.floor(rand()*5)],rand()*1.85+.4,a)
+    }
+  }
+  for(let x=0;x<800;x+=3.6)for(let y=220;y<382;y+=3.6){
+    const near=y>343-x*.065+7*sin(x/80);
+    dot(x,y,.34+rand()*1.29,near?rust:sea,Math.min(.57,x/1050)*rand())
+  }
+  // Print a helix on a slant. Depth controls both dot size and overprinting.
+  c.save();c.translate(459,183);c.rotate(-.347);
+  const angle=x=>x/66+.64;
+  function strand(x,side,y=0){
+    const t=angle(x)+side*PI;
+    return [x+7*sin(t),sin(t)*(93+y)+9*cos(x/113)]
+  }
+  for(let x=-450;x<480;x+=13){
+    const a=strand(x,0),b=strand(x,1);
+    const n=Math.round(abs(a[1]-b[1])/3);
+    for(let j=0;j<n;j++){
+      const f=j/n;
+      dot(a[0]+f*(b[0]-a[0]),a[1]+f*(b[1]-a[1]),1.28,j<n*.5?sea:rust,.78);
+    }
+  }
+  for(let front of [false,true])for(let side=0;side<=1;side++){
+    for(let x=-470;x<=470;x+=3.2){
+      const t=angle(x)+side*PI,z=cos(t);
+      if((z>=0)!==front)continue;
+      const cx=x+7*sin(t),cy=93*sin(t)+9*cos(x/113);
+      const tilt=Math.atan(93*cos(t)/66);
+      for(let j=-5;j<=5;j++){
+        const d=j*(3.2+.33*z);
+        const fade=(1-(j/6)**2);
+        const col=side?(j===-4?peach:(j>1?rust:red)):(j<-3?gray:(j>0?navy:sea));
+        dot(cx-sin(tilt)*d,cy+cos(tilt)*d,(1.2+fade*.78+z*.25)*(1+.14*rand()),col,.84+z*.14)
+      }
+    }
+  }
+  c.restore();
+  for(const [x,y,s,r] of [[237,94,.82,-.18],[275,72,1,-.27],[305,98,.57,.1],[681,184,.7,-.2],[704,170,.48,.19]]){
+    c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);
+    c.fillStyle=navy;c.globalAlpha=.79;
+    c.fill(new Path2D('M-13 -4Q-5 -5 0 1Q6 -5 14 -3Q6 -3 0 4Q-6 -3 -13 -4'));c.restore()
+  }
+  for(let k=0;k<34000;k++)dot(rand()*800,rand()*380,rand()*.68,rand()<.6?navy:'#fff',.1);
+}
+function plate(el,id){
+  const {c,line,dot,rand}=tools(el,200,160);
+  const palette=[sea,red,navy,peach], inks=[red,sea];
+  const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+  const jitter=()=>rand()+rand()+rand()-1.5;
+  const two=()=>rand()>.5?sea:red;
+  switch(+id){
+  case 0:
+    for(let k=2;k>=0;k--){
+      const pt=(i,j)=>[100+(i-j)*4.7,8+(i+j)*2.15+37*k],col=[sea,red,navy][k];
+      for(let i=0;i<=15;i++){
+        line([pt(i,0),pt(i,15)],col,.52,.68);line([pt(0,i),pt(15,i)],col,.52,.68);
+        for(let j=0;j<=15;j++)dot(...pt(i,j),.95+k*.03,col,.85)
+      }
+      if(k>0)for(let [i,j] of [[0,15],[15,0],[15,15]]){let p=pt(i,j);for(let y=1;y<10;y++)dot(p[0],p[1]-3.6*y,.54,navy,.62)}
+    }break;
+  case 1:
+    for(let y=0;y<4;y++)line([[15,120-25*y],[185,120-25*y]],gray,.55,.55);
+    for(let i=0;i<9;i++){
+      const b=[0,2,1,3,0,1,2,3,1][i],x=25+i*18.5;
+      c.font='bold 10px monospace';c.textAlign='center';c.fillStyle=palette[b];c.globalAlpha=1;c.fillText('ACTG'[b],x,139)
+    }
+    for(let b=0;b<4;b++){
+      const pts=seq(340,i=>{
+        const x=15+i/2;let y=119-jitter()*2;
+        for(let j=0;j<9;j++){
+          const peak=[0,2,1,3,0,1,2,3,1][j];
+          y-=exp(-(((x-25-18.5*j+b*.5)/6.7)**2))*(peak===b?[35,61,96,55,85,73,98,58,44][j]:rand()*4)
+        }return [x,y]
+      });
+      line(pts,palette[b],1.8);
+      pts.forEach(([x,y],i)=>{if(i%5===0)for(let v=y;v<119;v+=3.5) dot(x,v,.66,palette[b],.65)})
+    }break;
+  case 2:
+    for(let j=0;j<20;j++)for(let i=0;i<26;i++){
+      const x=i*6.4+20,y=j*6.4+19, d=Math.hypot(x-76,y-80),e=Math.hypot(x-124,y-80);
+      if(Math.min(d,e)<57)dot(x,y,3.23-.013*Math.min(d,e),Math.max(d,e)<57?(j>13?rust:navy):j<5?gray:j>13?red:sea)
+    }break;
+  case 3:
+    for(let i=0;i<1100;i++){
+      const x=rand()*167, peak=90*exp(-(((x-87)/9)**2))+53*exp(-(((x-23)/7)**2))+46*exp(-(((x-126)/8)**2));
+      let y=131-(peak+rand()*17)*(rand()**.42)-rand()*18;
+      dot(16+x,y,1.25,y<66?red:[sea,gray,navy][Math.floor(x/18)%3],.86)
+    }
+    c.setLineDash([3,3]);line([[12,66],[187,66]],red,.85);break;
+  case 4:
+    for(let i=0;i<16;i++)for(let j=0;j<13;j++){
+      const v=sin((i+j)*.45)+jitter();c.fillStyle=v>0?red:sea;c.globalAlpha=.12+Math.min(.84,abs(v)*.55);c.fillRect(49+i*8,27+j*8,7.1,7.1)
+    }
+    for(let i=0;i<6;i++){let y=31+16*i;line([[47,y],[33,y],[33,y+8],[47,y+8]],navy,.8);line([[33,y+4],[24,y+4],[24,115]],navy,.7)}break;
+  case 5:
+    for(let j=0;j<16;j++){
+      const pts=seq(105,i=>[18+i*1.55,129-99*exp(-(((i-34-j*2)/19)**2))]);
+      line(pts,j<8?red:sea,1.23,.9)
+    }break;
+  case 6:
+    for(let j=0;j<10;j++)for(let i=0;i<17;i++){
+      let a=(i===5||i===12)&&rand()<.5?'–':'ACTG'[(i*5+Math.round(rand()**6))%4];
+      c.fillStyle=(i===5||i===12||i===9)?red:sea;c.font='bold 10px monospace';c.textAlign='center';c.fillText(a,24+i*9.5,28+j*12)
+    }break;
+  case 7:{
+    const pts=seq(56,i=>[100+145*jitter()/2,77+98*jitter()/2]);
+    for(let [x,y] of pts)for(let [a,b] of pts)if(Math.hypot(x-a,y-b)<35)line([[x,y],[a,b]],sea,.65,.44);
+    for(let [x,y] of pts)dot(x,y,rand()*3.8+1,two());break;
+  }
+  case 8:
+    for(let j=0;j<9;j++)line(seq(320,i=>{
+      const t=i*PI/159.5;return [100+52*cos(2*t)+19*cos(7*t)+j*sin(t),79+45*sin(3*t)+11*sin(t*8)+j*cos(t)]
+    }),j>4?red:sea,1.4,.9);break;
+  case 9:
+    for(let i=0;i<45;i++){
+      const x=94+rand()*137-62,y=26+rand()*108;
+      c.save();c.translate(x,y);c.rotate(rand()*6);c.beginPath();c.roundRect(-10,-3.5,20,7,4);c.fillStyle=two();c.globalAlpha=rand()*.65+.35;c.fill();c.restore()
+    }break;
+  case 11:
+    for(let j=0;j<12;j++){
+      const x=22+14*j;
+      dot(x,130,4.2,j%4===1?red:navy);
+      for(let k=j+1;k<12;k++){
+        const d=(k-j)*14;
+        if(rand()<.35)continue;
+        line(seq(61,i=>[x+d*(1-cos(i*PI/60))/2,122-(d*.64+5)*sin(i*PI/60)]),j%4===1?red:sea,j%4===1?1.55:1,.73)
+      }
+    }
+    break;
+  default:
+    for(let i=0;i<940;i++){
+      const k=i%5,x=[55,92,142,117,69][k]+jitter()*35,y=[90,111,65,42,49][k]+jitter()*26;
+      dot(x,y,1.5,[red,peach,navy,sea,gray][k],.8)
+    }
+  }
+}
+function draw(root){
+  const hero=root.querySelector('[data-coast]');
+  if(hero)coast(hero);
+  root.querySelectorAll('canvas[data-plate]').forEach(el=>plate(el,el.dataset.plate));
+}
+return {draw}
+})();

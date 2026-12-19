@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1090" viewBox="0 0 1600 1090" role="img" aria-labelledby="title desc" data-model="{&quot;absolute_counts&quot;:[[10,10],[20,10]],&quot;proportions&quot;:[[0.5,0.5],[0.6666666666666666,0.3333333333333333]],&quot;geometric_means&quot;:[10.0,14.142135623730951],&quot;clr&quot;:[[0.0,0.0],[0.3465735902799726,-0.34657359027997275]],&quot;bray_curtis&quot;:0.16666666666666666,&quot;aitchison&quot;:0.4901290717342736,&quot;dispersion_offsets&quot;:[[[-34,-10],[34,10],[-19,22],[19,-22],[-5,-29],[5,29]],[[-214,-19],[214,19],[-152,61],[152,-61],[-93,-63],[93,63]]],&quot;dispersion_centroid&quot;:[0,0]}">
+  <title id="title">微生物组｜封闭组成需要匹配的距离</title>
+  <desc id="desc">在总和固定的单纯形里，某个类群的比例由其他类群共同决定。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1090" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">微生物组｜封闭组成需要匹配的距离</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在总和固定的单纯形里，某个类群的比例由其他类群共同决定</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="817" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="817" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">封闭组成｜B 的绝对量不变，比例下降</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比较绝对量、比例和以几何均值为参照的 CLR</text>
+  <rect x="812" y="162" width="740" height="817" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="817" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">距离几何｜先匹配输入，再检查离散度</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一组组成可用不同距离；质心重合也可能出现显著结果</text>
+  <text id="t9" x="149" y="302" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绝对量</text>
+  <line x1="149" y1="549.0" x2="379" y2="549.0" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="134" y="555.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="149" y1="482.030303030303" x2="379" y2="482.030303030303" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="134" y="488.030303030303" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="149" y1="415.06060606060606" x2="379" y2="415.06060606060606" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="134" y="421.06060606060606" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">20</text>
+  <line x1="149" y1="348.0909090909091" x2="379" y2="348.0909090909091" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="134" y="354.0909090909091" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
+  <line x1="149" y1="328" x2="149" y2="549" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <line x1="149" y1="549" x2="379" y2="549" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="264.0" y="614" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">样本</text>
+  <rect x="175.23809523809524" y="482.030303030303" width="68" height="66.969696969697" rx="0" fill="#287F80" id="g30" />
+  <text id="t15" x="209.23809523809524" y="521.5151515151515" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">10</text>
+  <rect x="175.23809523809524" y="415.06060606060606" width="68" height="66.96969696969694" rx="0" fill="#527DA6" id="g32" />
+  <text id="t16" x="209.23809523809524" y="454.54545454545456" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">10</text>
+  <text id="t17" x="209.23809523809524" y="580" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">原始</text>
+  <rect x="284.76190476190476" y="415.06060606060606" width="68" height="133.93939393939394" rx="0" fill="#287F80" id="g35" />
+  <text id="t18" x="318.76190476190476" y="470.030303030303" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20</text>
+  <rect x="284.76190476190476" y="348.0909090909091" width="68" height="66.96969696969694" rx="0" fill="#527DA6" id="g37" />
+  <text id="t19" x="318.76190476190476" y="387.57575757575756" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">10</text>
+  <text id="t20" x="318.76190476190476" y="580" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">处理</text>
+  <text id="t21" x="503" y="302" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组成比例</text>
+  <line x1="503" y1="549.0" x2="733" y2="549.0" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t22" x="488" y="555.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="503" y1="448.54545454545456" x2="733" y2="448.54545454545456" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t23" x="488" y="454.54545454545456" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="503" y1="348.0909090909091" x2="733" y2="348.0909090909091" stroke="#DFE7EC" stroke-width="1.5" id="g45" />
+  <text id="t24" x="488" y="354.0909090909091" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="503" y1="328" x2="503" y2="549" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <line x1="503" y1="549" x2="733" y2="549" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t25" x="618.0" y="614" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">样本</text>
+  <rect x="529.2380952380952" y="448.54545454545456" width="68" height="100.45454545454544" rx="0" fill="#287F80" id="g50" />
+  <text id="t26" x="563.2380952380952" y="504.77272727272725" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.50</text>
+  <rect x="529.2380952380952" y="348.0909090909091" width="68" height="100.45454545454544" rx="0" fill="#527DA6" id="g52" />
+  <text id="t27" x="563.2380952380952" y="404.31818181818187" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.50</text>
+  <text id="t28" x="563.2380952380952" y="580" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">原始</text>
+  <rect x="638.7619047619048" y="415.0606060606061" width="68" height="133.93939393939388" rx="0" fill="#287F80" id="g55" />
+  <text id="t29" x="672.7619047619048" y="488.03030303030306" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.667</text>
+  <rect x="638.7619047619048" y="348.0909090909091" width="68" height="66.969696969697" rx="0" fill="#527DA6" id="g57" />
+  <text id="t30" x="672.7619047619048" y="387.5757575757576" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.333</text>
+  <text id="t31" x="672.7619047619048" y="580" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">处理</text>
+  <rect x="248" y="646" width="17" height="17" rx="3" fill="#287F80" id="g60" />
+  <text id="t32" x="275" y="661" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">类群 A</text>
+  <rect x="437" y="646" width="17" height="17" rx="3" fill="#527DA6" id="g62" />
+  <text id="t33" x="464" y="661" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">类群 B</text>
+  <rect x="86" y="698" width="664" height="154" rx="12" fill="#E8F3F0" id="g64" />
+  <text id="t34" x="107" y="733" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CLR｜clr(xⱼ) = ln[xⱼ / g(x)]</text>
+  <text id="t35" x="107" y="765" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(10, 10) → (0, 0)                     g = 10</text>
+  <text id="t36" x="107" y="796" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(20, 10) → (+0.3466, -0.3466)      g = √200 ≈ 14.1421</text>
+  <text id="t37" x="107" y="827" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">B 的负值表示低于该样本的几何均值。</text>
+  <rect x="850" y="276" width="664" height="123" rx="12" fill="#EBF1F7" id="g69" />
+  <text id="t38" x="871" y="311" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非负组成 → Bray–Curtis</text>
+  <text id="t39" x="871" y="343" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(0.5, 0.5) vs (2/3, 1/3)</text>
+  <text id="t40" x="871" y="374" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(1/6 + 1/6) / 2 = 1/6 ≈ 0.1667</text>
+  <rect x="850" y="419" width="664" height="92" rx="12" fill="#E8F3F0" id="g73" />
+  <text id="t41" x="871" y="454" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">带正负号的 CLR → 欧氏 Aitchison</text>
+  <text id="t42" x="871" y="486" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Bray–Curtis 要求非负输入；CLR 请用欧氏距离。</text>
+  <text id="t43" x="850" y="578" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PERMANOVA｜两组共享质心，离散度不同</text>
+  <line x1="927" y1="745" x2="1437" y2="745" stroke="#DFE7EC" stroke-width="1.5" id="g77" />
+  <line x1="1182" y1="658" x2="1182" y2="832" stroke="#DFE7EC" stroke-width="1.5" id="g78" />
+  <circle cx="968" cy="726" r="7" fill="#BE6F60" stroke-width="1.5" id="g79" />
+  <circle cx="1396" cy="764" r="7" fill="#BE6F60" stroke-width="1.5" id="g80" />
+  <circle cx="1030" cy="806" r="7" fill="#BE6F60" stroke-width="1.5" id="g81" />
+  <circle cx="1334" cy="684" r="7" fill="#BE6F60" stroke-width="1.5" id="g82" />
+  <circle cx="1089" cy="682" r="7" fill="#BE6F60" stroke-width="1.5" id="g83" />
+  <circle cx="1275" cy="808" r="7" fill="#BE6F60" stroke-width="1.5" id="g84" />
+  <circle cx="1148" cy="735" r="7" fill="#287F80" stroke-width="1.5" id="g85" />
+  <circle cx="1216" cy="755" r="7" fill="#287F80" stroke-width="1.5" id="g86" />
+  <circle cx="1163" cy="767" r="7" fill="#287F80" stroke-width="1.5" id="g87" />
+  <circle cx="1201" cy="723" r="7" fill="#287F80" stroke-width="1.5" id="g88" />
+  <circle cx="1177" cy="716" r="7" fill="#287F80" stroke-width="1.5" id="g89" />
+  <circle cx="1187" cy="774" r="7" fill="#287F80" stroke-width="1.5" id="g90" />
+  <line x1="1174" y1="745" x2="1190" y2="745" stroke="#25384B" stroke-width="2.3" id="g91" />
+  <line x1="1182" y1="737" x2="1182" y2="753" stroke="#25384B" stroke-width="2.3" id="g92" />
+  <text id="t44" x="975" y="861" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">紧簇</text>
+  <text id="t45" x="1131" y="861" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共享质心 +</text>
+  <text id="t46" x="1339" y="861" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分散组</text>
+  <text id="t47" x="850" y="924" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">用 betadisper 检查组内离散度，结合 PERMANOVA 解读。</text>
+  <line x1="48" y1="1022" x2="1552" y2="1022" stroke="#DFE7EC" stroke-width="1.5" id="g97" />
+  <text id="t48" x="54" y="1056" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">闭合组成满足 Σpⱼ = 1；CLR 算例均为正丰度。散点为等质心示意，未用于计算检验 P 值。</text>
+</svg>

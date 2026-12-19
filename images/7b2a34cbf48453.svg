@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1660" viewBox="0 0 1600 1660" role="img" aria-labelledby="title desc">
+  <title id="title">重复区变异工作流：先分证据，再分解与归类</title>
+  <desc id="desc">STR 目录分型与全基因组 TE 检测并行；完整单倍型序列负责解析混合与嵌套插入。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1660" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">重复区变异工作流：先分证据，再分解与归类</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">STR 目录分型与全基因组 TE 检测并行；完整单倍型序列负责解析混合与嵌套插入</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="330" y="157" width="940" height="94" rx="14" fill="#EAF1F4" id="g6" />
+  <text id="t3" x="800" y="194" fill="#25384B" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">原始观测：reads / 比对 / 新增插入序列</text>
+  <text id="t4" x="800" y="230" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">统一参考版本、物种 TE 库与样本标识；记录覆盖与可调用区</text>
+  <path d="M 800 254 V 274 H 414 V 294" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g9" />
+  <path d="M 800 274 H 1180 V 294" stroke="#527DA6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g10" />
+  <rect x="48" y="307" width="732" height="645" rx="19" fill="#ECF1F3" id="g11" />
+  <rect x="48" y="303" width="732" height="645" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g12" />
+  <rect x="70" y="325" width="34" height="34" rx="9" fill="#25384B" id="g13" />
+  <text id="t5" x="87" y="350" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t6" x="120" y="350" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">已知位点 STR｜目录分型</text>
+  <text id="t7" x="72" y="385" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">目录外位点不会自动成为新发现；目录需匹配参考坐标</text>
+  <rect x="806" y="307" width="746" height="645" rx="19" fill="#ECF1F3" id="g17" />
+  <rect x="806" y="303" width="746" height="645" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g18" />
+  <rect x="828" y="325" width="34" height="34" rx="9" fill="#25384B" id="g19" />
+  <text id="t8" x="845" y="350" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t9" x="878" y="350" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全基因组 TE｜发现插入证据</text>
+  <text id="t10" x="830" y="385" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位置依赖独特侧翼；家族依赖插入序列与匹配的 TE 库</text>
+  <rect x="82" y="423" width="664" height="202" rx="12" fill="#EAF3F0" id="g23" />
+  <text id="t11" x="106" y="460" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短读长 · PCR-free + JSON</text>
+  <line x1="414.0" y1="474" x2="414.0" y2="499" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g25" />
+  <text id="t12" x="106" y="540" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ExpansionHunter</text>
+  <text id="t13" x="106" y="584" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CN：motif 次数 + 置信区间</text>
+  <rect x="82" y="657" width="664" height="238" rx="12" fill="#EAF3F0" id="g28" />
+  <text id="t14" x="106" y="694" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HiFi · BED 目录</text>
+  <line x1="414.0" y1="708" x2="414.0" y2="733" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g30" />
+  <text id="t15" x="106" y="774" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TRGT</text>
+  <text id="t16" x="106" y="818" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AL：bp；MC：motif 计数</text>
+  <rect x="840" y="423" width="678" height="202" rx="12" fill="#EAF0F5" id="g33" />
+  <text id="t17" x="864" y="460" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短读长 · 接缝 / 异常读对</text>
+  <line x1="1179.0" y1="474" x2="1179.0" y2="499" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g35" />
+  <text id="t18" x="864" y="540" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ngs_te_mapper2 / McClintock / xTea</text>
+  <text id="t19" x="864" y="584" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保留左右接缝与样本分型证据</text>
+  <rect x="840" y="657" width="678" height="238" rx="12" fill="#EAF0F5" id="g38" />
+  <text id="t20" x="864" y="694" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HiFi / ONT · 跨越 / 组装</text>
+  <line x1="1179.0" y1="708" x2="1179.0" y2="733" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g40" />
+  <text id="t21" x="864" y="774" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">xTea（匹配长读长模式）</text>
+  <text id="t22" x="864" y="818" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">或 Sniffles2 → 完整 INS 序列</text>
+  <text id="t23" x="864" y="862" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">→ RepeatMasker / BLAST → TE 家族</text>
+  <text id="t24" x="106" y="929" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CN ≠ CNV 拷贝数；AL ÷ motif 长不能替代 MC。</text>
+  <text id="t25" x="864" y="929" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">未重建插入序列时，不凭 &lt;INS&gt; 标签猜测 TE 家族。</text>
+  <line x1="414" y1="956" x2="414" y2="983" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g46" />
+  <line x1="1180" y1="956" x2="1180" y2="983" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g47" />
+  <rect x="48" y="1000" width="1504" height="302" rx="19" fill="#ECF1F3" id="g48" />
+  <rect x="48" y="996" width="1504" height="302" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g49" />
+  <rect x="70" y="1018" width="34" height="34" rx="9" fill="#25384B" id="g50" />
+  <text id="t26" x="87" y="1043" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t27" x="120" y="1043" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">融合：全类型 SV + 靶向 STR + 插入序列 TE 注释</text>
+  <text id="t28" x="72" y="1078" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TE 插进 STR，或 TE 的 poly(A) 自身扩增：先重建完整单倍型，再对序列逐段注释</text>
+  <rect x="124" y="1124" width="102" height="44" rx="7" fill="#527DA6" id="g54" />
+  <text id="t29" x="175.0" y="1153" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="234" y="1124" width="242" height="44" rx="7" fill="#287F80" id="g56" />
+  <text id="t30" x="355.0" y="1153" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">STR</text>
+  <rect x="484" y="1124" width="342" height="44" rx="7" fill="#25384B" id="g58" />
+  <text id="t31" x="655.0" y="1153" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">TE</text>
+  <rect x="834" y="1124" width="252" height="44" rx="7" fill="#BE6F60" id="g60" />
+  <text id="t32" x="960.0" y="1153" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">poly(A) 扩增</text>
+  <rect x="1094" y="1124" width="212" height="44" rx="7" fill="#287F80" id="g62" />
+  <text id="t33" x="1200.0" y="1153" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">STR</text>
+  <rect x="1314" y="1124" width="102" height="44" rx="7" fill="#527DA6" id="g64" />
+  <text id="t34" x="1365.0" y="1153" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="800" y1="1181" x2="800" y2="1205" stroke="#287F80" stroke-width="1.7" marker-end="url(#arrow)" id="g66" />
+  <text id="t35" x="800" y="1248" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">完整序列 → STR / TE 分段 → 断点与序列比对 → 重叠记录去重 → 复合事件归类</text>
+  <rect x="48" y="1328" width="1504" height="231" rx="19" fill="#ECF1F3" id="g68" />
+  <rect x="48" y="1324" width="1504" height="231" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g69" />
+  <rect x="70" y="1346" width="34" height="34" rx="9" fill="#25384B" id="g70" />
+  <text id="t36" x="87" y="1371" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D</text>
+  <text id="t37" x="120" y="1371" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统一结果表：保留证据与未知状态</text>
+  <text id="t38" x="72" y="1406" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">断点 / TSD 区间 · 方向 · TE 家族与完整性 · STR 两条等位 · 接缝支持 · 样本基因型</text>
+  <rect x="82" y="1429" width="900" height="88" rx="11" fill="#F6ECE7" id="g74" />
+  <text id="t39" x="106" y="1464" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">禁止把未做序列分解与去重的 SV、STR、TE 行数相加。</text>
+  <text id="t40" x="106" y="1499" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个插入事件可以携带多个类别标签，统计前统一事件定义。</text>
+  <rect x="1006" y="1429" width="512" height="88" rx="11" fill="#EAF1F4" id="g77" />
+  <text id="t41" x="1262" y="1466" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">覆盖不足 → unknown / NA</text>
+  <text id="t42" x="1262" y="1501" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">证据不足时不能强填“无插入 / 0”。</text>
+  <line x1="48" y1="1592" x2="1552" y2="1592" stroke="#DFE7EC" stroke-width="1.5" id="g80" />
+  <text id="t43" x="54" y="1626" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">工具名为正文给定的选型示例，不是性能排名；运行时须匹配平台模式、物种 TE 库、参考版本与软件字段定义。</text>
+</svg>

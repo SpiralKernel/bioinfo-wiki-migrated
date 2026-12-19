@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130" role="img" aria-labelledby="title desc" data-model="{&quot;z&quot;:[-1,0,1],&quot;rna_loadings&quot;:[2,1],&quot;protein_loadings&quot;:[3,-1],&quot;reconstruction&quot;:[[-2,-1,-3,1],[0,0,0,0],[2,1,3,-1]],&quot;sign_flipped_z&quot;:[1,0,-1],&quot;sign_flipped_loadings&quot;:[-2,-1,-3,1],&quot;cov_example&quot;:{&quot;z_sample_variance&quot;:1,&quot;loadings&quot;:[2,-3],&quot;covariance&quot;:-6},&quot;feature_counts&quot;:[100,2],&quot;feature_variance&quot;:1,&quot;block_total_variance&quot;:[100,2],&quot;block_variance_ratio&quot;:50.0,&quot;scale_views&quot;:true}">
+  <title id="title">跨组学整合｜共享因子与多块权重</title>
+  <desc id="desc">因子分数和载荷重建各视图；不同整合阶段保留的跨组学信息不同。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1130" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨组学整合｜共享因子与多块权重</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">因子分数和载荷重建各视图；不同整合阶段保留的跨组学信息不同</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="857" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="857" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MOFA2｜用一个因子重建两个视图</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Y⁽ᵐ⁾ = Z (W⁽ᵐ⁾)ᵀ + E⁽ᵐ⁾    ｜    三个样本，以下取 E⁽ᵐ⁾ = 0</text>
+  <rect x="812" y="162" width="740" height="857" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="857" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Early / Intermediate / Late</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">整合阶段决定信息何时汇合，特征维数影响块权重</text>
+  <text id="t9" x="86" y="286" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">因子分数 × 视图载荷</text>
+  <text id="t10" x="86" y="327" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">z = (−1, 0, +1)ᵀ    RNA = (2, 1)ᵀ    蛋白 = (3, −1)ᵀ</text>
+  <text id="t11" x="133" y="391" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">样本</text>
+  <text id="t12" x="226" y="391" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">z</text>
+  <text id="t13" x="338" y="391" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RNA_1</text>
+  <text id="t14" x="451" y="391" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RNA_2</text>
+  <text id="t15" x="578" y="391" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Prot_1</text>
+  <text id="t16" x="696" y="391" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Prot_2</text>
+  <rect x="86" y="415" width="664" height="46" rx="8" fill="#F0F4F6" id="g26" />
+  <text id="t17" x="133" y="446" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="183" y="415" width="86" height="46" rx="8" fill="#F7ECE8" id="g28" />
+  <text id="t18" x="226" y="446" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−1</text>
+  <rect x="295" y="415" width="86" height="46" rx="8" fill="#F7ECE8" id="g30" />
+  <text id="t19" x="338" y="446" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−2</text>
+  <rect x="408" y="415" width="86" height="46" rx="8" fill="#F7ECE8" id="g32" />
+  <text id="t20" x="451" y="446" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−1</text>
+  <rect x="535" y="415" width="86" height="46" rx="8" fill="#F7ECE8" id="g34" />
+  <text id="t21" x="578" y="446" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−3</text>
+  <rect x="653" y="415" width="86" height="46" rx="8" fill="#E8F3F0" id="g36" />
+  <text id="t22" x="696" y="446" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+1</text>
+  <rect x="86" y="469" width="664" height="46" rx="8" fill="#F0F4F6" id="g38" />
+  <text id="t23" x="133" y="500" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t24" x="226" y="500" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <text id="t25" x="338" y="500" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <text id="t26" x="451" y="500" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <text id="t27" x="578" y="500" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <text id="t28" x="696" y="500" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <rect x="86" y="523" width="664" height="46" rx="8" fill="#F0F4F6" id="g45" />
+  <text id="t29" x="133" y="554" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="183" y="523" width="86" height="46" rx="8" fill="#E8F3F0" id="g47" />
+  <text id="t30" x="226" y="554" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+1</text>
+  <rect x="295" y="523" width="86" height="46" rx="8" fill="#E8F3F0" id="g49" />
+  <text id="t31" x="338" y="554" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+2</text>
+  <rect x="408" y="523" width="86" height="46" rx="8" fill="#E8F3F0" id="g51" />
+  <text id="t32" x="451" y="554" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+1</text>
+  <rect x="535" y="523" width="86" height="46" rx="8" fill="#E8F3F0" id="g53" />
+  <text id="t33" x="578" y="554" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+3</text>
+  <rect x="653" y="523" width="86" height="46" rx="8" fill="#F7ECE8" id="g55" />
+  <text id="t34" x="696" y="554" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−1</text>
+  <rect x="86" y="606" width="664" height="92" rx="12" fill="#E8F3F0" id="g57" />
+  <text id="t35" x="107" y="641" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同时反转 z 和 W，重建保持不变</text>
+  <text id="t36" x="107" y="673" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(−Z)(−W)ᵀ = ZWᵀ；因子轴的正负方向可整体翻转。</text>
+  <rect x="86" y="757" width="664" height="123" rx="12" fill="#F6F0E3" id="g60" />
+  <text id="t37" x="107" y="792" fill="#AA853D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">另一个载荷例｜共同因子诱导负协方差</text>
+  <text id="t38" x="107" y="824" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Var(z) = 1，载荷 +2 与 −3 → Cov = 2 × (−3) × 1 = −6</text>
+  <text id="t39" x="107" y="855" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">细胞组成等共享因素即可产生负关联。</text>
+  <text id="t40" x="850" y="286" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Early｜先拼接，再建模</text>
+  <text id="t41" x="850" y="326" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐特征 Z-score 后，总方差仍随特征数累加。</text>
+  <text id="t42" x="850" y="379" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RNA</text>
+  <rect x="962" y="355" width="459.99999999999994" height="34" rx="3" fill="#527DA6" id="g67" />
+  <text id="t43" x="1439.0" y="380" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100</text>
+  <text id="t44" x="850" y="437" fill="#AA853D" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">代谢</text>
+  <rect x="962" y="413" width="9.2" height="34" rx="3" fill="#AA853D" id="g70" />
+  <text id="t45" x="988.2" y="438" fill="#AA853D" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2</text>
+  <text id="t46" x="850" y="488" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100 个 RNA 特征 vs 2 个代谢特征 → 总方差相差 50 倍</text>
+  <rect x="850" y="535" width="664" height="123" rx="12" fill="#E8F3F0" id="g73" />
+  <text id="t47" x="871" y="570" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Intermediate｜用 MOFA2 学共享与特异因子</text>
+  <text id="t48" x="871" y="602" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">scale_views 仅按视图全局 SD 缩放，不抵消特征数差。</text>
+  <text id="t49" x="871" y="633" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">特征数悬殊时须控制特征数或配权重（如 weight_views）。</text>
+  <rect x="850" y="697" width="664" height="92" rx="12" fill="#EBF1F7" id="g77" />
+  <text id="t50" x="871" y="732" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Late｜各块独立建模，最后融合结果</text>
+  <text id="t51" x="871" y="764" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">汇总各层预测或筛选结果；跨块协方差未参与联合建模。</text>
+  <text id="t52" x="850" y="876" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">因子诊断｜对照批次、性别、细胞比例和表型。</text>
+  <line x1="48" y1="1062" x2="1552" y2="1062" stroke="#DFE7EC" stroke-width="1.5" id="g81" />
+  <text id="t53" x="54" y="1096" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">重建与块方差均为手算示例；−6 来自另一个载荷设定。关联的因果解释需要独立证据。</text>
+</svg>

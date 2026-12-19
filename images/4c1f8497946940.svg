@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="955" viewBox="0 0 1600 955" role="img" aria-labelledby="title desc" data-model="{&quot;total&quot;:1000,&quot;positives&quot;:10,&quot;negatives&quot;:990,&quot;positives_to_negatives&quot;:[1,99],&quot;prevalence&quot;:0.01,&quot;flagged&quot;:50,&quot;confusion_matrix&quot;:{&quot;TP&quot;:9,&quot;FP&quot;:41,&quot;FN&quot;:1,&quot;TN&quot;:949},&quot;TPR&quot;:0.9,&quot;recall&quot;:0.9,&quot;FPR&quot;:0.04141414141414142,&quot;specificity&quot;:0.9585858585858585,&quot;precision&quot;:0.18,&quot;false_alert_fraction&quot;:0.82,&quot;roc_point&quot;:[0.04141414141414142,0.9],&quot;pr_point&quot;:[0.9,0.18],&quot;roc_random_auc&quot;:0.5,&quot;pr_random_auc&quot;:0.01,&quot;display&quot;:{&quot;TPR&quot;:&quot;90.0%&quot;,&quot;FPR&quot;:&quot;4.14%&quot;,&quot;specificity&quot;:&quot;95.86%&quot;,&quot;precision&quot;:&quot;18.0%&quot;,&quot;false_alerts&quot;:&quot;82%&quot;},&quot;nested_cv&quot;:{&quot;leakage&quot;:&quot;full-data feature selection or scaling before CV&quot;,&quot;pipeline&quot;:[&quot;Impute&quot;,&quot;Scale&quot;,&quot;Select&quot;,&quot;Model&quot;],&quot;tune_on&quot;:&quot;inner CV within outer training fold&quot;,&quot;refit_on&quot;:&quot;outer training fold&quot;,&quot;evaluate_on&quot;:&quot;outer test fold&quot;},&quot;covariates&quot;:{&quot;confounder&quot;:{&quot;edges&quot;:[[&quot;Z&quot;,&quot;X&quot;],[&quot;Z&quot;,&quot;Y&quot;]],&quot;adjust&quot;:&quot;Z&quot;},&quot;collider&quot;:{&quot;edges&quot;:[[&quot;X&quot;,&quot;C&quot;],[&quot;Y&quot;,&quot;C&quot;]],&quot;avoid_adjusting&quot;:&quot;C&quot;}}}">
+  <title id="title">分类评估｜稀有阳性与嵌套验证</title>
+  <desc id="desc">阳性与阴性为 1:99；同一阈值下，ROC 和 PR 回答不同的评估问题。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="955" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分类评估｜稀有阳性与嵌套验证</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">阳性与阴性为 1:99；同一阈值下，ROC 和 PR 回答不同的评估问题。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="680" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="680" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一个阈值｜ROC 与 Precision–Recall</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10 阳性 + 990 阴性；实际阳性率为 0.01</text>
+  <rect x="812" y="162" width="740" height="680" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="680" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">嵌套交叉验证与协变量因果方向</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每次只用训练折拟合预处理、筛选特征与选择模型</text>
+  <rect x="85" y="270" width="670" height="31" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="195.0" y="292.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">预测结果</text>
+  <text id="t10" x="415.0" y="292.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">实际阳性（10）</text>
+  <text id="t11" x="640.0" y="292.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">实际阴性（990）</text>
+  <rect x="85" y="303" width="670" height="31" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="195.0" y="325.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">阳性预警（50）</text>
+  <text id="t13" x="415.0" y="325.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">TP = 9</text>
+  <text id="t14" x="640.0" y="325.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">FP = 41</text>
+  <rect x="85" y="336" width="670" height="31" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="195.0" y="358.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">未预警（950）</text>
+  <text id="t16" x="415.0" y="358.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">FN = 1</text>
+  <text id="t17" x="640.0" y="358.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">TN = 949</text>
+  <text id="t18" x="132" y="406" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ROC · TPR</text>
+  <line x1="132" y1="583.0" x2="380" y2="583.0" stroke="#DFE7EC" stroke-width="1.5" id="g31" />
+  <text id="t19" x="117" y="589.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="132" y1="507.5" x2="380" y2="507.5" stroke="#DFE7EC" stroke-width="1.5" id="g33" />
+  <text id="t20" x="117" y="513.5" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="132" y1="432.0" x2="380" y2="432.0" stroke="#DFE7EC" stroke-width="1.5" id="g35" />
+  <text id="t21" x="117" y="438.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="132.0" y1="583" x2="132.0" y2="589" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <text id="t22" x="132.0" y="613" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="256.0" y1="583" x2="256.0" y2="589" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <text id="t23" x="256.0" y="613" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="380.0" y1="583" x2="380.0" y2="589" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t24" x="380.0" y="613" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="132" y1="432" x2="132" y2="583" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <line x1="132" y1="583" x2="380" y2="583" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t25" x="256.0" y="648" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">FPR</text>
+  <text id="t26" x="493" y="406" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PR · Precision</text>
+  <line x1="493" y1="583.0" x2="741" y2="583.0" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t27" x="478" y="589.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="493" y1="507.5" x2="741" y2="507.5" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t28" x="478" y="513.5" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="493" y1="432.0" x2="741" y2="432.0" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
+  <text id="t29" x="478" y="438.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="493.0" y1="583" x2="493.0" y2="589" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t30" x="493.0" y="613" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="617.0" y1="583" x2="617.0" y2="589" stroke="#596B79" stroke-width="1.5" id="g55" />
+  <text id="t31" x="617.0" y="613" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="741.0" y1="583" x2="741.0" y2="589" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <text id="t32" x="741.0" y="613" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="493" y1="432" x2="493" y2="583" stroke="#596B79" stroke-width="1.5" id="g59" />
+  <line x1="493" y1="583" x2="741" y2="583" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t33" x="617.0" y="648" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Recall（TPR）</text>
+  <line x1="132.0" y1="583.0" x2="380.0" y2="432.0" stroke="#596B79" stroke-width="1.5" stroke-dasharray="6 5" id="g62" />
+  <line x1="493.0" y1="581.49" x2="741.0" y2="581.49" stroke="#596B79" stroke-width="1.5" stroke-dasharray="6 5" id="g63" />
+  <circle cx="142.27070707070706" cy="447.1" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g64" />
+  <circle cx="716.2" cy="555.82" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g65" />
+  <text id="t34" x="85" y="679" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TPR = 90.0%，FPR = 4.14%</text>
+  <text id="t35" x="85" y="710" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Specificity = 95.86%</text>
+  <text id="t36" x="85" y="741" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ROC 随机 AUC = 0.50</text>
+  <text id="t37" x="451" y="679" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Precision = 9/50 = 18.0%</text>
+  <text id="t38" x="451" y="710" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PR 随机基线 = 0.01</text>
+  <rect x="451" y="731" width="51.839999999999996" height="17" rx="0" fill="#287F80" id="g71" />
+  <rect x="502.84" y="731" width="236.16" height="17" rx="0" fill="#BE6F60" id="g72" />
+  <text id="t39" x="451" y="778" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">9 个真阳性</text>
+  <text id="t40" x="739" y="778" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">41/50 = 82% 假警报</text>
+  <rect x="845" y="270" width="670" height="89" rx="12" fill="#F7ECE8" id="g75" />
+  <text id="t41" x="865" y="303" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全集先筛 Top K / 缩放 → CV</text>
+  <text id="t42" x="865" y="335" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">评估折的信息提前进入特征选择或预处理，造成数据泄漏。</text>
+  <rect x="845" y="380" width="670" height="277" rx="12" fill="#E8F3F0" id="g78" />
+  <text id="t43" x="865" y="415" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Outer Fold｜每次划分外层训练折与测试折</text>
+  <rect x="865" y="436" width="438" height="99" rx="8" fill="#FFFFFF" stroke="#DFE7EC" id="g80" />
+  <text id="t44" x="882" y="465" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">外层训练折  →  Inner CV 调参</text>
+  <rect x="881" y="484" width="84" height="35" rx="7" fill="#E8F3F0" id="g82" />
+  <text id="t45" x="923" y="507" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Impute</text>
+  <text id="t46" x="975" y="507" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">→</text>
+  <rect x="986" y="484" width="84" height="35" rx="7" fill="#E8F3F0" id="g85" />
+  <text id="t47" x="1028" y="507" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Scale</text>
+  <text id="t48" x="1080" y="507" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">→</text>
+  <rect x="1091" y="484" width="84" height="35" rx="7" fill="#E8F3F0" id="g88" />
+  <text id="t49" x="1133" y="507" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Select</text>
+  <text id="t50" x="1185" y="507" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">→</text>
+  <rect x="1196" y="484" width="84" height="35" rx="7" fill="#E8F3F0" id="g91" />
+  <text id="t51" x="1238" y="507" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Model</text>
+  <rect x="1324" y="436" width="171" height="99" rx="8" fill="#EBF1F7" stroke="#DFE7EC" id="g93" />
+  <text id="t52" x="1409.5" y="475" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">外层测试折</text>
+  <text id="t53" x="1409.5" y="508" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">留待最终评估</text>
+  <line x1="1084" y1="536" x2="1084" y2="556" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g96" />
+  <line x1="1409" y1="536" x2="1409" y2="556" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g97" />
+  <rect x="865" y="560" width="438" height="49" rx="8" fill="#FFFFFF" stroke="#DFE7EC" id="g98" />
+  <text id="t54" x="1084" y="590" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">用最佳参数在整个外层训练折重拟合</text>
+  <line x1="1305" y1="584" x2="1322" y2="584" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g100" />
+  <rect x="1324" y="560" width="171" height="49" rx="8" fill="#527DA6" id="g101" />
+  <text id="t55" x="1409.5" y="590" fill="#FFFFFF" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">预测与评估</text>
+  <text id="t56" x="867" y="638" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每个内层验证折只应用其对应训练折拟合的流水线。</text>
+  <rect x="845" y="681" width="326" height="123" rx="12" fill="#EBF1F7" id="g104" />
+  <text id="t57" x="865" y="714" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Confounder｜混杂因子</text>
+  <text id="t58" x="865" y="746" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">X ← Z → Y</text>
+  <text id="t59" x="865" y="776" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">控制 Z，阻断混杂路径。</text>
+  <rect x="1189" y="681" width="326" height="123" rx="12" fill="#F6F0E3" id="g108" />
+  <text id="t60" x="1209" y="714" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Collider｜对撞因子</text>
+  <text id="t61" x="1209" y="746" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">X → C ← Y</text>
+  <text id="t62" x="1209" y="776" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">控制 C 会引入虚假相关。</text>
+  <line x1="48" y1="887" x2="1552" y2="887" stroke="#DFE7EC" stroke-width="1.5" id="g112" />
+  <text id="t63" x="54" y="921" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">散点对应一个阈值。虚线是随机基线；曲线面积需要全阈值预测结果。</text>
+</svg>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1095" viewBox="0 0 1600 1095" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;nodes&quot;:{&quot;Z&quot;:&quot;genetic instrument&quot;,&quot;X&quot;:&quot;exposure&quot;,&quot;Y&quot;:&quot;outcome&quot;,&quot;U&quot;:&quot;confounders&quot;},&quot;dag_edges&quot;:[[&quot;Z&quot;,&quot;X&quot;],[&quot;X&quot;,&quot;Y&quot;],[&quot;U&quot;,&quot;X&quot;],[&quot;U&quot;,&quot;Y&quot;]],&quot;assumptions&quot;:{&quot;IV1&quot;:{&quot;name&quot;:&quot;relevance&quot;,&quot;edge&quot;:[&quot;Z&quot;,&quot;X&quot;],&quot;F&quot;:{&quot;operator&quot;:&quot;&gt;&quot;,&quot;threshold&quot;:10,&quot;role&quot;:&quot;diagnostic rule of thumb&quot;},&quot;F_approximation&quot;:&quot;(beta_ZX / SE_ZX)^2&quot;},&quot;IV2&quot;:{&quot;name&quot;:&quot;independence&quot;,&quot;independent&quot;:[&quot;Z&quot;,&quot;U&quot;],&quot;threats&quot;:[&quot;population stratification&quot;,&quot;assortative mating&quot;,&quot;dynastic effects&quot;]},&quot;IV3&quot;:{&quot;name&quot;:&quot;exclusion restriction&quot;,&quot;permitted_path&quot;:[&quot;Z&quot;,&quot;X&quot;,&quot;Y&quot;],&quot;excluded_horizontal_pleiotropy&quot;:[&quot;Z&quot;,&quot;Y&quot;]}},&quot;alternative_direction&quot;:[&quot;Y&quot;,&quot;X&quot;],&quot;method_scope&quot;:{&quot;Two-sample MR&quot;:&quot;multiple independent SNPs, exposure effect&quot;,&quot;SMR + HEIDI&quot;:&quot;cis locus, test for heterogeneity compatible with LD linkage&quot;,&quot;coloc&quot;:&quot;cis locus, posterior support for a shared causal variant&quot;}}">
+  <title id="title">孟德尔随机化的三条工具变量假设</title>
+  <desc id="desc">用遗传工具 Z 锚定暴露 X 的效应，并区分全基因组工具整合与单基因座核查。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1095" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">孟德尔随机化的三条工具变量假设</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用遗传工具 Z 锚定暴露 X 的效应，并区分全基因组工具整合与单基因座核查。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="847" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="847" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">因果 DAG  ·  合法路径与假设违背</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实线为主模型；红色虚线表示需排除的水平多效旁路。</text>
+  <rect x="812" y="162" width="740" height="847" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="847" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Two-sample MR 与单基因座方法</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">前者汇总独立工具，后者检验局部信号是否共享变体。</text>
+  <rect x="319" y="268" width="184" height="53" rx="9" fill="#F6F0E3" id="g18" />
+  <text id="t9" x="411.0" y="301.1" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U  混杂因素</text>
+  <rect x="85" y="424" width="165" height="60" rx="9" fill="#EBF1F7" id="g20" />
+  <text id="t10" x="167.5" y="460.6" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Z  遗传工具</text>
+  <rect x="330" y="424" width="165" height="60" rx="9" fill="#E8F3F0" id="g22" />
+  <text id="t11" x="412.5" y="460.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">X  暴露</text>
+  <rect x="575" y="424" width="165" height="60" rx="9" fill="#E8F3F0" id="g24" />
+  <text id="t12" x="657.5" y="460.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Y  结局</text>
+  <path d="M 411.000,324.000 L 411.000,419.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g26" />
+  <path d="M 490.000,325.000 L 641.000,418.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g27" />
+  <path d="M 255.000,454.000 L 325.000,454.000" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g28" />
+  <path d="M 499.000,454.000 L 570.000,454.000" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g29" />
+  <text id="t13" x="288" y="403" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">IV1</text>
+  <text id="t14" x="532" y="403" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">垂直介导</text>
+  <text id="t15" x="94" y="340" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">IV2   Z ⟂ U</text>
+  <path d="M 167 490 V 529 H 659 V 490" stroke="#BE6F60" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#arrCoral)" id="g33" />
+  <text id="t16" x="412" y="561" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">IV3   排除 Z → Y 水平多效</text>
+  <rect x="85" y="589" width="666" height="103" rx="12" fill="#EBF1F7" id="g35" />
+  <text id="t17" x="105" y="622" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">IV1  相关性｜工具与暴露相关</text>
+  <text id="t18" x="105" y="654" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">F ≈ (β̂_ZX / SE_ZX)²，F &gt; 10 是弱工具的经验诊断阈值。</text>
+  <rect x="85" y="709" width="666" height="109" rx="12" fill="#F6F0E3" id="g38" />
+  <text id="t19" x="105" y="742" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">IV2  独立性｜工具独立于混杂因素</text>
+  <text id="t20" x="105" y="774" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检查群体分层、选型交配和王朝遗传效应。</text>
+  <rect x="85" y="835" width="666" height="125" rx="12" fill="#F7ECE8" id="g41" />
+  <text id="t21" x="105" y="868" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">IV3  排他性｜Z 只能通过 X 影响 Y</text>
+  <text id="t22" x="105" y="900" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">垂直介导路径为 Z → X → Y。</text>
+  <text id="t23" x="105" y="930" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">另查反向因果 Y → X；用 Steiger 核对方向。</text>
+  <rect x="845" y="268" width="671" height="321" rx="12" fill="#EBF1F7" id="g45" />
+  <text id="t24" x="865" y="301" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Two-sample MR  ·  跨基因座估计暴露效应</text>
+  <text id="t25" x="865" y="333" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从暴露 GWAS 构建多个独立、非连锁 SNP 工具。</text>
+  <text id="t26" x="865" y="363" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合结局 GWAS 效应，以 IVW 等方法汇总。</text>
+  <rect x="936" y="398" width="128" height="43" rx="9" fill="#FFFFFF" id="g49" />
+  <text id="t27" x="1000.0" y="425.44" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SNP 1</text>
+  <line x1="1000" y1="446" x2="1000" y2="466" stroke="#596B79" stroke-width="1.8" id="g51" />
+  <rect x="1116" y="398" width="128" height="43" rx="9" fill="#FFFFFF" id="g52" />
+  <text id="t28" x="1180.0" y="425.44" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SNP 2</text>
+  <line x1="1180" y1="446" x2="1180" y2="466" stroke="#596B79" stroke-width="1.8" id="g54" />
+  <rect x="1296" y="398" width="128" height="43" rx="9" fill="#FFFFFF" id="g55" />
+  <text id="t29" x="1360.0" y="425.44" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SNP 3…</text>
+  <line x1="1360" y1="446" x2="1360" y2="466" stroke="#596B79" stroke-width="1.8" id="g57" />
+  <line x1="1000" y1="466" x2="1360" y2="466" stroke="#596B79" stroke-width="1.8" id="g58" />
+  <path d="M 1180.000,466.000 L 1180.000,488.000" stroke="#596B79" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g59" />
+  <rect x="987" y="496" width="386" height="54" rx="9" fill="#FFFFFF" id="g60" />
+  <text id="t30" x="1180.0" y="529.6" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">聚合独立工具  →  暴露效应</text>
+  <rect x="845" y="614" width="671" height="346" rx="12" fill="#E8F3F0" id="g62" />
+  <text id="t31" x="865" y="647" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SMR + HEIDI / coloc  ·  单基因座核查</text>
+  <text id="t32" x="865" y="679" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">配对同一 cis 区域的分子 QTL 和结局 GWAS。</text>
+  <text id="t33" x="865" y="709" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 HEIDI 检查 LD 连锁解释；用 coloc 评估共享变体。</text>
+  <rect x="877" y="753" width="175" height="48" rx="9" fill="#FFFFFF" id="g66" />
+  <text id="t34" x="964.5" y="782.94" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">cis-eQTL</text>
+  <rect x="1307" y="753" width="175" height="48" rx="9" fill="#FFFFFF" id="g68" />
+  <text id="t35" x="1394.5" y="782.94" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">结局 GWAS</text>
+  <line x1="1059" y1="777" x2="1300" y2="777" stroke="#596B79" stroke-width="2" id="g70" />
+  <line x1="1090" y1="769" x2="1090" y2="785" stroke="#596B79" stroke-width="2" id="g71" />
+  <line x1="1140" y1="769" x2="1140" y2="785" stroke="#596B79" stroke-width="2" id="g72" />
+  <line x1="1180" y1="769" x2="1180" y2="785" stroke="#287F80" stroke-width="4" id="g73" />
+  <line x1="1230" y1="769" x2="1230" y2="785" stroke="#596B79" stroke-width="2" id="g74" />
+  <line x1="1270" y1="769" x2="1270" y2="785" stroke="#596B79" stroke-width="2" id="g75" />
+  <text id="t36" x="1180" y="833" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">位点核查  ·  同一变体 vs 相邻连锁信号</text>
+  <text id="t37" x="1180" y="900" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同一 cis 区域内的相关 SNP 需显式处理 LD。</text>
+  <line x1="48" y1="1027" x2="1552" y2="1027" stroke="#DFE7EC" stroke-width="1.5" id="g78" />
+  <text id="t38" x="54" y="1061" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共享变体支持两个关联信号来自同一位点；因果解释还依赖工具假设与敏感性分析。</text>
+</svg>

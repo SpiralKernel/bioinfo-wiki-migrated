@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="925" viewBox="0 0 1600 925" role="img" aria-labelledby="title desc" data-model="{&quot;h2&quot;:0.25,&quot;repeatability&quot;:0.5,&quot;V_P_normalized&quot;:1,&quot;V_A_over_V_P&quot;:0.25,&quot;V_D_plus_V_I_plus_V_PE_over_V_P&quot;:0.25,&quot;V_TE_over_V_P&quot;:0.5,&quot;V_PE_over_V_P&quot;:null,&quot;V_D_plus_V_I_over_V_P&quot;:null,&quot;H2&quot;:null,&quot;H2_bounds&quot;:[0.25,0.5],&quot;m&quot;:[1,2,3,4,5,6,7,8,9,10],&quot;h2_mean&quot;:[0.25,0.3333333333333333,0.375,0.4,0.4166666666666667,0.42857142857142855,0.4375,0.4444444444444444,0.45,0.45454545454545453],&quot;h2_mean_exact&quot;:[&quot;1/4&quot;,&quot;1/3&quot;,&quot;3/8&quot;,&quot;2/5&quot;,&quot;5/12&quot;,&quot;3/7&quot;,&quot;7/16&quot;,&quot;4/9&quot;,&quot;9/20&quot;,&quot;5/11&quot;],&quot;h2_mean_limit&quot;:0.5,&quot;V_TE_over_V_P_at_m4&quot;:0.125}">
+  <title id="title">遗传力、重复力与永久环境效应</title>
+  <desc id="desc">同一个体的记录取平均，只能削减临时误差；永久环境仍是重复记录共享的变异。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="925" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">遗传力、重复力与永久环境效应</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个体的记录取平均，只能削减临时误差；永久环境仍是重复记录共享的变异。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="665" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="665" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单次表型的方差阶梯</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以 V_P 为分母；非加性遗传与永久环境的内部比例未给定</text>
+  <rect x="812" y="162" width="740" height="665" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="665" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多次记录均值的狭义遗传力</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">h²_mean = h² / [r + (1 − r)/m]</text>
+  <rect x="86" y="301" width="166" height="56" rx="0" fill="#E8F3F0" id="g18" />
+  <rect x="252" y="301" width="83" height="56" rx="0" fill="#EBF1F7" id="g19" />
+  <rect x="335" y="301" width="83" height="56" rx="0" fill="#F6F0E3" id="g20" />
+  <rect x="418" y="301" width="332" height="56" rx="0" fill="#F7ECE8" id="g21" />
+  <text id="t9" x="169" y="336" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">V_A</text>
+  <text id="t10" x="293" y="336" fill="#527DA6" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">V_D + V_I</text>
+  <text id="t11" x="376" y="336" fill="#AA853D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">V_PE</text>
+  <text id="t12" x="584" y="336" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">V_TE = 0.50 V_P</text>
+  <line x1="335" y1="300" x2="335" y2="358" stroke="#596B79" stroke-width="1.5" stroke-dasharray="4 4" id="g26" />
+  <line x1="252" y1="375" x2="418" y2="375" stroke="#596B79" stroke-width="2" id="g27" />
+  <line x1="252" y1="370" x2="252" y2="380" stroke="#596B79" stroke-width="2" id="g28" />
+  <line x1="418" y1="370" x2="418" y2="380" stroke="#596B79" stroke-width="2" id="g29" />
+  <text id="t13" x="252" y="405" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两项合计 0.25 V_P</text>
+  <line x1="86" y1="425" x2="252" y2="425" stroke="#287F80" stroke-width="2" id="g31" />
+  <line x1="86" y1="420" x2="86" y2="430" stroke="#287F80" stroke-width="2" id="g32" />
+  <line x1="252" y1="420" x2="252" y2="430" stroke="#287F80" stroke-width="2" id="g33" />
+  <text id="t14" x="86" y="455" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">狭义 h² = V_A / V_P = 0.25</text>
+  <line x1="86" y1="488" x2="335" y2="488" stroke="#527DA6" stroke-width="2" id="g35" />
+  <line x1="86" y1="483" x2="86" y2="493" stroke="#527DA6" stroke-width="2" id="g36" />
+  <line x1="335" y1="483" x2="335" y2="493" stroke="#527DA6" stroke-width="2" id="g37" />
+  <text id="t15" x="86" y="518" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">广义 H² = (V_A + V_D + V_I) / V_P</text>
+  <line x1="86" y1="551" x2="418" y2="551" stroke="#AA853D" stroke-width="2" id="g39" />
+  <line x1="86" y1="546" x2="86" y2="556" stroke="#AA853D" stroke-width="2" id="g40" />
+  <line x1="418" y1="546" x2="418" y2="556" stroke="#AA853D" stroke-width="2" id="g41" />
+  <text id="t16" x="86" y="581" fill="#AA853D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">重复力 r = (V_G + V_PE) / V_P = 0.50</text>
+  <text id="t17" x="86" y="621" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">0.25（h²）≤ H² ≤ 0.50（r）≤ 1</text>
+  <rect x="86" y="657" width="664" height="135" rx="12" fill="#F7ECE8" id="g44" />
+  <text id="t18" x="106" y="690" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">若估计出 h² &gt; r，先检查数据与模型</text>
+  <text id="t19" x="106" y="722" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">中间两段的分界仅为示意；本例未指定 H² 的数值。</text>
+  <text id="t20" x="106" y="752" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">V_PE 是永久环境，不计入狭义或广义遗传力。</text>
+  <text id="t21" x="907" y="277" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">均值遗传力 h²_mean</text>
+  <line x1="907" y1="561.0" x2="1470" y2="561.0" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t22" x="892" y="567.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="907" y1="485.11764705882354" x2="1470" y2="485.11764705882354" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
+  <text id="t23" x="892" y="491.11764705882354" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+  <line x1="907" y1="409.2352941176471" x2="1470" y2="409.2352941176471" stroke="#DFE7EC" stroke-width="1.5" id="g53" />
+  <text id="t24" x="892" y="415.2352941176471" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.4</text>
+  <line x1="907" y1="333.3529411764706" x2="1470" y2="333.3529411764706" stroke="#DFE7EC" stroke-width="1.5" id="g55" />
+  <text id="t25" x="892" y="339.3529411764706" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="927.3144329896908" y1="561" x2="927.3144329896908" y2="567" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <text id="t26" x="927.3144329896908" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="985.3556701030927" y1="561" x2="985.3556701030927" y2="567" stroke="#596B79" stroke-width="1.5" id="g59" />
+  <text id="t27" x="985.3556701030927" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="1043.3969072164948" y1="561" x2="1043.3969072164948" y2="567" stroke="#596B79" stroke-width="1.5" id="g61" />
+  <text id="t28" x="1043.3969072164948" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="1101.4381443298969" y1="561" x2="1101.4381443298969" y2="567" stroke="#596B79" stroke-width="1.5" id="g63" />
+  <text id="t29" x="1101.4381443298969" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="1159.479381443299" y1="561" x2="1159.479381443299" y2="567" stroke="#596B79" stroke-width="1.5" id="g65" />
+  <text id="t30" x="1159.479381443299" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1217.520618556701" y1="561" x2="1217.520618556701" y2="567" stroke="#596B79" stroke-width="1.5" id="g67" />
+  <text id="t31" x="1217.520618556701" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="1275.5618556701031" y1="561" x2="1275.5618556701031" y2="567" stroke="#596B79" stroke-width="1.5" id="g69" />
+  <text id="t32" x="1275.5618556701031" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">7</text>
+  <line x1="1333.6030927835052" y1="561" x2="1333.6030927835052" y2="567" stroke="#596B79" stroke-width="1.5" id="g71" />
+  <text id="t33" x="1333.6030927835052" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <line x1="1391.6443298969073" y1="561" x2="1391.6443298969073" y2="567" stroke="#596B79" stroke-width="1.5" id="g73" />
+  <text id="t34" x="1391.6443298969073" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">9</text>
+  <line x1="1449.6855670103093" y1="561" x2="1449.6855670103093" y2="567" stroke="#596B79" stroke-width="1.5" id="g75" />
+  <text id="t35" x="1449.6855670103093" y="591" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="907" y1="303" x2="907" y2="561" stroke="#596B79" stroke-width="1.5" id="g77" />
+  <line x1="907" y1="561" x2="1470" y2="561" stroke="#596B79" stroke-width="1.5" id="g78" />
+  <text id="t36" x="1188.5" y="626" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">测量次数 m</text>
+  <line x1="907" y1="333.3529411764706" x2="1470" y2="333.3529411764706" stroke="#AA853D" stroke-width="2" stroke-dasharray="7 5" id="g80" />
+  <text id="t37" x="1468" y="323.3529411764706" fill="#AA853D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">m → ∞：0.50</text>
+  <path d="M 927.314,523.059 L 985.356,459.824 L 1043.397,428.206 L 1101.438,409.235 L 1159.479,396.588 L 1217.521,387.555 L 1275.562,380.779 L 1333.603,375.510 L 1391.644,371.294 L 1449.686,367.845" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g82" />
+  <circle cx="927.3144329896908" cy="523.0588235294118" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g83" />
+  <circle cx="985.3556701030927" cy="459.82352941176475" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g84" />
+  <circle cx="1043.3969072164948" cy="428.2058823529412" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g85" />
+  <circle cx="1101.4381443298969" cy="409.2352941176471" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g86" />
+  <circle cx="1159.479381443299" cy="396.5882352941177" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g87" />
+  <circle cx="1217.520618556701" cy="387.55462184873954" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g88" />
+  <circle cx="1275.5618556701031" cy="380.7794117647059" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g89" />
+  <circle cx="1333.6030927835052" cy="375.5098039215687" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g90" />
+  <circle cx="1391.6443298969073" cy="371.29411764705884" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g91" />
+  <circle cx="1449.6855670103093" cy="367.8449197860963" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g92" />
+  <text id="t38" x="942.3144329896908" y="546.0588235294118" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">0.25</text>
+  <text id="t39" x="1101.4381443298969" y="390.2352941176471" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.40</text>
+  <text id="t40" x="1449.6855670103093" y="400.8449197860963" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">0.4545…</text>
+  <rect x="845" y="657" width="673" height="135" rx="12" fill="#E8F3F0" id="g96" />
+  <text id="t41" x="865" y="690" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4 次记录：临时方差降至 0.50 / 4 = 0.125 V_P</text>
+  <text id="t42" x="865" y="722" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">V_PE 不随 m 增加而减少，均值遗传力最终趋近 0.50。</text>
+  <text id="t43" x="865" y="752" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">选种提取加性项 â，不把永久环境的预测值并入 EBV。</text>
+  <line x1="48" y1="857" x2="1552" y2="857" stroke="#DFE7EC" stroke-width="1.5" id="g100" />
+  <text id="t44" x="54" y="891" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">遗传力是群体层面的方差占比，不是单个个体的表型由遗传决定的百分比。</text>
+</svg>

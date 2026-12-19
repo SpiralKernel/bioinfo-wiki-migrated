@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc" data-model="{&quot;alignment&quot;:{&quot;schematic&quot;:true,&quot;distances_A&quot;:[0.5,0.5,0.5,0.5,10.0],&quot;core_residues&quot;:[1,2,3,4],&quot;tail_residue&quot;:5,&quot;tail_terminus&quot;:&quot;C&quot;,&quot;tail_label&quot;:&quot;位点 5 (C 端柔性示例)&quot;,&quot;pixels_per_A&quot;:20,&quot;same_superposition_for_both_scores&quot;:true,&quot;optimal_superpositions_can_differ&quot;:true},&quot;rmsd&quot;:{&quot;objective&quot;:&quot;minimize&quot;,&quot;square_terms_A2&quot;:[0.25,0.25,0.25,0.25,100.0],&quot;sum_A2&quot;:101.0,&quot;mean_A2&quot;:20.2,&quot;rmsd_A&quot;:4.494441010848846,&quot;displayed_A&quot;:4.4944},&quot;tm_score&quot;:{&quot;objective&quot;:&quot;maximize&quot;,&quot;toy_example&quot;:true,&quot;d0_A&quot;:2.0,&quot;residue_count&quot;:5,&quot;contributions&quot;:[0.9411764705882353,0.9411764705882353,0.9411764705882353,0.9411764705882353,0.038461538461538464],&quot;tail_contribution&quot;:0.0385,&quot;score&quot;:0.7606334841628959,&quot;displayed_score&quot;:0.7606,&quot;fold_threshold_scope&quot;:&quot;standard full-length length-normalized TM-score only&quot;,&quot;fold_thresholds_apply_to_toy_example&quot;:false,&quot;random_fold&quot;:{&quot;op&quot;:&quot;&lt;&quot;,&quot;value&quot;:0.17},&quot;same_fold&quot;:{&quot;op&quot;:&quot;&gt;&quot;,&quot;value&quot;:0.5}},&quot;gdt_ts&quot;:{&quot;independent_example&quot;:true,&quot;cutoffs_A&quot;:[1,2,4,8],&quot;hit_pct&quot;:[60,80,80,100],&quot;score_pct&quot;:80.0}}">
+  <title id="title">同一次结构叠加，RMSD 与 TM-score 为何不同？</title>
+  <desc id="desc">最小化 RMSD 与最大化 TM-score 的目标不同，最优叠合也可能不同。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1050" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一次结构叠加，RMSD 与 TM-score 为何不同？</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">最小化 RMSD 与最大化 TM-score 的目标不同，最优叠合也可能不同。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="780" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="780" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">五个 Cα 位点的叠加</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">虚线连接预测骨架，实线连接参考骨架</text>
+  <rect x="812" y="162" width="740" height="780" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="780" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">逐残基贡献与总分</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两组柱的量纲和刻度分别标注</text>
+  <line x1="103" y1="273" x2="130" y2="273" stroke="#287F80" stroke-width="3.5" id="g18" />
+  <text id="t9" x="141" y="279" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">参考结构</text>
+  <line x1="309" y1="273" x2="336" y2="273" stroke="#527DA6" stroke-width="3.5" stroke-dasharray="9 6" id="g20" />
+  <text id="t10" x="347" y="279" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">预测结构</text>
+  <path d="M 147.000,470.000 L 258.000,417.000 L 369.000,458.000 L 480.000,407.000 L 653.000,561.000" stroke="#287F80" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g22" />
+  <path d="M 147.000,460.000 L 258.000,407.000 L 369.000,448.000 L 480.000,397.000 L 653.000,361.000" stroke="#527DA6" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6" id="g23" />
+  <line x1="147" y1="460.0" x2="147" y2="470" stroke="#BE6F60" stroke-width="2" stroke-dasharray="4 4" id="g24" />
+  <circle cx="147" cy="470" r="4.7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.2" id="g25" />
+  <circle cx="147" cy="460.0" r="4.7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.2" id="g26" />
+  <text id="t11" x="147" y="505" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <line x1="258" y1="407.0" x2="258" y2="417" stroke="#BE6F60" stroke-width="2" stroke-dasharray="4 4" id="g28" />
+  <circle cx="258" cy="417" r="4.7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.2" id="g29" />
+  <circle cx="258" cy="407.0" r="4.7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.2" id="g30" />
+  <text id="t12" x="258" y="452" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <line x1="369" y1="448.0" x2="369" y2="458" stroke="#BE6F60" stroke-width="2" stroke-dasharray="4 4" id="g32" />
+  <circle cx="369" cy="458" r="4.7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.2" id="g33" />
+  <circle cx="369" cy="448.0" r="4.7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.2" id="g34" />
+  <text id="t13" x="369" y="493" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <line x1="480" y1="397.0" x2="480" y2="407" stroke="#BE6F60" stroke-width="2" stroke-dasharray="4 4" id="g36" />
+  <circle cx="480" cy="407" r="4.7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.2" id="g37" />
+  <circle cx="480" cy="397.0" r="4.7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.2" id="g38" />
+  <text id="t14" x="480" y="442" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <circle cx="653" cy="561" r="4.7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.2" id="g40" />
+  <circle cx="653" cy="361.0" r="4.7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.2" id="g41" />
+  <line x1="666" y1="561" x2="718" y2="561" stroke="#BE6F60" stroke-width="1.7" id="g42" />
+  <line x1="666" y1="361.0" x2="718" y2="361.0" stroke="#BE6F60" stroke-width="1.7" id="g43" />
+  <line x1="713" y1="361.0" x2="713" y2="561" stroke="#BE6F60" stroke-width="1.7" id="g44" />
+  <text id="t15" x="698" y="450" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">10.0 Å</text>
+  <text id="t16" x="741" y="605" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">位点 5 (C 端柔性示例)</text>
+  <rect x="82" y="638" width="672" height="45" rx="5" fill="#EBF1F7" id="g47" />
+  <text id="t17" x="163.5" y="667.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Cα 位点</text>
+  <text id="t18" x="291.5" y="667.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t19" x="384.5" y="667.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <text id="t20" x="477.5" y="667.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <text id="t21" x="570.5" y="667.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <text id="t22" x="685.5" y="667.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">5 · C 端</text>
+  <rect x="82" y="685" width="672" height="45" rx="5" fill="#F2F6F7" id="g54" />
+  <text id="t23" x="163.5" y="714.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">距离 dᵢ（Å）</text>
+  <text id="t24" x="291.5" y="714.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <text id="t25" x="384.5" y="714.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <text id="t26" x="477.5" y="714.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <text id="t27" x="570.5" y="714.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <text id="t28" x="685.5" y="714.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10.0</text>
+  <rect x="82" y="773" width="672" height="113" rx="12" fill="#E8F3F0" id="g61" />
+  <text id="t29" x="102" y="806" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">四个核心位点均只偏离 0.5 Å</text>
+  <text id="t30" x="102" y="838" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">此图的竖直位移按比例绘制，10.0 Å 是 0.5 Å 的 20 倍。</text>
+  <text id="t31" x="102" y="868" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">横向位置仅用于展开骨架。</text>
+  <text id="t32" x="846" y="286" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位点</text>
+  <text id="t33" x="927" y="286" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">平方项 dᵢ²（Å²）</text>
+  <text id="t34" x="1231" y="286" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1 / [1 + (dᵢ / d₀)²]</text>
+  <line x1="927" y1="325" x2="1115" y2="325" stroke="#DFE7EC" stroke-width="1.4" id="g68" />
+  <line x1="927" y1="321" x2="927" y2="329" stroke="#596B79" stroke-width="1" id="g69" />
+  <text id="t35" x="927" y="351" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1021" y1="321" x2="1021" y2="329" stroke="#596B79" stroke-width="1" id="g71" />
+  <text id="t36" x="1021" y="351" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="1115" y1="321" x2="1115" y2="329" stroke="#596B79" stroke-width="1" id="g73" />
+  <text id="t37" x="1115" y="351" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="1231" y1="325" x2="1419" y2="325" stroke="#DFE7EC" stroke-width="1.4" id="g75" />
+  <line x1="1231" y1="321" x2="1231" y2="329" stroke="#596B79" stroke-width="1" id="g76" />
+  <text id="t38" x="1231" y="351" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1325" y1="321" x2="1325" y2="329" stroke="#596B79" stroke-width="1" id="g78" />
+  <text id="t39" x="1325" y="351" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="1419" y1="321" x2="1419" y2="329" stroke="#596B79" stroke-width="1" id="g80" />
+  <text id="t40" x="1419" y="351" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <rect x="846" y="371" width="672" height="36" rx="5" fill="#F4F7F8" id="g82" />
+  <text id="t41" x="866" y="395" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <rect x="927" y="383" width="0.47000000000000003" height="12" rx="0" fill="#BE6F60" id="g84" />
+  <text id="t42" x="1129" y="395" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.25</text>
+  <rect x="1231" y="383" width="176.94117647058823" height="12" rx="0" fill="#287F80" id="g86" />
+  <text id="t43" x="1433" y="395" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.9412</text>
+  <rect x="846" y="413" width="672" height="36" rx="5" fill="#F4F7F8" id="g88" />
+  <text id="t44" x="866" y="437" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <rect x="927" y="425" width="0.47000000000000003" height="12" rx="0" fill="#BE6F60" id="g90" />
+  <text id="t45" x="1129" y="437" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.25</text>
+  <rect x="1231" y="425" width="176.94117647058823" height="12" rx="0" fill="#287F80" id="g92" />
+  <text id="t46" x="1433" y="437" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.9412</text>
+  <rect x="846" y="455" width="672" height="36" rx="5" fill="#F4F7F8" id="g94" />
+  <text id="t47" x="866" y="479" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <rect x="927" y="467" width="0.47000000000000003" height="12" rx="0" fill="#BE6F60" id="g96" />
+  <text id="t48" x="1129" y="479" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.25</text>
+  <rect x="1231" y="467" width="176.94117647058823" height="12" rx="0" fill="#287F80" id="g98" />
+  <text id="t49" x="1433" y="479" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.9412</text>
+  <rect x="846" y="497" width="672" height="36" rx="5" fill="#F4F7F8" id="g100" />
+  <text id="t50" x="866" y="521" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <rect x="927" y="509" width="0.47000000000000003" height="12" rx="0" fill="#BE6F60" id="g102" />
+  <text id="t51" x="1129" y="521" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.25</text>
+  <rect x="1231" y="509" width="176.94117647058823" height="12" rx="0" fill="#287F80" id="g104" />
+  <text id="t52" x="1433" y="521" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.9412</text>
+  <rect x="846" y="539" width="672" height="36" rx="5" fill="#F7ECE8" id="g106" />
+  <text id="t53" x="866" y="563" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">5</text>
+  <rect x="927" y="551" width="188.0" height="12" rx="0" fill="#BE6F60" id="g108" />
+  <text id="t54" x="1129" y="563" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100.0</text>
+  <rect x="1231" y="551" width="7.230769230769231" height="12" rx="0" fill="#287F80" id="g110" />
+  <text id="t55" x="1433" y="563" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">0.0385</text>
+  <text id="t56" x="846" y="616" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RMSD = √[(4 × 0.25 + 100.0) / 5] = 4.4944 Å</text>
+  <text id="t57" x="846" y="657" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TM-score 算例： (4 × 0.9412 + 0.0385) / 5 ≈ 0.7606</text>
+  <rect x="846" y="690" width="672" height="113" rx="12" fill="#EBF1F7" id="g114" />
+  <text id="t58" x="866" y="723" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GDT_TS = (60 + 80 + 80 + 100) / 4 = 80.0%</text>
+  <text id="t59" x="866" y="755" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">独立算例：1、2、4、8 Å 阈值分别命中 60%、80%、80%、100%。</text>
+  <rect x="846" y="819" width="672" height="87" rx="12" fill="#E8F3F0" id="g117" />
+  <text id="t60" x="866" y="852" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">标准 TM-score &gt; 0.50 支持同折叠</text>
+  <text id="t61" x="866" y="884" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">判据按全长归一化；标准分 &lt; 0.17 常见于随机配对。</text>
+  <line x1="48" y1="982" x2="1552" y2="982" stroke="#DFE7EC" stroke-width="1.5" id="g120" />
+  <text id="t62" x="54" y="1016" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">五残基算例固定 d₀ = 2.0 Å 并使用给定叠合，不套用同折叠判据。总分使用未舍入的贡献；GDT_TS 为独立算例。</text>
+</svg>

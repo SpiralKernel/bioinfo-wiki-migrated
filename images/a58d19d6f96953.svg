@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="925" viewBox="0 0 1600 925" role="img" aria-labelledby="title desc" data-model="{&quot;genes&quot;:[&quot;X&quot;,&quot;Y&quot;,&quot;Z&quot;],&quot;length_kb&quot;:[1,5,2],&quot;reads&quot;:[1000,1000,2000],&quot;total_reads&quot;:4000,&quot;rpk&quot;:[1000.0,200.0,1000.0],&quot;cpm&quot;:[250000.0,250000.0,500000.0],&quot;tpm&quot;:[454545.45454545453,90909.09090909091,454545.45454545453],&quot;tpm_sum&quot;:1000000.0,&quot;samples&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;counts&quot;:[[200,100],[200,100],[200,100],[200,500]],&quot;library_totals&quot;:[800,800],&quot;geometric_means&quot;:[141.4213562373095,141.4213562373095,141.4213562373095,316.22776601683796],&quot;ratios&quot;:[[1.414213562373095,0.7071067811865475],[1.414213562373095,0.7071067811865475],[1.414213562373095,0.7071067811865475],[0.6324555320336758,1.5811388300841895]],&quot;size_factors&quot;:[1.414213562373095,0.7071067811865475],&quot;normalized&quot;:[[141.4213562373095,141.4213562373095],[141.4213562373095,141.4213562373095],[141.4213562373095,141.4213562373095],[141.4213562373095,707.1067811865476]],&quot;total_scaling_fc&quot;:[0.5,0.5,0.5,2.5],&quot;restored_fc&quot;:[1.0,1.0,1.0,5.0]}">
+  <title id="title">从读段计数到可比较的表达量</title>
+  <desc id="desc">基因长度影响同一样本内的丰度比较，文库组成影响跨样本的倍数估计。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="925" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从读段计数到可比较的表达量</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因长度影响同一样本内的丰度比较，文库组成影响跨样本的倍数估计</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="667" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="667" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CPM 与 TPM 的长度校正</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单个样本，共 4,000 reads</text>
+  <rect x="812" y="162" width="740" height="667" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="667" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相同总计数下的组成偏差</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两样本均为 800 reads，比较 B / A</text>
+  <rect x="82" y="269" width="671" height="47" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="117.0" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因</text>
+  <text id="t10" x="206.0" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">长度 / kb</text>
+  <text id="t11" x="317.0" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">reads</text>
+  <text id="t12" x="424.0" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RPK</text>
+  <text id="t13" x="540.0" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CPM</text>
+  <text id="t14" x="679.5" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TPM</text>
+  <rect x="82" y="318" width="671" height="47" rx="5" fill="#E8F3F0" id="g25" />
+  <text id="t15" x="117.0" y="348.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">X</text>
+  <text id="t16" x="206.0" y="348.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <text id="t17" x="317.0" y="348.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000</text>
+  <text id="t18" x="424.0" y="348.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000</text>
+  <text id="t19" x="540.0" y="348.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">250,000</text>
+  <text id="t20" x="679.5" y="348.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">454,545.5</text>
+  <rect x="82" y="367" width="671" height="47" rx="5" fill="#E8F3F0" id="g32" />
+  <text id="t21" x="117.0" y="397.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Y</text>
+  <text id="t22" x="206.0" y="397.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <text id="t23" x="317.0" y="397.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000</text>
+  <text id="t24" x="424.0" y="397.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <text id="t25" x="540.0" y="397.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">250,000</text>
+  <text id="t26" x="679.5" y="397.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">90,909.1</text>
+  <rect x="82" y="416" width="671" height="47" rx="5" fill="#F2F6F7" id="g39" />
+  <text id="t27" x="117.0" y="446.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Z</text>
+  <text id="t28" x="206.0" y="446.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <text id="t29" x="317.0" y="446.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2,000</text>
+  <text id="t30" x="424.0" y="446.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000</text>
+  <text id="t31" x="540.0" y="446.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">500,000</text>
+  <text id="t32" x="679.5" y="446.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">454,545.5</text>
+  <text id="t33" x="85" y="509" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CPM = reads / 4,000 × 10⁶</text>
+  <text id="t34" x="85" y="555" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TPM = (reads / 有效长度) / 2,200 × 10⁶</text>
+  <text id="t35" x="85" y="601" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按本例的长度校正，X : Y 从 1 : 1 恢复为 5 : 1。</text>
+  <rect x="82" y="657" width="672" height="127" rx="12" fill="#F7ECE8" id="g49" />
+  <text id="t36" x="102" y="690" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">sum(TPM) = 10⁶  ·  封闭总和</text>
+  <text id="t37" x="102" y="722" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">个别基因占比升高会挤压其他基因的相对份额。</text>
+  <text id="t38" x="102" y="752" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">DESeq2 差异检验禁止直接输入 TPM。</text>
+  <rect x="845" y="269" width="673" height="49" rx="5" fill="#EBF1F7" id="g53" />
+  <text id="t39" x="896.5" y="300.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因</text>
+  <text id="t40" x="985.0" y="300.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t41" x="1059.0" y="300.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t42" x="1165.5" y="300.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">总和缩放</text>
+  <text id="t43" x="1322.5" y="300.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">归一化 A / B</text>
+  <text id="t44" x="1464.0" y="300.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">还原倍数</text>
+  <rect x="845" y="320" width="673" height="49" rx="5" fill="#E8F3F0" id="g60" />
+  <text id="t45" x="896.5" y="351.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G1–G3 各</text>
+  <text id="t46" x="985.0" y="351.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <text id="t47" x="1059.0" y="351.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <text id="t48" x="1165.5" y="351.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5×</text>
+  <text id="t49" x="1322.5" y="351.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">141.42 / 141.42</text>
+  <text id="t50" x="1464.0" y="351.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1×</text>
+  <rect x="845" y="371" width="673" height="49" rx="5" fill="#E8F3F0" id="g67" />
+  <text id="t51" x="896.5" y="402.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G4</text>
+  <text id="t52" x="985.0" y="402.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <text id="t53" x="1059.0" y="402.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">500</text>
+  <text id="t54" x="1165.5" y="402.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2.5×</text>
+  <text id="t55" x="1322.5" y="402.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">141.42 / 707.11</text>
+  <text id="t56" x="1464.0" y="402.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5×</text>
+  <text id="t57" x="849" y="454" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原始计数 A = (200, 200, 200, 200)</text>
+  <text id="t58" x="849" y="490" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原始计数 B = (100, 100, 100, 500)</text>
+  <text id="t59" x="849" y="545" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨样本几何均值  g = (141.42, 141.42, 141.42, 316.23)</text>
+  <text id="t60" x="849" y="586" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">各样本取 reads / g 的中位数，再以该因子除原始计数。</text>
+  <rect x="845" y="642" width="673" height="142" rx="12" fill="#E8F3F0" id="g78" />
+  <text id="t61" x="865" y="675" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DESeq2  median-of-ratios</text>
+  <text id="t62" x="865" y="707" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">大小因子  s_A = 1.4142，s_B = 0.7071</text>
+  <text id="t63" x="865" y="737" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以多数稳定基因为参照，恢复 G1–G3 的 1× 与 G4 的 5×。</text>
+  <line x1="48" y1="857" x2="1552" y2="857" stroke="#DFE7EC" stroke-width="1.5" id="g82" />
+  <text id="t64" x="54" y="891" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两组均为手算例。归一化计数可用于展示；负二项检验使用计数及其归一化偏移量。</text>
+</svg>

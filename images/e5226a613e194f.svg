@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;clr_example&quot;:{&quot;s1&quot;:[0.2,0.4,0.4],&quot;s2&quot;:[0.1,0.2,0.7],&quot;log_ratio_b_to_a&quot;:0.6931},&quot;immortal_time_window_days&quot;:90,&quot;deff_example&quot;:{&quot;clusters&quot;:6,&quot;m_per_cluster&quot;:100,&quot;nominal_n&quot;:600,&quot;icc&quot;:0.2,&quot;deff&quot;:20.8,&quot;effective_n&quot;:28.8}}">
+  <title id="title">高阶统计防线：CLR 比例不变、不朽时间偏倚与混合效应设计效应</title>
+  <desc id="desc">CLR 保持 1:2 菌比值 ln(2)=0.6931 恒定；忽视 6 患者×100 细胞相关性会令自由度虚高超 20 倍。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高阶统计防线：CLR 比例不变、不朽时间偏倚与混合效应设计效应</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CLR 保持 1:2 菌比值 ln(2)=0.6931 恒定；忽视 6 患者×100 细胞相关性会令自由度虚高超 20 倍</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单纯形 CLR 比例不变性与不朽时间偏倚（Immortal Time）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">静态分组把随访确诊前无死窗赠给治疗组制造 HR 假象</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">嵌套层级与 Kish 设计效应：DEFF = 1 + (m − 1) · ICC</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">6 名患者 × 100 颗细胞 (ICC=0.20) → 实际有效 N_eff ≈ 28.8</text>
+  <rect x="78" y="266" width="678" height="168" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CLR 尺度不变算例：A:B 比例从 (20%:40%) 变 (10%:20%)</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">菌 C 暴涨导致菌 A、B 表面百分比同时腰斩，但在 CLR 对数中心空间：</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CLR(B) − CLR(A) = ln(0.40/0.20) = ln(0.20/0.10) = ln(2) ≈ 0.6931 严格</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不变！</text>
+  <rect x="78" y="452" width="678" height="204" rx="12" fill="#F7ECE8" id="g23" />
+  <text id="t13" x="98" y="484" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生存分析陷阱：90 天“不朽时间偏倚”与曲线交叉违例</text>
+  <text id="t14" x="98" y="512" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若入组“靶向/二线治疗组”必须先活过 t₀ = 90 天检测期，拿静态分组从</text>
+  <text id="t15" x="98" y="538" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">t=0 起算等于</text>
+  <text id="t16" x="98" y="564" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  白送治疗组 90 天零死亡窗，可伪造出假 HR = 0.4！须改 Landmark (t₀ 起)</text>
+  <text id="t17" x="98" y="590" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">或时变 Cox；</text>
+  <text id="t18" x="98" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 拟合 Cox 必运行 cox.zph() 核验 Schoenfeld 残差；KM 曲线交叉禁用单一</text>
+  <text id="t19" x="98" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HR！</text>
+  <rect x="78" y="674" width="678" height="140" rx="12" fill="#E8F3F0" id="g31" />
+  <text id="t20" x="98" y="706" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">右删失（status=0）黄金规则</text>
+  <text id="t21" x="98" y="734" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绝不可直接删掉失访样本或当作在末次随访日死亡，只能纳入对应时刻风险集估</text>
+  <text id="t22" x="98" y="760" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">算概率。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g35" />
+  <text id="t23" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Kish DEFF = 1 + 99×0.20 = 20.8 ⇒ N_eff ≈ 28.8</text>
+  <text id="t24" x="956" y="340" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">样本统计自由度</text>
+  <line x1="956" y1="490.0" x2="1396" y2="490.0" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t25" x="941" y="496.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="956" y1="433.6363636363636" x2="1396" y2="433.6363636363636" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t26" x="941" y="439.6363636363636" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">300</text>
+  <line x1="956" y1="377.27272727272725" x2="1396" y2="377.27272727272725" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
+  <text id="t27" x="941" y="383.27272727272725" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">600</text>
+  <line x1="956" y1="366" x2="956" y2="490" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <line x1="956" y1="490" x2="1396" y2="490" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t28" x="1176.0" y="555" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="1029.3333333333333" y="377.27272727272725" width="88" height="112.72727272727275" rx="5" fill="#BE6F60" id="g47" />
+  <text id="t29" x="1073.3333333333333" y="368.27272727272725" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">600 (伪重复幻觉)</text>
+  <text id="t30" x="1073.3333333333333" y="513.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">直接逐细胞检验</text>
+  <rect x="1234.6666666666667" y="484.5890909090909" width="88" height="5.410909090909115" rx="5" fill="#287F80" id="g50" />
+  <text id="t31" x="1278.6666666666667" y="475.5890909090909" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">N_eff ≈ 28.8</text>
+  <text id="t32" x="1278.6666666666667" y="513.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ICC=0.20 实际自由度</text>
+  <rect x="842" y="570" width="678" height="124" rx="12" fill="#EBF1F7" id="g53" />
+  <text id="t33" x="862" y="602" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">线性混合效应模型 LMM 规范写法（lme4）</text>
+  <text id="t34" x="862" y="630" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">lmer(expr ~ group + age + (1 | patient_id))：群体均值作固定效应，患者基</text>
+  <text id="t35" x="862" y="656" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">线偏倚作随机截距。</text>
+  <rect x="842" y="710" width="678" height="104" rx="12" fill="#F4F7F8" id="g57" />
+  <text id="t36" x="862" y="742" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">患者数极少时（每组仅 2–4 人）优先 Pseudobulk</text>
+  <text id="t37" x="862" y="770" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随机截距自由度渐近仍可能乐观，稳健做法仍是先聚合成患者均值或患者总计数</text>
+  <text id="t38" x="862" y="796" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">再检验。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CLR 算例与 DEFF 公式经 Python 精确核验；不朽时间偏倚需在队列设计阶段即对齐随访时间零点。</text>
+</svg>

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260" role="img" aria-labelledby="title desc" data-benchmark="{&quot;truth&quot;: [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;], &quot;calls&quot;: [&quot;a&quot;, &quot;b&quot;, &quot;d&quot;], &quot;target&quot;: [[100, 900]], &quot;callable&quot;: [[200, 700], [800, 950]], &quot;confident&quot;: [[300, 850]], &quot;unknown_candidate&quot;: 880, &quot;evaluation&quot;: [[300, 850]], &quot;conditional_evaluation&quot;: [[300, 700], [800, 850]]}">
+  <title id="title">基准评估：先声明区域分母，再计算 TP、FP 与 FN</title>
+  <desc id="desc">研究目标区、样本可调用区和基准高置信区是三种不同边界；候选列表交集不能代替完整评估。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1260" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基准评估：先声明区域分母，再计算 TP、FP 与 FN</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">研究目标区、样本可调用区和基准高置信区是三种不同边界；候选列表交集不能代替完整评估</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="730" height="969" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="730" height="969" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">区域交叠，不是变异列表交集</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共享坐标轴；区间仅为合成示意，BED 为半开区间</text>
+  <line x1="92.0" y1="300" x2="730.0" y2="300" stroke="#596B79" stroke-width="1.5" id="g12" />
+  <line x1="92.0" y1="294" x2="92.0" y2="306" stroke="#596B79" stroke-width="1.5" id="g13" />
+  <text id="t6" x="92.0" y="281" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="219.60000000000002" y1="294" x2="219.60000000000002" y2="306" stroke="#596B79" stroke-width="1.5" id="g15" />
+  <text id="t7" x="219.60000000000002" y="281" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <line x1="347.20000000000005" y1="294" x2="347.20000000000005" y2="306" stroke="#596B79" stroke-width="1.5" id="g17" />
+  <text id="t8" x="347.20000000000005" y="281" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">400</text>
+  <line x1="474.8" y1="294" x2="474.8" y2="306" stroke="#596B79" stroke-width="1.5" id="g19" />
+  <text id="t9" x="474.8" y="281" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">600</text>
+  <line x1="602.4000000000001" y1="294" x2="602.4000000000001" y2="306" stroke="#596B79" stroke-width="1.5" id="g21" />
+  <text id="t10" x="602.4000000000001" y="281" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">800</text>
+  <line x1="730.0" y1="294" x2="730.0" y2="306" stroke="#596B79" stroke-width="1.5" id="g23" />
+  <text id="t11" x="730.0" y="281" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1000</text>
+  <text id="t12" x="91" y="346" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">研究目标区 T：想研究哪里</text>
+  <rect x="92.0" y="370" width="638.0" height="32" rx="6" fill="#E9EEF1" id="g26" />
+  <rect x="155.8" y="370" width="510.40000000000003" height="32" rx="5" fill="#25384B" id="g27" />
+  <text id="t13" x="91" y="470" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">样本可调用区 C：深度 / MAPQ 达标</text>
+  <rect x="92.0" y="494" width="638.0" height="32" rx="6" fill="#E9EEF1" id="g29" />
+  <rect x="219.60000000000002" y="494" width="319.0" height="32" rx="5" fill="#527DA6" id="g30" />
+  <rect x="602.4000000000001" y="494" width="95.7" height="32" rx="5" fill="#527DA6" id="g31" />
+  <text id="t14" x="91" y="594" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">基准高置信区 H：可判定真值的范围</text>
+  <rect x="92.0" y="618" width="638.0" height="32" rx="6" fill="#E9EEF1" id="g33" />
+  <rect x="283.4" y="618" width="350.90000000000003" height="32" rx="5" fill="#287F80" id="g34" />
+  <line x1="653.44" y1="400" x2="653.44" y2="674" stroke="#BE6F60" stroke-width="1.8" stroke-dasharray="5 4" id="g35" />
+  <path d="M 653.44 677 l 8 8 l -8 8 l -8 -8 Z" stroke="#BE6F60" stroke-width="1.5" fill="#BE6F60" stroke-linecap="round" stroke-linejoin="round" id="g36" />
+  <text id="t15" x="91" y="726" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">◆ 880：落在 T 与 C 内，却在 H 外</text>
+  <text id="t16" x="91" y="762" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">缺少可信真值 → 未知；不能直接计为 FP</text>
+  <rect x="89" y="800" width="648" height="281" rx="13" fill="#EDF4F3" id="g39" />
+  <text id="t17" x="109" y="836" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">先固定评估区域 E = T ∩ H</text>
+  <text id="t18" x="109" y="875" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">E 内真值若未检出，仍需计入 FN。</text>
+  <text id="t19" x="109" y="921" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若限定 E ∩ C：只是在可调用区内评估。</text>
+  <text id="t20" x="109" y="957" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">须同步报告可调用覆盖比例与区域定义，</text>
+  <text id="t21" x="109" y="991" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">否则低覆盖区域的漏检会被排除在分母外。</text>
+  <text id="t22" x="109" y="1042" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区域 BED 的交叠 ≠ 只比较共同检出的变异</text>
+  <rect x="804" y="162" width="748" height="969" rx="19" fill="#ECF1F3" id="g46" />
+  <rect x="804" y="158" width="748" height="969" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g47" />
+  <rect x="826" y="180" width="34" height="34" rx="9" fill="#25384B" id="g48" />
+  <text id="t23" x="843" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t24" x="876" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">交集完美假象：漏掉了谁？</text>
+  <text id="t25" x="828" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">右侧所有 a / b / c / d 均位于同一预先声明的 E 内</text>
+  <text id="t26" x="847" y="356" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">真值集</text>
+  <circle cx="1035" cy="347" r="32" fill="#287F80" stroke-width="1.5" id="g53" />
+  <text id="t27" x="1035" y="357" fill="white" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">a</text>
+  <circle cx="1184" cy="347" r="32" fill="#287F80" stroke-width="1.5" id="g55" />
+  <text id="t28" x="1184" y="357" fill="white" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">b</text>
+  <circle cx="1333" cy="347" r="32" fill="#BE6F60" stroke-width="1.5" id="g57" />
+  <text id="t29" x="1333" y="357" fill="white" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">c</text>
+  <text id="t30" x="847" y="481" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">候选集</text>
+  <circle cx="1035" cy="472" r="32" fill="#527DA6" stroke-width="1.5" id="g60" />
+  <text id="t31" x="1035" y="482" fill="white" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">a</text>
+  <circle cx="1184" cy="472" r="32" fill="#527DA6" stroke-width="1.5" id="g62" />
+  <text id="t32" x="1184" y="482" fill="white" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">b</text>
+  <circle cx="1333" cy="472" r="32" fill="#BE6F60" stroke-width="1.5" id="g64" />
+  <text id="t33" x="1333" y="482" fill="white" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">d</text>
+  <text id="t34" x="906" y="561" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TP = 2</text>
+  <text id="t35" x="906" y="600" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a、b：匹配</text>
+  <text id="t36" x="1169" y="561" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">FN = 1</text>
+  <text id="t37" x="1169" y="600" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">c：漏检</text>
+  <text id="t38" x="1413" y="561" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">FP = 1</text>
+  <text id="t39" x="1413" y="600" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">d：误报</text>
+  <rect x="846" y="642" width="663" height="138" rx="12" fill="#EDF4F3" id="g72" />
+  <text id="t40" x="869" y="681" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Precision = 2/(2+1) = 66.7%</text>
+  <text id="t41" x="869" y="722" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Recall = 2/(2+1) = 66.7%</text>
+  <text id="t42" x="869" y="758" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">F₁ = 2TP/(2TP+FP+FN) = 66.7%</text>
+  <rect x="846" y="816" width="663" height="265" rx="12" fill="#F7EEEA" id="g76" />
+  <text id="t43" x="869" y="855" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">错误路径：先取 {a, b}，再比较</text>
+  <line x1="886" y1="890" x2="1470" y2="890" stroke="#BE6F60" stroke-width="2" stroke-dasharray="5 4" id="g78" />
+  <text id="t44" x="869" y="934" fill="#BE6F60" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">删掉 c 与 d → 表面一致率 100%</text>
+  <text id="t45" x="869" y="983" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">它只描述交集中已检出记录的一致性，</text>
+  <text id="t46" x="869" y="1020" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无法回答漏检率或误报率。</text>
+  <text id="t47" x="869" y="1058" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区域相同，保留两边未匹配项，分母才完整。</text>
+  <text id="t48" x="54" y="1172" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">匹配需处理单倍型等价：小变异 hap.py / vcfeval；SV 可用 Truvari；再按 SNV / Indel × 重复上下文分层。</text>
+  <line x1="48" y1="1192" x2="1552" y2="1192" stroke="#DFE7EC" stroke-width="1.5" id="g84" />
+  <text id="t49" x="54" y="1226" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">数值来自合成集合的精确计数，不代表平台性能；基准样本、参考版本、BED 范围与匹配规则须共同报告。</text>
+</svg>

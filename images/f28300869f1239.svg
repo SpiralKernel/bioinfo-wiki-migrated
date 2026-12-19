@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc" data-model="{&quot;values&quot;:[10,20,20,40],&quot;average_ranks&quot;:[1.0,2.5,2.5,4.0],&quot;probabilities&quot;:[0.125,0.5,0.5,0.875],&quot;normal_scores&quot;:[-1.1503493803760079,0.0,0.0,1.1503493803760079]}">
+  <title id="title">秩逆正态转换改变了效应量的尺度</title>
+  <desc id="desc">RINT 将原始值的排序映射到标准正态分位，再用转换后的表型进行关联检验。A：平均秩到正态分位。B：直接转换与残差转换。教学配图。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1040" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">秩逆正态转换改变了效应量的尺度</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RINT 将原始值的排序映射到标准正态分位，再用转换后的表型进行关联检验</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">平均秩到正态分位</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4 个样本；并列值共享平均秩和正态分数</text>
+  <rect x="812" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">直接转换与残差转换</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两条路线都在最终关联模型中纳入核心协变量</text>
+  <text id="t9" x="88" y="286" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原始表型频数</text>
+  <line x1="250" y1="389" x2="715" y2="389" stroke="#596B79" stroke-width="1.5" id="g19" />
+  <rect x="294" y="351" width="32" height="38" rx="2" fill="#527DA6" id="g20" />
+  <text id="t10" x="310" y="338" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t11" x="310" y="418" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <rect x="414" y="313" width="32" height="76" rx="2" fill="#527DA6" id="g23" />
+  <text id="t12" x="430" y="300" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <text id="t13" x="430" y="418" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <rect x="654" y="351" width="32" height="38" rx="2" fill="#527DA6" id="g26" />
+  <text id="t14" x="670" y="338" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t15" x="670" y="418" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">40</text>
+  <text id="t16" x="87" y="418" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原始值</text>
+  <rect x="85" y="437" width="666" height="35" rx="6" fill="#EFF3F5" id="g30" />
+  <text id="t17" x="104" y="462" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">表型</text>
+  <text id="t18" x="285" y="462" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">10</text>
+  <text id="t19" x="409" y="462" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20</text>
+  <text id="t20" x="533" y="462" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20</text>
+  <text id="t21" x="657" y="462" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">40</text>
+  <rect x="85" y="476" width="666" height="35" rx="6" fill="#EAF0F6" id="g36" />
+  <text id="t22" x="104" y="501" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">平均秩 r</text>
+  <text id="t23" x="285" y="501" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t24" x="409" y="501" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2.5</text>
+  <text id="t25" x="533" y="501" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2.5</text>
+  <text id="t26" x="657" y="501" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <rect x="85" y="515" width="666" height="35" rx="6" fill="#E8F2F0" id="g42" />
+  <text id="t27" x="104" y="540" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分位概率</text>
+  <text id="t28" x="285" y="540" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.125</text>
+  <text id="t29" x="409" y="540" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.500</text>
+  <text id="t30" x="533" y="540" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.500</text>
+  <text id="t31" x="657" y="540" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.875</text>
+  <text id="t32" x="88" y="595" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">z = Φ⁻¹((r − 0.5)/4)</text>
+  <text id="t33" x="750" y="595" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">标准正态密度</text>
+  <line x1="122.25" y1="744" x2="713.75" y2="744" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <path d="M 122.250,743.385 L 126.800,743.278 L 131.350,743.153 L 135.900,743.010 L 140.450,742.846 L 145.000,742.657 L 149.550,742.442 L 154.100,742.196 L 158.650,741.918 L 163.200,741.602 L 167.750,741.245 L 172.300,740.842 L 176.850,740.391 L 181.400,739.884 L 185.950,739.319 L 190.500,738.689 L 195.050,737.989 L 199.600,737.214 L 204.150,736.359 L 208.700,735.417 L 213.250,734.383 L 217.800,733.251 L 222.350,732.016 L 226.900,730.673 L 231.450,729.216 L 236.000,727.641 L 240.550,725.943 L 245.100,724.118 L 249.650,722.164 L 254.200,720.078 L 258.750,717.858 L 263.300,715.503 L 267.850,713.014 L 272.400,710.391 L 276.950,707.637 L 281.500,704.756 L 286.050,701.753 L 290.600,698.633 L 295.150,695.404 L 299.700,692.075 L 304.250,688.657 L 308.800,685.162 L 313.350,681.601 L 317.900,677.991 L 322.450,674.346 L 327.000,670.683 L 331.550,667.020 L 336.100,663.376 L 340.650,659.771 L 345.200,656.223 L 349.750,652.755 L 354.300,649.387 L 358.850,646.139 L 363.400,643.033 L 367.950,640.088 L 372.500,637.324 L 377.050,634.760 L 381.600,632.414 L 386.150,630.302 L 390.700,628.439 L 395.250,626.840 L 399.800,625.514 L 404.350,624.473 L 408.900,623.723 L 413.450,623.271 L 418.000,623.120 L 422.550,623.271 L 427.100,623.723 L 431.650,624.473 L 436.200,625.514 L 440.750,626.840 L 445.300,628.439 L 449.850,630.302 L 454.400,632.414 L 458.950,634.760 L 463.500,637.324 L 468.050,640.088 L 472.600,643.033 L 477.150,646.139 L 481.700,649.387 L 486.250,652.755 L 490.800,656.223 L 495.350,659.771 L 499.900,663.376 L 504.450,667.020 L 509.000,670.683 L 513.550,674.346 L 518.100,677.991 L 522.650,681.601 L 527.200,685.162 L 531.750,688.657 L 536.300,692.075 L 540.850,695.404 L 545.400,698.633 L 549.950,701.753 L 554.500,704.756 L 559.050,707.637 L 563.600,710.391 L 568.150,713.014 L 572.700,715.503 L 577.250,717.858 L 581.800,720.078 L 586.350,722.164 L 590.900,724.118 L 595.450,725.943 L 600.000,727.641 L 604.550,729.216 L 609.100,730.673 L 613.650,732.016 L 618.200,733.251 L 622.750,734.383 L 627.300,735.417 L 631.850,736.359 L 636.400,737.214 L 640.950,737.989 L 645.500,738.689 L 650.050,739.319 L 654.600,739.884 L 659.150,740.391 L 663.700,740.842 L 668.250,741.245 L 672.800,741.602 L 677.350,741.918 L 681.900,742.196 L 686.450,742.442 L 691.000,742.657 L 695.550,742.846 L 700.100,743.010 L 704.650,743.153 L 709.200,743.278 L 713.750,743.385" stroke="#287F80" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g51" />
+  <text id="t34" x="418" y="606" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2 个样本</text>
+  <line x1="313.3182063857833" y1="688.6263803579919" x2="313.3182063857833" y2="744" stroke="#527DA6" stroke-width="1.5" stroke-dasharray="4 4" id="g53" />
+  <circle cx="313.3182063857833" cy="681.6263803579919" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g54" />
+  <text id="t35" x="313.3182063857833" y="779" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−1.150</text>
+  <line x1="418.0" y1="630.1204890383659" x2="418.0" y2="744" stroke="#527DA6" stroke-width="1.5" stroke-dasharray="4 4" id="g56" />
+  <circle cx="418.0" cy="623.1204890383659" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g57" />
+  <text id="t36" x="418.0" y="779" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <line x1="522.6817936142168" y1="688.6263803579919" x2="522.6817936142168" y2="744" stroke="#527DA6" stroke-width="1.5" stroke-dasharray="4 4" id="g59" />
+  <circle cx="522.6817936142168" cy="681.6263803579919" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g60" />
+  <text id="t37" x="522.6817936142168" y="779" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+1.150</text>
+  <rect x="85" y="816" width="664" height="84" rx="12" fill="#F8EDE9" stroke="#DFE7EC" id="g62" />
+  <text id="t38" x="105" y="849" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RINT 效应量属于正态秩尺度</text>
+  <text id="t39" x="105" y="878" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不可乘原始 SD 还原为克或毫米。</text>
+  <text id="t40" x="850" y="295" fill="#527DA6" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">D-INT</text>
+  <rect x="850" y="318" width="322" height="87" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g66" />
+  <text id="t41" x="870" y="351" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">原始表型 y</text>
+  <text id="t42" x="870" y="380" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保留原始观测</text>
+  <line x1="1011" y1="414" x2="1011" y2="440" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g69" />
+  <rect x="850" y="451" width="322" height="87" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g70" />
+  <text id="t43" x="870" y="484" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">直接做 RINT</text>
+  <text id="t44" x="870" y="513" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按原始表型的秩转换</text>
+  <line x1="1011" y1="547" x2="1011" y2="573" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g73" />
+  <rect x="850" y="584" width="322" height="87" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g74" />
+  <text id="t45" x="870" y="617" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">关联检验</text>
+  <text id="t46" x="870" y="646" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">转换表型 ∼ 剂量 + C</text>
+  <text id="t47" x="1192" y="295" fill="#287F80" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">I-INT</text>
+  <rect x="1192" y="318" width="322" height="87" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g78" />
+  <text id="t48" x="1212" y="351" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">先拟合零模型</text>
+  <text id="t49" x="1212" y="380" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对协变量 C 回归，取残差</text>
+  <line x1="1353" y1="414" x2="1353" y2="440" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g81" />
+  <rect x="1192" y="451" width="322" height="87" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g82" />
+  <text id="t50" x="1212" y="484" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">对残差做 RINT</text>
+  <text id="t51" x="1212" y="513" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按残差的秩转换</text>
+  <line x1="1353" y1="547" x2="1353" y2="573" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g85" />
+  <rect x="1192" y="584" width="322" height="87" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g86" />
+  <text id="t52" x="1212" y="617" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">关联检验</text>
+  <text id="t53" x="1212" y="646" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">转换残差 ∼ 剂量 + C</text>
+  <rect x="850" y="700" width="664" height="84" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g89" />
+  <text id="t54" x="870" y="733" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">OLS 残差 ≠ LMM 残差</text>
+  <text id="t55" x="870" y="762" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">LMM 的零模型通过 GRM 建模样本间的协方差。</text>
+  <rect x="850" y="805" width="664" height="84" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g92" />
+  <text id="t56" x="870" y="838" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">残差 RINT 后仍需纳入 C</text>
+  <text id="t57" x="870" y="867" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">排序转换后，残差与协变量未必仍然正交。</text>
+  <line x1="48" y1="972" x2="1552" y2="972" stroke="#DFE7EC" stroke-width="1.5" id="g95" />
+  <text id="t58" x="54" y="1006" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">C 为核心协变量（如年龄、性别、PC）。需要克或毫米尺度的效应量时，应在原始尺度上重新估计。</text>
+</svg>

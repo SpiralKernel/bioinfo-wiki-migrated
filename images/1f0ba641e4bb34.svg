@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;method&quot;:&quot;Two-sample MR&quot;,&quot;stages&quot;:[{&quot;step&quot;:&quot;instrument selection&quot;,&quot;exposure_P_upper&quot;:5e-08,&quot;LD_r2_upper&quot;:0.001,&quot;clumping_window_kb&quot;:10000,&quot;F_diagnostic_reference&quot;:10},{&quot;step&quot;:&quot;Harmonisation&quot;,&quot;action&quot;:2,&quot;palindromic_pairs&quot;:[&quot;A/T&quot;,&quot;C/G&quot;],&quot;ambiguous_eaf_interval&quot;:[0.42,0.58],&quot;example&quot;:{&quot;alleles&quot;:&quot;A/T&quot;,&quot;EAF&quot;:0.48,&quot;flipped_EAF&quot;:0.52,&quot;beta&quot;:0.4,&quot;flipped_beta&quot;:-0.4,&quot;disposition&quot;:&quot;exclude&quot;}},{&quot;step&quot;:&quot;Steiger&quot;,&quot;retain_direction&quot;:&quot;R2_exp &gt; R2_out&quot;,&quot;aggregate_test&quot;:&quot;directionality_test&quot;,&quot;aggregate_test_stage&quot;:&quot;before Steiger filtering&quot;},{&quot;step&quot;:&quot;sensitivity and MVMR&quot;,&quot;risks&quot;:[&quot;sample overlap&quot;,&quot;Winner's curse&quot;],&quot;exposures&quot;:[&quot;LDL&quot;,&quot;HDL&quot;,&quot;TG&quot;],&quot;estimand&quot;:&quot;conditional direct effects&quot;,&quot;conditional_F_diagnostic_reference&quot;:10}],&quot;related_sensitivity_methods&quot;:[&quot;IVW&quot;,&quot;Weighted Median&quot;,&quot;MR-Egger&quot;,&quot;MR-PRESSO&quot;,&quot;Cochran's Q&quot;,&quot;Leave-one-out&quot;]}">
+  <title id="title">双样本 MR 的四步质控与敏感性分析</title>
+  <desc id="desc">从独立强工具、效应等位对齐，走到方向校验、重叠风险和多暴露条件效应。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1120" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">双样本 MR 的四步质控与敏感性分析</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从独立强工具、效应等位对齐，走到方向校验、重叠风险和多暴露条件效应。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="159" width="1504" height="131" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="155" width="1504" height="131" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="177" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="202" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="202" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">构建独立强工具</text>
+  <text id="t5" x="75" y="254" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">暴露 GWAS  ·  P &lt; 5 × 10⁻⁸</text>
+  <path d="M 376.000,248.000 L 420.000,248.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g12" />
+  <text id="t6" x="455" y="254" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LD Clumping  ·  r² &lt; 0.001  ·  10,000 kb</text>
+  <path d="M 928.000,248.000 L 972.000,248.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g14" />
+  <text id="t7" x="1007" y="254" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">工具强度诊断参考  F &gt; 10</text>
+  <path d="M 800.000,292.000 L 800.000,315.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g16" />
+  <rect x="48" y="326" width="1504" height="335" rx="19" fill="#ECF1F3" id="g17" />
+  <rect x="48" y="322" width="1504" height="335" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g18" />
+  <rect x="70" y="344" width="34" height="34" rx="9" fill="#25384B" id="g19" />
+  <text id="t8" x="87" y="369" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t9" x="120" y="369" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Harmonisation  ·  将效应量对齐到同一效应等位</text>
+  <text id="t10" x="72" y="404" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非回文位点可借助碱基配对核对链方向；回文 A/T、C/G 遇到中等频率时容易歧义。</text>
+  <text id="t11" x="83" y="443" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A/T 回文例  ·  EAF 0.48 → 0.52</text>
+  <text id="t12" x="83" y="481" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">交换效应等位时，β 变为 −β，EAF 变为 1 − EAF。</text>
+  <rect x="83" y="502" width="659" height="41" rx="5" fill="#EBF1F7" id="g25" />
+  <text id="t13" x="185.0" y="529.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">效应方向</text>
+  <text id="t14" x="346.0" y="529.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">效应等位</text>
+  <text id="t15" x="464.0" y="529.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">另一等位</text>
+  <text id="t16" x="577.5" y="529.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">β</text>
+  <text id="t17" x="687.0" y="529.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">EAF</text>
+  <rect x="83" y="545" width="659" height="41" rx="5" fill="#E8F3F0" id="g31" />
+  <text id="t18" x="185.0" y="572.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">原报效应方向</text>
+  <text id="t19" x="346.0" y="572.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">A</text>
+  <text id="t20" x="464.0" y="572.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">T</text>
+  <text id="t21" x="577.5" y="572.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">+0.40</text>
+  <text id="t22" x="687.0" y="572.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.48</text>
+  <rect x="83" y="588" width="659" height="41" rx="5" fill="#FAFCFC" id="g37" />
+  <text id="t23" x="185.0" y="615.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">交换效应等位</text>
+  <text id="t24" x="346.0" y="615.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">T</text>
+  <text id="t25" x="464.0" y="615.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">A</text>
+  <text id="t26" x="577.5" y="615.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−0.40</text>
+  <text id="t27" x="687.0" y="615.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.52</text>
+  <line x1="778" y1="430" x2="778" y2="628" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t28" x="817" y="443" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">回文位点的效应等位频率 EAF</text>
+  <rect x="1106.96" y="470" width="102.07999999999993" height="47" rx="0" fill="#F7ECE8" id="g45" />
+  <line x1="839" y1="506" x2="1477" y2="506" stroke="#596B79" stroke-width="2" id="g46" />
+  <line x1="839" y1="500" x2="839" y2="518" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t29" x="839" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1106.96" y1="500" x2="1106.96" y2="518" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <text id="t30" x="1106.96" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.42</text>
+  <line x1="1209.04" y1="500" x2="1209.04" y2="518" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <text id="t31" x="1209.04" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.58</text>
+  <line x1="1477" y1="500" x2="1477" y2="518" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t32" x="1477" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <path d="M 1138.24 483 H 1152.24 L 1145.24 495 Z" stroke="#BE6F60" stroke-width="0" fill="#BE6F60" stroke-linecap="round" stroke-linejoin="round" id="g55" />
+  <path d="M 1163.76 483 H 1177.76 L 1170.76 495 Z" stroke="#BE6F60" stroke-width="0" fill="#BE6F60" stroke-linecap="round" stroke-linejoin="round" id="g56" />
+  <text id="t33" x="1158.0" y="567" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">翻转前后均处于歧义区间</text>
+  <rect x="817" y="586" width="661" height="46" rx="9" fill="#F7ECE8" id="g58" />
+  <text id="t34" x="1147.5" y="615.6" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">action = 2  →  剔除歧义回文位点</text>
+  <path d="M 800.000,663.000 L 800.000,674.000 L 418.000,674.000 L 418.000,690.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g60" />
+  <rect x="48" y="700" width="740" height="320" rx="19" fill="#ECF1F3" id="g61" />
+  <rect x="48" y="696" width="740" height="320" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g62" />
+  <rect x="70" y="718" width="34" height="34" rx="9" fill="#25384B" id="g63" />
+  <text id="t35" x="87" y="743" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t36" x="120" y="743" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Steiger  ·  检查工具关联的方向</text>
+  <text id="t37" x="72" y="778" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">过滤只比对单个工具对暴露和结局所解释的方差。</text>
+  <rect x="85" y="803" width="666" height="63" rx="9" fill="#E8F3F0" id="g67" />
+  <text id="t38" x="418.0" y="842.75" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R²_exp &gt; R²_out  →  通过方向过滤</text>
+  <text id="t39" x="86" y="908" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">总体方向性检验 directionality_test 在过滤前执行。</text>
+  <text id="t40" x="86" y="954" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合性状测量质量解读方向检验结果。</text>
+  <path d="M 791.000,845.000 L 809.000,845.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g71" />
+  <rect x="812" y="700" width="740" height="320" rx="19" fill="#ECF1F3" id="g72" />
+  <rect x="812" y="696" width="740" height="320" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g73" />
+  <rect x="834" y="718" width="34" height="34" rx="9" fill="#25384B" id="g74" />
+  <text id="t41" x="851" y="743" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D</text>
+  <text id="t42" x="884" y="743" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">稳健性复核与 MVMR</text>
+  <text id="t43" x="836" y="778" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">偏倚排查和共线暴露的条件直接效应。</text>
+  <rect x="846" y="797" width="670" height="96" rx="12" fill="#F7ECE8" id="g78" />
+  <text id="t44" x="866" y="830" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">队列  ·  样本重叠与 Winner’s curse</text>
+  <text id="t45" x="866" y="862" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核查重叠；工具发现与效应估计尽量使用独立样本。</text>
+  <rect x="846" y="908" width="670" height="83" rx="12" fill="#E8F3F0" id="g81" />
+  <text id="t46" x="866" y="941" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MVMR  ·  LDL / HDL / TG 同时入模</text>
+  <text id="t47" x="866" y="973" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">估计条件直接效应，conditional F &gt; 10 为工具强度诊断参考。</text>
+  <line x1="48" y1="1052" x2="1552" y2="1052" stroke="#DFE7EC" stroke-width="1.5" id="g84" />
+  <text id="t48" x="54" y="1086" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完成方向检查后，联合 IVW、Weighted Median、MR-Egger、MR-PRESSO、Cochran’s Q 和 Leave-one-out。</text>
+</svg>

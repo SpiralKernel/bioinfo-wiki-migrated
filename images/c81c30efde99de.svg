@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;rctd_worked_example&quot;:{&quot;N&quot;:1000,&quot;beta&quot;:[0.75,0.25],&quot;mu&quot;:[0.02,0.002],&quot;exp_gamma&quot;:1.2,&quot;alpha&quot;:0,&quot;epsilon&quot;:0,&quot;mixed_rate&quot;:0.0155,&quot;expected_count&quot;:18.6,&quot;modes&quot;:{&quot;visium_55um&quot;:&quot;full&quot;,&quot;high_res_8um&quot;:&quot;doublet&quot;}},&quot;cell2location&quot;:{&quot;distribution&quot;:&quot;Gamma-Poisson (Negative Binomial)&quot;,&quot;additive_background&quot;:&quot;a_b(s)g&quot;,&quot;conservative_posterior&quot;:&quot;q05_cell_abundance_w_sf&quot;,&quot;detection_alpha_examples&quot;:[20,200]}}">
+  <title id="title">Spot 解卷积：RCTD 泊松加性算例与 cell2location 层级背景</title>
+  <desc id="desc">以参考单细胞图谱还原 55 µm 混合点组成；若参考漏掉现场细胞型，权重将被强行摊派。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Spot 解卷积：RCTD 泊松加性算例与 cell2location 层级背景</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以参考单细胞图谱还原 55 µm 混合点组成；若参考漏掉现场细胞型，权重将被强行摊派</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RCTD（Cable 等, 2022）：泊松随机效应加性模型</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Y_ig ~ Poisson(N_i · exp(γ_j + α + ε) · Σ β_ik μ_kj)</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">cell2location（Kleshchevnikov 等, 2022）：NB 层级模型</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分离绝对细胞丰度 w_sf 与基因游离背景 a_bsg，取保守 q05</text>
+  <rect x="78" y="266" width="678" height="148" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">55 µm 混杂 Spot 输入算例（N = 1,000 总 UMI）</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">上皮细胞占比 β₁ = 0.75（基因均表达率 μ₁ = 0.020），淋巴占比 β₂ =</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.25（μ₂ = 0.002）；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">平台缩放因子 e^γ = 1.2，简化示例随机效应 α = ε = 0。</text>
+  <line x1="417" y1="420" x2="417" y2="456" stroke="#596B79" stroke-width="2.0" marker-end="url(#arrow)" id="g23" />
+  <rect x="78" y="464" width="678" height="158" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t13" x="98" y="496" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">泊松期望计数解析计算过程</text>
+  <text id="t14" x="98" y="524" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">加权混合率 = 0.75 × 0.020 + 0.25 × 0.002 = 0.0155</text>
+  <text id="t15" x="98" y="550" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">期望表达 E[Y_ig] = 1,000 × 0.0155 × 1.2 = 18.6 UMI</text>
+  <text id="t16" x="98" y="576" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实测计数 Y_ig 为围绕均值 18.6 抽样的离散整数泊松随机变量。</text>
+  <rect x="78" y="638" width="678" height="176" rx="12" fill="#F6F0E3" id="g29" />
+  <text id="t17" x="98" y="670" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RCTD 运行模式边界（必分 doublet vs full）</text>
+  <text id="t18" x="98" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• doublet_mode = "doublet"：限制单点最多 1–2 类细胞，适用 Slide-seq /</text>
+  <text id="t19" x="98" y="724" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">8 µm HD；</text>
+  <text id="t20" x="98" y="750" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• doublet_mode = "full"：开放全部细胞类型回归，55 µm 多细胞 Spot 必须</text>
+  <text id="t21" x="98" y="776" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用此模式。</text>
+  <rect x="842" y="268" width="678" height="134" rx="12" fill="#EBF1F7" id="g35" />
+  <text id="t22" x="862" y="300" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 匹配单细胞参考特征表达 μ_fg / g_fg</text>
+  <text id="t23" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">须来自相同组织来源与生理微环境；严禁拿外周血参考解卷积实性器官肿瘤切片</text>
+  <text id="t24" x="862" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">。</text>
+  <line x1="1181" y1="405" x2="1181" y2="414" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g39" />
+  <rect x="842" y="418" width="678" height="146" rx="12" fill="#E8F3F0" id="g40" />
+  <text id="t25" x="862" y="450" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 绝对尺度负二项推断 + 加性游离背景 a_bg</text>
+  <text id="t26" x="862" y="478" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Var(Y_sg) = μ_sg + μ_sg² / φ_bg；a_bg 吸收弥散环境游离 mRNA；</text>
+  <text id="t27" x="862" y="504" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">须结合配对 H&amp;E 核计数设定先验 N_cells_per_location（随 8/55 µm 按面积</text>
+  <text id="t28" x="862" y="530" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">调整）。</text>
+  <line x1="1181" y1="567" x2="1181" y2="576" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g45" />
+  <rect x="842" y="580" width="678" height="118" rx="12" fill="#F6F0E3" id="g46" />
+  <text id="t29" x="862" y="612" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 导出保守后验 q05_cell_abundance_w_sf</text>
+  <text id="t30" x="862" y="640" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">使用 5% 后验下分位数（q05）而非均值，防止将稀疏低置信信号吹捧为稳定浸润</text>
+  <text id="t31" x="862" y="666" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">。</text>
+  <line x1="1181" y1="701" x2="1181" y2="710" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g50" />
+  <rect x="842" y="714" width="678" height="100" rx="12" fill="#F7ECE8" id="g51" />
+  <text id="t32" x="862" y="746" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">失效红线：参考图谱遗漏某类真实细胞</text>
+  <text id="t33" x="862" y="774" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">缺失亚群的所有特征基因会被强行按相似性摊派给最相近已知类型（制造假阳性</text>
+  <text id="t34" x="862" y="800" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g55" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定量算例来自章节手算验证；绝对丰度估计受 H&amp;E 细胞密度先验与正则超参 detection_alpha 共同影响。</text>
+</svg>

@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;chapter examples and schematic paths&quot;,&quot;community_abundance_range_fold&quot;:[10000,100000],&quot;single_sample&quot;:{&quot;rare_taxon_coverage_per_sample_x&quot;:3,&quot;separate_graphs&quot;:true,&quot;example_contig_kb&quot;:100},&quot;coassembly&quot;:{&quot;input&quot;:&quot;reads from a small comparable sample group&quot;,&quot;assemblers&quot;:[&quot;MEGAHIT&quot;,&quot;metaSPAdes&quot;],&quot;can_bridge_low_coverage&quot;:true,&quot;strain_pair&quot;:{&quot;samples&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;similarity_pct&quot;:98},&quot;bubble&quot;:{&quot;graph&quot;:&quot;De Bruijn&quot;,&quot;outcomes&quot;:[&quot;fragmentation&quot;,&quot;misassembly possible&quot;],&quot;input_contig_kb&quot;:100,&quot;example_fragment_kb&quot;:2,&quot;approximate_fragment_count&quot;:&quot;dozens&quot;}},&quot;long_reads&quot;:{&quot;platforms&quot;:[&quot;PacBio HiFi&quot;,&quot;ONT&quot;],&quot;assemblers&quot;:[&quot;flye --meta&quot;,&quot;metaMDBG asm&quot;],&quot;metamdbg_ont_support&quot;:&quot;depends on assembler version and read type&quot;,&quot;can_span&quot;:[&quot;repeats&quot;,&quot;rRNA operons&quot;],&quot;circular_mag_possible&quot;:true}}">
+  <title id="title">宏基因组组装：合并读段能补深度，也会混入菌株分歧</title>
+  <desc id="desc">单样本组装各自保留路径；同组共组装可能补齐稀有物种的覆盖，也可能使近缘菌株难以拆分。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">宏基因组组装：合并读段能补深度，也会混入菌株分歧</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单样本组装各自保留路径；同组共组装可能补齐稀有物种的覆盖，也可能使近缘菌株难以拆分。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单样本组装｜各装各的</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分开处理 A、B，再汇总 contigs 去冗余；通常更省内存。</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共组装｜汇总同组样本</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先合并读段，再用 MEGAHIT 或 metaSPAdes 组装。</text>
+  <rect x="84" y="263" width="668" height="216" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="104" y="296" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">近缘菌株分别组装 · 98% 相似</text>
+  <text id="t10" x="104" y="328" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">各样本以一株为主，主干有机会连续延伸。</text>
+  <text id="t11" x="108" y="384" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">样本 A</text>
+  <path d="M 232.000,378.000 L 297.000,378.000 L 362.000,378.000 L 427.000,378.000 L 492.000,378.000 L 557.000,378.000" stroke="#527DA6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g22" />
+  <circle cx="232" cy="378" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g23" />
+  <circle cx="297" cy="378" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g24" />
+  <circle cx="362" cy="378" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g25" />
+  <circle cx="427" cy="378" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g26" />
+  <circle cx="492" cy="378" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g27" />
+  <circle cx="557" cy="378" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g28" />
+  <text id="t12" x="729" y="384" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">100 kb contig</text>
+  <text id="t13" x="108" y="440" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">样本 B</text>
+  <path d="M 232.000,434.000 L 297.000,434.000 L 362.000,434.000 L 427.000,434.000 L 492.000,434.000 L 557.000,434.000" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g31" />
+  <circle cx="232" cy="434" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g32" />
+  <circle cx="297" cy="434" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g33" />
+  <circle cx="362" cy="434" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g34" />
+  <circle cx="427" cy="434" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g35" />
+  <circle cx="492" cy="434" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g36" />
+  <circle cx="557" cy="434" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g37" />
+  <text id="t14" x="729" y="440" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">100 kb contig</text>
+  <rect x="84" y="492" width="668" height="197" rx="12" fill="#F6F0E3" id="g39" />
+  <text id="t15" x="104" y="525" fill="#795B25" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">稀有菌覆盖不足 · 每个样本仅约 3×</text>
+  <text id="t16" x="104" y="557" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">缺少跨过低覆盖区的读段，长片段难以拼出。</text>
+  <text id="t17" x="108" y="607" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">样本 A</text>
+  <rect x="230" y="596" width="135" height="10" rx="4" fill="#AA853D" id="g43" />
+  <rect x="457" y="596" width="163" height="10" rx="4" fill="#AA853D" id="g44" />
+  <text id="t18" x="108" y="655" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">样本 B</text>
+  <rect x="258" y="644" width="222" height="10" rx="4" fill="#AA853D" id="g46" />
+  <rect x="548" y="644" width="122" height="10" rx="4" fill="#AA853D" id="g47" />
+  <rect x="84" y="706" width="668" height="93" rx="12" fill="#F4F7F8" id="g48" />
+  <text id="t19" x="104" y="739" fill="#596B79" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分样本组装后再整合</text>
+  <text id="t20" x="104" y="771" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">群落内丰度可跨 10⁴–10⁵ 倍；先按样本或同质小组评估。</text>
+  <rect x="848" y="263" width="668" height="216" rx="12" fill="#F7ECE8" id="g51" />
+  <text id="t21" x="868" y="296" fill="#8F493D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">菌株变异在 De Bruijn 图中形成气泡</text>
+  <text id="t22" x="868" y="328" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合并近缘菌株后，分支难以判定时可能断裂或误拼。</text>
+  <path d="M 886.000,391.000 L 1000.000,391.000 L 1072.000,361.000 L 1188.000,361.000 L 1264.000,391.000" stroke="#527DA6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g54" />
+  <circle cx="886" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g55" />
+  <circle cx="1000" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g56" />
+  <circle cx="1072" cy="361" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g57" />
+  <circle cx="1188" cy="361" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g58" />
+  <circle cx="1264" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g59" />
+  <path d="M 1000.000,391.000 L 1072.000,421.000 L 1188.000,421.000 L 1264.000,391.000" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g60" />
+  <circle cx="1000" cy="391" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g61" />
+  <circle cx="1072" cy="421" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g62" />
+  <circle cx="1188" cy="421" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g63" />
+  <circle cx="1264" cy="391" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g64" />
+  <path d="M 1264.000,391.000 L 1324.000,391.000" stroke="#527DA6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g65" />
+  <circle cx="1264" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g66" />
+  <circle cx="1324" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g67" />
+  <path d="M 1352.000,391.000 L 1477.000,391.000" stroke="#527DA6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g68" />
+  <circle cx="1352" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g69" />
+  <circle cx="1477" cy="391" r="5.5" fill="#527DA6" stroke="white" stroke-width="1.4" id="g70" />
+  <text id="t23" x="1130" y="397" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Bubble</text>
+  <line x1="1338" y1="375" x2="1338" y2="407" stroke="#BE6F60" stroke-width="2.5" stroke-dasharray="4 4" id="g72" />
+  <text id="t24" x="1491" y="454" fill="#8F493D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">示例断裂：100 kb → 数十条约 2 kb 短片段</text>
+  <rect x="848" y="492" width="668" height="197" rx="12" fill="#E8F3F0" id="g74" />
+  <text id="t25" x="868" y="525" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同种稀有菌在不同样本中互补</text>
+  <text id="t26" x="868" y="557" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合并读段可填补低覆盖区，图上主干有机会连通。</text>
+  <rect x="995" y="580" width="135" height="9" rx="3" fill="#527DA6" id="g77" />
+  <rect x="1222" y="580" width="163" height="9" rx="3" fill="#527DA6" id="g78" />
+  <rect x="1023" y="605" width="222" height="9" rx="3" fill="#287F80" id="g79" />
+  <rect x="1313" y="605" width="122" height="9" rx="3" fill="#287F80" id="g80" />
+  <line x1="1182" y1="622" x2="1182" y2="638" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g81" />
+  <path d="M 995.000,659.000 L 1065.000,659.000 L 1135.000,659.000 L 1205.000,659.000 L 1275.000,659.000 L 1345.000,659.000 L 1435.000,659.000" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g82" />
+  <circle cx="995" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g83" />
+  <circle cx="1065" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g84" />
+  <circle cx="1135" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g85" />
+  <circle cx="1205" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g86" />
+  <circle cx="1275" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g87" />
+  <circle cx="1345" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g88" />
+  <circle cx="1435" cy="659" r="5.5" fill="#287F80" stroke="white" stroke-width="1.4" id="g89" />
+  <rect x="848" y="706" width="668" height="110" rx="12" fill="#EBF1F7" id="g90" />
+  <text id="t27" x="868" y="739" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">长读长可跨越重复与 rRNA 操纵子</text>
+  <text id="t28" x="868" y="771" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">flye --meta：支持 HiFi 和 ONT，按平台指定读段类型。</text>
+  <text id="t29" x="868" y="801" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">metaMDBG asm：支持 HiFi，ONT 支持取决于版本和读段类型。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g94" />
+  <text id="t30" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">覆盖、图节点与碎片均为教学示意，不按长度比例绘制；长读长有机会支持闭环 MAG，并不保证闭环。</text>
+</svg>

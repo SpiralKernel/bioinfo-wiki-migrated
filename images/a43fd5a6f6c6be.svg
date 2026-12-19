@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;square_edge_um&quot;:20,&quot;area_um2&quot;:400,&quot;radius_um&quot;:20,&quot;ordered_pairs_within_r&quot;:8,&quot;n_points&quot;:4,&quot;squidpy_formula&quot;:{&quot;denominator&quot;:16,&quot;L_um&quot;:7.979},&quot;standard_unbiased&quot;:{&quot;denominator&quot;:12,&quot;L_um&quot;:9.213},&quot;nhood_enrichment&quot;:{&quot;directed_edge_count_on_symmetric_graph&quot;:true,&quot;rare_zero_variance_nan&quot;:true,&quot;requires_library_key&quot;:true,&quot;report_absolute_counts_and_fold&quot;:true}}">
+  <title id="title">Ripley's L 实现口径差异与邻域富集 Z 分数三大陷阱</title>
+  <desc id="desc">同 4 点 20 µm 正方形，Squidpy 除以 N² 得 7.979 µm 而常规无偏除以 n(n-1) 得 9.213 µm。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Ripley's L 实现口径差异与邻域富集 Z 分数三大陷阱</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同 4 点 20 µm 正方形，Squidpy 除以 N² 得 7.979 µm 而常规无偏除以 n(n-1) 得 9.213 µm</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Ripley's L(r=20 µm)：4 顶点正方形精确对算</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">20×20 µm 窗口 A = 400 µm²；搜索半径 r=20 µm 含 8 对有序相邻边</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">sq.gr.nhood_enrichment 邻域 Z 分数三大盲区</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">稀有类零方差 NaN、绝对样本量放大与玻片合并洗牌风险</text>
+  <rect x="78" y="266" width="678" height="200" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正方形 4 顶点示例（邻边=20 µm ≤ r，对角 ≈28.28 µm &gt; r）</text>
+  <rect x="122" y="336" width="94" height="94" rx="0" fill="#E8F3F0" stroke="#287F80" id="g20" />
+  <circle cx="122" cy="336" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g21" />
+  <circle cx="216" cy="336" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g22" />
+  <circle cx="122" cy="430" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g23" />
+  <circle cx="216" cy="430" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g24" />
+  <text id="t10" x="169.0" y="388.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20×20</text>
+  <text id="t11" x="248" y="355" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">有效有序近邻边对（r ≤ 20 µm）：4 边 × 双向 = 8 对</text>
+  <text id="t12" x="248" y="389" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对角线长 = 20√2 ≈ 28.28 µm，被 r = 20 µm 排除在外</text>
+  <text id="t13" x="248" y="423" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常规期望 CSR 下 L(r) − r = 0，偏离随分母改变。</text>
+  <rect x="78" y="484" width="330" height="196" rx="12" fill="#E8F3F0" id="g29" />
+  <text id="t14" x="98" y="516" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Squidpy 源码口径（N²）</text>
+  <text id="t15" x="98" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">N² = 4² = 16</text>
+  <text id="t16" x="98" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">K = 400 × 8 / 16 = 200</text>
+  <text id="t17" x="98" y="596" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">L(20) = √(200 / π)</text>
+  <text id="t18" x="98" y="622" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">= 7.979 µm</text>
+  <rect x="426" y="484" width="330" height="196" rx="12" fill="#F7ECE8" id="g35" />
+  <text id="t19" x="446" y="516" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">常规未校无偏口径（n(n−1)）</text>
+  <text id="t20" x="446" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">n(n−1) = 4 × 3 = 12</text>
+  <text id="t21" x="446" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">K = 400 × 8 / 12 = 800/3</text>
+  <text id="t22" x="446" y="596" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">L(20) = √(800 / (3π))</text>
+  <text id="t23" x="446" y="622" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">= 9.213 µm</text>
+  <rect x="78" y="698" width="678" height="116" rx="12" fill="#F6F0E3" id="g41" />
+  <text id="t24" x="98" y="730" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">空洞与非凸组织边界引发“假聚集”</text>
+  <text id="t25" x="98" y="758" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若组织含腔洞空白却按凸包面积 A_hull 算随机密度，所有细胞均虚高为正聚集。</text>
+  <rect x="842" y="268" width="678" height="134" rx="12" fill="#F7ECE8" id="g44" />
+  <text id="t26" x="862" y="300" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">雷区 1：稀有细胞类型置换标准差为 0 → Z = NaN</text>
+  <text id="t27" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">极稀疏亚群随机重排时邻接变动为 0，Z_ab = (O_ab − Ō)/s_perm 出现未定</text>
+  <text id="t28" x="862" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">义 NaN。</text>
+  <rect x="842" y="418" width="678" height="152" rx="12" fill="#F6F0E3" id="g48" />
+  <text id="t29" x="862" y="450" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">雷区 2：Z 分数受样本量 √N 与局部连边密度放大</text>
+  <text id="t30" x="862" y="478" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10 万细胞原位片上，极微弱占比偏差（2.0% → 2.3%）也可冲上 Z &gt; 30；</text>
+  <text id="t31" x="862" y="504" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">严禁孤立仅放 Z 热图，须并列报道绝对邻接边数与观测/期望 Fold 比。</text>
+  <rect x="842" y="586" width="678" height="108" rx="12" fill="#E8F3F0" id="g52" />
+  <text id="t32" x="862" y="618" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">雷区 3：对称无向图的“有向边”计数 + library_key</text>
+  <text id="t33" x="862" y="646" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对称边正反两向分别计 1 次；跨片合并务必传入 library_key 锁定片内重排！</text>
+  <rect x="842" y="710" width="678" height="104" rx="12" fill="#EBF1F7" id="g55" />
+  <text id="t34" x="862" y="742" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">替代黄金零模型：全存活细胞坐标标签随机置换包络线</text>
+  <text id="t35" x="862" y="770" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用背景实测有效细胞坐标重排细胞类别标签，彻底扣除组织自身形状偏置。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">L(20) 数值与 Squidpy 源码一致；比较不同软件输出务必先查 K(r) 分母是 N² 还是 N(N−1) 及边界校正方式。</text>
+</svg>

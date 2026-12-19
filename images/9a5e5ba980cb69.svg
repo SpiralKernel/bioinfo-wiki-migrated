@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc" data-model="{&quot;scores&quot;:[2,-2],&quot;signed_burden&quot;:0,&quot;q_burden&quot;:0,&quot;q_skat&quot;:8,&quot;same_direction_scores&quot;:[2,2],&quot;opposite_endpoints&quot;:[8,0],&quot;same_endpoints&quot;:[8,16]}">
+  <title id="title">稀有变异集合检验｜何时相加，何时先平方</title>
+  <desc id="desc">同一个基因的两枚变异可以朝相反方向改变风险；SKAT-O 在两种统计量之间搜索。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">稀有变异集合检验｜何时相加，何时先平方</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个基因的两枚变异可以朝相反方向改变风险；SKAT-O 在两种统计量之间搜索</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="648" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="648" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两个反向得分如何聚合</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">零模型得分 U₁、U₂，两个变异权重均为 1</text>
+  <rect x="812" y="162" width="740" height="648" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="648" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SKAT-O｜用 ρ 连接两个端点</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对比两组等幅得分：同向 (+2, +2) 与反向 (+2, −2)</text>
+  <text id="t9" x="88" y="292" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">带符号的位点得分 U</text>
+  <line x1="130" y1="368" x2="700" y2="368" stroke="#596B79" stroke-width="1.5" id="g19" />
+  <line x1="165" y1="358" x2="165" y2="378" stroke="#596B79" stroke-width="1.5" id="g20" />
+  <text id="t10" x="165" y="407" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−2</text>
+  <line x1="290" y1="358" x2="290" y2="378" stroke="#596B79" stroke-width="1.5" id="g22" />
+  <text id="t11" x="290" y="407" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−1</text>
+  <line x1="415" y1="358" x2="415" y2="378" stroke="#596B79" stroke-width="1.5" id="g24" />
+  <text id="t12" x="415" y="407" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="540" y1="358" x2="540" y2="378" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t13" x="540" y="407" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">+1</text>
+  <line x1="665" y1="358" x2="665" y2="378" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="665" y="407" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">+2</text>
+  <circle cx="165" cy="368" r="9" fill="#527DA6" stroke="white" stroke-width="2" id="g30" />
+  <text id="t15" x="165" y="341" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U₂  保护方向</text>
+  <circle cx="665" cy="368" r="9" fill="#BE6F60" stroke="white" stroke-width="2" id="g32" />
+  <text id="t16" x="665" y="341" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U₁  风险方向</text>
+  <line x1="88" y1="443" x2="748" y2="443" stroke="#DFE7EC" stroke-width="1.5" id="g34" />
+  <text id="t17" x="88" y="479" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">检验统计量（同一长度刻度）</text>
+  <text id="t18" x="90" y="543" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Burden</text>
+  <line x1="232" y1="535" x2="652" y2="535" stroke="#DFE7EC" stroke-width="2" id="g37" />
+  <circle cx="232" cy="535" r="6" fill="#527DA6" stroke-width="1.5" id="g38" />
+  <text id="t19" x="692" y="543" fill="#527DA6" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">0</text>
+  <text id="t20" x="90" y="635" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SKAT</text>
+  <line x1="232" y1="627" x2="652" y2="627" stroke="#DFE7EC" stroke-width="2" id="g41" />
+  <rect x="232" y="612" width="420.0" height="30" rx="5" fill="#287F80" id="g42" />
+  <text id="t21" x="692" y="635" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">8</text>
+  <rect x="85" y="685" width="666" height="89" rx="13" fill="#EAF0F6" id="g44" />
+  <text id="t22" x="107" y="721" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">负荷总分 U₁ + U₂ = +2 − 2 = 0</text>
+  <text id="t23" x="107" y="753" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">平方后仍为 0；SKAT 保留两项平方和 2² + (−2)² = 8</text>
+  <text id="t24" x="928" y="336" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Qρ（统计量）</text>
+  <line x1="928" y1="647.0" x2="1460" y2="647.0" stroke="#DFE7EC" stroke-width="1.5" id="g48" />
+  <text id="t25" x="913" y="653.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="928" y1="579.9411764705883" x2="1460" y2="579.9411764705883" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t26" x="913" y="585.9411764705883" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">4</text>
+  <line x1="928" y1="512.8823529411765" x2="1460" y2="512.8823529411765" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t27" x="913" y="518.8823529411765" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8</text>
+  <line x1="928" y1="445.8235294117647" x2="1460" y2="445.8235294117647" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t28" x="913" y="451.8235294117647" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">12</text>
+  <line x1="928" y1="378.7647058823529" x2="1460" y2="378.7647058823529" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t29" x="913" y="384.7647058823529" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">16</text>
+  <line x1="928.0" y1="647" x2="928.0" y2="653" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <text id="t30" x="928.0" y="677" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1061.0" y1="647" x2="1061.0" y2="653" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t31" x="1061.0" y="677" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25</text>
+  <line x1="1194.0" y1="647" x2="1194.0" y2="653" stroke="#596B79" stroke-width="1.5" id="g62" />
+  <text id="t32" x="1194.0" y="677" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="1327.0" y1="647" x2="1327.0" y2="653" stroke="#596B79" stroke-width="1.5" id="g64" />
+  <text id="t33" x="1327.0" y="677" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.75</text>
+  <line x1="1460.0" y1="647" x2="1460.0" y2="653" stroke="#596B79" stroke-width="1.5" id="g66" />
+  <text id="t34" x="1460.0" y="677" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="928" y1="362" x2="928" y2="647" stroke="#596B79" stroke-width="1.5" id="g68" />
+  <line x1="928" y1="647" x2="1460" y2="647" stroke="#596B79" stroke-width="1.5" id="g69" />
+  <text id="t35" x="1194.0" y="712" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">混合权重 ρ</text>
+  <line x1="928" y1="288" x2="958" y2="288" stroke="#527DA6" stroke-width="3.5" stroke-dasharray="7 5" id="g71" />
+  <text id="t36" x="971" y="295" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">反向得分</text>
+  <line x1="1168" y1="288" x2="1198" y2="288" stroke="#287F80" stroke-width="3.5" id="g73" />
+  <text id="t37" x="1211" y="295" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同向得分</text>
+  <path d="M 928.000,512.882 L 1460.000,647.000" stroke="#527DA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" id="g75" />
+  <circle cx="1460.0" cy="647.0" r="6" fill="#527DA6" stroke="white" stroke-width="2" id="g76" />
+  <path d="M 928.000,512.882 L 1460.000,378.765" stroke="#287F80" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g77" />
+  <circle cx="1460.0" cy="378.7647058823529" r="6" fill="#287F80" stroke="white" stroke-width="2" id="g78" />
+  <circle cx="928.0" cy="512.8823529411765" r="6" fill="#596B79" stroke="white" stroke-width="2" id="g79" />
+  <text id="t38" x="905" y="752" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ρ = 0  SKAT</text>
+  <text id="t39" x="1490" y="752" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">ρ = 1  Burden</text>
+  <line x1="48" y1="832" x2="1552" y2="832" stroke="#DFE7EC" stroke-width="1.5" id="g82" />
+  <text id="t40" x="54" y="866" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Qρ = (1 − ρ) Q_SKAT + ρ Q_Burden，其中 Q_Burden 是得分和的平方。SKAT-O 比较各 ρ 的 P 值，再校准搜索所得最小 P 值。</text>
+</svg>

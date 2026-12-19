@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;centering&quot;:{&quot;p_train&quot;:0.3,&quot;p_cand&quot;:0.45,&quot;training_mean_dosage&quot;:0.6,&quot;candidate_mean_dosage&quot;:0.9,&quot;independent_candidate_shift&quot;:-0.3,&quot;independent_candidate_Z_mean&quot;:0,&quot;shared_candidate_Z_mean&quot;:0.3,&quot;mask_source&quot;:&quot;training&quot;},&quot;spectrum&quot;:{&quot;schematic&quot;:true,&quot;raw&quot;:[0.0,0.0,0.004,0.012,0.028,0.06],&quot;exact_lambda_min&quot;:0,&quot;possible_negative_floating_point_artifacts&quot;:true,&quot;A22&quot;:&quot;I&quot;,&quot;beta&quot;:0.05,&quot;weight_G&quot;:0.95,&quot;bent&quot;:[0.05,0.05,0.0538,0.0614,0.0766,0.107],&quot;bent_lambda_min&quot;:0.05,&quot;beta_range&quot;:[0.01,0.05],&quot;epsilon_range&quot;:[0.0001,0.01]},&quot;rrBLUP_A_mat_dosage&quot;:[-1,0,1],&quot;input_dosage&quot;:[0,1,2],&quot;dosage_offset&quot;:-1}">
+  <title id="title">GRM 调校｜保留统一训练基准，修复零特征值</title>
+  <desc id="desc">预测先统一频率与位点掩码；求逆前检查 G 的秩与正定性。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GRM 调校｜保留统一训练基准，修复零特征值</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">预测先统一频率与位点掩码；求逆前检查 G 的秩与正定性</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">候选集移到哪个零点？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高强度选择后，训练频率 p_train = 0.30，候选 p_cand = 0.45</text>
+  <rect x="812" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">精确零特征值与混合调校</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">低端谱教学示意；用 A₂₂ = I 展示同一组特征值的变化</text>
+  <rect x="86" y="273" width="325" height="388" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="248" y="311" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">各用自身频率</text>
+  <text id="t10" x="248" y="354" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">原始剂量均值 2p</text>
+  <line x1="127" y1="403" x2="370" y2="403" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g21" />
+  <circle cx="201" cy="403" r="7" fill="#527DA6" stroke="white" stroke-width="1.5" id="g22" />
+  <text id="t11" x="201" y="438" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">训练 0.60</text>
+  <circle cx="303" cy="403" r="7" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g24" />
+  <text id="t12" x="303" y="438" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">候选 0.90</text>
+  <line x1="248" y1="454" x2="248" y2="482" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g26" />
+  <text id="t13" x="248" y="518" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">中心化后 Z 的群体均值</text>
+  <line x1="127" y1="561" x2="370" y2="561" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g28" />
+  <circle cx="201" cy="561" r="9" fill="#527DA6" stroke="white" stroke-width="1.5" id="g29" />
+  <rect x="197.0" y="557" width="8" height="8" rx="0" fill="#BE6F60" id="g30" />
+  <text id="t14" x="201" y="597" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.00</text>
+  <text id="t15" x="248" y="635" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">候选均值随之归零</text>
+  <rect x="425" y="273" width="325" height="388" rx="12" fill="#E8F3F0" id="g33" />
+  <text id="t16" x="587" y="311" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">统一使用训练频率</text>
+  <text id="t17" x="587" y="354" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">原始剂量均值 2p</text>
+  <line x1="466" y1="403" x2="709" y2="403" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g36" />
+  <circle cx="540" cy="403" r="7" fill="#527DA6" stroke="white" stroke-width="1.5" id="g37" />
+  <text id="t18" x="540" y="438" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">训练 0.60</text>
+  <circle cx="642" cy="403" r="7" fill="#287F80" stroke="white" stroke-width="1.5" id="g39" />
+  <text id="t19" x="642" y="438" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">候选 0.90</text>
+  <line x1="587" y1="454" x2="587" y2="482" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g41" />
+  <text id="t20" x="587" y="518" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">中心化后 Z 的群体均值</text>
+  <line x1="466" y1="561" x2="709" y2="561" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g43" />
+  <circle cx="540" cy="561" r="9" fill="#527DA6" stroke="white" stroke-width="1.5" id="g44" />
+  <rect x="638.0" y="557" width="8" height="8" rx="0" fill="#287F80" id="g45" />
+  <text id="t21" x="540" y="597" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.00</text>
+  <text id="t22" x="642.0" y="597" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+0.30</text>
+  <text id="t23" x="587" y="635" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">保留候选均值相对偏移</text>
+  <rect x="86" y="693" width="664" height="83" rx="12" fill="#F7ECE8" id="g49" />
+  <text id="t24" x="105" y="725" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">独立中心化把候选的 Z 整体平移 −0.30</text>
+  <text id="t25" x="105" y="755" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">候选原点变化会扭曲个体与训练集的交叉关系 G*,t。</text>
+  <rect x="86" y="791" width="664" height="83" rx="12" fill="#E8F3F0" id="g52" />
+  <text id="t26" x="105" y="823" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">把训练 p_train 与多态掩码 keep 原样用于候选</text>
+  <text id="t27" x="105" y="853" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">训练和候选以同一等位基因频率为基准。</text>
+  <line x1="850" y1="276" x2="879" y2="276" stroke="#BE6F60" stroke-width="3" stroke-dasharray="7 5" id="g55" />
+  <text id="t28" x="889" y="282" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">原始 G</text>
+  <line x1="1051" y1="276" x2="1080" y2="276" stroke="#287F80" stroke-width="3" id="g57" />
+  <text id="t29" x="1090" y="282" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">G* = 0.95G + 0.05A₂₂</text>
+  <text id="t30" x="926" y="317" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">特征值 λ</text>
+  <line x1="926" y1="613.368" x2="1480" y2="613.368" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t31" x="911" y="619.368" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="926" y1="556.568" x2="1480" y2="556.568" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t32" x="911" y="562.568" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.025</text>
+  <line x1="926" y1="499.76800000000003" x2="1480" y2="499.76800000000003" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t33" x="911" y="505.76800000000003" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.05</text>
+  <line x1="926" y1="442.96799999999996" x2="1480" y2="442.96799999999996" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t34" x="911" y="448.96799999999996" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.075</text>
+  <line x1="926" y1="386.168" x2="1480" y2="386.168" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t35" x="911" y="392.168" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.1</text>
+  <line x1="960.0175438596491" y1="627" x2="960.0175438596491" y2="633" stroke="#596B79" stroke-width="1.5" id="g70" />
+  <text id="t36" x="960.0175438596491" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1057.2105263157896" y1="627" x2="1057.2105263157896" y2="633" stroke="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t37" x="1057.2105263157896" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="1154.4035087719299" y1="627" x2="1154.4035087719299" y2="633" stroke="#596B79" stroke-width="1.5" id="g74" />
+  <text id="t38" x="1154.4035087719299" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="1251.5964912280701" y1="627" x2="1251.5964912280701" y2="633" stroke="#596B79" stroke-width="1.5" id="g76" />
+  <text id="t39" x="1251.5964912280701" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="1348.7894736842104" y1="627" x2="1348.7894736842104" y2="633" stroke="#596B79" stroke-width="1.5" id="g78" />
+  <text id="t40" x="1348.7894736842104" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1445.982456140351" y1="627" x2="1445.982456140351" y2="633" stroke="#596B79" stroke-width="1.5" id="g80" />
+  <text id="t41" x="1445.982456140351" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="926" y1="343" x2="926" y2="627" stroke="#596B79" stroke-width="1.5" id="g82" />
+  <line x1="926" y1="627" x2="1480" y2="627" stroke="#596B79" stroke-width="1.5" id="g83" />
+  <text id="t42" x="1203.0" y="692" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">由小到大的特征值序号（谱的低端）</text>
+  <path d="M 960.018,613.368 L 1057.211,613.368 L 1154.404,604.280 L 1251.596,586.104 L 1348.789,549.752 L 1445.982,477.048" stroke="#BE6F60" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" id="g85" />
+  <circle cx="960.0175438596491" cy="613.368" r="6" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g86" />
+  <circle cx="1057.2105263157896" cy="613.368" r="6" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g87" />
+  <circle cx="1154.4035087719299" cy="604.28" r="6" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g88" />
+  <circle cx="1251.5964912280701" cy="586.104" r="6" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g89" />
+  <circle cx="1348.7894736842104" cy="549.752" r="6" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g90" />
+  <circle cx="1445.982456140351" cy="477.048" r="6" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g91" />
+  <path d="M 960.018,499.768 L 1057.211,499.768 L 1154.404,491.134 L 1251.596,473.867 L 1348.789,439.333 L 1445.982,370.264" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g92" />
+  <circle cx="960.0175438596491" cy="499.76800000000003" r="6" fill="#287F80" stroke="white" stroke-width="1.5" id="g93" />
+  <circle cx="1057.2105263157896" cy="499.76800000000003" r="6" fill="#287F80" stroke="white" stroke-width="1.5" id="g94" />
+  <circle cx="1154.4035087719299" cy="491.1344" r="6" fill="#287F80" stroke="white" stroke-width="1.5" id="g95" />
+  <circle cx="1251.5964912280701" cy="473.8672" r="6" fill="#287F80" stroke="white" stroke-width="1.5" id="g96" />
+  <circle cx="1348.7894736842104" cy="439.3328" r="6" fill="#287F80" stroke="white" stroke-width="1.5" id="g97" />
+  <circle cx="1445.982456140351" cy="370.264" r="6" fill="#287F80" stroke="white" stroke-width="1.5" id="g98" />
+  <text id="t43" x="973" y="575" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">λ_min = 0</text>
+  <text id="t44" x="1086" y="384" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全部 λ &gt; 0</text>
+  <rect x="850" y="709" width="664" height="74" rx="12" fill="#EBF1F7" id="g101" />
+  <text id="t45" x="869" y="741" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">列中心化给出 G1 = 0；浮点可出现近零负毛刺</text>
+  <text id="t46" x="869" y="771" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">精确 G 为半正定；A₂₂ 正定时，混合后的 G* 可安全求逆。</text>
+  <rect x="850" y="798" width="664" height="76" rx="12" fill="#F6F0E3" id="g104" />
+  <text id="t47" x="869" y="830" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无系谱可用 G + εI</text>
+  <text id="t48" x="869" y="860" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">正文常用范围：混合 β = 0.01–0.05；对角微扰 ε = 10⁻⁴–10⁻²。</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g107" />
+  <text id="t49" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">rrBLUP::A.mat 需要 −1 / 0 / 1 编码（M − 1）；默认按所传矩阵估计频率，预测时须保留训练基准。</text>
+</svg>

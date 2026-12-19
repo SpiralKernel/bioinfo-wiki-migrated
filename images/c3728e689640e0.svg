@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;representations&quot;:{&quot;smiles_validity_guaranteed&quot;:false,&quot;selfies_validity_guaranteed&quot;:true,&quot;selfies_pct&quot;:100},&quot;chemical_lms&quot;:[&quot;ChemBERTa&quot;,&quot;MolFormer&quot;],&quot;dti_required_splits&quot;:[&quot;Bemis-Murcko_scaffold_split&quot;,&quot;protein_30pct_cluster_split&quot;]}">
+  <title id="title">化学语言模型与 DTI 交叉注意力：SMILES vs SELFIES 及骨架泄漏防线</title>
+  <desc id="desc">SMILES 易因括号闭合出错变为废串；SELFIES 保证 100% 有效化学拓扑；DTI 严防骨架死背。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">化学语言模型与 DTI 交叉注意力：SMILES vs SELFIES 及骨架泄漏防线</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SMILES 易因括号闭合出错变为废串；SELFIES 保证 100% 有效化学拓扑；DTI 严防骨架死背</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">小分子一维化表示对比：SMILES 脆弱性 vs SELFIES 100% 有效</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ChemBERTa 与 MolFormer 如何把千万化合物库编入 Transformer</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">配体–靶点交叉注意力（DTI Cross-Attention）假高分陷阱</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随机划分仅靠配体骨架记忆就刷高 R²，须强制 Scaffold Split</text>
+  <rect x="78" y="270" width="678" height="56" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="151.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">字符串表示</text>
+  <text id="t10" x="356.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">编码与合法性特点</text>
+  <text id="t11" x="622.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">对生成式 Transformer 影响</text>
+  <rect x="78" y="328" width="678" height="56" rx="5" fill="#F2F6F7" id="g22" />
+  <text id="t12" x="151.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SMILES</text>
+  <text id="t13" x="356.0" y="361.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">DFS 图遍历配圆括号与环编号；脆！</text>
+  <text id="t14" x="622.0" y="361.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">漏一个括号/环号即解码成无效化学废串</text>
+  <rect x="78" y="386" width="678" height="56" rx="5" fill="#E8F3F0" id="g26" />
+  <text id="t15" x="151.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SELFIES</text>
+  <text id="t16" x="356.0" y="419.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">基于形式状态机保证每步化合价守恒</text>
+  <text id="t17" x="622.0" y="419.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">任意合法序列组合 100% 解码有效分子！</text>
+  <rect x="78" y="444" width="678" height="56" rx="5" fill="#F2F6F7" id="g30" />
+  <text id="t18" x="151.0" y="476.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ChemBERTa / MolFormer</text>
+  <text id="t19" x="356.0" y="476.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">在大规模 PubChem/ZINC 上做掩码预训练</text>
+  <text id="t20" x="622.0" y="477.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">学习通用分子物化描述符及 ADMET 先验</text>
+  <rect x="78" y="514" width="678" height="146" rx="12" fill="#F7ECE8" id="g34" />
+  <text id="t21" x="98" y="546" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SMILES 常见崩坏示例：c1ccccc（缺闭合环号报错）</text>
+  <text id="t22" x="98" y="574" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">生成语言模型不得不损耗大量模型容量学习数字匹配文法而非真正构效关系；</text>
+  <text id="t23" x="98" y="600" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切换 SELFIES 后所有采样突变皆天然生成稳定闭合且符合价键规则的候选结构。</text>
+  <rect x="78" y="676" width="678" height="138" rx="12" fill="#E8F3F0" id="g38" />
+  <text id="t24" x="98" y="708" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无监督物化预训练合理定位</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">溶解度、透膜性与早期成药毒性（ADMET）初筛适用特征迁移，仍需后续对接筛</text>
+  <text id="t26" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">查特异性。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g42" />
+  <text id="t27" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高发假阳性：DTI Cross-Attention 跨蛋白–配体随机划分陷阱</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若在同一化合物骨架的衍生族内随机分配训练/测试，模型根本不需要看蛋白靶点</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">氨基酸序列，</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">只需记住“带某个常见激酶骨架就高活性”，甚至把无关蛋白输进去照样打出超</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高亲和力！</text>
+  <rect x="842" y="468" width="678" height="168" rx="12" fill="#EBF1F7" id="g48" />
+  <text id="t32" x="862" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防背诵测试标准：Bemis–Murcko 骨架切分 + 蛋白聚簇留出</text>
+  <text id="t33" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">真实评测必须同时检验：1. 测试小分子骨架未在训练见过；2. 测试靶点与训练集</text>
+  <text id="t34" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相似度 ≤ 30%；</text>
+  <text id="t35" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">缺一不可，否则看似高的 AUROC 纯属药效团先验过拟合。</text>
+  <rect x="842" y="654" width="678" height="160" rx="12" fill="#F6F0E3" id="g53" />
+  <text id="t36" x="862" y="686" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">交叉注意力分数 ≠ 三维口袋真实结合姿态</text>
+  <text id="t37" x="862" y="714" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">文字注意力连接既不包含溶剂排斥、也不守恒范德华碰撞；必与专题八</text>
+  <text id="t38" x="862" y="740" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PoseBusters 和 MD/FEP 校验联动！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SELFIES 见 Krenn et al., 2020；化学预训练模型必须与物理几何验证联合使用。</text>
+</svg>

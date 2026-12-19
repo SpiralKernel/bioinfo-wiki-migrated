@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="927" viewBox="0 0 1600 927" role="img" aria-labelledby="title desc" data-model="{&quot;coordinate_system&quot;:&quot;schematic SVG x&quot;,&quot;exon_count&quot;:3,&quot;reference_exons&quot;:[[116,210],[358,435],[489,573]],&quot;te_intervals&quot;:[[291,375],[636,727]],&quot;te_roles&quot;:[&quot;intronic reaching exon 2&quot;,&quot;flanking transposase ORF&quot;],&quot;masking&quot;:[{&quot;mode&quot;:&quot;unmasked&quot;,&quot;repeat_bases&quot;:[&quot;ACGT&quot;,&quot;TGCA&quot;],&quot;predicted_exons&quot;:[[116,210],[358,435],[489,573]],&quot;false_te_orf&quot;:true},{&quot;mode&quot;:&quot;hardmask&quot;,&quot;repeat_bases&quot;:[&quot;NNNN&quot;,&quot;NNNN&quot;],&quot;predicted_exons&quot;:[[116,210],[375,435],[489,573]],&quot;false_te_orf&quot;:false},{&quot;mode&quot;:&quot;softmask&quot;,&quot;repeat_bases&quot;:[&quot;acgt&quot;,&quot;tgca&quot;],&quot;predicted_exons&quot;:[[116,210],[358,435],[489,573]],&quot;false_te_orf&quot;:false}],&quot;hardmask_character&quot;:&quot;N&quot;,&quot;softmask_flag&quot;:&quot;-xsmall&quot;,&quot;masker&quot;:&quot;RepeatMasker&quot;,&quot;softmask_exon_retention&quot;:{&quot;schematic&quot;:true,&quot;requires&quot;:[&quot;downstream extension into lowercase&quot;,&quot;alignment evidence for the exon boundary&quot;]},&quot;repeat_library&quot;:{&quot;outputs&quot;:{&quot;RepeatModeler2&quot;:&quot;&lt;db&gt;-families.fa&quot;,&quot;EDTA&quot;:&quot;*.EDTA.TElib.fa&quot;},&quot;protein_screen&quot;:[&quot;NLR&quot;,&quot;olfactory receptor&quot;]}}">
+  <title id="title">软屏蔽保留碱基，外显子判定取决于下游程序</title>
+  <desc id="desc">同一假想位点含三个外显子、一段内含子 TE 和一个旁侧转座酶 ORF。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="927" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">软屏蔽保留碱基，外显子判定取决于下游程序</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一假想位点含三个外显子、一段内含子 TE 和一个旁侧转座酶 ORF。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="664" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="664" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一位点的三种屏蔽策略</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">上轨为基因组窗口，下轨为输出的基因模型</text>
+  <rect x="812" y="162" width="740" height="664" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="664" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从物种专属重复库到软屏蔽</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 RepeatMasker 扫描前核查重复家族的蛋白同源性</text>
+  <text id="t9" x="333" y="279" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">内含子 TE 延及外显子边缘</text>
+  <text id="t10" x="681" y="279" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">旁侧 TE · ORF</text>
+  <rect x="83" y="304" width="670" height="132" rx="11" fill="#EBF1F7" id="g20" />
+  <text id="t11" x="104" y="334" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未屏蔽</text>
+  <text id="t12" x="740" y="334" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">转座酶 ORF 被多报为蛋白编码基因</text>
+  <rect x="116" y="353" width="611" height="35" rx="5" fill="#FFFFFF" id="g23" />
+  <rect x="291" y="353" width="84" height="35" rx="3" fill="#F6F0E3" id="g24" />
+  <text id="t13" x="333.0" y="377" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ACGT</text>
+  <rect x="636" y="353" width="91" height="35" rx="3" fill="#F6F0E3" id="g26" />
+  <text id="t14" x="681.5" y="377" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TGCA</text>
+  <line x1="210" y1="410" x2="358" y2="410" stroke="#287F80" stroke-width="2.2" id="g28" />
+  <line x1="435" y1="410" x2="489" y2="410" stroke="#287F80" stroke-width="2.2" id="g29" />
+  <rect x="116" y="400.0" width="94" height="20" rx="3" fill="#287F80" id="g30" />
+  <rect x="358" y="400.0" width="77" height="20" rx="3" fill="#287F80" id="g31" />
+  <rect x="489" y="400.0" width="84" height="20" rx="3" fill="#287F80" id="g32" />
+  <rect x="636" y="400.0" width="91" height="20" rx="3" fill="#BE6F60" id="g33" />
+  <rect x="83" y="451" width="670" height="132" rx="11" fill="#F7ECE8" id="g34" />
+  <text id="t15" x="104" y="481" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">硬屏蔽</text>
+  <text id="t16" x="740" y="481" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">N 遮掉重叠碱基，第二外显子起点截短</text>
+  <rect x="116" y="500" width="611" height="35" rx="5" fill="#FFFFFF" id="g37" />
+  <rect x="291" y="500" width="84" height="35" rx="3" fill="#F6F0E3" id="g38" />
+  <text id="t17" x="333.0" y="524" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">NNNN</text>
+  <rect x="636" y="500" width="91" height="35" rx="3" fill="#F6F0E3" id="g40" />
+  <text id="t18" x="681.5" y="524" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">NNNN</text>
+  <line x1="210" y1="557" x2="375" y2="557" stroke="#287F80" stroke-width="2.2" id="g42" />
+  <line x1="435" y1="557" x2="489" y2="557" stroke="#287F80" stroke-width="2.2" id="g43" />
+  <rect x="116" y="547.0" width="94" height="20" rx="3" fill="#287F80" id="g44" />
+  <rect x="375" y="547.0" width="60" height="20" rx="3" fill="#287F80" id="g45" />
+  <rect x="489" y="547.0" width="84" height="20" rx="3" fill="#287F80" id="g46" />
+  <rect x="358" y="547" width="17" height="20" rx="1" fill="none" stroke="#BE6F60" stroke-width="1.6" stroke-dasharray="3 3" id="g47" />
+  <rect x="83" y="598" width="670" height="132" rx="11" fill="#E8F3F0" id="g48" />
+  <text id="t19" x="104" y="628" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">软屏蔽  -xsmall</text>
+  <text id="t20" x="740" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">若下游允许延伸至小写区，有证据时可保留外显子边界</text>
+  <rect x="116" y="647" width="611" height="35" rx="5" fill="#FFFFFF" id="g51" />
+  <rect x="291" y="647" width="84" height="35" rx="3" fill="#F6F0E3" id="g52" />
+  <text id="t21" x="333.0" y="671" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">acgt</text>
+  <rect x="636" y="647" width="91" height="35" rx="3" fill="#F6F0E3" id="g54" />
+  <text id="t22" x="681.5" y="671" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">tgca</text>
+  <line x1="210" y1="704" x2="358" y2="704" stroke="#287F80" stroke-width="2.2" id="g56" />
+  <line x1="435" y1="704" x2="489" y2="704" stroke="#287F80" stroke-width="2.2" id="g57" />
+  <rect x="116" y="694.0" width="94" height="20" rx="3" fill="#287F80" id="g58" />
+  <rect x="358" y="694.0" width="77" height="20" rx="3" fill="#287F80" id="g59" />
+  <rect x="489" y="694.0" width="84" height="20" rx="3" fill="#287F80" id="g60" />
+  <rect x="99" y="766" width="20" height="12" rx="2" fill="#287F80" id="g61" />
+  <text id="t23" x="128" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">真基因外显子</text>
+  <rect x="318" y="766" width="20" height="12" rx="2" fill="#F6F0E3" id="g63" />
+  <text id="t24" x="347" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">重复窗口</text>
+  <rect x="509" y="766" width="20" height="12" rx="2" fill="#BE6F60" id="g65" />
+  <text id="t25" x="538" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">误报转座酶模型</text>
+  <rect x="845" y="266" width="673" height="92" rx="12" fill="#EBF1F7" id="g67" />
+  <text id="t26" x="865" y="299" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RepeatModeler2 / EDTA</text>
+  <text id="t27" x="865" y="331" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从本物种组装发现重复家族，合并去冗余。</text>
+  <line x1="1182" y1="362" x2="1182" y2="378" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g70" />
+  <rect x="845" y="385" width="673" height="121" rx="12" fill="#F6F0E3" id="g71" />
+  <text id="t28" x="865" y="418" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">用已知宿主蛋白库复核</text>
+  <text id="t29" x="865" y="450" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">优先复核 NLR、嗅觉受体等高拷贝宿主家族。</text>
+  <text id="t30" x="865" y="480" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合结构和同源证据甄别，保留真实宿主基因。</text>
+  <line x1="1182" y1="510" x2="1182" y2="524" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g75" />
+  <rect x="845" y="531" width="673" height="121" rx="12" fill="#EBF1F7" id="g76" />
+  <text id="t31" x="865" y="564" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物种专属 TE 库</text>
+  <text id="t32" x="865" y="596" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RepeatModeler2 &lt;db&gt;-families.fa / EDTA *.EDTA.TElib.fa</text>
+  <text id="t33" x="865" y="626" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将复核后的重复共识序列交给 RepeatMasker。</text>
+  <line x1="1182" y1="656" x2="1182" y2="671" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g80" />
+  <rect x="845" y="678" width="673" height="92" rx="12" fill="#E8F3F0" id="g81" />
+  <text id="t34" x="865" y="711" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RepeatMasker -xsmall</text>
+  <text id="t35" x="865" y="743" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输出重复区为小写 a/c/g/t 的 FASTA。</text>
+  <line x1="48" y1="859" x2="1552" y2="859" stroke="#DFE7EC" stroke-width="1.5" id="g84" />
+  <text id="t36" x="54" y="893" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TE 为转座元件，ORF 为开放阅读框。软屏蔽图示假设下游允许延伸进入小写区域，且有比对证据支持该边界。</text>
+</svg>

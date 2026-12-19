@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;pca_scale_dominance&quot;:{&quot;var_f1&quot;:100.0,&quot;var_f2&quot;:0.01,&quot;unscaled_pc1_pct&quot;:99.99,&quot;zscore_pc_pct_uncorrelated&quot;:50.0},&quot;clustering_stability_ari_threshold&quot;:0.85,&quot;forbidden_2d_practices&quot;:[&quot;cluster distance comparison on UMAP&quot;,&quot;clustering on 2D UMAP coordinates&quot;]}">
+  <title id="title">高维降维几何：PCA 尺度霸权 vs UMAP / t-SNE 局部几何失真</title>
+  <desc id="desc">未标准化 PCA 易被高方差维度垄断 99.99%；严格践行“高维算邻居、二维只画图”铁律。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高维降维几何：PCA 尺度霸权 vs UMAP / t-SNE 局部几何失真</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">未标准化 PCA 易被高方差维度垄断 99.99%；严格践行“高维算邻居、二维只画图”铁律</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PCA 尺度不均吞噬算例（100.0 vs 0.01 方差）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必须按 Z-score 均衡标准化并排查前 5 PC 是否与 QC/深度共线</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">UMAP / t-SNE 几何失真与四大距离公式适用域</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">禁止从二维投影间距、簇面积下定量结论或重跑 K-means</text>
+  <rect x="78" y="266" width="678" height="272" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未缩放 PCA：PC1 被高方差特征(100.0 vs 0.01)吞噬 99.99%</text>
+  <text id="t10" x="196" y="340" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PC1 方差贡献 (%)</text>
+  <line x1="196" y1="486.0" x2="636" y2="486.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="181" y="492.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="196" y1="432.42857142857144" x2="636" y2="432.42857142857144" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="181" y="438.42857142857144" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="196" y1="378.8571428571429" x2="636" y2="378.8571428571429" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="181" y="384.8571428571429" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="196" y1="366" x2="196" y2="486" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <line x1="196" y1="486" x2="636" y2="486" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="416.0" y="551" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="269.3333333333333" y="378.86785714285713" width="88" height="107.13214285714287" rx="5" fill="#BE6F60" id="g30" />
+  <text id="t15" x="313.3333333333333" y="408.8571428571429" fill="#FFFFFF" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">99.99%</text>
+  <text id="t16" x="313.3333333333333" y="508.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">未缩放原始 PCA</text>
+  <rect x="474.66666666666674" y="432.42857142857144" width="88" height="53.571428571428555" rx="5" fill="#287F80" id="g33" />
+  <text id="t17" x="518.6666666666667" y="423.42857142857144" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">50.0% 均衡占比</text>
+  <text id="t18" x="518.6666666666667" y="508.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Z-score 缩放后</text>
+  <rect x="78" y="556" width="678" height="124" rx="12" fill="#F6F0E3" id="g36" />
+  <text id="t19" x="98" y="588" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PCA 第一件事：用 QC 指标关联排查技术主轴</text>
+  <text id="t20" x="98" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计算 cor(PC1..5, total_UMI / mito% / missing_rate)，防把测序深度漂移误</text>
+  <text id="t21" x="98" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">作生物亚型！</text>
+  <rect x="78" y="696" width="678" height="118" rx="12" fill="#E8F3F0" id="g40" />
+  <text id="t22" x="98" y="728" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正确工程顺序：高维算邻居（PC1..30），二维只作画布</text>
+  <text id="t23" x="98" y="756" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">聚类 Leiden、轨迹推断与 PERMANOVA 检验均须立足高维线性表示而非二维投影</text>
+  <text id="t24" x="98" y="782" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">。</text>
+  <rect x="842" y="270" width="678" height="54" rx="5" fill="#EBF1F7" id="g44" />
+  <text id="t25" x="930.0" y="302.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">几何 / 距离</text>
+  <text id="t26" x="1138.0" y="302.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真实数学本质与保真特性</text>
+  <text id="t27" x="1389.0" y="302.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">违禁越界推论行为</text>
+  <rect x="842" y="326" width="678" height="54" rx="5" fill="#E8F3F0" id="g48" />
+  <text id="t28" x="930.0" y="358.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">t-SNE / UMAP</text>
+  <text id="t29" x="1138.0" y="358.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">局部邻域图保序压缩，全局崩塌</text>
+  <text id="t30" x="1389.0" y="358.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">拿簇间空白宽窄、团块面积下定量</text>
+  <rect x="842" y="382" width="678" height="54" rx="5" fill="#FAFCFC" id="g52" />
+  <text id="t31" x="930.0" y="414.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Euclidean L₂</text>
+  <text id="t32" x="1138.0" y="414.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">对齐均值方差下直线距离</text>
+  <text id="t33" x="1389.0" y="414.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">直接输入未标准化高量纲差矩阵</text>
+  <rect x="842" y="438" width="678" height="54" rx="5" fill="#F2F6F7" id="g56" />
+  <text id="t34" x="930.0" y="470.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Cosine</text>
+  <text id="t35" x="1138.0" y="470.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅测方向夹角，免疫尺度倍增</text>
+  <text id="t36" x="1389.0" y="470.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">误认为零表达差异等同生物学一致</text>
+  <rect x="842" y="494" width="678" height="54" rx="5" fill="#E8F3F0" id="g60" />
+  <text id="t37" x="930.0" y="526.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Aitchison (CLR)</text>
+  <text id="t38" x="1138.0" y="526.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">唯一满足单纯形公理真实度量</text>
+  <text id="t39" x="1389.0" y="526.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">在含大比例真零值矩阵忘记稳健替代</text>
+  <rect x="842" y="566" width="678" height="122" rx="12" fill="#F7ECE8" id="g64" />
+  <text id="t40" x="862" y="598" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">调参 Cherry-picking 与二维聚类红线</text>
+  <text id="t41" x="862" y="626" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">调变 perplexity (5→50) / n_neighbors 可任意拼拆簇；严禁在 2D UMAP 上</text>
+  <text id="t42" x="862" y="652" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">再跑 K-means。</text>
+  <rect x="842" y="704" width="678" height="110" rx="12" fill="#F4F7F8" id="g68" />
+  <text id="t43" x="862" y="736" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">聚类稳健性必需：多分辨率扫描 + 子采样 ARI &gt; 0.85</text>
+  <text id="t44" x="862" y="764" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">任意单一 Leiden 分辨率不足为凭，须展示跨分辨率谱系连贯图谱与抽样重复一</text>
+  <text id="t45" x="862" y="790" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">致度。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g72" />
+  <text id="t46" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定量示例：100.0 / (100.0 + 0.01) = 99.990%；UMAP 见 McInnes et al. 2018，t-SNE 见 Maaten &amp; Hinton 2008。</text>
+</svg>

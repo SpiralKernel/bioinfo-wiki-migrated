@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1090" viewBox="0 0 1600 1090" role="img" aria-labelledby="title desc" data-model="{&quot;peak_q&quot;:[0.049,0.051],&quot;peak_q_threshold&quot;:0.05,&quot;consensus_mean_counts&quot;:[21,20],&quot;methylated_and_coverage&quot;:[[2,4],[50,100]],&quot;rates&quot;:[0.5,0.5],&quot;binomial_se&quot;:[0.25,0.05],&quot;se_ratio&quot;:5.0,&quot;wald95&quot;:[[0.01,0.99],[0.4,0.6]],&quot;dmr_half_deltas&quot;:[0.3,-0.3],&quot;dmr_mean_delta&quot;:0}">
+  <title id="title">表观基因组｜共同坐标与覆盖分母</title>
+  <desc id="desc">ATAC / ChIP / CUT&amp;Tag 比较共同区间的片段计数；甲基化推断保留甲基化读数与总覆盖。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1090" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">表观基因组｜共同坐标与覆盖分母</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ATAC / ChIP / CUT&amp;Tag 比较共同区间的片段计数；甲基化推断保留甲基化读数与总覆盖</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="817" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="817" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共同峰计数｜独立检峰的阈值错觉</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个微弱位点，在两组中刚好落在检峰阈值两侧</text>
+  <rect x="812" y="162" width="740" height="817" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="817" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">甲基化｜同为 0.50，精度相差 5 倍</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比较二项抽样精度；生物学供体间还存在额外变异</text>
+  <text id="t9" x="86" y="290" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">独立 Call Peak｜峰集交叠示意</text>
+  <circle cx="340" cy="416" r="100" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g19" fill-opacity=".65" />
+  <circle cx="476" cy="416" r="100" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g20" fill-opacity=".65" />
+  <circle cx="303" cy="416" r="9" fill="#BE6F60" stroke-width="1.5" id="g21" />
+  <text id="t10" x="270" y="554" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A   q = 0.049  ·  检出峰</text>
+  <text id="t11" x="541" y="554" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B   q = 0.051  ·  未检出峰</text>
+  <text id="t12" x="86" y="590" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">红点为该位点｜MACS2 示例阈值 q = 0.05</text>
+  <line x1="86" y1="613" x2="750" y2="613" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="86" y="655" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Consensus Peaks｜回到同一坐标数片段</text>
+  <text id="t14" x="157" y="692" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组内平均片段计数</text>
+  <line x1="157" y1="830.0" x2="699" y2="830.0" stroke="#DFE7EC" stroke-width="1.5" id="g28" />
+  <text id="t15" x="142" y="836.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="157" y1="785.2" x2="699" y2="785.2" stroke="#DFE7EC" stroke-width="1.5" id="g30" />
+  <text id="t16" x="142" y="791.2" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="157" y1="740.4" x2="699" y2="740.4" stroke="#DFE7EC" stroke-width="1.5" id="g32" />
+  <text id="t17" x="142" y="746.4" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">20</text>
+  <line x1="157" y1="718" x2="157" y2="830" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <line x1="157" y1="830" x2="699" y2="830" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="428.0" y="895" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同一基因组区间</text>
+  <rect x="252.95238095238096" y="735.92" width="92" height="94.08000000000004" rx="0" fill="#527DA6" id="g37" />
+  <text id="t19" x="298.95238095238096" y="763.92" fill="white" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">21</text>
+  <text id="t20" x="298.95238095238096" y="861" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="511.04761904761915" y="740.4" width="92" height="89.60000000000002" rx="0" fill="#287F80" id="g40" />
+  <text id="t21" x="557.0476190476192" y="768.4" fill="white" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20</text>
+  <text id="t22" x="557.0476190476192" y="861" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t23" x="86" y="942" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">21 vs 20｜均值接近；差异检验用 DiffBind / DESeq2。</text>
+  <text id="t24" x="850" y="290" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">覆盖度决定误差条宽度</text>
+  <text id="t25" x="1011" y="326" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">95% Wald 近似区间</text>
+  <line x1="1011.0" y1="587" x2="1011.0" y2="593" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t26" x="1011.0" y="617" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1121.0" y1="587" x2="1121.0" y2="593" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t27" x="1121.0" y="617" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25</text>
+  <line x1="1231.0" y1="587" x2="1231.0" y2="593" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t28" x="1231.0" y="617" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="1341.0" y1="587" x2="1341.0" y2="593" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <text id="t29" x="1341.0" y="617" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.75</text>
+  <line x1="1451.0" y1="587" x2="1451.0" y2="593" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t30" x="1451.0" y="617" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1011" y1="352" x2="1011" y2="587" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <line x1="1011" y1="587" x2="1451" y2="587" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <text id="t31" x="1231.0" y="652" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">甲基化比例</text>
+  <text id="t32" x="850" y="417.75" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2/4</text>
+  <line x1="1015.4" y1="410.75" x2="1446.6" y2="410.75" stroke="#527DA6" stroke-width="4" id="g60" />
+  <line x1="1015.4" y1="401.75" x2="1015.4" y2="419.75" stroke="#527DA6" stroke-width="3" id="g61" />
+  <line x1="1446.6" y1="401.75" x2="1446.6" y2="419.75" stroke="#527DA6" stroke-width="3" id="g62" />
+  <circle cx="1231.0" cy="410.75" r="8" fill="#527DA6" stroke="white" stroke-width="2" id="g63" />
+  <text id="t33" x="1231.0" y="384.75" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">[0.01, 0.99]   ·   SE = 0.25</text>
+  <text id="t34" x="850" y="496.0833333333333" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">50/100</text>
+  <line x1="1187.88" y1="489.0833333333333" x2="1274.12" y2="489.0833333333333" stroke="#287F80" stroke-width="4" id="g66" />
+  <line x1="1187.88" y1="480.0833333333333" x2="1187.88" y2="498.0833333333333" stroke="#287F80" stroke-width="3" id="g67" />
+  <line x1="1274.12" y1="480.0833333333333" x2="1274.12" y2="498.0833333333333" stroke="#287F80" stroke-width="3" id="g68" />
+  <circle cx="1231.0" cy="489.0833333333333" r="8" fill="#287F80" stroke="white" stroke-width="2" id="g69" />
+  <text id="t35" x="1231.0" y="463.0833333333333" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">[0.40, 0.60]   ·   SE = 0.05</text>
+  <rect x="850" y="691" width="664" height="123" rx="12" fill="#E8F3F0" id="g71" />
+  <text id="t36" x="871" y="726" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Beta-binomial｜计数过离散</text>
+  <text id="t37" x="871" y="758" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Var(m) = np(1−p)[1 + (n−1)ρ]</text>
+  <text id="t38" x="871" y="789" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">DSS Beta-binomial：更深覆盖无法替代独立供体。</text>
+  <rect x="850" y="833" width="664" height="92" rx="12" fill="#F6F0E3" id="g75" />
+  <text id="t39" x="871" y="868" fill="#AA853D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DMP 单位点 → DMR 区域</text>
+  <text id="t40" x="871" y="900" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">半段 +0.3、半段 −0.3，区域均值为 0。</text>
+  <line x1="48" y1="1022" x2="1552" y2="1022" stroke="#DFE7EC" stroke-width="1.5" id="g78" />
+  <text id="t41" x="54" y="1056" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">教学算例｜小覆盖下 Wald 区间仅用于说明精度差异；共同峰计数仍须按重复、尺度和设计建模。</text>
+</svg>

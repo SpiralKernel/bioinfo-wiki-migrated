@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc" data-model="{&quot;n&quot;:40,&quot;L&quot;:1000,&quot;before&quot;:[80,20,15,12,10,9,8,7,6,6,5,5,4,4,4,3,3,3,2,2],&quot;after&quot;:[0,20,15,12,10,9,8,7,6,6,5,5,4,4,4,3,3,3,2,2],&quot;before_stats&quot;:{&quot;S&quot;:208,&quot;pi_total&quot;:40.357692307692304,&quot;theta_total&quot;:48.900410339332474,&quot;D&quot;:-0.6491284965199127},&quot;after_stats&quot;:{&quot;S&quot;:128,&quot;pi_total&quot;:36.357692307692304,&quot;theta_total&quot;:30.092560208819982,&quot;D&quot;:0.7669477524817986}}">
+  <title id="title">同一份数据，按分析目标分流</title>
+  <desc id="desc">频率筛选改变位点频谱；多样性估计还需要不变位点与可观测区域。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1200" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一份数据，按分析目标分流</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">频率筛选改变位点频谱；多样性估计还需要不变位点与可观测区域</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="835" height="930" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="835" height="930" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">过滤策略｜从联合分型开始</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">质量控制与缺失掩蔽，两条路线都需要</text>
+  <rect x="87" y="279" width="755" height="76" rx="12" fill="#EDF2F5" id="g12" />
+  <text id="t6" x="464" y="324" fill="#25384B" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GVCF 联合分型 → 保留完整观测信息</text>
+  <path d="M 464 355 L 464 389 L 254 389 L 254 418" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g14" />
+  <path d="M 464 389 L 651 389 L 651 418" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g15" />
+  <rect x="87" y="436" width="359" height="389" rx="14" fill="#EDF2F5" id="g16" />
+  <text id="t7" x="266" y="480" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GWAS / PCA</text>
+  <rect x="483" y="436" width="359" height="389" rx="14" fill="#EAF3F1" id="g18" />
+  <text id="t8" x="662" y="480" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">多样性 / 频谱</text>
+  <text id="t9" x="108" y="538" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅留多态 SNP</text>
+  <text id="t10" x="108" y="593" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">示例：MAF ≥ 0.05</text>
+  <text id="t11" x="108" y="648" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PCA 常做 LD 剪枝</text>
+  <text id="t12" x="108" y="703" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">--indep-pairwise</text>
+  <text id="t13" x="108" y="758" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按方法准备关联分析输入</text>
+  <text id="t14" x="505" y="538" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保留不变位点 All-sites VCF</text>
+  <text id="t15" x="505" y="593" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保留真实低频与单例变异</text>
+  <text id="t16" x="505" y="648" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不套用 MAF / LD 剪枝</text>
+  <text id="t17" x="505" y="703" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐位点掩蔽低质量分型</text>
+  <text id="t18" x="505" y="758" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">维护 callable / 缺失信息</text>
+  <line x1="651" y1="833" x2="651" y2="859" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g30" />
+  <text id="t19" x="101" y="894" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">频率与 LD 筛选须按具体分析设计</text>
+  <text id="t20" x="101" y="940" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">此路线不能直接充当多样性输入</text>
+  <text id="t21" x="500" y="898" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">可靠硬分型：pixy 估计 π</text>
+  <text id="t22" x="500" y="942" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">θW / SFS：使用相应估计工具</text>
+  <rect x="87" y="980" width="755" height="73" rx="10" fill="#F5F0E6" id="g35" />
+  <text id="t23" x="108" y="1010" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">低深度另走似然路线：BAM / CRAM → ANGSD</text>
+  <text id="t24" x="108" y="1039" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从 GL 估计 SFS、π / θW；不要先强行硬分型</text>
+  <rect x="907" y="162" width="645" height="930" rx="19" fill="#ECF1F3" id="g38" />
+  <rect x="907" y="158" width="645" height="930" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g39" />
+  <rect x="929" y="180" width="34" height="34" rx="9" fill="#25384B" id="g40" />
+  <text id="t25" x="946" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t26" x="979" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">频谱截断｜稀有位点被移除</text>
+  <text id="t27" x="931" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合成折叠 SFS；n = 40 条序列，同一长度 L = 1,000 bp</text>
+  <text id="t28" x="956" y="289" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">完整 SFS</text>
+  <text id="t29" x="977" y="307" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位点数</text>
+  <line x1="977" y1="491.0" x2="1499" y2="491.0" stroke="#DFE7EC" stroke-width="1.5" id="g46" />
+  <text id="t30" x="962" y="497.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="977" y1="416.6470588235294" x2="1499" y2="416.6470588235294" stroke="#DFE7EC" stroke-width="1.5" id="g48" />
+  <text id="t31" x="962" y="422.6470588235294" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">40</text>
+  <line x1="977" y1="342.2941176470588" x2="1499" y2="342.2941176470588" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t32" x="962" y="348.2941176470588" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">80</text>
+  <line x1="994.9117647058823" y1="491" x2="994.9117647058823" y2="497" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <text id="t33" x="994.9117647058823" y="521" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1097.264705882353" y1="491" x2="1097.264705882353" y2="497" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t34" x="1097.264705882353" y="521" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1225.2058823529412" y1="491" x2="1225.2058823529412" y2="497" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <text id="t35" x="1225.2058823529412" y="521" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="1353.1470588235295" y1="491" x2="1353.1470588235295" y2="497" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <text id="t36" x="1353.1470588235295" y="521" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">15</text>
+  <line x1="1481.0882352941176" y1="491" x2="1481.0882352941176" y2="497" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t37" x="1481.0882352941176" y="521" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="977" y1="333" x2="977" y2="491" stroke="#596B79" stroke-width="1.5" id="g62" />
+  <line x1="977" y1="491" x2="1499" y2="491" stroke="#596B79" stroke-width="1.5" id="g63" />
+  <text id="t38" x="1238.0" y="556" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">次要等位计数 k</text>
+  <rect x="986.9117647058823" y="342.2941176470588" width="16" height="148.70588235294122" rx="2" fill="#287F80" id="g65" />
+  <rect x="1012.5" y="453.8235294117647" width="16" height="37.176470588235304" rx="2" fill="#287F80" id="g66" />
+  <rect x="1038.0882352941176" y="463.11764705882354" width="16" height="27.882352941176464" rx="2" fill="#287F80" id="g67" />
+  <rect x="1063.6764705882354" y="468.6941176470588" width="16" height="22.305882352941182" rx="2" fill="#287F80" id="g68" />
+  <rect x="1089.264705882353" y="472.4117647058824" width="16" height="18.588235294117624" rx="2" fill="#287F80" id="g69" />
+  <rect x="1114.8529411764707" y="474.2705882352941" width="16" height="16.7294117647059" rx="2" fill="#287F80" id="g70" />
+  <rect x="1140.4411764705883" y="476.1294117647059" width="16" height="14.870588235294122" rx="2" fill="#287F80" id="g71" />
+  <rect x="1166.0294117647059" y="477.98823529411766" width="16" height="13.011764705882342" rx="2" fill="#287F80" id="g72" />
+  <rect x="1191.6176470588234" y="479.84705882352944" width="16" height="11.152941176470563" rx="2" fill="#287F80" id="g73" />
+  <rect x="1217.2058823529412" y="479.84705882352944" width="16" height="11.152941176470563" rx="2" fill="#287F80" id="g74" />
+  <rect x="1242.7941176470588" y="481.70588235294116" width="16" height="9.29411764705884" rx="2" fill="#287F80" id="g75" />
+  <rect x="1268.3823529411766" y="481.70588235294116" width="16" height="9.29411764705884" rx="2" fill="#287F80" id="g76" />
+  <rect x="1293.9705882352941" y="483.56470588235294" width="16" height="7.435294117647061" rx="2" fill="#287F80" id="g77" />
+  <rect x="1319.5588235294117" y="483.56470588235294" width="16" height="7.435294117647061" rx="2" fill="#287F80" id="g78" />
+  <rect x="1345.1470588235295" y="483.56470588235294" width="16" height="7.435294117647061" rx="2" fill="#287F80" id="g79" />
+  <rect x="1370.735294117647" y="485.4235294117647" width="16" height="5.576470588235281" rx="2" fill="#287F80" id="g80" />
+  <rect x="1396.3235294117646" y="485.4235294117647" width="16" height="5.576470588235281" rx="2" fill="#287F80" id="g81" />
+  <rect x="1421.9117647058824" y="485.4235294117647" width="16" height="5.576470588235281" rx="2" fill="#287F80" id="g82" />
+  <rect x="1447.5" y="487.2823529411765" width="16" height="3.717647058823502" rx="2" fill="#287F80" id="g83" />
+  <rect x="1473.0882352941176" y="487.2823529411765" width="16" height="3.717647058823502" rx="2" fill="#287F80" id="g84" />
+  <text id="t39" x="956" y="585" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAF ≥ 0.05 后（k ≥ 2）</text>
+  <text id="t40" x="977" y="603" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位点数</text>
+  <line x1="977" y1="787.0" x2="1499" y2="787.0" stroke="#DFE7EC" stroke-width="1.5" id="g87" />
+  <text id="t41" x="962" y="793.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="977" y1="712.6470588235294" x2="1499" y2="712.6470588235294" stroke="#DFE7EC" stroke-width="1.5" id="g89" />
+  <text id="t42" x="962" y="718.6470588235294" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">40</text>
+  <line x1="977" y1="638.2941176470588" x2="1499" y2="638.2941176470588" stroke="#DFE7EC" stroke-width="1.5" id="g91" />
+  <text id="t43" x="962" y="644.2941176470588" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">80</text>
+  <line x1="994.9117647058823" y1="787" x2="994.9117647058823" y2="793" stroke="#596B79" stroke-width="1.5" id="g93" />
+  <text id="t44" x="994.9117647058823" y="817" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1097.264705882353" y1="787" x2="1097.264705882353" y2="793" stroke="#596B79" stroke-width="1.5" id="g95" />
+  <text id="t45" x="1097.264705882353" y="817" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1225.2058823529412" y1="787" x2="1225.2058823529412" y2="793" stroke="#596B79" stroke-width="1.5" id="g97" />
+  <text id="t46" x="1225.2058823529412" y="817" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="1353.1470588235295" y1="787" x2="1353.1470588235295" y2="793" stroke="#596B79" stroke-width="1.5" id="g99" />
+  <text id="t47" x="1353.1470588235295" y="817" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">15</text>
+  <line x1="1481.0882352941176" y1="787" x2="1481.0882352941176" y2="793" stroke="#596B79" stroke-width="1.5" id="g101" />
+  <text id="t48" x="1481.0882352941176" y="817" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="977" y1="629" x2="977" y2="787" stroke="#596B79" stroke-width="1.5" id="g103" />
+  <line x1="977" y1="787" x2="1499" y2="787" stroke="#596B79" stroke-width="1.5" id="g104" />
+  <text id="t49" x="1238.0" y="852" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">次要等位计数 k</text>
+  <line x1="987.9117647058823" y1="783.0" x2="1001.9117647058823" y2="783.0" stroke="#BE6F60" stroke-width="3" id="g106" />
+  <rect x="1012.5" y="749.8235294117648" width="16" height="37.17647058823525" rx="2" fill="#BE6F60" id="g107" />
+  <rect x="1038.0882352941176" y="759.1176470588235" width="16" height="27.882352941176464" rx="2" fill="#BE6F60" id="g108" />
+  <rect x="1063.6764705882354" y="764.6941176470589" width="16" height="22.305882352941126" rx="2" fill="#BE6F60" id="g109" />
+  <rect x="1089.264705882353" y="768.4117647058823" width="16" height="18.58823529411768" rx="2" fill="#BE6F60" id="g110" />
+  <rect x="1114.8529411764707" y="770.2705882352941" width="16" height="16.7294117647059" rx="2" fill="#BE6F60" id="g111" />
+  <rect x="1140.4411764705883" y="772.1294117647059" width="16" height="14.870588235294122" rx="2" fill="#BE6F60" id="g112" />
+  <rect x="1166.0294117647059" y="773.9882352941177" width="16" height="13.011764705882342" rx="2" fill="#BE6F60" id="g113" />
+  <rect x="1191.6176470588234" y="775.8470588235294" width="16" height="11.152941176470563" rx="2" fill="#BE6F60" id="g114" />
+  <rect x="1217.2058823529412" y="775.8470588235294" width="16" height="11.152941176470563" rx="2" fill="#BE6F60" id="g115" />
+  <rect x="1242.7941176470588" y="777.7058823529412" width="16" height="9.294117647058783" rx="2" fill="#BE6F60" id="g116" />
+  <rect x="1268.3823529411766" y="777.7058823529412" width="16" height="9.294117647058783" rx="2" fill="#BE6F60" id="g117" />
+  <rect x="1293.9705882352941" y="779.564705882353" width="16" height="7.435294117647004" rx="2" fill="#BE6F60" id="g118" />
+  <rect x="1319.5588235294117" y="779.564705882353" width="16" height="7.435294117647004" rx="2" fill="#BE6F60" id="g119" />
+  <rect x="1345.1470588235295" y="779.564705882353" width="16" height="7.435294117647004" rx="2" fill="#BE6F60" id="g120" />
+  <rect x="1370.735294117647" y="781.4235294117647" width="16" height="5.576470588235338" rx="2" fill="#BE6F60" id="g121" />
+  <rect x="1396.3235294117646" y="781.4235294117647" width="16" height="5.576470588235338" rx="2" fill="#BE6F60" id="g122" />
+  <rect x="1421.9117647058824" y="781.4235294117647" width="16" height="5.576470588235338" rx="2" fill="#BE6F60" id="g123" />
+  <rect x="1447.5" y="783.2823529411764" width="16" height="3.717647058823559" rx="2" fill="#BE6F60" id="g124" />
+  <rect x="1473.0882352941176" y="783.2823529411764" width="16" height="3.717647058823559" rx="2" fill="#BE6F60" id="g125" />
+  <text id="t50" x="949" y="910" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">S：208 → 128；θW：0.0489 → 0.0301</text>
+  <text id="t51" x="949" y="957" fill="#BE6F60" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">本例 Tajima’s D：-0.65 → 0.77</text>
+  <text id="t52" x="949" y="1004" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">D 可被推向正值；方向与幅度取决于原始频谱</text>
+  <text id="t53" x="949" y="1040" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">此处仅隔离 MAF 效应；LD 剪枝另会改变位点集合</text>
+  <line x1="48" y1="1132" x2="1552" y2="1132" stroke="#DFE7EC" stroke-width="1.5" id="g130" />
+  <text id="t54" x="54" y="1166" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合成频谱仅示范筛选偏倚，不作中性检验推断。pixy 不输出 θW；低深度 ANGSD 是替代输入路线，非 All-sites VCF 下游。</text>
+</svg>

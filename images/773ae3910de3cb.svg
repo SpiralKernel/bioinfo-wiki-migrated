@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" role="img" aria-labelledby="title desc" data-model="{&quot;mle&quot;:3.0,&quot;prior_variance&quot;:1,&quot;normal_sampling_se&quot;:[2.0,0.25],&quot;normal_posterior_mean&quot;:[0.6,2.823529411764706],&quot;normal_posterior_sd&quot;:[0.8944271909999159,0.24253562503633297],&quot;cauchy_location&quot;:0,&quot;cauchy_scale&quot;:1,&quot;threshold&quot;:1,&quot;threshold_band&quot;:[-1,1],&quot;estimates&quot;:[1.2,0.5,2.0],&quot;test_ses&quot;:[0.5,0.1,0.2],&quot;wald95&quot;:[[0.21999999999999997,2.1799999999999997],[0.304,0.696],[1.608,2.392]],&quot;z_above_positive_boundary&quot;:[0.3999999999999999,-5.0,5.0],&quot;lfc_50pct&quot;:0.5849625007211562}">
+  <title id="title">LFC 收缩与效应阈值检验</title>
+  <desc id="desc">收缩估计的幅度取决于数据精度。检验能否超过 2 倍时，需要对照区间零假设。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1030" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LFC 收缩与效应阈值检验</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">收缩估计的幅度取决于数据精度。检验能否超过 2 倍时，需要对照区间零假设。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="765" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="765" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正态收缩算例与 apeglm 重尾先验</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共同的未收缩估计 b = 3.0，正态先验方差 τ² = 1</text>
+  <rect x="812" y="162" width="740" height="765" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="765" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">阈值检验  H₀: |β| ≤ 1</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">点为未收缩估计，横线为近似 95% Wald 区间</text>
+  <rect x="83" y="269" width="669" height="48" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="169.0" y="300.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因</text>
+  <text id="t10" x="317.0" y="300.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">抽样 SE</text>
+  <text id="t11" x="464.5" y="300.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">后验均值</text>
+  <text id="t12" x="651.0" y="300.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">后验 SD</text>
+  <rect x="83" y="319" width="669" height="48" rx="5" fill="#E8F3F0" id="g23" />
+  <text id="t13" x="169.0" y="350.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">高噪音</text>
+  <text id="t14" x="317.0" y="350.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2.0</text>
+  <text id="t15" x="464.5" y="350.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.60</text>
+  <text id="t16" x="651.0" y="350.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.894</text>
+  <rect x="83" y="369" width="669" height="48" rx="5" fill="#E8F3F0" id="g28" />
+  <text id="t17" x="169.0" y="400.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">高精度</text>
+  <text id="t18" x="317.0" y="400.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25</text>
+  <text id="t19" x="464.5" y="400.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2.824</text>
+  <text id="t20" x="651.0" y="400.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.243</text>
+  <line x1="92" y1="458" x2="119" y2="458" stroke="#527DA6" stroke-width="3.5" stroke-dasharray="8 5" id="g33" />
+  <text id="t21" x="130" y="464" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正态  N(0, 1)</text>
+  <line x1="363" y1="458" x2="390" y2="458" stroke="#287F80" stroke-width="3.5" id="g35" />
+  <text id="t22" x="401" y="464" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Cauchy  位置 0、尺度 1</text>
+  <text id="t23" x="149" y="504" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">log₁₀ 先验密度</text>
+  <line x1="149" y1="708.2047244094488" x2="715" y2="708.2047244094488" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t24" x="134" y="714.2047244094488" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-6</text>
+  <line x1="149" y1="650.2519685039371" x2="715" y2="650.2519685039371" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t25" x="134" y="656.2519685039371" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-4</text>
+  <line x1="149" y1="592.2992125984252" x2="715" y2="592.2992125984252" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
+  <text id="t26" x="134" y="598.2992125984252" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-2</text>
+  <line x1="149" y1="534.3464566929134" x2="715" y2="534.3464566929134" stroke="#DFE7EC" stroke-width="1.5" id="g44" />
+  <text id="t27" x="134" y="540.3464566929134" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="149.0" y1="714" x2="149.0" y2="720" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t28" x="149.0" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-5</text>
+  <line x1="262.2" y1="714" x2="262.2" y2="720" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t29" x="262.2" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-3</text>
+  <line x1="375.4" y1="714" x2="375.4" y2="720" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t30" x="375.4" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-1</text>
+  <line x1="432.0" y1="714" x2="432.0" y2="720" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <text id="t31" x="432.0" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="488.6" y1="714" x2="488.6" y2="720" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t32" x="488.6" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="601.8" y1="714" x2="601.8" y2="720" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <text id="t33" x="601.8" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="715.0" y1="714" x2="715.0" y2="720" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <text id="t34" x="715.0" y="744" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="149" y1="530" x2="149" y2="714" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <line x1="149" y1="714" x2="715" y2="714" stroke="#596B79" stroke-width="1.5" id="g61" />
+  <text id="t35" x="432.0" y="779" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">先验效应 β（log₂FC）</text>
+  <path d="M 149.000,703.214 L 151.830,700.084 L 154.660,696.985 L 157.490,693.918 L 160.320,690.882 L 163.150,687.877 L 165.980,684.904 L 168.810,681.962 L 171.640,679.052 L 174.470,676.174 L 177.300,673.326 L 180.130,670.511 L 182.960,667.726 L 185.790,664.974 L 188.620,662.252 L 191.450,659.562 L 194.280,656.904 L 197.110,654.277 L 199.940,651.682 L 202.770,649.117 L 205.600,646.585 L 208.430,644.084 L 211.260,641.614 L 214.090,639.176 L 216.920,636.769 L 219.750,634.394 L 222.580,632.050 L 225.410,629.738 L 228.240,627.457 L 231.070,625.207 L 233.900,622.989 L 236.730,620.803 L 239.560,618.648 L 242.390,616.524 L 245.220,614.432 L 248.050,612.371 L 250.880,610.342 L 253.710,608.344 L 256.540,606.378 L 259.370,604.443 L 262.200,602.540 L 265.030,600.668 L 267.860,598.828 L 270.690,597.019 L 273.520,595.241 L 276.350,593.495 L 279.180,591.780 L 282.010,590.097 L 284.840,588.446 L 287.670,586.825 L 290.500,585.237 L 293.330,583.679 L 296.160,582.153 L 298.990,580.659 L 301.820,579.196 L 304.650,577.765 L 307.480,576.365 L 310.310,574.996 L 313.140,573.659 L 315.970,572.353 L 318.800,571.079 L 321.630,569.837 L 324.460,568.625 L 327.290,567.445 L 330.120,566.297 L 332.950,565.180 L 335.780,564.095 L 338.610,563.041 L 341.440,562.019 L 344.270,561.028 L 347.100,560.068 L 349.930,559.140 L 352.760,558.243 L 355.590,557.378 L 358.420,556.544 L 361.250,555.742 L 364.080,554.971 L 366.910,554.232 L 369.740,553.524 L 372.570,552.848 L 375.400,552.203 L 378.230,551.589 L 381.060,551.007 L 383.890,550.457 L 386.720,549.938 L 389.550,549.450 L 392.380,548.994 L 395.210,548.569 L 398.040,548.176 L 400.870,547.814 L 403.700,547.484 L 406.530,547.185 L 409.360,546.917 L 412.190,546.681 L 415.020,546.477 L 417.850,546.304 L 420.680,546.162 L 423.510,546.052 L 426.340,545.974 L 429.170,545.926 L 432.000,545.911 L 434.830,545.926 L 437.660,545.974 L 440.490,546.052 L 443.320,546.162 L 446.150,546.304 L 448.980,546.477 L 451.810,546.681 L 454.640,546.917 L 457.470,547.185 L 460.300,547.484 L 463.130,547.814 L 465.960,548.176 L 468.790,548.569 L 471.620,548.994 L 474.450,549.450 L 477.280,549.938 L 480.110,550.457 L 482.940,551.007 L 485.770,551.589 L 488.600,552.203 L 491.430,552.848 L 494.260,553.524 L 497.090,554.232 L 499.920,554.971 L 502.750,555.742 L 505.580,556.544 L 508.410,557.378 L 511.240,558.243 L 514.070,559.140 L 516.900,560.068 L 519.730,561.028 L 522.560,562.019 L 525.390,563.041 L 528.220,564.095 L 531.050,565.180 L 533.880,566.297 L 536.710,567.445 L 539.540,568.625 L 542.370,569.837 L 545.200,571.079 L 548.030,572.353 L 550.860,573.659 L 553.690,574.996 L 556.520,576.365 L 559.350,577.765 L 562.180,579.196 L 565.010,580.659 L 567.840,582.153 L 570.670,583.679 L 573.500,585.237 L 576.330,586.825 L 579.160,588.446 L 581.990,590.097 L 584.820,591.780 L 587.650,593.495 L 590.480,595.241 L 593.310,597.019 L 596.140,598.828 L 598.970,600.668 L 601.800,602.540 L 604.630,604.443 L 607.460,606.378 L 610.290,608.344 L 613.120,610.342 L 615.950,612.371 L 618.780,614.432 L 621.610,616.524 L 624.440,618.648 L 627.270,620.803 L 630.100,622.989 L 632.930,625.207 L 635.760,627.457 L 638.590,629.738 L 641.420,632.050 L 644.250,634.394 L 647.080,636.769 L 649.910,639.176 L 652.740,641.614 L 655.570,644.084 L 658.400,646.585 L 661.230,649.117 L 664.060,651.682 L 666.890,654.277 L 669.720,656.904 L 672.550,659.562 L 675.380,662.252 L 678.210,664.974 L 681.040,667.726 L 683.870,670.511 L 686.700,673.326 L 689.530,676.174 L 692.360,679.052 L 695.190,681.962 L 698.020,684.904 L 700.850,687.877 L 703.680,690.882 L 706.510,693.918 L 709.340,696.985 L 712.170,700.084 L 715.000,703.214" stroke="#527DA6" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5" id="g63" />
+  <path d="M 149.000,589.753 L 151.830,589.510 L 154.660,589.264 L 157.490,589.017 L 160.320,588.767 L 163.150,588.514 L 165.980,588.259 L 168.810,588.002 L 171.640,587.742 L 174.470,587.479 L 177.300,587.214 L 180.130,586.946 L 182.960,586.676 L 185.790,586.402 L 188.620,586.126 L 191.450,585.847 L 194.280,585.565 L 197.110,585.280 L 199.940,584.992 L 202.770,584.700 L 205.600,584.406 L 208.430,584.108 L 211.260,583.807 L 214.090,583.503 L 216.920,583.195 L 219.750,582.883 L 222.580,582.568 L 225.410,582.249 L 228.240,581.927 L 231.070,581.600 L 233.900,581.270 L 236.730,580.935 L 239.560,580.597 L 242.390,580.254 L 245.220,579.907 L 248.050,579.555 L 250.880,579.199 L 253.710,578.839 L 256.540,578.474 L 259.370,578.103 L 262.200,577.728 L 265.030,577.348 L 267.860,576.963 L 270.690,576.573 L 273.520,576.177 L 276.350,575.775 L 279.180,575.368 L 282.010,574.956 L 284.840,574.537 L 287.670,574.112 L 290.500,573.682 L 293.330,573.244 L 296.160,572.801 L 298.990,572.351 L 301.820,571.894 L 304.650,571.430 L 307.480,570.960 L 310.310,570.482 L 313.140,569.997 L 315.970,569.505 L 318.800,569.006 L 321.630,568.499 L 324.460,567.984 L 327.290,567.461 L 330.120,566.931 L 332.950,566.393 L 335.780,565.847 L 338.610,565.293 L 341.440,564.731 L 344.270,564.162 L 347.100,563.585 L 349.930,563.000 L 352.760,562.408 L 355.590,561.810 L 358.420,561.205 L 361.250,560.594 L 364.080,559.977 L 366.910,559.356 L 369.740,558.731 L 372.570,558.104 L 375.400,557.475 L 378.230,556.846 L 381.060,556.219 L 383.890,555.595 L 386.720,554.977 L 389.550,554.368 L 392.380,553.770 L 395.210,553.187 L 398.040,552.622 L 400.870,552.078 L 403.700,551.560 L 406.530,551.073 L 409.360,550.620 L 412.190,550.206 L 415.020,549.837 L 417.850,549.515 L 420.680,549.246 L 423.510,549.032 L 426.340,548.877 L 429.170,548.783 L 432.000,548.752 L 434.830,548.783 L 437.660,548.877 L 440.490,549.032 L 443.320,549.246 L 446.150,549.515 L 448.980,549.837 L 451.810,550.206 L 454.640,550.620 L 457.470,551.073 L 460.300,551.560 L 463.130,552.078 L 465.960,552.622 L 468.790,553.187 L 471.620,553.770 L 474.450,554.368 L 477.280,554.977 L 480.110,555.595 L 482.940,556.219 L 485.770,556.846 L 488.600,557.475 L 491.430,558.104 L 494.260,558.731 L 497.090,559.356 L 499.920,559.977 L 502.750,560.594 L 505.580,561.205 L 508.410,561.810 L 511.240,562.408 L 514.070,563.000 L 516.900,563.585 L 519.730,564.162 L 522.560,564.731 L 525.390,565.293 L 528.220,565.847 L 531.050,566.393 L 533.880,566.931 L 536.710,567.461 L 539.540,567.984 L 542.370,568.499 L 545.200,569.006 L 548.030,569.505 L 550.860,569.997 L 553.690,570.482 L 556.520,570.960 L 559.350,571.430 L 562.180,571.894 L 565.010,572.351 L 567.840,572.801 L 570.670,573.244 L 573.500,573.682 L 576.330,574.112 L 579.160,574.537 L 581.990,574.956 L 584.820,575.368 L 587.650,575.775 L 590.480,576.177 L 593.310,576.573 L 596.140,576.963 L 598.970,577.348 L 601.800,577.728 L 604.630,578.103 L 607.460,578.474 L 610.290,578.839 L 613.120,579.199 L 615.950,579.555 L 618.780,579.907 L 621.610,580.254 L 624.440,580.597 L 627.270,580.935 L 630.100,581.270 L 632.930,581.600 L 635.760,581.927 L 638.590,582.249 L 641.420,582.568 L 644.250,582.883 L 647.080,583.195 L 649.910,583.503 L 652.740,583.807 L 655.570,584.108 L 658.400,584.406 L 661.230,584.700 L 664.060,584.992 L 666.890,585.280 L 669.720,585.565 L 672.550,585.847 L 675.380,586.126 L 678.210,586.402 L 681.040,586.676 L 683.870,586.946 L 686.700,587.214 L 689.530,587.479 L 692.360,587.742 L 695.190,588.002 L 698.020,588.259 L 700.850,588.514 L 703.680,588.767 L 706.510,589.017 L 709.340,589.264 L 712.170,589.510 L 715.000,589.753" stroke="#287F80" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g64" />
+  <rect x="83" y="808" width="670" height="93" rx="12" fill="#F6F0E3" id="g65" />
+  <text id="t36" x="103" y="841" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">普通 Wald P 值沿用未收缩的 MLE</text>
+  <text id="t37" x="103" y="873" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">使用未收缩估计及其抽样 SE 计算 Wald 统计量。</text>
+  <rect x="1004.0" y="326" width="265.0" height="297" rx="0" fill="#F6F0E3" id="g68" />
+  <text id="t38" x="951" y="300" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">估计 ± SE 与 95% 区间</text>
+  <line x1="1004.0" y1="623" x2="1004.0" y2="629" stroke="#596B79" stroke-width="1.5" id="g70" />
+  <text id="t39" x="1004.0" y="653" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-1</text>
+  <line x1="1136.5" y1="623" x2="1136.5" y2="629" stroke="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t40" x="1136.5" y="653" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1269.0" y1="623" x2="1269.0" y2="629" stroke="#596B79" stroke-width="1.5" id="g74" />
+  <text id="t41" x="1269.0" y="653" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1401.5" y1="623" x2="1401.5" y2="629" stroke="#596B79" stroke-width="1.5" id="g76" />
+  <text id="t42" x="1401.5" y="653" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="951" y1="326" x2="951" y2="623" stroke="#596B79" stroke-width="1.5" id="g78" />
+  <line x1="951" y1="623" x2="1481" y2="623" stroke="#596B79" stroke-width="1.5" id="g79" />
+  <text id="t43" x="1216.0" y="688" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">未收缩效应 β̂（log₂FC）</text>
+  <line x1="1004.0" y1="326" x2="1004.0" y2="623" stroke="#596B79" stroke-width="1.3" stroke-dasharray="5 5" id="g81" />
+  <line x1="1136.5" y1="326" x2="1136.5" y2="623" stroke="#596B79" stroke-width="1.3" stroke-dasharray="5 5" id="g82" />
+  <line x1="1269.0" y1="326" x2="1269.0" y2="623" stroke="#596B79" stroke-width="1.3" stroke-dasharray="5 5" id="g83" />
+  <text id="t44" x="882" y="396" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A</text>
+  <line x1="1165.65" y1="390" x2="1425.35" y2="390" stroke="#BE6F60" stroke-width="3.4" id="g85" />
+  <line x1="1165.65" y1="382" x2="1165.65" y2="398" stroke="#BE6F60" stroke-width="2" id="g86" />
+  <line x1="1425.35" y1="382" x2="1425.35" y2="398" stroke="#BE6F60" stroke-width="2" id="g87" />
+  <circle cx="1295.5" cy="390" r="7" fill="#BE6F60" stroke="white" stroke-width="1.7" id="g88" />
+  <text id="t45" x="1406.8" y="372" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1.2 ± 0.5   [0.22, 2.18]</text>
+  <text id="t46" x="882" y="480" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B</text>
+  <line x1="1176.78" y1="474" x2="1228.72" y2="474" stroke="#527DA6" stroke-width="3.4" id="g91" />
+  <line x1="1176.78" y1="466" x2="1176.78" y2="482" stroke="#527DA6" stroke-width="2" id="g92" />
+  <line x1="1228.72" y1="466" x2="1228.72" y2="482" stroke="#527DA6" stroke-width="2" id="g93" />
+  <circle cx="1202.75" cy="474" r="7" fill="#527DA6" stroke="white" stroke-width="1.7" id="g94" />
+  <text id="t47" x="1406.8" y="456" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.5 ± 0.1   [0.30, 0.70]</text>
+  <text id="t48" x="882" y="564" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C</text>
+  <line x1="1349.56" y1="558" x2="1453.44" y2="558" stroke="#287F80" stroke-width="3.4" id="g97" />
+  <line x1="1349.56" y1="550" x2="1349.56" y2="566" stroke="#287F80" stroke-width="2" id="g98" />
+  <line x1="1453.44" y1="550" x2="1453.44" y2="566" stroke="#287F80" stroke-width="2" id="g99" />
+  <circle cx="1401.5" cy="558" r="7" fill="#287F80" stroke="white" stroke-width="1.7" id="g100" />
+  <text id="t49" x="1406.8" y="540" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2.0 ± 0.2   [1.61, 2.39]</text>
+  <text id="t50" x="852" y="724" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A   拒绝 β = 0，超过 1 的证据不足（0.4 SE）</text>
+  <text id="t51" x="852" y="761" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B   显著偏离 0，95% 区间完全落在阈值带内</text>
+  <text id="t52" x="852" y="798" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C   超过 +1 边界 5.0 SE，支持大于 2 倍</text>
+  <rect x="846" y="818" width="672" height="83" rx="12" fill="#F6F0E3" id="g105" />
+  <text id="t53" x="866" y="851" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">阈值带 [−1, +1] 对应 0.5× 至 2×</text>
+  <text id="t54" x="866" y="883" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">上升 50% 对应 log₂(1.5) ≈ 0.585。</text>
+  <line x1="48" y1="962" x2="1552" y2="962" stroke="#DFE7EC" stroke-width="1.5" id="g108" />
+  <text id="t55" x="54" y="996" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左表为正态似然与正态先验的解析结果。重尾曲线展示 apeglm 所用的先验族，尺度 1 用于示意。</text>
+</svg>

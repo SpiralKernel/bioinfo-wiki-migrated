@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="916" viewBox="0 0 1600 916" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;encoding schematic and benchmark speed-up range&quot;,&quot;reference&quot;:&quot;10.1038/s41587-023-01773-0&quot;,&quot;encoding&quot;:{&quot;neighbor&quot;:&quot;nearest virtual center&quot;,&quot;geometry_dimensions&quot;:10,&quot;quantizer&quot;:&quot;VQ-VAE&quot;,&quot;alphabet_sizes&quot;:{&quot;AA&quot;:20,&quot;three_di&quot;:20},&quot;toy_strings&quot;:{&quot;AA&quot;:&quot;MKTAYIAKRG&quot;,&quot;three_di&quot;:&quot;DVLAVRHPQE&quot;},&quot;focal_residue_1_based&quot;:3,&quot;neighbor_1_based&quot;:8},&quot;search&quot;:{&quot;alignment_type&quot;:2,&quot;engine&quot;:&quot;MMseqs2&quot;,&quot;prefilter&quot;:&quot;k-mer&quot;,&quot;alignment&quot;:&quot;Smith–Waterman with affine gaps and 3Di + AA substitutions&quot;,&quot;reranking&quot;:[&quot;lDDT&quot;,&quot;TM-score&quot;]},&quot;speedup&quot;:{&quot;orders_of_magnitude&quot;:[4,5],&quot;factor_range&quot;:[10000,100000],&quot;baseline_factor&quot;:1,&quot;axis&quot;:&quot;log10&quot;,&quot;baseline&quot;:&quot;traditional structure alignment&quot;,&quot;benchmark&quot;:&quot;Foldseek paper&quot;,&quot;reference&quot;:&quot;10.1038/s41587-023-01773-0&quot;},&quot;twilight&quot;:{&quot;sequence_identity_pct_lt&quot;:15,&quot;evalue_lt&quot;:0.001,&quot;tm_score_min&quot;:0.5,&quot;tm_score_normalization&quot;:{&quot;qtmscore&quot;:&quot;query length&quot;,&quot;ttmscore&quot;:&quot;target length&quot;},&quot;bilateral_coverage_recommended&quot;:[0.7,0.8],&quot;coverage_example&quot;:0.7,&quot;cov_mode&quot;:0,&quot;short_motif_example_aa&quot;:40}}">
+  <title id="title">Foldseek 将三维接触编码成可检索的结构序列</title>
+  <desc id="desc">3Di 与氨基酸序列逐位对应，结合快速预过滤和局部比对搜索远缘结构。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="916" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Foldseek 将三维接触编码成可检索的结构序列</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3Di 与氨基酸序列逐位对应，结合快速预过滤和局部比对搜索远缘结构。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="657" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="657" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从最近接触邻居到 3Di 字母</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每个残基对应一个离散结构状态</text>
+  <rect x="812" y="162" width="740" height="657" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="657" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">对数加速与远缘候选复核</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全库相对搜索加速范围，按原文基准的数量级表示</text>
+  <path d="M 108.000,380.000 L 152.000,339.000 L 205.000,321.000 L 264.000,326.000 L 319.000,358.000 L 305.000,406.000 L 258.000,435.000 L 202.000,419.000 L 169.000,385.000 L 128.000,424.000" stroke="#527DA6" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g18" />
+  <line x1="205" y1="321" x2="202" y2="419" stroke="#287F80" stroke-width="2.6" stroke-dasharray="6 4" id="g19" />
+  <circle cx="108" cy="380" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g20" />
+  <circle cx="152" cy="339" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g21" />
+  <circle cx="205" cy="321" r="9" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g22" />
+  <circle cx="264" cy="326" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g23" />
+  <circle cx="319" cy="358" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g24" />
+  <circle cx="305" cy="406" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g25" />
+  <circle cx="258" cy="435" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g26" />
+  <circle cx="202" cy="419" r="9" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g27" />
+  <circle cx="169" cy="385" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g28" />
+  <circle cx="128" cy="424" r="5" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g29" />
+  <text id="t9" x="206" y="304" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">残基 i</text>
+  <text id="t10" x="195" y="452" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">邻居 j</text>
+  <text id="t11" x="377" y="319" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">空间最近的接触邻居</text>
+  <text id="t12" x="377" y="355" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按虚拟中心选邻居，捕捉三级接触。</text>
+  <text id="t13" x="377" y="389" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 10 维相对几何描述距离、角度</text>
+  <text id="t14" x="377" y="419" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">及序列间隔。VQ-VAE 量化为 20 个状态。</text>
+  <line x1="83" y1="475" x2="754" y2="475" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
+  <text id="t15" x="91" y="520" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AA</text>
+  <rect x="179" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g38" />
+  <text id="t16" x="203.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">M</text>
+  <rect x="233" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g40" />
+  <text id="t17" x="257.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">K</text>
+  <rect x="287" y="495" width="48" height="36" rx="5" fill="#F6F0E3" id="g42" />
+  <text id="t18" x="311.0" y="520" fill="#795B25" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">T</text>
+  <rect x="341" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g44" />
+  <text id="t19" x="365.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="395" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g46" />
+  <text id="t20" x="419.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Y</text>
+  <rect x="449" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g48" />
+  <text id="t21" x="473.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">I</text>
+  <rect x="503" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g50" />
+  <text id="t22" x="527.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="557" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g52" />
+  <text id="t23" x="581.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">K</text>
+  <rect x="611" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g54" />
+  <text id="t24" x="635.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R</text>
+  <rect x="665" y="495" width="48" height="36" rx="5" fill="#EBF1F7" id="g56" />
+  <text id="t25" x="689.0" y="520" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <text id="t26" x="91" y="567" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3Di</text>
+  <rect x="179" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g59" />
+  <text id="t27" x="203.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D</text>
+  <rect x="233" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g61" />
+  <text id="t28" x="257.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">V</text>
+  <rect x="287" y="542" width="48" height="36" rx="5" fill="#F6F0E3" id="g63" />
+  <text id="t29" x="311.0" y="567" fill="#795B25" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">L</text>
+  <rect x="341" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g65" />
+  <text id="t30" x="365.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="395" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g67" />
+  <text id="t31" x="419.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">V</text>
+  <rect x="449" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g69" />
+  <text id="t32" x="473.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R</text>
+  <rect x="503" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g71" />
+  <text id="t33" x="527.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">H</text>
+  <rect x="557" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g73" />
+  <text id="t34" x="581.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P</text>
+  <rect x="611" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g75" />
+  <text id="t35" x="635.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Q</text>
+  <rect x="665" y="542" width="48" height="36" rx="5" fill="#E8F3F0" id="g77" />
+  <text id="t36" x="689.0" y="567" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">E</text>
+  <text id="t37" x="90" y="613" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两行各用 20 字母表，等长编码后按位配对。</text>
+  <line x1="418" y1="628" x2="418" y2="652" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g80" />
+  <rect x="85" y="661" width="669" height="122" rx="12" fill="#EBF1F7" id="g81" />
+  <text id="t38" x="105" y="694" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MMseqs2 k-mer 预过滤 → Smith–Waterman</text>
+  <text id="t39" x="105" y="726" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3Di + AA（--alignment-type 2），采用仿射空位罚分。</text>
+  <text id="t40" x="105" y="756" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">候选可再用 lDDT 或 TM-score 重排。</text>
+  <rect x="1337" y="335" width="113" height="42" rx="5" fill="#E8F3F0" id="g85" />
+  <line x1="1337" y1="355" x2="1450" y2="355" stroke="#287F80" stroke-width="5" id="g86" />
+  <circle cx="1337" cy="355" r="6" fill="#287F80" stroke-width="1.5" id="g87" />
+  <circle cx="1450" cy="355" r="6" fill="#287F80" stroke-width="1.5" id="g88" />
+  <line x1="885" y1="380" x2="885" y2="387" stroke="#596B79" stroke-width="1.5" id="g89" />
+  <text id="t41" x="885" y="411" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1×</text>
+  <line x1="998" y1="380" x2="998" y2="387" stroke="#596B79" stroke-width="1.5" id="g91" />
+  <text id="t42" x="998" y="411" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10¹</text>
+  <line x1="1111" y1="380" x2="1111" y2="387" stroke="#596B79" stroke-width="1.5" id="g93" />
+  <text id="t43" x="1111" y="411" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10²</text>
+  <line x1="1224" y1="380" x2="1224" y2="387" stroke="#596B79" stroke-width="1.5" id="g95" />
+  <text id="t44" x="1224" y="411" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10³</text>
+  <line x1="1337" y1="380" x2="1337" y2="387" stroke="#596B79" stroke-width="1.5" id="g97" />
+  <text id="t45" x="1337" y="411" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁴</text>
+  <line x1="1450" y1="380" x2="1450" y2="387" stroke="#596B79" stroke-width="1.5" id="g99" />
+  <text id="t46" x="1450" y="411" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁵</text>
+  <line x1="885" y1="380" x2="1450" y2="380" stroke="#596B79" stroke-width="1.5" id="g101" />
+  <text id="t47" x="885" y="354" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统结构比对基线</text>
+  <text id="t48" x="1451" y="319" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">Foldseek 论文基准 · 10⁴–10⁵×</text>
+  <text id="t49" x="1168" y="450" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">相对速度倍数（log₁₀ 尺度）</text>
+  <rect x="850" y="474" width="665" height="111" rx="12" fill="#E8F3F0" id="g105" />
+  <text id="t50" x="870" y="507" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">序列一致性 &lt; 15% 仍可检索远缘结构</text>
+  <text id="t51" x="870" y="539" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相似折叠提供候选线索，再用统计显著性与覆盖度复核。</text>
+  <rect x="850" y="605" width="665" height="178" rx="12" fill="#F6F0E3" id="g108" />
+  <text id="t52" x="872" y="644" fill="#795B25" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">过滤短模体假阳性</text>
+  <text id="t53" x="872" y="678" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">E &lt; 1e−3      TM-score ≥ 0.50</text>
+  <text id="t54" x="872" y="708" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">注明归一化方向：qtmscore（查询长）/ ttmscore（目标长）。</text>
+  <text id="t55" x="872" y="738" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">双向覆盖度建议 0.7–0.8，示例 -c 0.7 --cov-mode 0</text>
+  <text id="t56" x="872" y="768" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">例如仅共享 40 aa β-发卡的局部命中。</text>
+  <line x1="48" y1="848" x2="1552" y2="848" stroke="#DFE7EC" stroke-width="1.5" id="g114" />
+  <text id="t57" x="54" y="882" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左侧字母串为编码示意。加速范围取自 Foldseek 论文基准。运行时间受数据库、硬件和配置影响。</text>
+</svg>
