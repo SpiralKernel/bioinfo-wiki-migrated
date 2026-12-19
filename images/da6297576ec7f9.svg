@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;short_read_mapper&quot;:&quot;vg giraffe (GBWT)&quot;,&quot;long_read_mapper&quot;:&quot;GraphAligner (GAF)&quot;,&quot;combinatorial_example_10_bubbles&quot;:1024}">
+  <title id="title">泛基因组图比对引擎：短读长 vg giraffe vs 长读长 GraphAligner</title>
+  <desc id="desc">vg giraffe 借 GBWT 仅沿着出现过的真实单倍型路网延伸，彻底防死 2^N 假嵌合路径组合爆炸。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">泛基因组图比对引擎：短读长 vg giraffe vs 长读长 GraphAligner</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">vg giraffe 借 GBWT 仅沿着出现过的真实单倍型路网延伸，彻底防死 2^N 假嵌合路径组合爆炸</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">vg giraffe（Sirén 等, Science 2021）GBWT 提速奥秘</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在千条分相单倍型图上维持接近 BWA-MEM 的比对通量</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GraphAligner（Genome Biol 2020）与图出口转换</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">长读长跨越巨型气泡并解析投影 vg surject 的坐标丢弃风险</text>
+  <rect x="78" y="266" width="678" height="174" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么直接穷举图路网必定算力爆炸？</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅仅在 10 个相邻二等位变异气泡组成的区段内，理论上任意排列连边就有 2¹⁰</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">= 1,024 条组合；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">当拓展到全染色体上百万变异时，绝大多数“嵌合组合路线”在实际种群中根本</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不存在！</text>
+  <rect x="78" y="458" width="678" height="184" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t14" x="98" y="490" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">vg giraffe 破局：GBWT 单倍型压缩索引 + Minimizer 种子</text>
+  <text id="t15" x="98" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GBWT 把真实个体走过的单倍型路线锁成紧凑 BWT 索引；比对短读长仅沿实际单</text>
+  <text id="t16" x="98" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">倍型延续，</text>
+  <text id="t17" x="98" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实现与传统线性 BWA-MEM 同等高吞吐，却全面清除了非参考大插入与 HLA 免</text>
+  <text id="t18" x="98" y="596" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">疫区比对偏倚！</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#EBF1F7" id="g30" />
+  <text id="t19" x="98" y="692" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">图比对下游衔接：vg pack + vg call</text>
+  <text id="t20" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在图拓扑 GAM/GAF 上统计各节点覆盖深度打包并直接在气泡层面联合分型 SNP</text>
+  <text id="t21" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">与 SV。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#EBF1F7" id="g34" />
+  <text id="t22" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GraphAligner：专为 ONT / HiFi 超长读段打造的图锚定器</text>
+  <text id="t23" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">采用高速度 Minimizer 搜索结合位并行带状动态规划，支持穿越携带倒位循环（</text>
+  <text id="t24" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Cycle）的 PGGB 图，</text>
+  <text id="t25" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">并统一写入紧凑标准文本格式 GAF（Graph Alignment Format）。</text>
+  <rect x="842" y="458" width="678" height="178" rx="12" fill="#F6F0E3" id="g39" />
+  <text id="t26" x="862" y="490" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">注意 vg surject 向线性参考 BAM 倒退投影陷阱</text>
+  <text id="t27" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">很多团队习惯比完图后再用 vg surject 压回传统 GRCh38 BAM 给老流程运行：</text>
+  <text id="t28" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">注意原本清晰帖进图“大插入替代分支”的碱基在压扁回单线参考时会被强行截</text>
+  <text id="t29" x="862" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切或转为软剪切 S！</text>
+  <rect x="842" y="654" width="678" height="160" rx="12" fill="#F4F7F8" id="g44" />
+  <text id="t30" x="862" y="686" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">硬件与图索引预处理要求</text>
+  <text id="t31" x="862" y="714" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">vg giraffe 需将原始 GFA 转换为紧凑单文件 .gbz 复合格式同时容纳拓扑与</text>
+  <text id="t32" x="862" y="740" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GBWT 索引。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g48" />
+  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Sirén et al., Science 2021 (vg giraffe); Rautiainen &amp; Marschall, Genome Biol 2020 (GraphAligner)。</text>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;models&quot;:[&quot;CCPS bivariate pure-cross&quot;,&quot;BOA phased origin GRM&quot;],&quot;phasing_tools&quot;:[&quot;AlphaAssign&quot;,&quot;Beagle&quot;,&quot;FImpute&quot;]}">
+  <title id="title">跨纯杂评估双引擎：CCPS 联合模型与等位基因品系来源（BOA）分解</title>
+  <desc id="desc">CCPS 用半同胞商业女儿直推纯系对商业表现育种值；BOA 凭长块单倍型定相精确标定父系 vs 母系血统源等位效应。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨纯杂评估双引擎：CCPS 联合模型与等位基因品系来源（BOA）分解</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CCPS 用半同胞商业女儿直推纯系对商业表现育种值；BOA 凭长块单倍型定相精确标定父系 vs 母系血统源等位效应</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">纯杂联合选择（CCPS）双性状矩阵模型</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用多性状协方差矩阵 Σ_PC ⊗ H 直接连接核群 P 与商业杂交群 C</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">等位基因品系来源（BOA, Breed-of-Origin of Alleles）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">解决跨品系微染色体 LD 相位逆转导致混跑 GBLUP 效应抵消</text>
+  <rect x="78" y="266" width="678" height="198" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">方案一：CCPS（Combined Crossbred &amp; Purebred Selection）</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 数据采集设计：核心群每只候选纯系公鸡除了繁育纯系后代（测单笼精准记录 P）外，</text>
+  <text id="t11" x="98" y="356" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  同时取精人工授精合作系母鸡，下放到商业大鸡舍测半同胞杂交女儿群体表型（C：大笼产</text>
+  <text id="t12" x="98" y="386" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋与存活率）；</text>
+  <text id="t13" x="98" y="416" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 模型直接估计 Cov(u_P, u_C) = σ_aPC ⊗ H，反算出“能最赚钱地改良商品代杂交表现</text>
+  <text id="t14" x="98" y="446" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">的纯系育种值 û_C”！</text>
+  <rect x="78" y="482" width="678" height="166" rx="12" fill="#E8F3F0" id="g25" />
+  <text id="t15" x="98" y="514" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CCPS 工程门槛较低且见效最快</text>
+  <text id="t16" x="98" y="542" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">哪怕商业杂交测试鸡只做了系谱标记（无须全部买芯片分型），ssGBLUP 通过父</text>
+  <text id="t17" x="98" y="568" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">系公鸡基因型照样能贯通信息流！</text>
+  <rect x="78" y="666" width="678" height="148" rx="12" fill="#F4F7F8" id="g29" />
+  <text id="t18" x="98" y="698" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">特别收益性状</text>
+  <text id="t19" x="98" y="726" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在商业散养啄癖死亡率、后期 80–100 周破壳率这类 r_pc 偏低性状上效果极为</text>
+  <text id="t20" x="98" y="752" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">显著。</text>
+  <rect x="842" y="266" width="678" height="198" rx="12" fill="#E8F3F0" id="g33" />
+  <text id="t21" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">方案二：BOA（Breed-of-Origin of Alleles）单倍型溯源矩阵</text>
+  <text id="t22" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 痛点：对四系或两系杂交母鸡基因型而言，简单写成 0 / 1 / 2 会把“父系 A 贡</text>
+  <text id="t23" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">献的 A”和“母系 D 贡献的 A”混为一谈；</text>
+  <text id="t24" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 解法：利用长区间定相与局部单倍型库比对（AlphaAssign / Beagle），将每</text>
+  <text id="t25" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">个位点精准切分为父本源与母本源两路：</text>
+  <text id="t26" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  y_C = Xb + Z_P u_P + Z_M u_M + e，对应打造分系关系阵 G_BOA！</text>
+  <rect x="842" y="482" width="678" height="166" rx="12" fill="#F6F0E3" id="g40" />
+  <text id="t27" x="862" y="514" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么 BOA 尤其适配蛋鸡？</text>
+  <text id="t28" x="862" y="542" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">白壳系与褐壳系、中国地方鸡间长期隔离且微染色体重组猛，普通 GBLUP 混训常</text>
+  <text id="t29" x="862" y="568" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常把正向和负向 LD 彼此抵消；</text>
+  <text id="t30" x="862" y="594" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">BOA 允许同一位点在父系背景与母系背景拥有各自独立 SNP 效应权重！</text>
+  <rect x="842" y="666" width="678" height="148" rx="12" fill="#F7ECE8" id="g45" />
+  <text id="t31" x="862" y="698" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BOA 落地前提红线</text>
+  <text id="t32" x="862" y="726" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必须持有纯净代表性的父母本纯系 SNP 基准单倍型库，并在商业鸡芯片上保证跨</text>
+  <text id="t33" x="862" y="752" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">品系足够高的覆盖密度。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CCPS 联合纯杂选择与 BOA 模型是现代跨品系商业蛋鸡和猪联合评估的主流框架。</text>
+</svg>

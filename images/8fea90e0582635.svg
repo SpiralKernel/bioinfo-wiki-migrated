@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;target_weeks&quot;:100,&quot;target_days&quot;:700,&quot;target_eggs_gt&quot;:500,&quot;legendre_orders&quot;:[2,4],&quot;components&quot;:[&quot;phi_0 level&quot;,&quot;phi_1 persistency slope&quot;]}">
+  <title id="title">迈向 100 周龄 500 枚蛋：Legendre 多项式随机回归模型（RRM）拆解持久力</title>
+  <desc id="desc">单一总产蛋数掩盖 70–100 周后期衰退差异；2–3 阶 Legendre 多项式可分离基线高度 φ0 与衰老持久力斜率 φ1。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">迈向 100 周龄 500 枚蛋：Legendre 多项式随机回归模型（RRM）拆解持久力</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单一总产蛋数掩盖 70–100 周后期衰退差异；2–3 阶 Legendre 多项式可分离基线高度 φ0 与衰老持久力斜率 φ1</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相同 EN500 总数背后两条截然相反的产蛋生命轨迹</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">早产早衰型（红虚线） vs 稳健高持久力型（青实线）</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2–4 阶正交 Legendre 随机回归 RRM 建模规范</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把周龄归一化至 t ∈ [-1, 1] 并严禁给死淘个体补零</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">20–100 周龄商业蛋鸡产蛋率（Hen-Day Rate）走势对比</text>
+  <text id="t10" x="178" y="322" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">产蛋率 (%)</text>
+  <line x1="178" y1="462.0" x2="638" y2="462.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="468.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="409.22222222222223" x2="638" y2="409.22222222222223" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="415.22222222222223" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="178" y1="356.44444444444446" x2="638" y2="356.44444444444446" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="362.44444444444446" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="198.67415730337078" y1="462" x2="198.67415730337078" y2="468" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="198.67415730337078" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="302.0449438202247" y1="462" x2="302.0449438202247" y2="468" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="302.0449438202247" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">40</text>
+  <line x1="405.4157303370787" y1="462" x2="405.4157303370787" y2="468" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="405.4157303370787" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">60</text>
+  <line x1="508.7865168539326" y1="462" x2="508.7865168539326" y2="468" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="508.7865168539326" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">80</text>
+  <line x1="612.1573033707865" y1="462" x2="612.1573033707865" y2="468" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="612.1573033707865" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="178" y1="348" x2="178" y2="462" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <line x1="178" y1="462" x2="638" y2="462" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="408.0" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">鸡群周龄 (Weeks)</text>
+  <path d="M 198.674,440.889 L 229.685,362.778 L 276.202,361.722 L 353.730,363.833 L 431.258,367.000 L 508.787,371.222 L 560.472,373.333 L 612.157,376.500" stroke="#287F80" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g40" />
+  <path d="M 198.674,435.611 L 229.685,360.667 L 276.202,361.722 L 353.730,368.056 L 431.258,379.667 L 508.787,395.500 L 560.472,407.111 L 612.157,417.667" stroke="#BE6F60" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5" id="g41" />
+  <line x1="238" y1="428.55555555555554" x2="265" y2="428.55555555555554" stroke="#287F80" stroke-width="3.5" id="g42" />
+  <text id="t20" x="276" y="434.55555555555554" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">持久型（100周仍 &gt;80%）</text>
+  <line x1="238" y1="445.44444444444446" x2="265" y2="445.44444444444446" stroke="#BE6F60" stroke-width="3.5" id="g44" />
+  <text id="t21" x="276" y="451.44444444444446" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">早衰型（后期断崖跌破 50%）</text>
+  <rect x="78" y="568" width="678" height="120" rx="12" fill="#E8F3F0" id="g46" />
+  <text id="t22" x="98" y="600" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么单一总产蛋数 EN 指标在 100 周龄时代已失效？</text>
+  <text id="t23" x="98" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 60 周以前二者累加枚数几乎接近，但把镜头拉长到第 70–100 周，持久型母</text>
+  <text id="t24" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鸡能多产数十枚高质量好蛋！</text>
+  <rect x="78" y="702" width="678" height="112" rx="12" fill="#F4F7F8" id="g50" />
+  <text id="t25" x="98" y="734" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">标准目标</text>
+  <text id="t26" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">现代商业育种追求无强制换羽下 100 周龄累计入舍产蛋 500 枚以上且后期蛋壳稳</text>
+  <text id="t27" x="98" y="788" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">健。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#EBF1F7" id="g54" />
+  <text id="t28" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Legendre 正交多项式随机回归核心拆分（2–3 阶最优）</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将周龄标准化为 t ∈ [−1, 1]：</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• φ₀(t) 截距项遗传值：直接定量全产蛋周期均值高峰水平；</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• φ₁(t) 一阶斜率遗传值：直接度量后期衰老快慢（即核心“产蛋持久力</text>
+  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Persistency”）！</text>
+  <rect x="842" y="468" width="678" height="166" rx="12" fill="#F6F0E3" id="g60" />
+  <text id="t33" x="862" y="500" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防边缘过拟合 Runge 振荡陷阱</text>
+  <text id="t34" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切忌盲目塞入 5 阶以上高阶多项式：由于 95–100 周末段留存鸡少，高阶项会在</text>
+  <text id="t35" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">最末端引发方差估计失真飙高！</text>
+  <rect x="842" y="652" width="678" height="162" rx="12" fill="#F7ECE8" id="g64" />
+  <text id="t36" x="862" y="684" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">死淘截尾母鸡数据清洗死律：绝对禁止后续周次填 0！</text>
+  <text id="t37" x="862" y="712" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">第 65 周因机械意外淘汰的母鸡，66–100 周必须记作缺失 NA 纳入 RRM；强行</text>
+  <text id="t38" x="862" y="738" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">填 0 会把意外混成极差产蛋遗传！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">现代蛋鸡长产蛋目标：100 周龄（700 日龄）500+ 枚；RRM 一般使用 2–4 阶 Legendre 正交多项式。</text>
+</svg>

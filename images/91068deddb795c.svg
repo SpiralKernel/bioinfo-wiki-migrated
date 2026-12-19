@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;authors&quot;:[&quot;William M. Muir&quot;,&quot;Piter Bijma&quot;],&quot;components&quot;:[&quot;Direct Genetic Effect (DGE)&quot;,&quot;Indirect Genetic Effect (IGE)&quot;],&quot;variance_amplification&quot;:&quot;(n - 1)^2 * sigma_AS^2&quot;}">
+  <title id="title">福利散养啄癖困局：Muir–Bijma 社会间接遗传效应（IGE）模型解析</title>
+  <desc id="desc">鸡群死亡率受自身抗啄（DGE）与同群 (n−1) 只同伴遗传攻击性（IGE）累加支配；σ_T² 随 (n−1)² 倍增，忽略 IGE 会错选霸凌鸡。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">福利散养啄癖困局：Muir–Bijma 社会间接遗传效应（IGE）模型解析</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鸡群死亡率受自身抗啄（DGE）与同群 (n−1) 只同伴遗传攻击性（IGE）累加支配；σ_T² 随 (n−1)² 倍增，忽略 IGE 会错选霸凌鸡</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统单鸡模型为何选出“伤害全群的凶狠冠军”？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">反社会啄癖鸡自己占料多下蛋，却害死一笼 5–10 只高产姐妹</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Muir–Bijma 总可遗传方差分解公式</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">σ_T² = σ_AD² + 2(n−1)σ_ADS + (n−1)² σ_AS²：核心潜力全在同伴效应</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未断喙群养 / 散养的残酷现实：高产单鸡背后的群死淘陷阱</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在断喙禁令与福利平养（Cage-Free）推进下，严重拔羽啄癖与啄肛会拖垮整栋</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡存活率！</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若只用传统直接育种值 y_i = a_D,i + e_i 选择每只鸡自身产蛋，往往把抢食最凶</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">、最喜欢狂啄弱鸡的母鸡当作“高产明星”留下种用！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g24" />
+  <text id="t14" x="98" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Muir 群体选择试验突破</text>
+  <text id="t15" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将整个笼组/同群家系视为“选择基本单元”，同步淘汰引发同伴大批掉毛致死的</text>
+  <text id="t16" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高攻击性家庭，数代之内大幅压低群死淘率！</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g28" />
+  <text id="t17" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">数据记录要求</text>
+  <text id="t18" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">入模绝对前提是精准登记每只鸡在哪一个多鸡笼或隔离围栏内与哪几只同伴一起</text>
+  <text id="t19" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">生活。</text>
+  <rect x="842" y="266" width="678" height="206" rx="12" fill="#E8F3F0" id="g32" />
+  <text id="t20" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Bijma 间接遗传效应（IGE）标准双效应动物模型</text>
+  <text id="t21" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对于群规模为 n 的群体中个体 i 的存活日或羽毛评分表型：</text>
+  <text id="t22" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  y_i = Xb + a_D,i（自身直接遗传） + Σ_{j≠i} a_S,j（n−1 个同伴间接遗传</text>
+  <text id="t23" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IGE） + e_i</text>
+  <text id="t24" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">总育种值进步看总可遗传方差：</text>
+  <text id="t25" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  σ_T² = σ²(A_D) + 2(n − 1) σ(A_DS) + (n − 1)² σ²(A_S)</text>
+  <rect x="842" y="490" width="678" height="154" rx="12" fill="#F6F0E3" id="g39" />
+  <text id="t26" x="862" y="522" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕直接–间接负相关冲突（σ_ADS &lt; 0）</text>
+  <text id="t27" x="862" y="550" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如果竞争抢食越强的鸡（高 a_D）越把同伴压抑致死（负 a_S），忽视交叉项会</text>
+  <text id="t28" x="862" y="576" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">让选择产生零进度乃至越选群越惨！</text>
+  <rect x="842" y="662" width="678" height="152" rx="12" fill="#EBF1F7" id="g43" />
+  <text id="t29" x="862" y="694" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因组定位验证</text>
+  <text id="t30" x="862" y="722" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">多篇蛋鸡 GWAS 已专门针对“同伴存活 IGE 育种值”筛出神经元多巴胺/五羟色</text>
+  <text id="t31" x="862" y="748" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">胺等温和社交通路调控位点！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Muir (1996) 与 Bijma et al., Genetics 2007 奠基蛋鸡社交间接遗传效应理论，是无断喙散养育种必备数学底座。</text>
+</svg>

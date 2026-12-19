@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;genome_gb&quot;:1.05,&quot;diploid_2n&quot;:78,&quot;autosome_pairs&quot;:38,&quot;macro_recomb_cm_mb&quot;:[1,3],&quot;micro_recomb_cm_mb&quot;:[5,15],&quot;micro_gc_pct&quot;:[50,65]}">
+  <title id="title">鸡 2n=78 核型分级：宏染色体与微/点染色体重组率及 LD 尺度剪刀差</title>
+  <desc id="desc">蛋鸡基因组约 1.05 Gb 分装于 38 对常染色体 + ZW；chr11–38 微染色体具备高 GC 50–65% 与 5–15+ cM/Mb 重组率。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">鸡 2n=78 核型分级：宏染色体与微/点染色体重组率及 LD 尺度剪刀差</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡基因组约 1.05 Gb 分装于 38 对常染色体 + ZW；chr11–38 微染色体具备高 GC 50–65% 与 5–15+ cM/Mb 重组率</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">鸡三大染色体阶梯物理 vs 遗传尺度差异</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chr1 (~196 Mb) vs 微染色体 (&lt;20 Mb) 却必做 ≥1 次交叉</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生信滑窗与芯片质控分层设定准则</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">严禁把哺乳动物统一 50 kb 滑窗和 HWE 硬塞给微染色体</text>
+  <rect x="78" y="270" width="678" height="66" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="151.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">染色体阶梯</text>
+  <text id="t10" x="345.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">物理尺寸与 GC 特征</text>
+  <text id="t11" x="611.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">平均重组率与 LD 衰减规律</text>
+  <rect x="78" y="338" width="678" height="66" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="151.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">宏染色体 chr1–5</text>
+  <text id="t13" x="345.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50–196 Mb；GC ~40%</text>
+  <text id="t14" x="611.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1–3 cM/Mb；LD 可延上百 kb</text>
+  <rect x="78" y="406" width="678" height="66" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="151.0" y="444.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">中染色体 chr6–10</text>
+  <text id="t16" x="345.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20–40 Mb；GC ~42–46%</text>
+  <text id="t17" x="611.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3–6 cM/Mb；过渡型 LD 衰减</text>
+  <rect x="78" y="474" width="678" height="66" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="151.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">微/点 chr11–38</text>
+  <text id="t19" x="345.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">&lt;20 Mb；GC 50–65%+</text>
+  <text id="t20" x="611.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5–15+ cM/Mb；几 kb 急速衰减</text>
+  <rect x="78" y="560" width="678" height="122" rx="12" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="98" y="592" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么微染色体体积极小却必须经历至少 1 次交叉互换？</text>
+  <text id="t22" x="98" y="620" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">减数分裂染色体正确分离的物理张力门槛决定每条染色体至少发生 1 次交叉；物</text>
+  <text id="t23" x="98" y="646" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">理越短，单位 Mb 重组倍数越大！</text>
+  <rect x="78" y="696" width="678" height="118" rx="12" fill="#F4F7F8" id="g38" />
+  <text id="t24" x="98" y="728" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高基因密度宝库</text>
+  <text id="t25" x="98" y="756" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">微染色体仅占总基因组约三成体积，却密集承载了大量高 GC 看家基因、免疫簇</text>
+  <text id="t26" x="98" y="782" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">及微效产蛋调控位点。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#F7ECE8" id="g42" />
+  <text id="t27" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">陷阱 1：拿宏染色体 50 kb 固定间距去裁剪微染色体 SNP</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">微染色体本来就重组极快，若按统一长物理窗跑 LD prune（如 r²&gt;0.2）或滑窗</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">扫描选择，</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">微染色体会被剃成稀疏荒漠，直接漏检真正紧邻的产蛋/壳质因果高峰！</text>
+  <rect x="842" y="458" width="678" height="174" rx="12" fill="#EBF1F7" id="g47" />
+  <text id="t31" x="862" y="490" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">纠正策略：按遗传图距（cM）配置芯片密度与滑窗宽度</text>
+  <text id="t32" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">设计蛋鸡育种芯片时务必在微染色体分配更高物理 SNP 密度（点/Mb 显著高于</text>
+  <text id="t33" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chr1）；</text>
+  <text id="t34" x="862" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GWAS/选择信号按 macro/inter/micro 分三档设画窗与覆盖质控基线。</text>
+  <rect x="842" y="650" width="678" height="164" rx="12" fill="#F6F0E3" id="g52" />
+  <text id="t35" x="862" y="682" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">测序 GC 偏倚检查注意</text>
+  <text id="t36" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全基因组覆盖质控须拆开三档画图，绝不把 60% GC 点染色体的轻微扩增波动误</text>
+  <text id="t37" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">删为缺失 CNV。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">家鸡核型 2n=78 (~1.05 Gb, 38 常染色体 + ZW)；微染色体重组梯度见国际鸡基因组物理遗传图谱共识。</text>
+</svg>

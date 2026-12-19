@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;minigraph_cactus&quot;:{&quot;dag&quot;:true,&quot;sv_min_bp&quot;:50,&quot;pipeline&quot;:[&quot;minigraph&quot;,&quot;Cactus&quot;,&quot;clip_repeats&quot;]},&quot;pggb&quot;:{&quot;reference_free&quot;:true,&quot;cycle_capable&quot;:true,&quot;pipeline&quot;:[&quot;wfmash&quot;,&quot;seqwish&quot;,&quot;smoothxg&quot;]}}">
+  <title id="title">两大建图流程交锋：Minigraph-Cactus vs PGGB（参考锚定 DAG vs 全比有环）</title>
+  <desc id="desc">Minigraph-Cactus 有向无环图极度适配人群坐标与 vg 比对；PGGB 全对全无偏构建完美消融参考先入偏倚。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两大建图流程交锋：Minigraph-Cactus vs PGGB（参考锚定 DAG vs 全比有环）</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Minigraph-Cactus 有向无环图极度适配人群坐标与 vg 比对；PGGB 全对全无偏构建完美消融参考先入偏倚</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Minigraph-Cactus（Nat Biotechnol 2024）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考主导渐进挂载：minigraph 大结构骨架 + Cactus 全碱基对齐</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PGGB（Nat Methods 2024）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">wfmash 全对全映射 + seqwish + smoothxg 无参无偏图构建</text>
+  <rect x="78" y="270" width="678" height="60" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="159.0" y="305.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">比较核心维度</text>
+  <text id="t10" x="364.0" y="305.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Minigraph-Cactus</text>
+  <text id="t11" x="622.0" y="305.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PGGB</text>
+  <rect x="78" y="332" width="678" height="60" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="159.0" y="367.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">构造驱动逻辑</text>
+  <text id="t13" x="364.0" y="367.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">以指定主参考为树根渐进扩展</text>
+  <text id="t14" x="622.0" y="367.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全基因组所有个体两两互比无主参考偏见</text>
+  <rect x="78" y="394" width="678" height="60" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="159.0" y="429.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">结构与拓扑类型</text>
+  <text id="t16" x="364.0" y="429.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">严格剪枝输出有向无环图 (DAG)</text>
+  <text id="t17" x="622.0" y="429.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">原生允许倒位环 (Cycle) 与折叠对称串联</text>
+  <rect x="78" y="456" width="678" height="60" rx="5" fill="#F2F6F7" id="g30" />
+  <text id="t18" x="159.0" y="491.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">处理着丝粒能力</text>
+  <text id="t19" x="364.0" y="491.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">通常裁剪极致卫星重复免建图崩</text>
+  <text id="t20" x="622.0" y="490.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">可包全区，但超高同源易于局部成极复杂环</text>
+  <rect x="78" y="518" width="678" height="60" rx="5" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="159.0" y="553.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">最适配生态场景</text>
+  <text id="t22" x="364.0" y="552.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">人群重测序 vg giraffe / 标准 VCF 回投</text>
+  <text id="t23" x="622.0" y="553.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">极多态区域拓扑解析、演化倒位精细剖析</text>
+  <rect x="78" y="594" width="678" height="220" rx="12" fill="#EBF1F7" id="g38" />
+  <text id="t24" x="98" y="626" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">怎么在科研项目里做 Minigraph-Cactus vs PGGB 决策？</text>
+  <text id="t25" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 面向临床队列与大规模作物重测序分型：首选 Minigraph-Cactus（输出 .gbz</text>
+  <text id="t26" x="98" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">与可直出 VCF 完美对接 PanGenie/giraffe）；</text>
+  <text id="t27" x="98" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 研究特定超高多态进化岛或全染色体无先入倒位重排结构：切用 PGGB + odgi</text>
+  <text id="t28" x="98" y="732" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">解剖真相！</text>
+  <rect x="842" y="268" width="678" height="126" rx="12" fill="#EBF1F7" id="g44" />
+  <text id="t29" x="862" y="300" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Minigraph-Cactus 三阶管线（Hickey 等, 2024）</text>
+  <text id="t30" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. minigraph 吸纳 ≥50 bp SV 搭粗骨架 → 2. 底座回比填齐 SNP → 3. 裁剪高重</text>
+  <text id="t31" x="862" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">复强保严格 DAG。</text>
+  <rect x="842" y="412" width="678" height="126" rx="12" fill="#E8F3F0" id="g48" />
+  <text id="t32" x="862" y="444" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PGGB 三阶管线（Garrison 等, 2024）</text>
+  <text id="t33" x="862" y="472" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. wfmash 全两两对齐 → 2. seqwish 诱导出全比对图 → 3. smoothxg 局部 POA</text>
+  <text id="t34" x="862" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">梳理与 GFAffix 压缩。</text>
+  <rect x="842" y="556" width="678" height="124" rx="12" fill="#F6F0E3" id="g52" />
+  <text id="t35" x="862" y="588" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">切忌未分染色体全局硬混建图</text>
+  <text id="t36" x="862" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">多条近端着丝粒异源片段极易诱发错误跨染色体连接，务必先 Partition 分出同</text>
+  <text id="t37" x="862" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">源染色体社区再各自建图！</text>
+  <rect x="842" y="696" width="678" height="118" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t38" x="862" y="728" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">核心工具引用</text>
+  <text id="t39" x="862" y="756" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输出标准 gfa / gbz / odgi (.og) 多路互换，避免死锁在不可导出路径的单格式</text>
+  <text id="t40" x="862" y="782" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">私有文件内。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hickey et al., Nat Biotechnol 2024 (Minigraph-Cactus); Garrison et al., Nat Methods 2024 (PGGB)。</text>
+</svg>

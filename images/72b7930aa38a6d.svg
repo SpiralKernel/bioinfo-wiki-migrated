@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;elements&quot;:[&quot;ALVE&quot;,&quot;EAV-HP&quot;,&quot;ev21&quot;],&quot;valid_evidence&quot;:[&quot;discordant_mate_host_LTR&quot;,&quot;split_read_breakpoint&quot;],&quot;requires_chrW&quot;:true}">
+  <title id="title">鸡内源禽白血病病毒（ALVE）多态图谱与跨界断点精确定位</title>
+  <desc id="desc">ALVE 兼具品系指纹与慢羽/耐受等表型效应，禁止简单硬屏蔽全 N 丢弃；须抓取“染色体边界 + LTR”断点精准入库。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">鸡内源禽白血病病毒（ALVE）多态图谱与跨界断点精确定位</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ALVE 兼具品系指纹与慢羽/耐受等表型效应，禁止简单硬屏蔽全 N 丢弃；须抓取“染色体边界 + LTR”断点精准入库</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">鸡基因组内 ALVE / EAV-HP 插入多态双面角色</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">既是商业纯系重要遗传指纹（如 ev21），也干扰病毒检测</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短读长 / 长读长精准 Call 非参考 ALVE 插入准则</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">禁止靠内部计数估多态，唯一真金标准是跨边界 Split-reads</text>
+  <rect x="78" y="270" width="678" height="66" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="151.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">内源病毒特征</text>
+  <text id="t10" x="343.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">典型代表位点</text>
+  <text id="t11" x="609.0" y="308.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">在蛋鸡育种与生信中的双重意义</text>
+  <rect x="78" y="338" width="678" height="66" rx="5" fill="#F2F6F7" id="g22" />
+  <text id="t12" x="151.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">固定与分离并存</text>
+  <text id="t13" x="343.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">ALVE1 / ALVE3 / ev21</text>
+  <text id="t14" x="609.0" y="375.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">部分纯系固定作指纹，某些编码残余干扰外源毒</text>
+  <rect x="78" y="406" width="678" height="66" rx="5" fill="#E8F3F0" id="g26" />
+  <text id="t15" x="151.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">直接调控宿主表型</text>
+  <text id="t16" x="343.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">SLCO1B3 EAV-HP (蓝壳)</text>
+  <text id="t17" x="609.0" y="443.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4.2 kb 插入激活邻近基因，形成显性高价值性状</text>
+  <rect x="78" y="474" width="678" height="66" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="151.0" y="512.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RepeatMasker 坑</text>
+  <text id="t19" x="343.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">把全部 LTR 打成 N 硬屏蔽</text>
+  <text id="t20" x="609.0" y="511.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">错把多态功能位点当作无效垃圾抹零失去分析权</text>
+  <rect x="78" y="560" width="678" height="254" rx="12" fill="#F6F0E3" id="g34" />
+  <text id="t21" x="98" y="592" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么绝对禁止拿“比对到 ALVE 内部序列的读段数”判断新插入？</text>
+  <text id="t22" x="98" y="620" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每只正常鸡本身已拥有几十份序列几乎一模一样的内源 ALVE / EAV-HP 固有拷贝</text>
+  <text id="t23" x="98" y="646" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t24" x="98" y="672" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">内部比对覆盖度只能证明“鸡带内源成分”，根本分不清读段究竟来自哪一条染</text>
+  <text id="t25" x="98" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">色体的哪个古老位点或新多态位点！</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#E8F3F0" id="g40" />
+  <text id="t26" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非参考 ALVE 多态精准调用法（obsERVer / MELT / TEFLoN）</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">唯一确凿证据是同时跨越物理插入断口两端的读段信息：</text>
+  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Discordant Mate：配对双端一端唯一锚定单拷贝宿主坐标，另一端落进 ALVE</text>
+  <text id="t29" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">LTR；</text>
+  <text id="t30" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Split-read：单条长/短读段从宿主唯一侧翼直接跨切进 5′ 或 3′ LTR 边界</text>
+  <text id="t31" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g47" />
+  <text id="t32" x="862" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">完善参考面板前置：务必纳入完整 chrW 序列</text>
+  <text id="t33" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鸡 chrW 异染色质是内源逆转录病毒极大聚集库；漏掉 chrW 的参考库会把 W</text>
+  <text id="t34" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">上海量内源读段逼往常染色体伪造假断点！</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g51" />
+  <text id="t35" x="862" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三代长读长一网打尽</text>
+  <text id="t36" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若条件允许利用 HiFi / ONT 跨过完整 ~7.5 kb 全长病毒直入两侧唯一宿主旁侧序</text>
+  <text id="t37" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">列，是定锚纯杂合终极答案。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g55" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ALVE 多态定位依靠唯一宿主旁侧 + LTR 跨界断点（obsERVer 等专用工具）；分析母鸡样品切忌缺失 chrW。</text>
+</svg>

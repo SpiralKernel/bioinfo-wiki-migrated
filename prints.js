@@ -159,6 +159,34 @@ function plate(el,id){
       }
     }
     break;
+  case 12: {
+    const paths=[
+      [[16,80],[49,80],[83,38],[117,38],[151,80],[184,80]],
+      [[49,80],[83,80],[117,80],[151,80]],
+      [[49,80],[83,122],[117,122],[151,80]]
+    ];
+    for(const [k,path] of paths.entries()){
+      const color=[sea,navy,red][k];
+      for(let j=1;j<path.length;j++){
+        const [x,y]=path[j-1],[u,v]=path[j];
+        line(seq(33,i=>[x+(u-x)*i/32,y+(v-y)*(1-cos(PI*i/32))/2]),color,2.4,.86)
+      }
+    }
+    for(const [k,path] of paths.entries())for(const [x,y] of path){
+      dot(x,y,7,y===80?navy:k===2?red:sea);dot(x,y,2.6,'#fff')
+    }
+    break;
+  }
+  case 13:
+    for(let j=1;j<=17;j++){
+      const n=j*6;
+      for(let i=0;i<n;i++){
+        const t=2*PI*i/n,x=j*2.8*cos(t)*(1+.19*sin(t)),y=j*3.7*sin(t);
+        const yolk=x*x+(y-12)**2<540;
+        dot(100+x,80+y,yolk?1.65:1.25,yolk?red:j>14?navy:sea,(yolk||j>14) ? .94 : .54)
+      }
+    }
+    break;
   default:
     for(let i=0;i<940;i++){
       const k=i%5,x=[55,92,142,117,69][k]+jitter()*35,y=[90,111,65,42,49][k]+jitter()*26;

@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;plink_chr_set&quot;:38,&quot;blupf90_options&quot;:[&quot;OPTIONAL pe&quot;,&quot;tunedG 2&quot;,&quot;AlphaBeta 0.95 0.05&quot;,&quot;use_yams&quot;],&quot;common_pitfalls&quot;:[&quot;missing --chr-set 38&quot;,&quot;missing pe in RRM&quot;,&quot;Extreme Category Problem&quot;]}">
+  <title id="title">蛋鸡商业评估计算流：PLINK 38 常染色体 → RENUMF90 RRM 与 HIBLUP APY</title>
+  <desc id="desc">忽略 --chr-set 38 会截断 30–38 微染色体；renumf90 随机回归漏设 pe 项导致 h² 虚高；二分类注意极端全同批次。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋鸡商业评估计算流：PLINK 38 常染色体 → RENUMF90 RRM 与 HIBLUP APY</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">忽略 --chr-set 38 会截断 30–38 微染色体；renumf90 随机回归漏设 pe 项导致 h² 虚高；二分类注意极端全同批次</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">前端质控与格式对齐铁律（--chr-set 38 + 剥离 chrZ）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切勿拿人类/牛默认染色体数把 chr29–38 全部丢进异常弃置堆</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RENUMF90 / BLUPF90+ 与 HIBLUP 蛋鸡 RRM 核心参数模板</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">加配 pe 永久环境、tunedG 2 校准及 &gt;3 万样本启动 APY</text>
+  <rect x="78" y="268" width="678" height="126" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="300" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 1：PLINK 常染色体清洗（必须显式 --chr-set 38）</text>
+  <text id="t10" x="98" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">plink --bfile raw --chr-set 38 --chr 1-38 --geno 0.05 --maf 0.01 --hwe</text>
+  <text id="t11" x="98" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1e-7 --make-bed</text>
+  <rect x="78" y="412" width="678" height="126" rx="12" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="98" y="444" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 2：性染色体 chrZ 单独核验 Sex Check 与半倍体分离</text>
+  <text id="t13" x="98" y="472" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依据 chrZ 覆盖深度 (0.5× vs 1.0×) 与芯片杂合度校验农场性别；non-PAR</text>
+  <text id="t14" x="98" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chrZ 单建 Z 协方差阵，不混入常染 HWE。</text>
+  <rect x="78" y="556" width="678" height="126" rx="12" fill="#F6F0E3" id="g26" />
+  <text id="t15" x="98" y="588" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 3：生成随周龄正则化的 Legendre 正交多项式协变量表</text>
+  <text id="t16" x="98" y="616" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把产蛋周次映射至 t ∈ [−1, 1]，生成 φ₀, φ₁, φ₂ 并为每条个体保留原始</text>
+  <text id="t17" x="98" y="642" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">测定鸡舍-批次当代组标志。</text>
+  <rect x="78" y="698" width="678" height="116" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t18" x="98" y="730" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 4：接驳 BLUPF90 / HIBLUP 实时求逆求解 GEBV</text>
+  <text id="t19" x="98" y="758" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核心分型数突破 2.5–3 万只时激活 APY（Algorithm for Proven and Young）</text>
+  <text id="t20" x="98" y="784" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">大幅节省内存耗时。</text>
+  <rect x="842" y="270" width="678" height="66" rx="5" fill="#EBF1F7" id="g34" />
+  <text id="t21" x="931.0" y="308.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">关键配置项</text>
+  <text id="t22" x="1136.0" y="308.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">蛋鸡标准实战参数</text>
+  <text id="t23" x="1386.0" y="308.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">遗漏后果与排错对策</text>
+  <rect x="842" y="338" width="678" height="66" rx="5" fill="#E8F3F0" id="g38" />
+  <text id="t24" x="931.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">永久环境项 pe</text>
+  <text id="t25" x="1136.0" y="376.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">RANDOM_REGRESSION 同加 pe</text>
+  <text id="t26" x="1386.0" y="375.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">漏加令同鸡纵产重复关联假变遗传，h² 虚高！</text>
+  <rect x="842" y="406" width="678" height="66" rx="5" fill="#E8F3F0" id="g42" />
+  <text id="t27" x="931.0" y="444.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G/A22 匹配调校</text>
+  <text id="t28" x="1136.0" y="443.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">OPTION tunedG 2 + AlphaBeta 0.95 0.05</text>
+  <text id="t29" x="1386.0" y="443.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">防止近交历史不同导致 ssGBLUP 矩阵非正定</text>
+  <rect x="842" y="474" width="678" height="66" rx="5" fill="#F2F6F7" id="g46" />
+  <text id="t30" x="931.0" y="512.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">稀疏加速求逆</text>
+  <text id="t31" x="1136.0" y="512.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">OPTION use_yams / APY 核心集</text>
+  <text id="t32" x="1386.0" y="511.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">把十万系谱 × 万只分型评估压在分钟级收工</text>
+  <rect x="842" y="542" width="678" height="66" rx="5" fill="#FAFCFC" id="g50" />
+  <text id="t33" x="931.0" y="580.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">阈值性状 0/1</text>
+  <text id="t34" x="1136.0" y="580.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">THRGIBBS 防某组全 0 或全 1</text>
+  <text id="t35" x="1386.0" y="579.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">合并极小全同当代组排除 Extreme Category 错</text>
+  <rect x="842" y="608" width="678" height="206" rx="12" fill="#F7ECE8" id="g54" />
+  <text id="t36" x="862" y="640" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">最高发低级事故自检：PLINK 默认参数暗中吞掉微染色体</text>
+  <text id="t37" x="862" y="668" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PLINK 默认按照人类 22 对常染色体运转——只要忘了敲 --chr-set 38，chr23</text>
+  <text id="t38" x="862" y="694" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">–38 共 16 条极具价值的微/点染色体</text>
+  <text id="t39" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因型会在无声或报错截断中被悄悄砍光，令后续微染色体高重组区间 GBLUP 与</text>
+  <text id="t40" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GWAS 颗粒无收！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡基因型务必锁死 --chr-set 38；BLUPF90 跑纵向下蛋 RRM 强制对齐加性与永久环境两路多项式阶数。</text>
+</svg>
