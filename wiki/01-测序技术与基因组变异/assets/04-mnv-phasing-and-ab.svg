@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1230" viewBox="0 0 1600 1230" role="img" aria-labelledby="title desc" data-ab30-tail="0.00143090635538101" data-ab10-tail="0.109375" data-ab10-balanced="0.24609375">
+  <title id="title">相位决定蛋白后果，深度决定等位平衡的波动</title>
+  <desc id="desc">左：同样两处碱基替换，不同相位产生不同密码子；右：独立二倍体杂合 reads 的精确二项分布。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1230" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相位决定蛋白后果，深度决定等位平衡的波动</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左：同样两处碱基替换，不同相位产生不同密码子；右：独立二倍体杂合 reads 的精确二项分布</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="720" height="954" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="720" height="954" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MNV：必须按单倍型解释后果</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">示例为编码正链密码子；两处替换分别在第 2、3 位</text>
+  <rect x="81" y="278" width="654" height="103" rx="13" fill="#EAF0F4" id="g12" />
+  <text id="t6" x="103" y="320" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考</text>
+  <rect x="255" y="318" width="28" height="33" rx="5" fill="#EDF3F5" id="g14" />
+  <text id="t7" x="269" y="342" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="301" y="318" width="28" height="33" rx="5" fill="#EDF3F5" id="g16" />
+  <text id="t8" x="315" y="342" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="347" y="318" width="28" height="33" rx="5" fill="#EDF3F5" id="g18" />
+  <text id="t9" x="361" y="342" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <text id="t10" x="447" y="342" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Trp · 色氨酸</text>
+  <text id="t11" x="88" y="434" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">反式：两个替换分居两条同源染色体</text>
+  <text id="t12" x="103" y="493" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单倍型 1</text>
+  <rect x="273" y="469" width="28" height="33" rx="5" fill="#EDF3F5" id="g23" />
+  <text id="t13" x="287" y="493" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="319" y="469" width="28" height="33" rx="5" fill="#F5E8E2" id="g25" />
+  <text id="t14" x="333" y="493" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="365" y="469" width="28" height="33" rx="5" fill="#EDF3F5" id="g27" />
+  <text id="t15" x="379" y="493" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <text id="t16" x="464" y="493" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Stop · 提前终止</text>
+  <text id="t17" x="103" y="555" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单倍型 2</text>
+  <rect x="273" y="531" width="28" height="33" rx="5" fill="#EDF3F5" id="g31" />
+  <text id="t18" x="287" y="555" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="319" y="531" width="28" height="33" rx="5" fill="#EDF3F5" id="g33" />
+  <text id="t19" x="333" y="555" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="365" y="531" width="28" height="33" rx="5" fill="#F5E8E2" id="g35" />
+  <text id="t20" x="379" y="555" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <text id="t21" x="464" y="555" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Cys · 半胱氨酸</text>
+  <line x1="87" y1="602" x2="731" y2="602" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t22" x="88" y="655" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">顺式：同一条染色体携带 G→A 与 G→C</text>
+  <text id="t23" x="103" y="717" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单倍型 1</text>
+  <rect x="273" y="693" width="28" height="33" rx="5" fill="#EDF3F5" id="g41" />
+  <text id="t24" x="287" y="717" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="319" y="693" width="28" height="33" rx="5" fill="#F5E8E2" id="g43" />
+  <text id="t25" x="333" y="717" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="365" y="693" width="28" height="33" rx="5" fill="#F5E8E2" id="g45" />
+  <text id="t26" x="379" y="717" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <text id="t27" x="464" y="717" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Tyr · 酪氨酸</text>
+  <text id="t28" x="103" y="779" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单倍型 2</text>
+  <rect x="273" y="755" width="28" height="33" rx="5" fill="#EDF3F5" id="g49" />
+  <text id="t29" x="287" y="779" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="319" y="755" width="28" height="33" rx="5" fill="#EDF3F5" id="g51" />
+  <text id="t30" x="333" y="779" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="365" y="755" width="28" height="33" rx="5" fill="#EDF3F5" id="g53" />
+  <text id="t31" x="379" y="779" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <text id="t32" x="464" y="779" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">Trp · 色氨酸</text>
+  <rect x="81" y="842" width="654" height="153" rx="13" fill="#F6ECE7" id="g56" />
+  <text id="t33" x="103" y="880" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未定相、拆分注释可误报终止 / LoF</text>
+  <text id="t34" x="103" y="923" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">顺式 TAC 为错义；不存在 TAG 中间翻译产物。</text>
+  <text id="t35" x="103" y="964" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两处杂合 SNV 的未定相记录本身不能区分顺反式。</text>
+  <text id="t36" x="408" y="1061" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">先定相 → 合并 MNV → 功能注释</text>
+  <rect x="794" y="162" width="758" height="954" rx="19" fill="#ECF1F3" id="g61" />
+  <rect x="794" y="158" width="758" height="954" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g62" />
+  <rect x="816" y="180" width="34" height="34" rx="9" fill="#25384B" id="g63" />
+  <text id="t37" x="833" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t38" x="866" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AB：真实杂合子也会抽样偏斜</text>
+  <text id="t39" x="818" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">K ∼ Binomial(n, 0.5)；AB = K/n；假设 reads 独立</text>
+  <line x1="838" y1="286" x2="873" y2="286" stroke="#BE6F60" stroke-width="3" stroke-dasharray="7 4" id="g67" />
+  <circle cx="855" cy="286" r="4" fill="#BE6F60" stroke-width="1.5" id="g68" />
+  <text id="t40" x="887" y="293" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">n = 10×</text>
+  <line x1="1165" y1="286" x2="1200" y2="286" stroke="#287F80" stroke-width="3" id="g70" />
+  <circle cx="1182" cy="286" r="4" fill="#287F80" stroke-width="1.5" id="g71" />
+  <text id="t41" x="1214" y="293" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">n = 30×</text>
+  <text id="t42" x="888" y="364" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">离散概率 P(K=k)</text>
+  <line x1="888" y1="750.0" x2="1466" y2="750.0" stroke="#DFE7EC" stroke-width="1.5" id="g74" />
+  <text id="t43" x="873" y="756.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="888" y1="630.0" x2="1466" y2="630.0" stroke="#DFE7EC" stroke-width="1.5" id="g76" />
+  <text id="t44" x="873" y="636.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.1</text>
+  <line x1="888" y1="510.0" x2="1466" y2="510.0" stroke="#DFE7EC" stroke-width="1.5" id="g78" />
+  <text id="t45" x="873" y="516.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="888" y1="390.0" x2="1466" y2="390.0" stroke="#DFE7EC" stroke-width="1.5" id="g80" />
+  <text id="t46" x="873" y="396.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+  <line x1="888.0" y1="750" x2="888.0" y2="756" stroke="#596B79" stroke-width="1.5" id="g82" />
+  <text id="t47" x="888.0" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1003.6" y1="750" x2="1003.6" y2="756" stroke="#596B79" stroke-width="1.5" id="g84" />
+  <text id="t48" x="1003.6" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.2</text>
+  <line x1="1177.0" y1="750" x2="1177.0" y2="756" stroke="#596B79" stroke-width="1.5" id="g86" />
+  <text id="t49" x="1177.0" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="1350.4" y1="750" x2="1350.4" y2="756" stroke="#596B79" stroke-width="1.5" id="g88" />
+  <text id="t50" x="1350.4" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.8</text>
+  <line x1="1466.0" y1="750" x2="1466.0" y2="756" stroke="#596B79" stroke-width="1.5" id="g90" />
+  <text id="t51" x="1466.0" y="780" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="888" y1="390" x2="888" y2="750" stroke="#596B79" stroke-width="1.5" id="g92" />
+  <line x1="888" y1="750" x2="1466" y2="750" stroke="#596B79" stroke-width="1.5" id="g93" />
+  <text id="t52" x="1177.0" y="815" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">观测 ALT 比例 AB（0–1）</text>
+  <rect x="888.0" y="390.0" width="115.60000000000002" height="360" rx="0" fill="#F6EAE4" opacity=".65" id="g95" />
+  <rect x="1003.6" y="390.0" width="346.80000000000007" height="360" rx="0" fill="#EAF2EF" opacity=".65" id="g96" />
+  <rect x="1350.4" y="390.0" width="115.59999999999991" height="360" rx="0" fill="#F6EAE4" opacity=".65" id="g97" />
+  <line x1="1003.6" y1="390.0" x2="1003.6" y2="750.0" stroke="#BE6F60" stroke-width="1.3" stroke-dasharray="5 5" id="g98" />
+  <line x1="1350.4" y1="390.0" x2="1350.4" y2="750.0" stroke="#BE6F60" stroke-width="1.3" stroke-dasharray="5 5" id="g99" />
+  <text id="t53" x="1177.0" y="423" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">0.2–0.8 参考窗口</text>
+  <path d="M 888.000,750.000 L 907.267,750.000 L 926.533,750.000 L 945.800,749.995 L 965.067,749.969 L 984.333,749.841 L 1003.600,749.336 L 1022.867,747.725 L 1042.133,743.459 L 1061.400,734.011 L 1080.667,716.422 L 1099.933,688.949 L 1119.200,653.336 L 1138.467,616.158 L 1157.733,587.477 L 1177.000,576.643 L 1196.267,587.477 L 1215.533,616.158 L 1234.800,653.336 L 1254.067,688.949 L 1273.333,716.422 L 1292.600,734.011 L 1311.867,743.459 L 1331.133,747.725 L 1350.400,749.336 L 1369.667,749.841 L 1388.933,749.969 L 1408.200,749.995 L 1427.467,750.000 L 1446.733,750.000 L 1466.000,750.000" stroke="#287F80" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g101" />
+  <line x1="888.0" y1="750.0" x2="888.0" y2="749.9999988824129" stroke="#287F80" stroke-width="0.9" id="g102" />
+  <circle cx="888.0" cy="749.9999988824129" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g103" />
+  <line x1="907.2666666666667" y1="750.0" x2="907.2666666666667" y2="749.9999664723873" stroke="#287F80" stroke-width="0.9" id="g104" />
+  <circle cx="907.2666666666667" cy="749.9999664723873" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g105" />
+  <line x1="926.5333333333333" y1="750.0" x2="926.5333333333333" y2="749.999513849616" stroke="#287F80" stroke-width="0.9" id="g106" />
+  <circle cx="926.5333333333333" cy="749.999513849616" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g107" />
+  <line x1="945.8" y1="750.0" x2="945.8" y2="749.9954625964165" stroke="#287F80" stroke-width="0.9" id="g108" />
+  <circle cx="945.8" cy="749.9954625964165" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g109" />
+  <line x1="965.0666666666666" y1="750.0" x2="965.0666666666666" y2="749.9693725258112" stroke="#287F80" stroke-width="0.9" id="g110" />
+  <circle cx="965.0666666666666" cy="749.9693725258112" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g111" />
+  <line x1="984.3333333333334" y1="750.0" x2="984.3333333333334" y2="749.8407371342182" stroke="#287F80" stroke-width="0.9" id="g112" />
+  <circle cx="984.3333333333334" cy="749.8407371342182" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g113" />
+  <line x1="1003.6" y1="750.0" x2="1003.6" y2="749.3364047259092" stroke="#287F80" stroke-width="0.9" id="g114" />
+  <circle cx="1003.6" cy="749.3364047259092" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g115" />
+  <line x1="1022.8666666666667" y1="750.0" x2="1022.8666666666667" y2="747.7248162031174" stroke="#287F80" stroke-width="0.9" id="g116" />
+  <circle cx="1022.8666666666667" cy="747.7248162031174" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g117" />
+  <line x1="1042.1333333333332" y1="750.0" x2="1042.1333333333332" y2="743.4588465839624" stroke="#287F80" stroke-width="0.9" id="g118" />
+  <circle cx="1042.1333333333332" cy="743.4588465839624" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g119" />
+  <line x1="1061.4" y1="750.0" x2="1061.4" y2="734.0105138719082" stroke="#287F80" stroke-width="0.9" id="g120" />
+  <circle cx="1061.4" cy="734.0105138719082" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g121" />
+  <line x1="1080.6666666666667" y1="750.0" x2="1080.6666666666667" y2="716.4220791310072" stroke="#287F80" stroke-width="0.9" id="g122" />
+  <circle cx="1080.6666666666667" cy="716.4220791310072" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g123" />
+  <line x1="1099.9333333333334" y1="750.0" x2="1099.9333333333334" y2="688.9492347836494" stroke="#287F80" stroke-width="0.9" id="g124" />
+  <circle cx="1099.9333333333334" cy="688.9492347836494" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g125" />
+  <line x1="1119.2" y1="750.0" x2="1119.2" y2="653.336288407445" stroke="#287F80" stroke-width="0.9" id="g126" />
+  <circle cx="1119.2" cy="653.336288407445" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g127" />
+  <line x1="1138.4666666666667" y1="750.0" x2="1138.4666666666667" y2="616.1579377949238" stroke="#287F80" stroke-width="0.9" id="g128" />
+  <circle cx="1138.4666666666667" cy="616.1579377949238" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g129" />
+  <line x1="1157.7333333333333" y1="750.0" x2="1157.7333333333333" y2="587.477495893836" stroke="#287F80" stroke-width="0.9" id="g130" />
+  <circle cx="1157.7333333333333" cy="587.477495893836" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g131" />
+  <line x1="1177.0" y1="750.0" x2="1177.0" y2="576.6426622867584" stroke="#287F80" stroke-width="0.9" id="g132" />
+  <circle cx="1177.0" cy="576.6426622867584" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g133" />
+  <line x1="1196.2666666666667" y1="750.0" x2="1196.2666666666667" y2="587.477495893836" stroke="#287F80" stroke-width="0.9" id="g134" />
+  <circle cx="1196.2666666666667" cy="587.477495893836" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g135" />
+  <line x1="1215.5333333333333" y1="750.0" x2="1215.5333333333333" y2="616.1579377949238" stroke="#287F80" stroke-width="0.9" id="g136" />
+  <circle cx="1215.5333333333333" cy="616.1579377949238" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g137" />
+  <line x1="1234.8" y1="750.0" x2="1234.8" y2="653.336288407445" stroke="#287F80" stroke-width="0.9" id="g138" />
+  <circle cx="1234.8" cy="653.336288407445" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g139" />
+  <line x1="1254.0666666666666" y1="750.0" x2="1254.0666666666666" y2="688.9492347836494" stroke="#287F80" stroke-width="0.9" id="g140" />
+  <circle cx="1254.0666666666666" cy="688.9492347836494" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g141" />
+  <line x1="1273.3333333333333" y1="750.0" x2="1273.3333333333333" y2="716.4220791310072" stroke="#287F80" stroke-width="0.9" id="g142" />
+  <circle cx="1273.3333333333333" cy="716.4220791310072" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g143" />
+  <line x1="1292.6" y1="750.0" x2="1292.6" y2="734.0105138719082" stroke="#287F80" stroke-width="0.9" id="g144" />
+  <circle cx="1292.6" cy="734.0105138719082" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g145" />
+  <line x1="1311.8666666666666" y1="750.0" x2="1311.8666666666666" y2="743.4588465839624" stroke="#287F80" stroke-width="0.9" id="g146" />
+  <circle cx="1311.8666666666666" cy="743.4588465839624" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g147" />
+  <line x1="1331.1333333333334" y1="750.0" x2="1331.1333333333334" y2="747.7248162031174" stroke="#287F80" stroke-width="0.9" id="g148" />
+  <circle cx="1331.1333333333334" cy="747.7248162031174" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g149" />
+  <line x1="1350.4" y1="750.0" x2="1350.4" y2="749.3364047259092" stroke="#287F80" stroke-width="0.9" id="g150" />
+  <circle cx="1350.4" cy="749.3364047259092" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g151" />
+  <line x1="1369.6666666666667" y1="750.0" x2="1369.6666666666667" y2="749.8407371342182" stroke="#287F80" stroke-width="0.9" id="g152" />
+  <circle cx="1369.6666666666667" cy="749.8407371342182" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g153" />
+  <line x1="1388.9333333333334" y1="750.0" x2="1388.9333333333334" y2="749.9693725258112" stroke="#287F80" stroke-width="0.9" id="g154" />
+  <circle cx="1388.9333333333334" cy="749.9693725258112" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g155" />
+  <line x1="1408.2" y1="750.0" x2="1408.2" y2="749.9954625964165" stroke="#287F80" stroke-width="0.9" id="g156" />
+  <circle cx="1408.2" cy="749.9954625964165" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g157" />
+  <line x1="1427.4666666666667" y1="750.0" x2="1427.4666666666667" y2="749.999513849616" stroke="#287F80" stroke-width="0.9" id="g158" />
+  <circle cx="1427.4666666666667" cy="749.999513849616" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g159" />
+  <line x1="1446.7333333333333" y1="750.0" x2="1446.7333333333333" y2="749.9999664723873" stroke="#287F80" stroke-width="0.9" id="g160" />
+  <circle cx="1446.7333333333333" cy="749.9999664723873" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g161" />
+  <line x1="1466.0" y1="750.0" x2="1466.0" y2="749.9999988824129" stroke="#287F80" stroke-width="0.9" id="g162" />
+  <circle cx="1466.0" cy="749.9999988824129" r="2.8" fill="#287F80" stroke="white" stroke-width="1" id="g163" />
+  <path d="M 888.000,748.828 L 945.800,738.281 L 1003.600,697.266 L 1061.400,609.375 L 1119.200,503.906 L 1177.000,454.688 L 1234.800,503.906 L 1292.600,609.375 L 1350.400,697.266 L 1408.200,738.281 L 1466.000,748.828" stroke="#BE6F60" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 4" id="g164" />
+  <line x1="888.0" y1="750.0" x2="888.0" y2="748.828125" stroke="#BE6F60" stroke-width="0.9" id="g165" />
+  <circle cx="888.0" cy="748.828125" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g166" />
+  <line x1="945.8" y1="750.0" x2="945.8" y2="738.28125" stroke="#BE6F60" stroke-width="0.9" id="g167" />
+  <circle cx="945.8" cy="738.28125" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g168" />
+  <line x1="1003.6" y1="750.0" x2="1003.6" y2="697.265625" stroke="#BE6F60" stroke-width="0.9" id="g169" />
+  <circle cx="1003.6" cy="697.265625" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g170" />
+  <line x1="1061.4" y1="750.0" x2="1061.4" y2="609.375" stroke="#BE6F60" stroke-width="0.9" id="g171" />
+  <circle cx="1061.4" cy="609.375" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g172" />
+  <line x1="1119.2" y1="750.0" x2="1119.2" y2="503.90625" stroke="#BE6F60" stroke-width="0.9" id="g173" />
+  <circle cx="1119.2" cy="503.90625" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g174" />
+  <line x1="1177.0" y1="750.0" x2="1177.0" y2="454.6875" stroke="#BE6F60" stroke-width="0.9" id="g175" />
+  <circle cx="1177.0" cy="454.6875" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g176" />
+  <line x1="1234.8" y1="750.0" x2="1234.8" y2="503.90625" stroke="#BE6F60" stroke-width="0.9" id="g177" />
+  <circle cx="1234.8" cy="503.90625" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g178" />
+  <line x1="1292.6" y1="750.0" x2="1292.6" y2="609.375" stroke="#BE6F60" stroke-width="0.9" id="g179" />
+  <circle cx="1292.6" cy="609.375" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g180" />
+  <line x1="1350.4" y1="750.0" x2="1350.4" y2="697.265625" stroke="#BE6F60" stroke-width="0.9" id="g181" />
+  <circle cx="1350.4" cy="697.265625" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g182" />
+  <line x1="1408.2" y1="750.0" x2="1408.2" y2="738.28125" stroke="#BE6F60" stroke-width="0.9" id="g183" />
+  <circle cx="1408.2" cy="738.28125" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g184" />
+  <line x1="1466.0" y1="750.0" x2="1466.0" y2="748.828125" stroke="#BE6F60" stroke-width="0.9" id="g185" />
+  <circle cx="1466.0" cy="748.828125" r="4" fill="#BE6F60" stroke="white" stroke-width="1" id="g186" />
+  <text id="t54" x="836" y="856" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">10×：恰好 5:5 仅 24.6%</text>
+  <rect x="832" y="899" width="680" height="62" rx="11" fill="#F6ECE7" id="g188" />
+  <text id="t55" x="853" y="939" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">10×：AB ≤0.2 或 ≥0.8</text>
+  <text id="t56" x="1487" y="939" fill="#BE6F60" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">10.9%</text>
+  <rect x="832" y="977" width="680" height="62" rx="11" fill="#E8F2EF" id="g191" />
+  <text id="t57" x="853" y="1017" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">30×：AB ≤0.2 或 ≥0.8</text>
+  <text id="t58" x="1487" y="1017" fill="#287F80" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">0.14%</text>
+  <text id="t59" x="836" y="1080" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">风险概率含边界；固定硬阈值会丢失真实杂合子。</text>
+  <line x1="48" y1="1162" x2="1552" y2="1162" stroke="#DFE7EC" stroke-width="1.5" id="g195" />
+  <text id="t60" x="54" y="1196" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">右图点为精确离散 PMF，连线仅引导视线；窗口不是可靠性保证。真实 AB 还受参考偏倚、拷贝数与污染等影响。</text>
+</svg>

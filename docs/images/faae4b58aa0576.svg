@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;oversubscription_example&quot;:{&quot;workers&quot;:16,&quot;blas_threads&quot;:16,&quot;total_threads&quot;:256,&quot;physical_cores&quot;:16},&quot;exit_codes&quot;:{&quot;oom&quot;:137,&quot;signal&quot;:9,&quot;oom_formula&quot;:&quot;128 + 9&quot;,&quot;timeout&quot;:140},&quot;required_apptainer_flags&quot;:[&quot;--containall&quot;,&quot;--bind&quot;]}">
+  <title id="title">超算集群工程：Apptainer 容器隔离与 SLURM 线程超订 / Exit 137 诊病</title>
+  <desc id="desc">Docker 守护进程有 root 安全风险故超算首选 .sif；未锁 OMP 线程引发 16×16=256 核抢占雪崩。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">超算集群工程：Apptainer 容器隔离与 SLURM 线程超订 / Exit 137 诊病</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Docker 守护进程有 root 安全风险故超算首选 .sif；未锁 OMP 线程引发 16×16=256 核抢占雪崩</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Apptainer/Singularity（Rootless .sif）vs Docker</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">为什么需 --containall 与将缓存移出 $HOME 至 /scratch</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SLURM -c vs -n、乘法线程超订（256 核雪崩）与退出码</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">读懂 Exit 137 (OOM SIGKILL) 与保护 Lustre 元数据</text>
+  <rect x="78" y="270" width="678" height="56" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="151.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心属性</text>
+  <text id="t10" x="356.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Docker（开发机/云原生）</text>
+  <text id="t11" x="622.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Apptainer（HPC 超算标准）</text>
+  <rect x="78" y="328" width="678" height="56" rx="5" fill="#F2F6F7" id="g22" />
+  <text id="t12" x="151.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">安全权限</text>
+  <text id="t13" x="356.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">需 root 守护进程（集群禁用）</text>
+  <text id="t14" x="622.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Rootless 延续普通 UID/GID 安全</text>
+  <rect x="78" y="386" width="678" height="56" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="151.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">镜像形态</text>
+  <text id="t16" x="356.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">多层分层本地引擎缓存</text>
+  <text id="t17" x="622.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">单个只读不可变 .sif 文件方便分发</text>
+  <rect x="78" y="444" width="678" height="56" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="151.0" y="477.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">隐形隐患</text>
+  <text id="t19" x="356.0" y="477.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">忘挂卷致输出随容器退出销毁</text>
+  <text id="t20" x="622.0" y="476.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">不加 --containall 会渗入 $HOME dirty 包</text>
+  <rect x="78" y="514" width="678" height="146" rx="12" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="98" y="546" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">黄金容器执行命令模板（隔离渗漏 + 挂载外部高速盘）</text>
+  <text id="t22" x="98" y="574" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">export APPTAINER_CACHEDIR=/scratch/$USER/.apptainer_cache</text>
+  <text id="t23" x="98" y="600" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">apptainer exec --containall --bind /scratch/proj:/data img.sif tool</text>
+  <text id="t24" x="98" y="626" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">...</text>
+  <rect x="78" y="676" width="678" height="138" rx="12" fill="#F7ECE8" id="g39" />
+  <text id="t25" x="98" y="708" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Lustre / GPFS 并行存储死穴：十万碎小文件雪崩</text>
+  <text id="t26" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">避免在 $HOME 跑 Conda 安装或解压千万零碎暂存文件；应把中间临时池迁至每</text>
+  <text id="t27" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">节点本地盘 $TMPDIR。</text>
+  <rect x="842" y="266" width="678" height="206" rx="12" fill="#F7ECE8" id="g43" />
+  <text id="t28" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">线程乘法超订灾变：16 进程 × 默认 16 BLAS = 256 线程拥堵！</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">申请 --cpus-per-task=16 (-c 16) 起 16 个 Python 子进程时，若不设线程上</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">限：</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• NumPy / OpenBLAS 各自自动再拉 16 核 → 16 × 16 = 256 线程抢 16 颗物理核</text>
+  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，算力暴跌；</text>
+  <text id="t33" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 脚本开头锁死：export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1</text>
+  <text id="t34" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MKL_NUM_THREADS=1</text>
+  <rect x="842" y="488" width="678" height="114" rx="12" fill="#F6F0E3" id="g51" />
+  <text id="t35" x="862" y="520" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">--cpus-per-task (-c) vs --ntasks (-n) 致命混用</text>
+  <text id="t36" x="862" y="548" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单节点多线程工具用 -c 8；误写 -n 8 并套 srun 会同启动 8 份一样脚本相互踩</text>
+  <text id="t37" x="862" y="574" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">坏输出！</text>
+  <rect x="842" y="616" width="678" height="46" rx="5" fill="#EBF1F7" id="g55" />
+  <text id="t38" x="931.0" y="644.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">sacct 状态 / 码</text>
+  <text id="t39" x="1119.0" y="644.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">系统物理根因</text>
+  <text id="t40" x="1369.0" y="644.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">排雷调优标准化操作</text>
+  <rect x="842" y="664" width="678" height="46" rx="5" fill="#E8F3F0" id="g59" />
+  <text id="t41" x="931.0" y="692.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Exit 137 (128+9)</text>
+  <text id="t42" x="1119.0" y="692.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">OOM SIGKILL 强杀</text>
+  <text id="t43" x="1369.0" y="692.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">查 MaxRSS 并按峰值 +25% 扩 --mem</text>
+  <rect x="842" y="712" width="678" height="46" rx="5" fill="#FAFCFC" id="g63" />
+  <text id="t44" x="931.0" y="740.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Exit 140 / TIME</text>
+  <text id="t45" x="1119.0" y="740.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">超越 --time 时限</text>
+  <text id="t46" x="1369.0" y="740.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">放宽壁钟或按染色体分拆任务并行</text>
+  <rect x="842" y="760" width="678" height="46" rx="5" fill="#F2F6F7" id="g67" />
+  <text id="t47" x="931.0" y="788.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">BrokenPipe</text>
+  <text id="t48" x="1119.0" y="788.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">上游流异常断流</text>
+  <text id="t49" x="1369.0" y="788.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">核查上游首条 stderr 与 $TMPDIR 空间</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g71" />
+  <text id="t50" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">通过 sacct -j &lt;JOBID&gt; --format=JobID,State,ExitCode,ReqMem,MaxRSS 客观核算硬件资源需求。</text>
+</svg>

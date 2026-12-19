@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;RIDE&quot;:{&quot;reference&quot;:&quot;Eisenhofer et al. (2019)&quot;,&quot;low_biomass_examples&quot;:[&quot;plasma&quot;,&quot;placenta&quot;,&quot;BALF&quot;,&quot;tumor tissue&quot;],&quot;negative_blanks&quot;:[{&quot;stage&quot;:&quot;sampling&quot;,&quot;type&quot;:&quot;environment or swab blank&quot;},{&quot;stage&quot;:&quot;extraction&quot;,&quot;type&quot;:&quot;sample-free extraction blank&quot;,&quot;checks&quot;:&quot;Kitome&quot;},{&quot;stage&quot;:&quot;PCR or library preparation&quot;,&quot;type&quot;:&quot;no-template control&quot;,&quot;abbreviation&quot;:&quot;NTC&quot;}],&quot;index_hopping_check&quot;:{&quot;stage&quot;:&quot;sequencing&quot;,&quot;design&quot;:&quot;unique dual indexes (UDI) and balanced batches&quot;,&quot;diagnostic&quot;:&quot;check unexpected index combinations&quot;,&quot;physical_blank&quot;:false,&quot;risk&quot;:&quot;high-biomass library carryover&quot;},&quot;checkpoint_count&quot;:4,&quot;negative_blank_count&quot;:3},&quot;preservation&quot;:{&quot;immediate_freezing_C&quot;:-80,&quot;validated_preservative_example&quot;:&quot;OMNIgene-GUT&quot;},&quot;mock&quot;:{&quot;product&quot;:&quot;ZymoBIOMICS Microbial Community Standard&quot;,&quot;catalog_number&quot;:&quot;D6300&quot;,&quot;positive_control&quot;:true,&quot;minimum_per_sequencing_batch&quot;:1,&quot;bias&quot;:&quot;under-recovery of Gram-positive members with mild enzymatic lysis alone&quot;,&quot;extraction_check&quot;:&quot;mechanical bead beating compared with expected mock composition&quot;,&quot;examples&quot;:[&quot;Bacillus subtilis&quot;,&quot;Listeria monocytogenes&quot;,&quot;Enterococcus faecalis&quot;,&quot;Staphylococcus aureus&quot;,&quot;Lactobacillus fermentum&quot;],&quot;quantity&quot;:&quot;observed proportion / expected proportion&quot;,&quot;theoretical_reference_pct&quot;:100,&quot;chapter_under_recovery_lt_pct_of_expected&quot;:50,&quot;measured_product_values&quot;:false}}">
+  <title id="title">低生物量质控｜用空白查污染，用 Mock 查破壁偏差</title>
+  <desc id="desc">当样本 DNA 与试剂背景接近时，采样、提取、建库和测序串扰需要分别排查。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低生物量质控｜用空白查污染，用 Mock 查破壁偏差</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">当样本 DNA 与试剂背景接近时，采样、提取、建库和测序串扰需要分别排查。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="663" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="663" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RIDE｜三类阴性空白与测序串扰检查</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">低生物量示例：血浆、胎盘、肺泡灌洗液与肿瘤微环境切片</text>
+  <rect x="812" y="162" width="740" height="663" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="663" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ZymoBIOMICS Mock｜已知组成阳性对照</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐批对照理论组成，观察厚肽聚糖细胞壁成员的回收偏差</text>
+  <rect x="84" y="266" width="669" height="89" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="104" y="299" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">采样环境 / 棉签空白</text>
+  <text id="t10" x="104" y="331" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检查环境、采样器具及操作引入的 DNA。</text>
+  <rect x="84" y="375" width="669" height="89" rx="12" fill="#EBF1F7" id="g21" />
+  <text id="t11" x="104" y="408" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无样本 DNA 提取空白</text>
+  <text id="t12" x="104" y="440" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随样本一起提取，检查 Kitome 试剂盒背景。</text>
+  <rect x="84" y="484" width="669" height="89" rx="12" fill="#EBF1F7" id="g24" />
+  <text id="t13" x="104" y="517" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无模板 PCR / 建库空白（NTC）</text>
+  <text id="t14" x="104" y="549" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检查扩增或建库阶段引入的 DNA。</text>
+  <rect x="84" y="593" width="669" height="89" rx="12" fill="#F7ECE8" id="g27" />
+  <text id="t15" x="104" y="626" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">测序串扰检查｜UDI 与 Index hopping</text>
+  <text id="t16" x="104" y="658" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">使用唯一双索引（UDI），跨批平衡分配样本并检查索引错配。</text>
+  <rect x="84" y="708" width="669" height="85" rx="12" fill="#F6F0E3" id="g30" />
+  <text id="t17" x="104" y="741" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统一采集与保存</text>
+  <text id="t18" x="104" y="773" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">及时 −80 °C 速冻，或统一使用经验证的保存液（如 OMNIgene-GUT）。</text>
+  <rect x="848" y="266" width="669" height="95" rx="12" fill="#E8F3F0" id="g33" />
+  <text id="t19" x="868" y="299" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">每个测序批次至少 1 份 Mock</text>
+  <text id="t20" x="868" y="331" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ZymoBIOMICS Microbial Community Standard（D6300）</text>
+  <text id="t21" x="848" y="408" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">革兰氏阳性菌检出比例 / 理论比例</text>
+  <rect x="906" y="482" width="270.0" height="27" rx="0" fill="#F7ECE8" id="g37" />
+  <rect x="1176.0" y="482" width="270.0" height="27" rx="0" fill="#F4F7F8" id="g38" />
+  <line x1="906" y1="509" x2="1446" y2="509" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <line x1="906" y1="509" x2="906" y2="517" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t22" x="906" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0%</text>
+  <line x1="1176.0" y1="509" x2="1176.0" y2="517" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t23" x="1176.0" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50%</text>
+  <line x1="1446" y1="509" x2="1446" y2="517" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t24" x="1446" y="542" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100%</text>
+  <line x1="1176.0" y1="467" x2="1176.0" y2="508" stroke="#BE6F60" stroke-width="2" stroke-dasharray="4 4" id="g46" />
+  <line x1="1446" y1="467" x2="1446" y2="508" stroke="#287F80" stroke-width="2" id="g47" />
+  <text id="t25" x="916" y="459" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">可能低于理论值一半</text>
+  <text id="t26" x="1480" y="459" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">理论比例基准</text>
+  <rect x="848" y="588" width="669" height="143" rx="12" fill="#F7ECE8" id="g50" />
+  <text id="t27" x="868" y="621" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">仅温和酶解时，厚壁成员易低估</text>
+  <text id="t28" x="868" y="653" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用珠磨与已知组成的 Mock 检查提取偏差。</text>
+  <text id="t29" x="868" y="683" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Bacillus subtilis、Listeria monocytogenes、Enterococcus faecalis</text>
+  <text id="t30" x="868" y="713" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Staphylococcus aureus、Lactobacillus fermentum</text>
+  <rect x="848" y="747" width="669" height="53" rx="12" fill="#EBF1F7" id="g55" />
+  <text id="t31" x="868" y="780" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按批次核查实测与预期组成</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左侧前三项是物理空白，第四项是测序设计与诊断。右侧刻度表示正文中的低回收情形与理论基准。</text>
+</svg>

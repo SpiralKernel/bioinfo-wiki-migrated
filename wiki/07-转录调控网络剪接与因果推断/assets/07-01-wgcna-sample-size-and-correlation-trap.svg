@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020" role="img" aria-labelledby="title desc" data-model="{&quot;sample_size&quot;:{&quot;N&quot;:[6,20,50],&quot;absolute_r_cutoff&quot;:0.8,&quot;null&quot;:&quot;independent bivariate normal with correlation zero&quot;,&quot;tail_probability&quot;:[0.056,2.29288719944e-05,3.1802898550106654e-12],&quot;axis&quot;:&quot;log10 probability&quot;},&quot;degree_distribution&quot;:{&quot;schematic&quot;:true,&quot;axes&quot;:[&quot;log k&quot;,&quot;log P(k)&quot;],&quot;transcriptome&quot;:[[0,0.88],[0.2,0.72],[0.4,0.56],[0.6,0.41],[0.8,0.25],[1,0.1]],&quot;deg_only&quot;:[[0,0.26],[0.2,0.43],[0.4,0.62],[0.6,0.6],[0.8,0.39],[1,0.06]]},&quot;confounding&quot;:{&quot;directed_edges&quot;:[[&quot;C&quot;,&quot;A&quot;],[&quot;C&quot;,&quot;B&quot;]],&quot;wgcna_undirected_edge&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;direct_a_to_b&quot;:false},&quot;preservation&quot;:{&quot;metric&quot;:&quot;Z_summary&quot;,&quot;function&quot;:&quot;modulePreservation()&quot;,&quot;lower_break&quot;:2,&quot;upper_break&quot;:10,&quot;bands&quot;:[&quot;&lt;2&quot;,&quot;2–10&quot;,&quot;&gt;10&quot;],&quot;band_labels&quot;:[&quot;缺乏保守证据&quot;,&quot;弱至中度保守&quot;,&quot;强保守&quot;],&quot;exact_10&quot;:&quot;boundary&quot;,&quot;auxiliary&quot;:&quot;medianRank&quot;}}">
+  <title id="title">WGCNA 的三道检验：样本量、混杂与模块保守性</title>
+  <desc id="desc">随机抽样、选择基因和共同上游都能改变网络；独立队列检验模块能否重现。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1020" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">WGCNA 的三道检验：样本量、混杂与模块保守性</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随机抽样、选择基因和共同上游都能改变网络；独立队列检验模块能否重现。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="751" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="751" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">小样本和 DEG 预筛改变构网基础</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先量化随机假相关，再比较筛选前后的度分布</text>
+  <rect x="812" y="162" width="740" height="751" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="751" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共表达的解释与外部验证</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">因果方向需要独立证据，模块重现需要独立队列</text>
+  <text id="t9" x="83" y="278" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">独立正态基因对   P(|r| &gt; 0.8)</text>
+  <text id="t10" x="158" y="341" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">N = 6</text>
+  <line x1="182.0" y1="335" x2="718.0" y2="335" stroke="#DFE7EC" stroke-width="1.6" id="g20" />
+  <circle cx="666.3868294211787" cy="335" r="7" fill="#BE6F60" stroke="#FFFFFF" stroke-width="1.4" id="g21" />
+  <text id="t11" x="651.3868294211787" y="323" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">5.60 × 10⁻²</text>
+  <text id="t12" x="158" y="397" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">N = 20</text>
+  <line x1="182.0" y1="391" x2="718.0" y2="391" stroke="#DFE7EC" stroke-width="1.6" id="g24" />
+  <circle cx="526.7050093625976" cy="391" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.4" id="g25" />
+  <text id="t13" x="541.7050093625976" y="379" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2.29 × 10⁻⁵</text>
+  <text id="t14" x="158" y="453" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">N = 50</text>
+  <line x1="182.0" y1="447" x2="718.0" y2="447" stroke="#DFE7EC" stroke-width="1.6" id="g28" />
+  <circle cx="243.94785794338594" cy="447" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.4" id="g29" />
+  <text id="t15" x="258.94785794338594" y="435" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3.18 × 10⁻¹²</text>
+  <line x1="223.23076923076923" y1="467" x2="223.23076923076923" y2="473" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="223.23076923076923" y="493" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁻¹²</text>
+  <line x1="346.9230769230769" y1="467" x2="346.9230769230769" y2="473" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="346.9230769230769" y="493" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁻⁹</text>
+  <line x1="470.61538461538464" y1="467" x2="470.61538461538464" y2="473" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="470.61538461538464" y="493" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁻⁶</text>
+  <line x1="594.3076923076924" y1="467" x2="594.3076923076924" y2="473" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <text id="t19" x="594.3076923076924" y="493" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁻³</text>
+  <line x1="718.0" y1="467" x2="718.0" y2="473" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <text id="t20" x="718.0" y="493" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="182.0" y1="467" x2="718.0" y2="467" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t21" x="450" y="520" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">单基因对零假设尾概率（对数刻度）</text>
+  <line x1="83" y1="541" x2="754" y2="541" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t22" x="83" y="574" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">只用 DEG 构网会重塑度分布</text>
+  <line x1="178" y1="601" x2="205" y2="601" stroke="#287F80" stroke-width="3.5" id="g45" />
+  <text id="t23" x="216" y="607" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全转录组背景</text>
+  <line x1="415" y1="601" x2="442" y2="601" stroke="#BE6F60" stroke-width="3.5" stroke-dasharray="7 5" id="g47" />
+  <text id="t24" x="453" y="607" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">仅保留 DEG</text>
+  <line x1="181" y1="632" x2="181" y2="773" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <line x1="181" y1="773" x2="703" y2="773" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t25" x="168" y="658" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">log P(k)</text>
+  <text id="t26" x="703" y="799" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">log k</text>
+  <path d="M 181.000,651.560 L 285.400,673.640 L 389.800,695.720 L 494.200,716.420 L 598.600,738.500 L 703.000,759.200" stroke="#287F80" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g53" />
+  <path d="M 181.000,737.120 L 285.400,713.660 L 389.800,687.440 L 494.200,690.200 L 598.600,719.180 L 703.000,764.720" stroke="#BE6F60" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" id="g54" />
+  <text id="t27" x="83" y="842" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按表达量或方差过滤，在全转录组背景中选择特征。</text>
+  <text id="t28" x="83" y="875" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常规建议 N ≥ 15，推荐 N ≥ 20。</text>
+  <text id="t29" x="846" y="278" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共同上游足以产生高权重边</text>
+  <line x1="1115" y1="370" x2="1002" y2="430" stroke="#86739B" stroke-width="2.8" marker-end="url(#arrow)" id="g58" />
+  <line x1="1250" y1="370" x2="1363" y2="430" stroke="#86739B" stroke-width="2.8" marker-end="url(#arrow)" id="g59" />
+  <rect x="1062" y="303" width="240" height="63" rx="11" fill="#EBF1F7" id="g60" />
+  <text id="t30" x="1182" y="342" fill="#86739B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Confounder C</text>
+  <line x1="1009" y1="470" x2="1355" y2="470" stroke="#287F80" stroke-width="9" id="g62" />
+  <rect x="928" y="439" width="80" height="62" rx="12" fill="#E8F3F0" stroke="#287F80" id="g63" />
+  <text id="t31" x="968" y="478" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="1356" y="439" width="80" height="62" rx="12" fill="#E8F3F0" stroke="#287F80" id="g65" />
+  <text id="t32" x="1396" y="478" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t33" x="1182" y="446" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">WGCNA · 高权重无向边</text>
+  <text id="t34" x="1182" y="535" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">图中的 C 同时驱动 A 与 B；没有 A → B 直接调控。</text>
+  <line x1="846" y1="566" x2="1518" y2="566" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t35" x="846" y="605" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">独立队列  ·  modulePreservation()</text>
+  <text id="t36" x="846" y="641" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组合统计量 Z_summary 汇总网络密度和连接性的保守性。</text>
+  <rect x="846" y="669" width="220" height="107" rx="8" fill="#F7ECE8" id="g72" />
+  <text id="t37" x="956" y="710" fill="#BE6F60" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&lt; 2</text>
+  <text id="t38" x="956" y="747" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">缺乏保守证据</text>
+  <rect x="1070" y="669" width="220" height="107" rx="8" fill="#F6F0E3" id="g75" />
+  <text id="t39" x="1180" y="710" fill="#AA853D" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2–10</text>
+  <text id="t40" x="1180" y="747" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">弱至中度保守</text>
+  <rect x="1294" y="669" width="220" height="107" rx="8" fill="#E8F3F0" id="g78" />
+  <text id="t41" x="1404" y="710" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&gt; 10</text>
+  <text id="t42" x="1404" y="747" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">强保守</text>
+  <text id="t43" x="846" y="820" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10 为边界，超过 10 才归为强保守。</text>
+  <text id="t44" x="846" y="853" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">并看 medianRank，辅助比较大小不同的模块。</text>
+  <line x1="48" y1="952" x2="1552" y2="952" stroke="#DFE7EC" stroke-width="1.5" id="g83" />
+  <text id="t45" x="54" y="986" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">概率适用于一对独立、同分布正态基因表达向量。度分布曲线是概念示意；阈值带宽不代表统计量跨度。</text>
+</svg>

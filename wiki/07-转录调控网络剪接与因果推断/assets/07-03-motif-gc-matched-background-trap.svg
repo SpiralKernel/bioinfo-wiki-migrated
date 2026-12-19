@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="952" viewBox="0 0 1600 952" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;worked example and qualitative schematic&quot;,&quot;target&quot;:{&quot;n_peaks&quot;:1500,&quot;peak_class&quot;:&quot;TSS-proximal differential open peaks&quot;,&quot;mean_gc_pct&quot;:64},&quot;naive_background&quot;:{&quot;peak_class&quot;:&quot;genome-wide random intervals&quot;,&quot;mean_gc_pct&quot;:41},&quot;artifact&quot;:{&quot;motifs&quot;:[&quot;SP1&quot;,&quot;KLF&quot;],&quot;core_example&quot;:&quot;GGGCGG&quot;,&quot;expected_trend&quot;:&quot;composition-driven enrichment can weaken with controls&quot;},&quot;summit_window_bp&quot;:[-200,200],&quot;width_bp&quot;:400,&quot;control_paths&quot;:{&quot;HOMER&quot;:{&quot;option&quot;:&quot;-bg&quot;,&quot;peak_class&quot;:&quot;non-differential open peaks&quot;,&quot;match&quot;:&quot;GC&quot;},&quot;MEME_SEA&quot;:{&quot;option&quot;:&quot;--order 1&quot;,&quot;explicit_control&quot;:false,&quot;shuffle_preserves&quot;:&quot;dinucleotide composition&quot;}},&quot;length_comparison_bp&quot;:[800,300],&quot;schematic_hit_spacing_bp&quot;:100,&quot;expression_gate&quot;:{&quot;data&quot;:&quot;RNA-seq&quot;,&quot;samples&quot;:&quot;same samples&quot;,&quot;metrics&quot;:[&quot;TPM&quot;,&quot;counts&quot;],&quot;motif_family_clustering&quot;:true}}">
+  <title id="title">开放峰的 GC 和长度偏倚会制造模体假富集</title>
+  <desc id="desc">先对齐峰宽和序列组成，再用同一样本的 RNA-seq 表达核查候选 TF。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="952" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">开放峰的 GC 和长度偏倚会制造模体假富集</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先对齐峰宽和序列组成，再用同一样本的 RNA-seq 表达核查候选 TF。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="683" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="683" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">匹配背景可减弱 CpG 偏好造成的富集</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">教学示例中，1,500 个差异开放峰集中在 TSS 近端 CpG 岛</text>
+  <rect x="812" y="162" width="740" height="683" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="683" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统一扫描长度，再检查 TF 表达</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相同基序密度下，更宽的序列提供更多命中机会</text>
+  <text id="t9" x="86" y="277" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">平均 GC 含量</text>
+  <text id="t10" x="87" y="329" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">目标差异开放峰</text>
+  <rect x="296" y="311" width="384" height="22" rx="4" fill="#F4F7F8" id="g20" />
+  <rect x="296" y="311" width="245.76" height="22" rx="4" fill="#287F80" id="g21" />
+  <text id="t11" x="555.76" y="329" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">64%</text>
+  <text id="t12" x="87" y="384" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全基因组随机背景</text>
+  <rect x="296" y="366" width="384" height="22" rx="4" fill="#F4F7F8" id="g24" />
+  <rect x="296" y="366" width="157.44" height="22" rx="4" fill="#BE6F60" id="g25" />
+  <text id="t13" x="467.44" y="384" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">41%</text>
+  <rect x="84" y="407" width="668" height="143" rx="12" fill="#E8F3F0" id="g27" />
+  <text id="t14" x="104" y="440" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">以 summit 为中心取 ±200 bp（400 bp）</text>
+  <text id="t15" x="104" y="472" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HOMER -bg：用等宽的 GC 匹配非差异开放峰。</text>
+  <text id="t16" x="104" y="502" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MEME SEA --order 1：省略 --n，洗牌保留二核苷酸组成。</text>
+  <line x1="86" y1="575" x2="113" y2="575" stroke="#BE6F60" stroke-width="3.5" stroke-dasharray="6 4" id="g31" />
+  <text id="t17" x="124" y="581" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全基因组随机背景</text>
+  <line x1="392" y1="575" x2="419" y2="575" stroke="#287F80" stroke-width="3.5" id="g33" />
+  <text id="t18" x="430" y="581" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">组成受控的背景</text>
+  <line x1="319" y1="751" x2="726" y2="751" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g35" />
+  <text id="t19" x="85" y="634" fill="#8F493D" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SP1 / KLF 等</text>
+  <text id="t20" x="85" y="710" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">真正特异的 TF</text>
+  <line x1="444" y1="628" x2="683" y2="628" stroke="#BE6F60" stroke-width="2.2" stroke-dasharray="6 4" id="g38" />
+  <circle cx="694" cy="628" r="7" fill="#FFFFFF" stroke="#BE6F60" stroke-width="3" id="g39" />
+  <circle cx="433" cy="628" r="7" fill="#287F80" stroke-width="1.5" id="g40" />
+  <circle cx="577" cy="704" r="7" fill="#287F80" stroke-width="1.5" id="g41" />
+  <text id="t21" x="433" y="660" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">预期回落</text>
+  <text id="t22" x="728" y="779" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">富集信号增强（示意）</text>
+  <text id="t23" x="854" y="310" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">目标峰</text>
+  <text id="t24" x="854" y="338" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">800 bp</text>
+  <line x1="991" y1="315" x2="1503.0" y2="315" stroke="#BE6F60" stroke-width="4" id="g46" />
+  <rect x="1018.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g47" />
+  <rect x="1082.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g48" />
+  <rect x="1146.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g49" />
+  <rect x="1210.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g50" />
+  <rect x="1274.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g51" />
+  <rect x="1338.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g52" />
+  <rect x="1402.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g53" />
+  <rect x="1466.0" y="304" width="10" height="22" rx="2" fill="#BE6F60" id="g54" />
+  <text id="t25" x="854" y="385" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">背景峰</text>
+  <text id="t26" x="854" y="413" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">300 bp</text>
+  <line x1="991" y1="390" x2="1183.0" y2="390" stroke="#527DA6" stroke-width="4" id="g57" />
+  <rect x="1018.0" y="379" width="10" height="22" rx="2" fill="#527DA6" id="g58" />
+  <rect x="1082.0" y="379" width="10" height="22" rx="2" fill="#527DA6" id="g59" />
+  <rect x="1146.0" y="379" width="10" height="22" rx="2" fill="#527DA6" id="g60" />
+  <text id="t27" x="853" y="444" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">短刻线示意命中机会，相同密度时长峰更易含有基序。</text>
+  <text id="t28" x="855" y="517" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">目标峰</text>
+  <line x1="1030" y1="511" x2="1450" y2="511" stroke="#287F80" stroke-width="3" id="g63" />
+  <line x1="1030" y1="504" x2="1030" y2="518" stroke="#287F80" stroke-width="2" id="g64" />
+  <line x1="1240" y1="504" x2="1240" y2="518" stroke="#287F80" stroke-width="2" id="g65" />
+  <line x1="1450" y1="504" x2="1450" y2="518" stroke="#287F80" stroke-width="2" id="g66" />
+  <text id="t29" x="855" y="559" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背景峰</text>
+  <line x1="1030" y1="553" x2="1450" y2="553" stroke="#287F80" stroke-width="3" id="g68" />
+  <line x1="1030" y1="546" x2="1030" y2="560" stroke="#287F80" stroke-width="2" id="g69" />
+  <line x1="1240" y1="546" x2="1240" y2="560" stroke="#287F80" stroke-width="2" id="g70" />
+  <line x1="1450" y1="546" x2="1450" y2="560" stroke="#287F80" stroke-width="2" id="g71" />
+  <text id="t30" x="1030" y="590" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−200 bp</text>
+  <text id="t31" x="1240" y="590" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">峰顶 0</text>
+  <text id="t32" x="1450" y="590" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">+200 bp</text>
+  <rect x="850" y="624" width="664" height="151" rx="12" fill="#EBF1F7" id="g75" />
+  <text id="t33" x="870" y="657" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RNA-seq 表达门控</text>
+  <text id="t34" x="870" y="689" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">归并共享基序的 TF 家族，再检查同一样本的 TPM 或 counts。</text>
+  <text id="t35" x="870" y="719" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">通过表达阈值的 TF 才进入候选解释与后续验证。</text>
+  <line x1="48" y1="884" x2="1552" y2="884" stroke="#DFE7EC" stroke-width="1.5" id="g79" />
+  <text id="t36" x="54" y="918" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GC 百分比、富集位置和序列命中均为教学示意。背景控制后，由组成差异驱动的富集信号预期减弱。</text>
+</svg>

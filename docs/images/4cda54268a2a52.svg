@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc" data-model="{&quot;ramachandran&quot;:{&quot;schematic&quot;:true,&quot;units&quot;:&quot;degrees&quot;,&quot;phi_range&quot;:[-180,180],&quot;psi_range&quot;:[-180,180],&quot;regions&quot;:{&quot;beta_sheet&quot;:{&quot;center&quot;:[-130,135],&quot;contour_bezier&quot;:[[-163,151],[-153,172],[-116,170],[-89,154],[-66,141],[-57,115],[-68,96],[-82,75],[-120,82],[-145,99],[-162,110],[-171,136],[-163,151]]},&quot;left_handed_alpha&quot;:{&quot;center&quot;:[60,45],&quot;contour_bezier&quot;:[[38,52],[42,69],[64,78],[77,60],[89,46],[82,30],[66,23],[53,17],[34,33],[38,52]]},&quot;right_handed_alpha&quot;:{&quot;center&quot;:[-57,-47],&quot;contour_bezier&quot;:[[-116,-30],[-110,-8],[-80,0],[-59,-14],[-43,-20],[-24,-28],[-26,-54],[-28,-79],[-53,-88],[-72,-77],[-94,-70],[-126,-59],[-116,-30]]}},&quot;forbidden&quot;:&quot;steric clashes&quot;,&quot;exceptions&quot;:{&quot;Gly&quot;:&quot;broader allowed conformations&quot;,&quot;Pro_phi_deg&quot;:-60}},&quot;twilight_zone&quot;:{&quot;schematic&quot;:true,&quot;source&quot;:&quot;Rost (1999), doi:10.1093/protein/12.2.85&quot;,&quot;identity_pct&quot;:[20,35],&quot;x_range_pct&quot;:[0,100],&quot;alignment_length_dependent&quot;:true,&quot;same_fold_example&quot;:true,&quot;curve_identity_pct&quot;:[0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100],&quot;sequence_detectability&quot;:[0.12019957403368052,0.12035930611400034,0.12064675492308019,0.12116375396389878,0.12209269669302565,0.12375885317001781,0.1267377694982463,0.13203353675319138,0.1413535101958197,0.15746786948498306,0.18449527121129328,0.2275942563873243,0.29107880513098017,0.3744494391361769,0.4688540846828467,0.5593778697150829,0.6333494010746297,0.6862912278378724,0.7206921829861918,0.7416631496023562,0.7539532767867151,0.7609902407636797,0.7649657925576175,0.7671948111085792,0.7684392654422969,0.7691323877455938,0.7695179232386847,0.7697322113828167,0.7698512680256726,0.7699173997818766,0.7699541289802728,0.7699745267309974,0.7699858542848589,0.7699921447182103,0.7699956378885178,0.7699975776844653,0.769998654870517,0.7699992530403381,0.7699995852083275,0.7699997696634754,0.7699998720926398,0.7699999289722215,0.76999996055782,0.7699999780975055,0.7699999878374051,0.7699999932460335,0.7699999962494793,0.769999997917312,0.76999999884347,0.7699999993577715,0.7699999996433664],&quot;structure_similarity&quot;:[0.84,0.8494373648057477,0.8548088127052802,0.8592743419133639,0.8632375179145885,0.8668646536628201,0.8702446843253004,0.8734321625131494,0.8764635740607539,0.8793648294666964,0.8821551601187047,0.8848493329988045,0.8874589967350757,0.8899935437256509,0.8924606861322337,0.8948668543326779,0.897217480721096,0.8995172069327284,0.9017700384319748,0.9039794620066343,0.9061485365468539,0.9082799642108927,0.910376146944276,0.912439231893232,0.9144711482809484,0.9164736376391557,0.918448278809303,0.9203965087839221,0.9223196402082064,0.9242188761767595,0.9260953228220731,0.9279500000866773,0.9297838509909716,0.931597749647105,0.9333925082212979,0.9351688830093621,0.9369275797603972,0.9386692583599368,0.9403945369647893,0.9421039956664645,0.9437981797476073,0.9454776025856648,0.9471427482496515,0.948794073828961,0.9504320115274479,0.952056970551218,0.9536693388145698,0.9552694844851681,0.9568577573866862,0.9584344902747539,0.96]}}">
+  <title id="title">蛋白主链的允许构象与序列暮光区</title>
+  <desc id="desc">局部二面角受立体位阻限制；已知同折叠的蛋白质可以具有很低的序列一致性。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白主链的允许构象与序列暮光区</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">局部二面角受立体位阻限制；已知同折叠的蛋白质可以具有很低的序列一致性。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="716" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="716" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">拉氏构象图</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">φ 绕 N–Cα 旋转，ψ 绕 Cα–C 旋转</text>
+  <rect x="812" y="162" width="740" height="716" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="716" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">序列一致性与结构保守性</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以已知同折叠的同源蛋白为背景，示意两类证据如何分离</text>
+  <rect x="151" y="322" width="382" height="382" rx="0" fill="#F6DEDA" id="g18" />
+  <text id="t9" x="151" y="296" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ψ（°）</text>
+  <line x1="151" y1="704.0" x2="533" y2="704.0" stroke="#DFE7EC" stroke-width="1.5" id="g20" />
+  <text id="t10" x="136" y="710.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-180</text>
+  <line x1="151" y1="608.5" x2="533" y2="608.5" stroke="#DFE7EC" stroke-width="1.5" id="g22" />
+  <text id="t11" x="136" y="614.5" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-90</text>
+  <line x1="151" y1="513.0" x2="533" y2="513.0" stroke="#DFE7EC" stroke-width="1.5" id="g24" />
+  <text id="t12" x="136" y="519.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="151" y1="417.5" x2="533" y2="417.5" stroke="#DFE7EC" stroke-width="1.5" id="g26" />
+  <text id="t13" x="136" y="423.5" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">90</text>
+  <line x1="151" y1="322.0" x2="533" y2="322.0" stroke="#DFE7EC" stroke-width="1.5" id="g28" />
+  <text id="t14" x="136" y="328.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">180</text>
+  <line x1="151.0" y1="704" x2="151.0" y2="710" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t15" x="151.0" y="734" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-180</text>
+  <line x1="246.5" y1="704" x2="246.5" y2="710" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t16" x="246.5" y="734" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-90</text>
+  <line x1="342.0" y1="704" x2="342.0" y2="710" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="342.0" y="734" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="437.5" y1="704" x2="437.5" y2="710" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="437.5" y="734" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">90</text>
+  <line x1="533.0" y1="704" x2="533.0" y2="710" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="533.0" y="734" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">180</text>
+  <line x1="151" y1="322" x2="151" y2="704" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <line x1="151" y1="704" x2="533" y2="704" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t20" x="342.0" y="769" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">φ（°）</text>
+  <line x1="342.0" y1="322" x2="342.0" y2="704" stroke="#CFACA7" stroke-width="1.2" stroke-dasharray="4 5" id="g43" />
+  <line x1="151" y1="513.0" x2="533" y2="513.0" stroke="#CFACA7" stroke-width="1.2" stroke-dasharray="4 5" id="g44" />
+  <path d="M 169.04,352.77 C 179.65,330.49 218.91,332.61 247.56,349.59 C 271.97,363.38 281.52,390.97 269.84,411.13 C 254.99,433.42 214.67,425.99 188.14,407.95 C 170.10,396.28 160.55,368.69 169.04,352.77 Z" stroke="#527DA6" stroke-width="1.9" fill="#D9E7F3" stroke-linecap="round" stroke-linejoin="round" id="g45" />
+  <path d="M 204.056,369.750 L 547.000,369.750 L 560.000,350.000 L 573.000,350.000" stroke="#527DA6" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g46" />
+  <circle cx="204.05555555555554" cy="369.75" r="6.2" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.7" id="g47" />
+  <text id="t21" x="585" y="355" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">β-折叠</text>
+  <text id="t22" x="585" y="384" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(−130°, +135°)</text>
+  <path d="M 382.32,457.82 C 386.57,439.78 409.91,430.23 423.71,449.33 C 436.44,464.19 429.01,481.17 412.03,488.59 C 398.24,494.96 378.08,477.98 382.32,457.82 Z" stroke="#86739B" stroke-width="1.9" fill="#EBE4F1" stroke-linecap="round" stroke-linejoin="round" id="g50" />
+  <path d="M 405.667,465.250 L 547.000,465.250 L 560.000,469.000 L 573.000,469.000" stroke="#86739B" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g51" />
+  <circle cx="405.66666666666663" cy="465.25" r="6.2" fill="#86739B" stroke="#FFFFFF" stroke-width="1.7" id="g52" />
+  <text id="t23" x="585" y="474" fill="#86739B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">左手 α-螺旋</text>
+  <text id="t24" x="585" y="503" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">小型允许区</text>
+  <path d="M 218.91,544.83 C 225.28,521.49 257.11,513.00 279.39,527.86 C 296.37,534.22 316.53,542.71 314.41,570.30 C 312.29,596.83 285.76,606.38 265.60,594.71 C 242.26,587.28 208.30,575.61 218.91,544.83 Z" stroke="#287F80" stroke-width="1.9" fill="#D4ECE5" stroke-linecap="round" stroke-linejoin="round" id="g55" />
+  <path d="M 281.517,562.872 L 547.000,562.872 L 560.000,582.000 L 573.000,582.000" stroke="#287F80" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g56" />
+  <circle cx="281.51666666666665" cy="562.8722222222223" r="6.2" fill="#287F80" stroke="#FFFFFF" stroke-width="1.7" id="g57" />
+  <text id="t25" x="585" y="587" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">右手 α-螺旋</text>
+  <text id="t26" x="585" y="616" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(−57°, −47°)</text>
+  <rect x="585" y="651" width="18" height="18" rx="3" fill="#F6DEDA" stroke="#D7A19A" id="g60" />
+  <text id="t27" x="614" y="667" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位阻禁区</text>
+  <rect x="82" y="785" width="672" height="64" rx="12" fill="#EBF1F7" id="g62" />
+  <text id="t28" x="102" y="818" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Gly 柔性较高；Pro 的 φ 约束在 −60° 附近</text>
+  <rect x="1017.8" y="326" width="86.85000000000014" height="363" rx="0" fill="#F6F0E3" id="g64" />
+  <text id="t29" x="902" y="300" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对证据强度（定性示意）</text>
+  <line x1="902.0" y1="689" x2="902.0" y2="695" stroke="#596B79" stroke-width="1.5" id="g66" />
+  <text id="t30" x="902.0" y="719" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1017.8" y1="689" x2="1017.8" y2="695" stroke="#596B79" stroke-width="1.5" id="g68" />
+  <text id="t31" x="1017.8" y="719" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="1104.65" y1="689" x2="1104.65" y2="695" stroke="#596B79" stroke-width="1.5" id="g70" />
+  <text id="t32" x="1104.65" y="719" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">35</text>
+  <line x1="1191.5" y1="689" x2="1191.5" y2="695" stroke="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t33" x="1191.5" y="719" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="1336.25" y1="689" x2="1336.25" y2="695" stroke="#596B79" stroke-width="1.5" id="g74" />
+  <text id="t34" x="1336.25" y="719" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="1481.0" y1="689" x2="1481.0" y2="695" stroke="#596B79" stroke-width="1.5" id="g76" />
+  <text id="t35" x="1481.0" y="719" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="902" y1="326" x2="902" y2="689" stroke="#596B79" stroke-width="1.5" id="g78" />
+  <line x1="902" y1="689" x2="1481" y2="689" stroke="#596B79" stroke-width="1.5" id="g79" />
+  <text id="t36" x="1191.5" y="754" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">序列一致性（%）</text>
+  <line x1="1017.8" y1="326" x2="1017.8" y2="689" stroke="#AA853D" stroke-width="1.2" stroke-dasharray="4 5" id="g81" />
+  <line x1="1104.65" y1="326" x2="1104.65" y2="689" stroke="#AA853D" stroke-width="1.2" stroke-dasharray="4 5" id="g82" />
+  <text id="t37" x="890" y="342" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">高</text>
+  <text id="t38" x="890" y="684" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">低</text>
+  <line x1="903" y1="266" x2="930" y2="266" stroke="#287F80" stroke-width="3.5" id="g85" />
+  <text id="t39" x="941" y="272" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构相似性（同折叠示例）</text>
+  <line x1="1200" y1="266" x2="1227" y2="266" stroke="#527DA6" stroke-width="3.5" stroke-dasharray="9 6" id="g87" />
+  <text id="t40" x="1238" y="272" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">序列同源可判定性</text>
+  <path d="M 902.000,384.080 L 913.580,380.654 L 925.160,378.704 L 936.740,377.083 L 948.320,375.645 L 959.900,374.328 L 971.480,373.101 L 983.060,371.944 L 994.640,370.844 L 1006.220,369.791 L 1017.800,368.778 L 1029.380,367.800 L 1040.960,366.852 L 1052.540,365.932 L 1064.120,365.037 L 1075.700,364.163 L 1087.280,363.310 L 1098.860,362.475 L 1110.440,361.657 L 1122.020,360.855 L 1133.600,360.068 L 1145.180,359.294 L 1156.760,358.533 L 1168.340,357.785 L 1179.920,357.047 L 1191.500,356.320 L 1203.080,355.603 L 1214.660,354.896 L 1226.240,354.198 L 1237.820,353.509 L 1249.400,352.827 L 1260.980,352.154 L 1272.560,351.488 L 1284.140,350.830 L 1295.720,350.179 L 1307.300,349.534 L 1318.880,348.895 L 1330.460,348.263 L 1342.040,347.637 L 1353.620,347.016 L 1365.200,346.401 L 1376.780,345.792 L 1388.360,345.187 L 1399.940,344.588 L 1411.520,343.993 L 1423.100,343.403 L 1434.680,342.818 L 1446.260,342.237 L 1457.840,341.661 L 1469.420,341.088 L 1481.000,340.520" stroke="#287F80" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g89" />
+  <path d="M 902.000,645.368 L 913.580,645.310 L 925.160,645.205 L 936.740,645.018 L 948.320,644.680 L 959.900,644.076 L 971.480,642.994 L 983.060,641.072 L 994.640,637.689 L 1006.220,631.839 L 1017.800,622.028 L 1029.380,606.383 L 1040.960,583.338 L 1052.540,553.075 L 1064.120,518.806 L 1075.700,485.946 L 1087.280,459.094 L 1098.860,439.876 L 1110.440,427.389 L 1122.020,419.776 L 1133.600,415.315 L 1145.180,412.761 L 1156.760,411.317 L 1168.340,410.508 L 1179.920,410.057 L 1191.500,409.805 L 1203.080,409.665 L 1214.660,409.587 L 1226.240,409.544 L 1237.820,409.520 L 1249.400,409.507 L 1260.980,409.499 L 1272.560,409.495 L 1284.140,409.493 L 1295.720,409.492 L 1307.300,409.491 L 1318.880,409.490 L 1330.460,409.490 L 1342.040,409.490 L 1353.620,409.490 L 1365.200,409.490 L 1376.780,409.490 L 1388.360,409.490 L 1399.940,409.490 L 1411.520,409.490 L 1423.100,409.490 L 1434.680,409.490 L 1446.260,409.490 L 1457.840,409.490 L 1469.420,409.490 L 1481.000,409.490" stroke="#527DA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6" id="g90" />
+  <text id="t41" x="1061.225" y="648" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">暮光区</text>
+  <rect x="846" y="785" width="672" height="64" rx="12" fill="#E8F3F0" id="g92" />
+  <text id="t42" x="866" y="818" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">20%–35%  ·  对齐长度会影响序列证据的判读</text>
+  <line x1="48" y1="912" x2="1552" y2="912" stroke="#DFE7EC" stroke-width="1.5" id="g94" />
+  <text id="t43" x="54" y="946" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">构象区域与两条曲线均为教学示意。暮光区参考 Rost（1999）。</text>
+</svg>

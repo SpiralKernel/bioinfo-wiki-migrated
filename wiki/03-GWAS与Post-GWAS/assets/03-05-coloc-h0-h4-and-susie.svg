@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc" data-model="{&quot;posterior&quot;:[0.4,0.25,0.25,0.01,0.09],&quot;both_associated&quot;:0.09999999999999999,&quot;conditional_h4&quot;:0.9}">
+  <title id="title">共定位｜先看总体后验，再拆多重信号</title>
+  <desc id="desc">经典 coloc 枚举区域假说；coloc.susie 比较两个研究的信号分量。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1120" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共定位｜先看总体后验，再拆多重信号</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">经典 coloc 枚举区域假说；coloc.susie 比较两个研究的信号分量</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="855" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="855" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">五个互斥假说的后验概率</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.90 可以是条件比例，也可以是三个后验概率之和</text>
+  <rect x="812" y="162" width="740" height="855" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="855" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GWAS 有两个峰，eQTL 只匹配次峰</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共享分量可能被更强的非共享峰掩盖</text>
+  <text id="t9" x="139" y="291" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">后验概率</text>
+  <line x1="139" y1="592.0" x2="727" y2="592.0" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="124" y="598.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="139" y1="532.2173913043479" x2="727" y2="532.2173913043479" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="124" y="538.2173913043479" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.1</text>
+  <line x1="139" y1="472.4347826086956" x2="727" y2="472.4347826086956" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="124" y="478.4347826086956" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="139" y1="412.6521739130435" x2="727" y2="412.6521739130435" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="124" y="418.6521739130435" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+  <line x1="139" y1="352.8695652173913" x2="727" y2="352.8695652173913" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="124" y="358.8695652173913" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.4</text>
+  <line x1="139" y1="317" x2="139" y2="592" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <line x1="139" y1="592" x2="727" y2="592" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <rect x="172.41176470588238" y="352.8695652173913" width="60" height="239.1304347826087" rx="0" fill="#527DA6" id="g32" />
+  <text id="t16" x="202.41176470588238" y="339.8695652173913" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.40</text>
+  <text id="t17" x="202.41176470588238" y="626" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">H0</text>
+  <text id="t18" x="202.41176470588238" y="656" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">均无关联</text>
+  <rect x="287.7058823529412" y="442.54347826086956" width="60" height="149.45652173913044" rx="0" fill="#527DA6" id="g36" />
+  <text id="t19" x="317.7058823529412" y="429.54347826086956" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.25</text>
+  <text id="t20" x="317.7058823529412" y="626" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">H1</text>
+  <text id="t21" x="317.7058823529412" y="656" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅性状 1</text>
+  <rect x="403.0" y="442.54347826086956" width="60" height="149.45652173913044" rx="0" fill="#527DA6" id="g40" />
+  <text id="t22" x="433.0" y="429.54347826086956" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.25</text>
+  <text id="t23" x="433.0" y="626" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">H2</text>
+  <text id="t24" x="433.0" y="656" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅性状 2</text>
+  <rect x="518.2941176470589" y="586.0217391304348" width="60" height="5.978260869565247" rx="0" fill="#AA853D" id="g44" />
+  <text id="t25" x="548.2941176470589" y="573.0217391304348" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.01</text>
+  <text id="t26" x="548.2941176470589" y="626" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">H3</text>
+  <text id="t27" x="548.2941176470589" y="656" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">两个变异</text>
+  <rect x="633.5882352941177" y="538.195652173913" width="60" height="53.804347826086996" rx="0" fill="#287F80" id="g48" />
+  <text id="t28" x="663.5882352941177" y="525.195652173913" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.09</text>
+  <text id="t29" x="663.5882352941177" y="626" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">H4</text>
+  <text id="t30" x="663.5882352941177" y="656" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">共享变异</text>
+  <rect x="87" y="699" width="662" height="201" rx="12" fill="#F7ECE8" id="g52" />
+  <text id="t31" x="109" y="739" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">先问分母包含哪些假说</text>
+  <text id="t32" x="109" y="787" fill="#BE6F60" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">条件比例   H4 / (H3 + H4) = 0.90</text>
+  <text id="t33" x="109" y="830" fill="#287F80" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">总体共享后验   PP.H4 = 0.09</text>
+  <text id="t34" x="109" y="871" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="500">至少一方无关联   H0 + H1 + H2 = 0.90</text>
+  <text id="t35" x="90" y="952" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">H3 与 H4 都以两种性状存在区域关联为前提。</text>
+  <text id="t36" x="1041" y="303" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <line x1="1041" y1="315" x2="1041" y2="635" stroke="#AA853D" stroke-width="1.5" stroke-dasharray="5 6" id="g59" />
+  <text id="t37" x="1328" y="303" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <line x1="1328" y1="315" x2="1328" y2="635" stroke="#287F80" stroke-width="1.5" stroke-dasharray="5 6" id="g61" />
+  <text id="t38" x="850" y="407" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GWAS</text>
+  <line x1="970" y1="453" x2="1497" y2="453" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
+  <path d="M 976.000,450.242 L 978.000,449.555 L 980.000,448.728 L 982.000,447.738 L 984.000,446.565 L 986.000,445.183 L 988.000,443.571 L 990.000,441.705 L 992.000,439.564 L 994.000,437.127 L 996.000,434.378 L 998.000,431.305 L 1000.000,427.898 L 1002.000,424.158 L 1004.000,420.090 L 1006.000,415.709 L 1008.000,411.036 L 1010.000,406.104 L 1012.000,400.956 L 1014.000,395.642 L 1016.000,390.223 L 1018.000,384.767 L 1020.000,379.350 L 1022.000,374.054 L 1024.000,368.962 L 1026.000,364.162 L 1028.000,359.736 L 1030.000,355.768 L 1032.000,352.333 L 1034.000,349.497 L 1036.000,347.319 L 1038.000,345.840 L 1040.000,345.094 L 1042.000,345.094 L 1044.000,345.840 L 1046.000,347.319 L 1048.000,349.497 L 1050.000,352.333 L 1052.000,355.768 L 1054.000,359.736 L 1056.000,364.162 L 1058.000,368.962 L 1060.000,374.054 L 1062.000,379.350 L 1064.000,384.767 L 1066.000,390.223 L 1068.000,395.642 L 1070.000,400.956 L 1072.000,406.104 L 1074.000,411.036 L 1076.000,415.709 L 1078.000,420.090 L 1080.000,424.158 L 1082.000,427.898 L 1084.000,431.305 L 1086.000,434.378 L 1088.000,437.127 L 1090.000,439.564 L 1092.000,441.705 L 1094.000,443.571 L 1096.000,445.183 L 1098.000,446.565 L 1100.000,447.738 L 1102.000,448.728 L 1104.000,449.555 L 1106.000,450.242" stroke="#AA853D" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g64" />
+  <circle cx="1041" cy="345" r="5" fill="#AA853D" stroke-width="1.5" id="g65" />
+  <path d="M 1263.000,451.314 L 1265.000,450.895 L 1267.000,450.389 L 1269.000,449.785 L 1271.000,449.067 L 1273.000,448.223 L 1275.000,447.238 L 1277.000,446.098 L 1279.000,444.789 L 1281.000,443.300 L 1283.000,441.620 L 1285.000,439.742 L 1287.000,437.660 L 1289.000,435.375 L 1291.000,432.889 L 1293.000,430.211 L 1295.000,427.355 L 1297.000,424.341 L 1299.000,421.195 L 1301.000,417.948 L 1303.000,414.636 L 1305.000,411.302 L 1307.000,407.992 L 1309.000,404.755 L 1311.000,401.644 L 1313.000,398.710 L 1315.000,396.006 L 1317.000,393.581 L 1319.000,391.481 L 1321.000,389.748 L 1323.000,388.417 L 1325.000,387.514 L 1327.000,387.057 L 1329.000,387.057 L 1331.000,387.514 L 1333.000,388.417 L 1335.000,389.748 L 1337.000,391.481 L 1339.000,393.581 L 1341.000,396.006 L 1343.000,398.710 L 1345.000,401.644 L 1347.000,404.755 L 1349.000,407.992 L 1351.000,411.302 L 1353.000,414.636 L 1355.000,417.948 L 1357.000,421.195 L 1359.000,424.341 L 1361.000,427.355 L 1363.000,430.211 L 1365.000,432.889 L 1367.000,435.375 L 1369.000,437.660 L 1371.000,439.742 L 1373.000,441.620 L 1375.000,443.300 L 1377.000,444.789 L 1379.000,446.098 L 1381.000,447.238 L 1383.000,448.223 L 1385.000,449.067 L 1387.000,449.785 L 1389.000,450.389 L 1391.000,450.895 L 1393.000,451.314" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g66" />
+  <circle cx="1328" cy="387" r="5" fill="#287F80" stroke-width="1.5" id="g67" />
+  <text id="t39" x="850" y="581" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">eQTL</text>
+  <line x1="970" y1="627" x2="1497" y2="627" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <path d="M 1263.000,624.523 L 1265.000,623.906 L 1267.000,623.163 L 1269.000,622.274 L 1271.000,621.220 L 1273.000,619.979 L 1275.000,618.532 L 1277.000,616.856 L 1279.000,614.933 L 1281.000,612.744 L 1283.000,610.275 L 1285.000,607.514 L 1287.000,604.455 L 1289.000,601.096 L 1291.000,597.442 L 1293.000,593.507 L 1295.000,589.310 L 1297.000,584.881 L 1299.000,580.256 L 1301.000,575.484 L 1303.000,570.617 L 1305.000,565.717 L 1307.000,560.852 L 1309.000,556.095 L 1311.000,551.522 L 1313.000,547.210 L 1315.000,543.235 L 1317.000,539.672 L 1319.000,536.586 L 1321.000,534.039 L 1323.000,532.082 L 1325.000,530.755 L 1327.000,530.084 L 1329.000,530.084 L 1331.000,530.755 L 1333.000,532.082 L 1335.000,534.039 L 1337.000,536.586 L 1339.000,539.672 L 1341.000,543.235 L 1343.000,547.210 L 1345.000,551.522 L 1347.000,556.095 L 1349.000,560.852 L 1351.000,565.717 L 1353.000,570.617 L 1355.000,575.484 L 1357.000,580.256 L 1359.000,584.881 L 1361.000,589.310 L 1363.000,593.507 L 1365.000,597.442 L 1367.000,601.096 L 1369.000,604.455 L 1371.000,607.514 L 1373.000,610.275 L 1375.000,612.744 L 1377.000,614.933 L 1379.000,616.856 L 1381.000,618.532 L 1383.000,619.979 L 1385.000,621.220 L 1387.000,622.274 L 1389.000,623.163 L 1391.000,623.906 L 1393.000,624.523" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g70" />
+  <circle cx="1328" cy="530" r="5" fill="#287F80" stroke-width="1.5" id="g71" />
+  <text id="t40" x="1493" y="659" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">区域位置</text>
+  <rect x="850" y="699" width="664" height="93" rx="12" fill="#F7ECE8" id="g73" />
+  <text id="t41" x="872" y="733" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单信号 coloc：A 主导 GWAS 证据</text>
+  <text id="t42" x="872" y="767" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">A 与 eQTL 的 B 不同，本例可能得到高 PP.H3。</text>
+  <rect x="850" y="813" width="664" height="157" rx="12" fill="#E8F3F0" id="g76" />
+  <text id="t43" x="872" y="849" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">coloc.susie：拆分信号后逐对比较</text>
+  <text id="t44" x="872" y="889" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GWAS A × eQTL B   →   支持不同变异（H3）</text>
+  <text id="t45" x="872" y="930" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GWAS B × eQTL B   →   支持共享变异（高 PP.H4）</text>
+  <line x1="48" y1="1052" x2="1552" y2="1052" stroke="#DFE7EC" stroke-width="1.5" id="g80" />
+  <text id="t46" x="54" y="1086" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左为正文手算后验。右为信号示意；逐对后验取决于区域证据、匹配的有符号 LD 和先验。</text>
+</svg>

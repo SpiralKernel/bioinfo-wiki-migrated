@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;methods&quot;:[&quot;Leiden_non_spatial&quot;,&quot;BayesSpace&quot;,&quot;STAGATE&quot;,&quot;GraphST&quot;,&quot;BANKSY&quot;],&quot;banksy_lambda_examples&quot;:[{&quot;lambda_val&quot;:0.2,&quot;focus&quot;:&quot;cell_type_separation&quot;},{&quot;lambda_val&quot;:0.8,&quot;focus&quot;:&quot;tissue_domain_segmentation&quot;}],&quot;refinement_caution&quot;:&quot;may erase narrow invasive borders or infiltrating T cells&quot;}">
+  <title id="title">空间结构域识别：从“椒盐聚类”到 MRF、图注意力与 BANKSY 平滑</title>
+  <desc id="desc">常规 Leiden 忽略位置形成孤立噪点；空间平滑需谨防 GraphST 等过度抹除狭长免疫浸润边界。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">空间结构域识别：从“椒盐聚类”到 MRF、图注意力与 BANKSY 平滑</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常规 Leiden 忽略位置形成孤立噪点；空间平滑需谨防 GraphST 等过度抹除狭长免疫浸润边界</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">四类空间聚域框架机制与边界对比</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如何将物理紧邻关系引入低维表征</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BANKSY 单参数 λ 连续切换效应与平滑警报</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">λ = 0.2（精细细胞型）vs λ = 0.8（宏微环境域）</text>
+  <rect x="78" y="270" width="678" height="60" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="142.0" y="305.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">空间域算法</text>
+  <text id="t10" x="325.0" y="305.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">空间耦合与降维策略</text>
+  <text id="t11" x="600.0" y="305.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心参数与固有盲区</text>
+  <rect x="78" y="332" width="678" height="60" rx="5" fill="#F2F6F7" id="g22" />
+  <text id="t12" x="142.0" y="367.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">常规 Leiden</text>
+  <text id="t13" x="325.0" y="367.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅凭基因表征构 kNN 图</text>
+  <text id="t14" x="600.0" y="367.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">无坐标 → 切片充斥椒盐碎点</text>
+  <rect x="78" y="394" width="678" height="60" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="142.0" y="429.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">BayesSpace</text>
+  <text id="t16" x="325.0" y="429.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Student-t + Potts MRF</text>
+  <text id="t17" x="600.0" y="429.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">绑 Visium 格；spatialEnhance 为插值</text>
+  <rect x="78" y="456" width="678" height="60" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="142.0" y="491.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">STAGATE</text>
+  <text id="t19" x="325.0" y="491.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">空间图注意力自编码器 GAT</text>
+  <text id="t20" x="600.0" y="491.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">rad_cutoff 对齐单位；防跨缝连边</text>
+  <rect x="78" y="518" width="678" height="60" rx="5" fill="#FAFCFC" id="g34" />
+  <text id="t21" x="142.0" y="553.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GraphST</text>
+  <text id="t22" x="325.0" y="553.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">图对比学习+平滑后处理</text>
+  <text id="t23" x="600.0" y="553.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">refinement=True 易擦除狭窄边界</text>
+  <rect x="78" y="594" width="678" height="220" rx="12" fill="#F7ECE8" id="g38" />
+  <text id="t24" x="98" y="626" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Refinement 过平滑灾害警示（GraphST / MRF）</text>
+  <text id="t25" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">肿瘤侵袭前缘往往只有 1–3 层细胞厚度或呈现散在渗入的 CD8+ 效应淋巴细胞；</text>
+  <text id="t26" x="98" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">强行邻域多数投票平滑会把稀少前哨细胞全吸纳入周围大域！</text>
+  <text id="t27" x="98" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">务必留档并列对比 refinement = False 原生嵌入聚类结果。</text>
+  <rect x="842" y="266" width="678" height="152" rx="12" fill="#EBF1F7" id="g43" />
+  <text id="t28" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BANKSY（Singhal 等, Nat Genet 2024）扩维公式</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">B = [ √(1−λ) · X_自身 ,  √(λ/2) · N_邻域均值 ,  √(λ/2) · N_Gabor梯</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">度 ]</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无需繁重深度训练，仅凭调节混合权重 λ 即可切换关注层级：</text>
+  <rect x="842" y="438" width="678" height="118" rx="12" fill="#E8F3F0" id="g48" />
+  <text id="t32" x="862" y="470" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">示例参数  λ = 0.2（低平滑）</text>
+  <text id="t33" x="862" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">自身转录组占主导（80% 权重倾向）→ 优先区分紧密混合的异型细胞亚型。</text>
+  <rect x="1290" y="454" width="200" height="18" rx="4" fill="#FFFFFF" stroke="#DFE7EC" id="g51" />
+  <rect x="1290" y="454" width="40.0" height="18" rx="4" fill="#287F80" id="g52" />
+  <text id="t34" x="1276" y="468" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">邻域=0.2</text>
+  <rect x="842" y="572" width="678" height="118" rx="12" fill="#F6F0E3" id="g54" />
+  <text id="t35" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">示例参数  λ = 0.8（高平滑）</text>
+  <text id="t36" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">邻域微环境平均与梯度占主导 → 融合出连贯宏观皮层或 TLS 结构域。</text>
+  <rect x="1290" y="588" width="200" height="18" rx="4" fill="#FFFFFF" stroke="#DFE7EC" id="g57" />
+  <rect x="1290" y="588" width="160.0" height="18" rx="4" fill="#795B25" id="g58" />
+  <text id="t37" x="1276" y="602" fill="#795B25" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">邻域=0.8</text>
+  <rect x="842" y="706" width="678" height="108" rx="12" fill="#F7ECE8" id="g60" />
+  <text id="t38" x="862" y="738" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨密度陡变组织的 k-NN 物理半径膨胀</text>
+  <text id="t39" x="862" y="766" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">坏死空腔边缘若按固定近邻数量 k=15 构图，实际物理采样半径会猛扩数倍！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
+  <text id="t40" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">各方法需在同一物理单位及可控尺度下比对簇边界与单细胞原生标注一致性。</text>
+</svg>

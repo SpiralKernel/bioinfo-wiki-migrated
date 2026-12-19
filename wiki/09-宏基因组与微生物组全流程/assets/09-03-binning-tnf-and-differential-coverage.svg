@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;schematic feature projection and workflow&quot;,&quot;contig_min_bp_options&quot;:[1500,2000],&quot;tnf&quot;:{&quot;kmer_length&quot;:4,&quot;full_dimensions&quot;:256,&quot;reverse_complement_collapsed_dimensions&quot;:136,&quot;composition&quot;:[&quot;GC content&quot;,&quot;base and codon usage&quot;],&quot;outliers&quot;:[&quot;horizontally acquired plasmid&quot;,&quot;prophage&quot;]},&quot;differential_coverage&quot;:{&quot;method&quot;:&quot;map each sample to common contigs with Bowtie2&quot;,&quot;matrix_axes&quot;:[&quot;contigs&quot;,&quot;samples&quot;],&quot;example_contigs&quot;:100,&quot;example_samples&quot;:20,&quot;coabundance&quot;:&quot;same-population depth covaries&quot;},&quot;projection&quot;:{&quot;schematic&quot;:true,&quot;x&quot;:&quot;TNF principal component&quot;,&quot;y&quot;:&quot;differential coverage projection&quot;,&quot;groups&quot;:[{&quot;label&quot;:&quot;种群甲&quot;,&quot;points&quot;:[[0.26,0.24],[0.29,0.35],[0.32,0.27],[0.35,0.32],[0.38,0.2],[0.42,0.28]]},{&quot;label&quot;:&quot;种群乙&quot;,&quot;points&quot;:[[0.26,0.7],[0.3,0.77],[0.32,0.65],[0.35,0.81],[0.39,0.73],[0.42,0.65]]},{&quot;label&quot;:&quot;种群丙&quot;,&quot;points&quot;:[[0.67,0.41],[0.7,0.48],[0.75,0.42],[0.77,0.56],[0.81,0.47],[0.85,0.53]]}]},&quot;refinement&quot;:{&quot;parallel_tools&quot;:[&quot;MetaBAT2&quot;,&quot;SemiBin2&quot;],&quot;semibin2&quot;:&quot;self-supervised contrastive learning&quot;,&quot;semibin2_command&quot;:&quot;SemiBin2 single_easy_bin&quot;,&quot;semibin2_training_is_default&quot;:true,&quot;consensus_tool&quot;:&quot;DAS Tool&quot;,&quot;scoring_basis&quot;:&quot;single-copy marker genes&quot;,&quot;output&quot;:&quot;nonredundant consensus bins&quot;}}">
+  <title id="title">宏基因组分箱：序列指纹与跨样本覆盖联合判别</title>
+  <desc id="desc">TNF 相近的片段可沿差异覆盖方向分离；跨样本回帖后，再融合多个分箱器的结果。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">宏基因组分箱：序列指纹与跨样本覆盖联合判别</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TNF 相近的片段可沿差异覆盖方向分离；跨样本回帖后，再融合多个分箱器的结果。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">特征空间｜一粒点就是一条 contig</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">二维投影为示意，不是 MetaBAT2 或 SemiBin2 的实际输入维数。</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分箱与精修｜两路候选，一套共识</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一批 contigs 分别分箱，再以单拷贝标记基因评分。</text>
+  <text id="t9" x="153" y="294" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">差异覆盖（多样本覆盖向量的示意投影）</text>
+  <line x1="153" y1="320" x2="153" y2="630" stroke="#596B79" stroke-width="1.5" id="g19" />
+  <line x1="153" y1="630" x2="710" y2="630" stroke="#596B79" stroke-width="1.5" id="g20" />
+  <text id="t10" x="431.5" y="695" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">TNF 主成分（序列组成指纹）</text>
+  <ellipse cx="342.38" cy="544.75" rx="72" ry="43" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.4" id="g22" />
+  <circle cx="297.82" cy="555.6" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g23" />
+  <circle cx="314.53" cy="521.5" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g24" />
+  <circle cx="331.24" cy="546.3" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g25" />
+  <circle cx="347.95" cy="530.8" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g26" />
+  <circle cx="364.65999999999997" cy="568.0" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g27" />
+  <circle cx="386.94" cy="543.2" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g28" />
+  <text id="t11" x="342.38" y="486.5" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">种群甲</text>
+  <ellipse cx="342.38" cy="403.70000000000005" rx="72" ry="43" fill="#E8F3F0" stroke="#287F80" stroke-width="1.4" id="g30" />
+  <circle cx="297.82" cy="413.0" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g31" />
+  <circle cx="320.1" cy="391.29999999999995" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g32" />
+  <circle cx="331.24" cy="428.5" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g33" />
+  <circle cx="347.95" cy="378.9" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g34" />
+  <circle cx="370.23" cy="403.70000000000005" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g35" />
+  <circle cx="386.94" cy="428.5" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g36" />
+  <text id="t12" x="342.38" y="343.9" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">种群乙</text>
+  <ellipse cx="576.3199999999999" cy="479.65" rx="72" ry="43" fill="#F7ECE8" stroke="#BE6F60" stroke-width="1.4" id="g38" />
+  <circle cx="526.19" cy="502.9" r="6" fill="#BE6F60" stroke="white" stroke-width="1" id="g39" />
+  <circle cx="542.9" cy="481.20000000000005" r="6" fill="#BE6F60" stroke="white" stroke-width="1" id="g40" />
+  <circle cx="570.75" cy="499.8" r="6" fill="#BE6F60" stroke="white" stroke-width="1" id="g41" />
+  <circle cx="581.89" cy="456.4" r="6" fill="#BE6F60" stroke="white" stroke-width="1" id="g42" />
+  <circle cx="604.1700000000001" cy="484.3" r="6" fill="#BE6F60" stroke="white" stroke-width="1" id="g43" />
+  <circle cx="626.45" cy="465.7" r="6" fill="#BE6F60" stroke="white" stroke-width="1" id="g44" />
+  <text id="t13" x="576.3199999999999" y="421.4" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">种群丙</text>
+  <rect x="84" y="728" width="668" height="77" rx="12" fill="#F6F0E3" id="g46" />
+  <text id="t14" x="104" y="761" fill="#795B25" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4-mer 频率：256 维 → 反向互补合并为 136 维</text>
+  <text id="t15" x="104" y="793" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">外源质粒或前噬菌体的 TNF 可偏离宿主染色体。</text>
+  <rect x="848" y="263" width="668" height="104" rx="12" fill="#EBF1F7" id="g49" />
+  <text id="t16" x="868" y="296" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">筛 contig：≥ 1,500 bp 或 ≥ 2,000 bp</text>
+  <text id="t17" x="868" y="328" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">各样本分别回帖（Bowtie2），生成 M 条 contig × N 个样本深度矩阵。</text>
+  <text id="t18" x="848" y="404" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一菌的 100 条片段在 20 个样本中可呈协同涨跌。</text>
+  <line x1="1008" y1="421" x2="1008" y2="448" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g53" />
+  <rect x="848" y="457" width="320" height="112" rx="12" fill="#EBF1F7" id="g54" />
+  <text id="t19" x="868" y="490" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MetaBAT2</text>
+  <text id="t20" x="868" y="522" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">经典无监督聚类。</text>
+  <text id="t21" x="868" y="552" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">利用组成与差异覆盖。</text>
+  <line x1="1008" y1="577" x2="1008" y2="611" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g58" />
+  <line x1="1356" y1="421" x2="1356" y2="448" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g59" />
+  <rect x="1196" y="457" width="320" height="112" rx="12" fill="#E8F3F0" id="g60" />
+  <text id="t22" x="1216" y="490" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SemiBin2 single_easy_bin</text>
+  <text id="t23" x="1216" y="522" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">默认使用自监督对比学习</text>
+  <line x1="1356" y1="577" x2="1356" y2="611" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g63" />
+  <text id="t24" x="1216" y="552" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(self-supervised contrastive learning)</text>
+  <rect x="848" y="622" width="668" height="97" rx="12" fill="#E8F3F0" id="g65" />
+  <text id="t25" x="868" y="655" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DAS Tool：单拷贝标记基因评分</text>
+  <text id="t26" x="868" y="687" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">汇总两套 contig-to-bin 映射，选出互补、非冗余的箱。</text>
+  <line x1="1182" y1="725" x2="1182" y2="746" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g68" />
+  <text id="t27" x="1182" y="782" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">共识 bins → CheckM2 质量评估</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g70" />
+  <text id="t28" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">横轴表示 TNF 主成分，纵轴示意多样本覆盖模式；实际分箱使用多维特征。</text>
+</svg>

@@ -1,0 +1,391 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260" role="img" aria-labelledby="title desc" data-model="{&quot;standardized_expectations&quot;:[0.8485281374238571,-0.8485281374238569],&quot;inversion_mb&quot;:[42,57],&quot;loadings&quot;:[0.022057452334414356,0.023627825273494395,0.008680489014112142,0.043330076517804524,0.03121137654349952,0.0164509784152746,0.013158409228274274,0.02028223446495132,0.024939448255218682,0.03867740943384157,0.011324880619656004,0.04209333358915922,0.01847052891996119,0.014887450718656504,0.03538867160744692,0.01462749866649627,0.05119765419640689,0.03772092577447425,0.04009139569665902,0.03207693837039907,0.046456668616822815,0.04537180916067547,0.03215254812985975,0.014376857823757057,0.037190985962251864,0.05152133491904868,0.018822921017309435,0.03866432594978427,0.013031052290309205,0.04413327398762243,0.03160757034069124,0.03261929647777626,0.033670280637283494,0.03112363936107841,0.03705398486058984,0.03502558178098776,0.020921930056411076,0.04606320572019178,0.013652636901838844,0.040637484981792905,0.026667091946804233,0.012603176878880925,0.20099103268409435,0.22213830105594565,0.2762782327423728,0.2337115827173505,0.2655240618552786,0.2230999294986482,0.25276348337868304,0.12221907625925545,0.1702195464872601,0.215154873807305,0.26394493725372237,0.2393048628515475,0.29905555769189507,0.2555683669071831,0.18106712915066236,0.3025535961119561,0.049329453213691275,0.05017226676986887,0.03027950590351968,0.04056877214382381,0.040769842899615556,0.030467416965742903,0.040495126405716335,0.024932126959318148,0.02780217490825226,0.022036394769633778,0.014168585250861334,0.04895919150312779,0.031515579091594595,0.030492213911834588,0.03876322690243086,0.02031361802282138,0.0125861585694442,0.035504161473397446,0.019151380089227923,0.016009954259488385,0.03003607219334031,0.025133392599968503,0.04859386169943589,0.029580316711245416,0.04884217415333433,0.04207747554466936,0.03699750338253588,0.033158093509786726,0.014744231699051147,0.04596837970207322,0.014702567511130154,0.043643173349793216,0.050516046629111695,0.04649357015603063,0.04605912116430486,0.04239598634167699,0.029472688079496635,0.04201918002215357,0.03909552439661162,0.03618974654304294,0.02914546390780431,0.03532777765143977,0.04160218269857295],&quot;unbalanced&quot;:[[[0.8050927971022007,-1.1384398740128028],[1.1949072028977992,1.1384398740128028],[0.9565256687637153,-0.604649044837901],[1.0434743312362849,0.604649044837901],[0.9620358684228248,-0.6132954963937881],[1.037964131577175,0.6132954963937881],[1.227569433721775,0.7280204597433706],[0.7724305662782248,-0.7280204597433706],[1.4973558034657375,1.5322714376075293],[0.5026441965342625,-1.5322714376075293],[0.8632051188072122,-1.1008013242951045],[1.1367948811927877,1.1008013242951045],[1.093387318374644,0.49420740458688506],[0.9066126816253559,-0.49420740458688506],[1.1512095943257705,0.6772969821870364],[0.8487904056742295,-0.6772969821870364],[1.1704210398667365,0.9911128763698587],[0.8295789601332635,-0.9911128763698587],[0.9767669392256642,-0.6017308161380092],[1.0232330607743358,0.6017308161380092],[1.094653229458372,-0.057223074635924645],[0.9053467705416279,0.057223074635924645],[1.031510337266024,0.5486478758600836],[0.9684896627339761,-0.5486478758600836],[1.094888954168273,0.3962124702897425],[0.9051110458317271,-0.3962124702897425],[1.2008706187697165,0.6599506920940141],[0.7991293812302835,-0.6599506920940141],[0.6868199153108122,-1.2239923079322517],[1.3131800846891877,1.2239923079322517],[0.9646807355838862,0.1207210222296966],[1.0353192644161138,-0.1207210222296966],[0.7149965444611228,-1.383218978728476],[1.2850034555388772,1.383218978728476],[0.7313906168481263,-1.3007032445566498],[1.2686093831518737,1.3007032445566498],[1.101214403030791,0.14413926723535528],[0.8987855969692088,-0.14413926723535528],[1.095160201256212,0.06839644666733678],[0.904839798743788,-0.06839644666733678],[1.2318026165108549,1.3748482954104242],[0.7681973834891451,-1.3748482954104242],[0.8303541926360315,-0.19092796205706386],[1.1696458073639686,0.19092796205706386],[1.308904658061985,0.9843271939119995],[0.691095341938015,-0.9843271939119995],[0.788733742548344,-1.3139114609959548],[1.211266257451656,1.3139114609959548],[1.290966807209683,0.7337204619528942],[0.7090331927903171,-0.7337204619528942],[1.1585318040715562,0.016542935712272402],[0.8414681959284438,-0.016542935712272402],[0.653632117130505,-0.8194419160384119],[1.3463678828694952,0.8194419160384119],[1.1015962214645423,0.1309869536889391],[0.8984037785354577,-0.1309869536889391],[0.9776419350323765,0.23304464311583378],[1.0223580649676236,-0.23304464311583378],[0.7919458313105191,-0.6771219346061594],[1.208054168689481,0.6771219346061594],[1.0312020844539889,0.3262865294958153],[0.9687979155460112,-0.3262865294958153],[1.242523704079929,0.6328040992850477],[0.7574762959200709,-0.6328040992850477],[0.6764978608221721,-0.957576281698263],[1.3235021391778279,0.957576281698263],[1.3206707579573744,1.078511642570239],[0.6793292420426255,-1.078511642570239],[1.1067910939114347,0.9309127132475359],[0.8932089060885654,-0.9309127132475359],[1.3264127386735751,0.9562510020673819],[0.6735872613264249,-0.9562510020673819],[0.9573471234273061,0.25247733815974915],[1.042652876572694,-0.25247733815974915],[0.6795283486975023,-1.1041280718640736],[1.3204716513024977,1.1041280718640736],[1.0995536869529732,-0.009971752465384981],[0.9004463130470268,0.009971752465384981],[0.9960497160491268,-0.5344782789161714],[1.0039502839508732,0.5344782789161714],[0.5189960288118275,-1.4630367428544337],[1.4810039711881724,1.4630367428544337],[1.219826479259536,0.772375641791819],[0.7801735207404642,-0.772375641791819],[1.2301593765865226,0.6199413529233714],[0.7698406234134774,-0.6199413529233714],[0.8709796578941135,0.056966380881482134],[1.1290203421058866,-0.056966380881482134],[1.1379295954939868,0.7540270676282936],[0.8620704045060132,-0.7540270676282936]],[[-1.27221087304877,-0.17970575644567624],[-0.72778912695123,0.17970575644567624],[-1.2855978498078906,-0.18777500304675673],[-0.7144021501921094,0.18777500304675673],[-0.7523679506083794,0.16199071268926005],[-1.2476320493916206,-0.16199071268926005],[-1.0362672944464582,-0.023854606019400516],[-0.9637327055535418,0.023854606019400516],[-1.3924850623209197,-0.2580003478604517],[-0.6075149376790804,0.2580003478604517]]],&quot;reference&quot;:[[[1.193405703571421,0.5067575737872377],[0.8065942964285789,-0.5067575737872377],[1.2259169656553957,1.3196286364966092],[0.7740830343446043,-1.3196286364966092],[0.7993835908857967,-1.2456632079276053],[1.2006164091142033,1.2456632079276053],[0.8220805430849969,-0.5439986189395755],[1.177919456915003,0.5439986189395755],[1.1126319334308863,0.8811564588346875],[0.8873680665691137,-0.8811564588346875]],[[-1.27221087304877,-0.17970575644567624],[-0.72778912695123,0.17970575644567624],[-1.2855978498078906,-0.18777500304675673],[-0.7144021501921094,0.18777500304675673],[-0.7523679506083794,0.16199071268926005],[-1.2476320493916206,-0.16199071268926005],[-1.0362672944464582,-0.023854606019400516],[-0.9637327055535418,0.023854606019400516],[-1.3924850623209197,-0.2580003478604517],[-0.6075149376790804,0.2580003478604517]]],&quot;means&quot;:[[0.8,0.0],[-1.1102230246251566e-17,0.0]],&quot;angles&quot;:[1.0757160486286377,0.18036579969803707],&quot;new_points&quot;:[[1.19,0.69],[0.86,-0.83],[-0.93,0.28],[-1.32,-0.31]],&quot;projected&quot;:[[1.2944747055265433,0.46533346833423517],[0.6971559542141804,-0.9708107825440111],[-0.8646846220154019,0.44229006822455524],[-1.354197872023858,-0.06817714724198054]]}">
+  <title id="title">PCA 的主轴来自数据，也会被数据拉偏</title>
+  <desc id="desc">区分标准化期望与主成分得分，用载荷定位异常，并用固定参考基底比较新样本。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1260" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PCA 的主轴来自数据，也会被数据拉偏</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区分标准化期望与主成分得分，用载荷定位异常，并用固定参考基底比较新样本</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="458" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="458" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">标准化与 SVD｜从剂量到坐标</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两群等量，合并位点频率 p = 0.50，二项标准差 √0.5</text>
+  <text id="t6" x="85" y="297" fill="#25384B" font-size="33" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Z = U Σ Vᵀ</text>
+  <text id="t7" x="85" y="344" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">UΣ 给出样本得分；V 给出 SNP 载荷。</text>
+  <text id="t8" x="419" y="386" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">单个位点上的标准化期望 E[Z]</text>
+  <line x1="118" y1="468" x2="715" y2="468" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g15" />
+  <line x1="419" y1="454" x2="419" y2="481" stroke="#596B79" stroke-width="1.5" id="g16" />
+  <text id="t9" x="419" y="513" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <text id="t10" x="625.1923373939973" y="434" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PopA   p = 0.8</text>
+  <circle cx="625.1923373939973" cy="468" r="8" fill="#287F80" stroke="white" stroke-width="2" id="g19" />
+  <text id="t11" x="625.1923373939973" y="516" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+0.8485</text>
+  <text id="t12" x="212.80766260600276" y="434" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PopB   p = 0.2</text>
+  <circle cx="212.80766260600276" cy="468" r="8" fill="#527DA6" stroke="white" stroke-width="2" id="g22" />
+  <text id="t13" x="212.80766260600276" y="516" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">-0.8485</text>
+  <text id="t14" x="85" y="573" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">整条 PC 轴可翻转；对应的得分与载荷同时改变符号。</text>
+  <rect x="812" y="162" width="740" height="458" rx="19" fill="#ECF1F3" id="g25" />
+  <rect x="812" y="158" width="740" height="458" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g26" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g27" />
+  <text id="t15" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t16" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">局部倒位｜高 LD 可主导 PC1</text>
+  <text id="t17" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">未剪枝示意：倒位核型分成三带，同时在 SNP 载荷上形成局部峰</text>
+  <line x1="865" y1="480" x2="1130" y2="480" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g31" />
+  <line x1="865" y1="480" x2="865" y2="324" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g32" />
+  <text id="t18" x="862" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PC2</text>
+  <text id="t19" x="1138" y="487" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PC1</text>
+  <circle cx="904.762239715256" cy="405.9177934254848" r="3.4" fill="#287F80" stroke-width="1.5" id="g35" />
+  <circle cx="926.7467270826578" cy="375.62208270705764" r="3.4" fill="#287F80" stroke-width="1.5" id="g36" />
+  <circle cx="916.0553830182176" cy="379.29519229485635" r="3.4" fill="#287F80" stroke-width="1.5" id="g37" />
+  <circle cx="920.7504595609478" cy="416.94112171432454" r="3.4" fill="#287F80" stroke-width="1.5" id="g38" />
+  <circle cx="917.3694598905444" cy="452.10584682079156" r="3.4" fill="#287F80" stroke-width="1.5" id="g39" />
+  <circle cx="919.8699740222648" cy="375.48238631438244" r="3.4" fill="#287F80" stroke-width="1.5" id="g40" />
+  <circle cx="912.1187725323512" cy="410.67020006681366" r="3.4" fill="#287F80" stroke-width="1.5" id="g41" />
+  <circle cx="919.6083814157715" cy="360.86154909495923" r="3.4" fill="#287F80" stroke-width="1.5" id="g42" />
+  <circle cx="922.4165963554069" cy="388.08957442902636" r="3.4" fill="#287F80" stroke-width="1.5" id="g43" />
+  <circle cx="921.5376366905047" cy="345.01977022134025" r="3.4" fill="#287F80" stroke-width="1.5" id="g44" />
+  <circle cx="910.6223662601841" cy="336.15251561717014" r="3.4" fill="#287F80" stroke-width="1.5" id="g45" />
+  <circle cx="913.0065893917722" cy="364.73626584258284" r="3.4" fill="#287F80" stroke-width="1.5" id="g46" />
+  <circle cx="911.3259130186408" cy="360.69647164807066" r="3.4" fill="#287F80" stroke-width="1.5" id="g47" />
+  <circle cx="923.4398479142097" cy="410.8594996862254" r="3.4" fill="#287F80" stroke-width="1.5" id="g48" />
+  <circle cx="911.3950428831871" cy="394.1917609376195" r="3.4" fill="#287F80" stroke-width="1.5" id="g49" />
+  <circle cx="907.4342070758506" cy="448.0174826039803" r="3.4" fill="#287F80" stroke-width="1.5" id="g50" />
+  <circle cx="924.730748149161" cy="403.13512008341075" r="3.4" fill="#287F80" stroke-width="1.5" id="g51" />
+  <circle cx="906.6814517593662" cy="449.328185288984" r="3.4" fill="#287F80" stroke-width="1.5" id="g52" />
+  <circle cx="908.1997341588689" cy="340.64976242862735" r="3.4" fill="#287F80" stroke-width="1.5" id="g53" />
+  <circle cx="913.0436237563898" cy="379.6647829325926" r="3.4" fill="#287F80" stroke-width="1.5" id="g54" />
+  <text id="t20" x="915" y="522" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AA</text>
+  <circle cx="1000.4044331761556" cy="351.7307661256957" r="3.4" fill="#AA853D" stroke-width="1.5" id="g56" />
+  <circle cx="981.4626248418408" cy="387.4230529380459" r="3.4" fill="#AA853D" stroke-width="1.5" id="g57" />
+  <circle cx="980.993108427178" cy="414.2181938843321" r="3.4" fill="#AA853D" stroke-width="1.5" id="g58" />
+  <circle cx="991.711248675394" cy="439.7757091849257" r="3.4" fill="#AA853D" stroke-width="1.5" id="g59" />
+  <circle cx="1002.4485860572244" cy="362.34492193624925" r="3.4" fill="#AA853D" stroke-width="1.5" id="g60" />
+  <circle cx="998.8859691916455" cy="394.4293411493067" r="3.4" fill="#AA853D" stroke-width="1.5" id="g61" />
+  <circle cx="1002.8108107510072" cy="343.6112690158122" r="3.4" fill="#AA853D" stroke-width="1.5" id="g62" />
+  <circle cx="990.9554171562418" cy="452.6163249912224" r="3.4" fill="#AA853D" stroke-width="1.5" id="g63" />
+  <circle cx="981.3405344630822" cy="370.84147131820106" r="3.4" fill="#AA853D" stroke-width="1.5" id="g64" />
+  <circle cx="987.431884532044" cy="377.783174185571" r="3.4" fill="#AA853D" stroke-width="1.5" id="g65" />
+  <circle cx="1003.822367458391" cy="357.10669229725954" r="3.4" fill="#AA853D" stroke-width="1.5" id="g66" />
+  <circle cx="999.7691352668779" cy="366.28426682722846" r="3.4" fill="#AA853D" stroke-width="1.5" id="g67" />
+  <circle cx="1000.988066308134" cy="351.75807180575885" r="3.4" fill="#AA853D" stroke-width="1.5" id="g68" />
+  <circle cx="982.4115872537977" cy="453.31196702998955" r="3.4" fill="#AA853D" stroke-width="1.5" id="g69" />
+  <circle cx="980.3177504040975" cy="411.6948720150839" r="3.4" fill="#AA853D" stroke-width="1.5" id="g70" />
+  <circle cx="984.8901305196375" cy="404.0139388664683" r="3.4" fill="#AA853D" stroke-width="1.5" id="g71" />
+  <circle cx="987.6251851679966" cy="409.5280107109734" r="3.4" fill="#AA853D" stroke-width="1.5" id="g72" />
+  <circle cx="996.2683910459905" cy="424.7211966196461" r="3.4" fill="#AA853D" stroke-width="1.5" id="g73" />
+  <circle cx="982.9217666368227" cy="434.3370723733407" r="3.4" fill="#AA853D" stroke-width="1.5" id="g74" />
+  <circle cx="985.7300040758347" cy="405.79802728455627" r="3.4" fill="#AA853D" stroke-width="1.5" id="g75" />
+  <text id="t21" x="992" y="522" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AB</text>
+  <circle cx="1076.429894780491" cy="427.38649508259147" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g77" />
+  <circle cx="1069.7354274905715" cy="394.2126592550686" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g78" />
+  <circle cx="1060.6998862114388" cy="440.40584406527813" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g79" />
+  <circle cx="1071.273576058672" cy="427.3594860968973" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g80" />
+  <circle cx="1080.1906374100286" cy="418.73780714733897" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g81" />
+  <circle cx="1064.2043281148062" cy="392.14280903065065" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g82" />
+  <circle cx="1061.1434659118106" cy="367.5533730723504" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g83" />
+  <circle cx="1077.5757760710321" cy="414.8641862815994" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g84" />
+  <circle cx="1061.0069101867289" cy="397.1157596732673" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g85" />
+  <circle cx="1066.8130516501867" cy="432.7545457823485" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g86" />
+  <circle cx="1076.958805089661" cy="376.71978109542147" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g87" />
+  <circle cx="1058.9985868875372" cy="356.7635590172616" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g88" />
+  <circle cx="1070.5458422468048" cy="378.0719971329015" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g89" />
+  <circle cx="1057.8457855343893" cy="424.1061109920994" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g90" />
+  <circle cx="1071.7488383029327" cy="373.48900918106574" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g91" />
+  <circle cx="1057.7265304416082" cy="376.90174290350495" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g92" />
+  <circle cx="1071.0604672012148" cy="341.6787051768261" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g93" />
+  <circle cx="1059.5703940535793" cy="338.9861806062919" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g94" />
+  <circle cx="1057.7530229099139" cy="408.0673865882124" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g95" />
+  <circle cx="1074.1252240904382" cy="411.2407088604398" r="3.4" fill="#BE6F60" stroke-width="1.5" id="g96" />
+  <text id="t22" x="1069" y="522" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">BB</text>
+  <rect x="1326.42" y="334" width="45.149999999999864" height="146" rx="0" fill="#F7EDE9" id="g98" />
+  <text id="t23" x="1348.995" y="319" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">15 Mb</text>
+  <line x1="1200" y1="480" x2="1501" y2="480" stroke="#596B79" stroke-width="1.5" id="g100" />
+  <line x1="1200" y1="334" x2="1200" y2="480" stroke="#596B79" stroke-width="1.5" id="g101" />
+  <text id="t24" x="1200" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">|V|</text>
+  <text id="t25" x="1200" y="508" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <text id="t26" x="1501" y="508" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <text id="t27" x="1350.5" y="529" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">染色体位置（Mb）</text>
+  <circle cx="1200.0" cy="463.66825205488453" r="2.7" fill="#527DA6" stroke-width="1.5" id="g106" />
+  <circle cx="1203.01" cy="463.00388138210013" r="2.7" fill="#527DA6" stroke-width="1.5" id="g107" />
+  <circle cx="1206.02" cy="469.32758424264375" r="2.7" fill="#527DA6" stroke-width="1.5" id="g108" />
+  <circle cx="1209.03" cy="454.6685378539455" r="2.7" fill="#527DA6" stroke-width="1.5" id="g109" />
+  <circle cx="1212.04" cy="459.79554218192266" r="2.7" fill="#527DA6" stroke-width="1.5" id="g110" />
+  <circle cx="1215.05" cy="466.0401579613816" r="2.7" fill="#527DA6" stroke-width="1.5" id="g111" />
+  <circle cx="1218.06" cy="467.43313051682964" r="2.7" fill="#527DA6" stroke-width="1.5" id="g112" />
+  <circle cx="1221.07" cy="464.41928555840695" r="2.7" fill="#527DA6" stroke-width="1.5" id="g113" />
+  <circle cx="1224.08" cy="462.4489788993064" r="2.7" fill="#527DA6" stroke-width="1.5" id="g114" />
+  <circle cx="1227.09" cy="456.636920958296" r="2.7" fill="#527DA6" stroke-width="1.5" id="g115" />
+  <circle cx="1230.1" cy="468.2088332846007" r="2.7" fill="#527DA6" stroke-width="1.5" id="g116" />
+  <circle cx="1233.11" cy="455.1917611667764" r="2.7" fill="#527DA6" stroke-width="1.5" id="g117" />
+  <circle cx="1236.12" cy="465.1857557400171" r="2.7" fill="#527DA6" stroke-width="1.5" id="g118" />
+  <circle cx="1239.13" cy="466.7016326479792" r="2.7" fill="#527DA6" stroke-width="1.5" id="g119" />
+  <circle cx="1242.14" cy="458.02827259710693" r="2.7" fill="#527DA6" stroke-width="1.5" id="g120" />
+  <circle cx="1245.15" cy="466.81160940285537" r="2.7" fill="#527DA6" stroke-width="1.5" id="g121" />
+  <circle cx="1248.16" cy="451.3400368683269" r="2.7" fill="#527DA6" stroke-width="1.5" id="g122" />
+  <circle cx="1251.17" cy="457.04157623250967" r="2.7" fill="#527DA6" stroke-width="1.5" id="g123" />
+  <circle cx="1254.18" cy="456.03871209888564" r="2.7" fill="#527DA6" stroke-width="1.5" id="g124" />
+  <circle cx="1257.19" cy="459.42935280170406" r="2.7" fill="#527DA6" stroke-width="1.5" id="g125" />
+  <circle cx="1260.2" cy="453.3457844845681" r="2.7" fill="#527DA6" stroke-width="1.5" id="g126" />
+  <circle cx="1263.21" cy="453.80475113434966" r="2.7" fill="#527DA6" stroke-width="1.5" id="g127" />
+  <circle cx="1266.22" cy="459.397364918118" r="2.7" fill="#527DA6" stroke-width="1.5" id="g128" />
+  <circle cx="1269.23" cy="466.9176469059057" r="2.7" fill="#527DA6" stroke-width="1.5" id="g129" />
+  <circle cx="1272.24" cy="457.26577550442767" r="2.7" fill="#527DA6" stroke-width="1.5" id="g130" />
+  <circle cx="1275.25" cy="451.20309870916907" r="2.7" fill="#527DA6" stroke-width="1.5" id="g131" />
+  <circle cx="1278.26" cy="465.03667078766415" r="2.7" fill="#527DA6" stroke-width="1.5" id="g132" />
+  <circle cx="1281.27" cy="456.6424561295214" r="2.7" fill="#527DA6" stroke-width="1.5" id="g133" />
+  <circle cx="1284.28" cy="467.4870108483445" r="2.7" fill="#527DA6" stroke-width="1.5" id="g134" />
+  <circle cx="1287.29" cy="454.3287326840256" r="2.7" fill="#527DA6" stroke-width="1.5" id="g135" />
+  <circle cx="1290.3" cy="459.62792623984745" r="2.7" fill="#527DA6" stroke-width="1.5" id="g136" />
+  <circle cx="1293.31" cy="459.1998997770618" r="2.7" fill="#527DA6" stroke-width="1.5" id="g137" />
+  <circle cx="1296.32" cy="458.75526459788796" r="2.7" fill="#527DA6" stroke-width="1.5" id="g138" />
+  <circle cx="1299.33" cy="459.8326607602315" r="2.7" fill="#527DA6" stroke-width="1.5" id="g139" />
+  <circle cx="1302.34" cy="457.3237359492483" r="2.7" fill="#527DA6" stroke-width="1.5" id="g140" />
+  <circle cx="1305.35" cy="458.1818833899847" r="2.7" fill="#527DA6" stroke-width="1.5" id="g141" />
+  <circle cx="1308.36" cy="464.1486523986657" r="2.7" fill="#527DA6" stroke-width="1.5" id="g142" />
+  <circle cx="1311.37" cy="453.5122450767276" r="2.7" fill="#527DA6" stroke-width="1.5" id="g143" />
+  <circle cx="1314.38" cy="467.2240398200763" r="2.7" fill="#527DA6" stroke-width="1.5" id="g144" />
+  <circle cx="1317.39" cy="455.8076805415173" r="2.7" fill="#527DA6" stroke-width="1.5" id="g145" />
+  <circle cx="1320.4" cy="461.71807239095625" r="2.7" fill="#527DA6" stroke-width="1.5" id="g146" />
+  <circle cx="1323.41" cy="467.6680301896005" r="2.7" fill="#527DA6" stroke-width="1.5" id="g147" />
+  <circle cx="1326.42" cy="387.9676205664923" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g148" />
+  <circle cx="1329.43" cy="379.0209400894395" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g149" />
+  <circle cx="1332.44" cy="356.11620074765904" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g150" />
+  <circle cx="1335.45" cy="374.1246834536015" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g151" />
+  <circle cx="1338.46" cy="360.66591984284605" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g152" />
+  <circle cx="1341.47" cy="378.61410823469475" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g153" />
+  <circle cx="1344.48" cy="366.06448084491007" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g154" />
+  <circle cx="1347.49" cy="421.2933207133462" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g155" />
+  <circle cx="1350.5" cy="400.98597593827014" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g156" />
+  <circle cx="1353.51" cy="381.975387497479" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g157" />
+  <circle cx="1356.52" cy="361.33399304242687" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g158" />
+  <circle cx="1359.53" cy="371.75835938283325" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g159" />
+  <circle cx="1362.54" cy="346.47989950713435" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g160" />
+  <circle cx="1365.55" cy="364.87783128509074" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g161" />
+  <circle cx="1368.56" cy="396.396737539657" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g162" />
+  <circle cx="1371.57" cy="345.0" r="2.7" fill="#BE6F60" stroke-width="1.5" id="g163" />
+  <circle cx="1374.58" cy="452.1304083227092" r="2.7" fill="#527DA6" stroke-width="1.5" id="g164" />
+  <circle cx="1377.59" cy="451.7738429518887" r="2.7" fill="#527DA6" stroke-width="1.5" id="g165" />
+  <circle cx="1380.6" cy="460.18978453584026" r="2.7" fill="#527DA6" stroke-width="1.5" id="g166" />
+  <circle cx="1383.6100000000001" cy="455.8367505753" r="2.7" fill="#527DA6" stroke-width="1.5" id="g167" />
+  <circle cx="1386.62" cy="455.75168446776706" r="2.7" fill="#527DA6" stroke-width="1.5" id="g168" />
+  <circle cx="1389.63" cy="460.1102858411506" r="2.7" fill="#527DA6" stroke-width="1.5" id="g169" />
+  <circle cx="1392.6399999999999" cy="455.86790754913505" r="2.7" fill="#527DA6" stroke-width="1.5" id="g170" />
+  <circle cx="1395.65" cy="462.4520762872975" r="2.7" fill="#527DA6" stroke-width="1.5" id="g171" />
+  <circle cx="1398.66" cy="461.23785790687003" r="2.7" fill="#527DA6" stroke-width="1.5" id="g172" />
+  <circle cx="1401.67" cy="463.6771607848635" r="2.7" fill="#527DA6" stroke-width="1.5" id="g173" />
+  <circle cx="1404.68" cy="467.00575985406846" r="2.7" fill="#527DA6" stroke-width="1.5" id="g174" />
+  <circle cx="1407.69" cy="452.28705329259606" r="2.7" fill="#527DA6" stroke-width="1.5" id="g175" />
+  <circle cx="1410.7" cy="459.6668445671643" r="2.7" fill="#527DA6" stroke-width="1.5" id="g176" />
+  <circle cx="1413.71" cy="460.0997951078044" r="2.7" fill="#527DA6" stroke-width="1.5" id="g177" />
+  <circle cx="1416.72" cy="456.6006145447528" r="2.7" fill="#527DA6" stroke-width="1.5" id="g178" />
+  <circle cx="1419.73" cy="464.4060082566033" r="2.7" fill="#527DA6" stroke-width="1.5" id="g179" />
+  <circle cx="1422.74" cy="467.6752300498431" r="2.7" fill="#527DA6" stroke-width="1.5" id="g180" />
+  <circle cx="1425.75" cy="457.97941281480183" r="2.7" fill="#527DA6" stroke-width="1.5" id="g181" />
+  <circle cx="1428.76" cy="464.89771107359746" r="2.7" fill="#527DA6" stroke-width="1.5" id="g182" />
+  <circle cx="1431.77" cy="466.22674008324725" r="2.7" fill="#527DA6" stroke-width="1.5" id="g183" />
+  <circle cx="1434.78" cy="460.2927729494747" r="2.7" fill="#527DA6" stroke-width="1.5" id="g184" />
+  <circle cx="1437.79" cy="462.3669277306969" r="2.7" fill="#527DA6" stroke-width="1.5" id="g185" />
+  <circle cx="1440.8" cy="452.4416117426475" r="2.7" fill="#527DA6" stroke-width="1.5" id="g186" />
+  <circle cx="1443.81" cy="460.48558738783476" r="2.7" fill="#527DA6" stroke-width="1.5" id="g187" />
+  <circle cx="1446.82" cy="452.33655930067545" r="2.7" fill="#527DA6" stroke-width="1.5" id="g188" />
+  <circle cx="1449.83" cy="455.1984701589047" r="2.7" fill="#527DA6" stroke-width="1.5" id="g189" />
+  <circle cx="1452.84" cy="457.3476313161645" r="2.7" fill="#527DA6" stroke-width="1.5" id="g190" />
+  <circle cx="1455.85" cy="458.97195332068645" r="2.7" fill="#527DA6" stroke-width="1.5" id="g191" />
+  <circle cx="1458.8600000000001" cy="466.76222367960156" r="2.7" fill="#527DA6" stroke-width="1.5" id="g192" />
+  <circle cx="1461.87" cy="453.55236269712657" r="2.7" fill="#527DA6" stroke-width="1.5" id="g193" />
+  <circle cx="1464.88" cy="466.7798503616917" r="2.7" fill="#527DA6" stroke-width="1.5" id="g194" />
+  <circle cx="1467.8899999999999" cy="454.53607737418406" r="2.7" fill="#527DA6" stroke-width="1.5" id="g195" />
+  <circle cx="1470.9" cy="451.6284015406857" r="2.7" fill="#527DA6" stroke-width="1.5" id="g196" />
+  <circle cx="1473.91" cy="453.3301727150195" r="2.7" fill="#527DA6" stroke-width="1.5" id="g197" />
+  <circle cx="1476.92" cy="453.51397311156256" r="2.7" fill="#527DA6" stroke-width="1.5" id="g198" />
+  <circle cx="1479.93" cy="455.0637192171182" r="2.7" fill="#527DA6" stroke-width="1.5" id="g199" />
+  <circle cx="1482.94" cy="460.53112135286074" r="2.7" fill="#527DA6" stroke-width="1.5" id="g200" />
+  <circle cx="1485.95" cy="455.2231329855176" r="2.7" fill="#527DA6" stroke-width="1.5" id="g201" />
+  <circle cx="1488.96" cy="456.46003092650557" r="2.7" fill="#527DA6" stroke-width="1.5" id="g202" />
+  <circle cx="1491.97" cy="457.6893653982702" r="2.7" fill="#527DA6" stroke-width="1.5" id="g203" />
+  <circle cx="1494.98" cy="460.6695586231985" r="2.7" fill="#527DA6" stroke-width="1.5" id="g204" />
+  <circle cx="1497.99" cy="458.0540347313836" r="2.7" fill="#527DA6" stroke-width="1.5" id="g205" />
+  <circle cx="1501.0" cy="455.3995501826828" r="2.7" fill="#527DA6" stroke-width="1.5" id="g206" />
+  <text id="t28" x="850" y="573" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检查局部载荷峰，排除高 LD 区间后重算。</text>
+  <rect x="48" y="646" width="740" height="514" rx="19" fill="#ECF1F3" id="g208" />
+  <rect x="48" y="642" width="740" height="514" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g209" />
+  <rect x="70" y="664" width="34" height="34" rx="9" fill="#25384B" id="g210" />
+  <text id="t29" x="87" y="689" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t30" x="120" y="689" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">失衡采样｜90 个 PopA + 10 个 PopB</text>
+  <text id="t31" x="72" y="724" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在同一个二维特征空间中比较中心与 PC1 方向</text>
+  <line x1="185.12872608200863" y1="955.810715379184" x2="588.8712739179914" y2="882.189284620816" stroke="#596B79" stroke-width="2.4" stroke-dasharray="7 7" marker-end="url(#arrow)" id="g214" />
+  <line x1="375.9090096786092" y1="1099.5617534422904" x2="570.8909903213907" y2="738.4382465577096" stroke="#BE6F60" stroke-width="2.4" marker-end="url(#arrow)" id="g215" />
+  <line x1="387" y1="1068" x2="473.4" y2="1068" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g216" />
+  <circle cx="473.95002208703767" cy="1041.9515063933827" r="3.5" fill="#287F80" stroke-width="1.5" id="g217" />
+  <circle cx="516.0499779129623" cy="796.0484936066173" r="3.5" fill="#287F80" stroke-width="1.5" id="g218" />
+  <circle cx="490.30477222648125" cy="984.3020968424933" r="3.5" fill="#287F80" stroke-width="1.5" id="g219" />
+  <circle cx="499.69522777351875" cy="853.6979031575067" r="3.5" fill="#287F80" stroke-width="1.5" id="g220" />
+  <circle cx="490.8998737896651" cy="985.2359136105291" r="3.5" fill="#287F80" stroke-width="1.5" id="g221" />
+  <circle cx="499.1001262103349" cy="852.7640863894709" r="3.5" fill="#287F80" stroke-width="1.5" id="g222" />
+  <circle cx="519.5774988419516" cy="840.373790347716" r="3.5" fill="#287F80" stroke-width="1.5" id="g223" />
+  <circle cx="470.42250115804825" cy="997.626209652284" r="3.5" fill="#287F80" stroke-width="1.5" id="g224" />
+  <circle cx="548.7144267742997" cy="753.5146847383869" r="3.5" fill="#287F80" stroke-width="1.5" id="g225" />
+  <circle cx="441.2855732257004" cy="1084.485315261613" r="3.5" fill="#287F80" stroke-width="1.5" id="g226" />
+  <circle cx="480.2261528311789" cy="1037.8865430238714" r="3.5" fill="#287F80" stroke-width="1.5" id="g227" />
+  <circle cx="509.7738471688211" cy="800.1134569761288" r="3.5" fill="#287F80" stroke-width="1.5" id="g228" />
+  <circle cx="505.0858303844616" cy="865.6256003046165" r="3.5" fill="#287F80" stroke-width="1.5" id="g229" />
+  <circle cx="484.9141696155384" cy="972.3743996953835" r="3.5" fill="#287F80" stroke-width="1.5" id="g230" />
+  <circle cx="511.33063618718325" cy="845.8519259238001" r="3.5" fill="#287F80" stroke-width="1.5" id="g231" />
+  <circle cx="478.66936381281675" cy="992.1480740761999" r="3.5" fill="#287F80" stroke-width="1.5" id="g232" />
+  <circle cx="513.4054723056075" cy="811.9598093520552" r="3.5" fill="#287F80" stroke-width="1.5" id="g233" />
+  <circle cx="476.59452769439247" cy="1026.0401906479447" r="3.5" fill="#287F80" stroke-width="1.5" id="g234" />
+  <circle cx="492.4908294363717" cy="983.986928142905" r="3.5" fill="#287F80" stroke-width="1.5" id="g235" />
+  <circle cx="497.5091705636283" cy="854.013071857095" r="3.5" fill="#287F80" stroke-width="1.5" id="g236" />
+  <circle cx="505.2225487815042" cy="925.1800920606798" r="3.5" fill="#287F80" stroke-width="1.5" id="g237" />
+  <circle cx="484.7774512184958" cy="912.8199079393202" r="3.5" fill="#287F80" stroke-width="1.5" id="g238" />
+  <circle cx="498.40311642473057" cy="859.746029407111" r="3.5" fill="#287F80" stroke-width="1.5" id="g239" />
+  <circle cx="491.59688357526943" cy="978.253970592889" r="3.5" fill="#287F80" stroke-width="1.5" id="g240" />
+  <circle cx="505.24800705017344" cy="876.2090532087078" r="3.5" fill="#287F80" stroke-width="1.5" id="g241" />
+  <circle cx="484.75199294982656" cy="961.7909467912922" r="3.5" fill="#287F80" stroke-width="1.5" id="g242" />
+  <circle cx="516.6940268271294" cy="847.7253252538464" r="3.5" fill="#287F80" stroke-width="1.5" id="g243" />
+  <circle cx="473.3059731728706" cy="990.2746747461536" r="3.5" fill="#287F80" stroke-width="1.5" id="g244" />
+  <circle cx="461.17655085356773" cy="1051.1911692566832" r="3.5" fill="#287F80" stroke-width="1.5" id="g245" />
+  <circle cx="528.8234491464323" cy="786.8088307433168" r="3.5" fill="#287F80" stroke-width="1.5" id="g246" />
+  <circle cx="491.1855194430597" cy="905.9621295991927" r="3.5" fill="#287F80" stroke-width="1.5" id="g247" />
+  <circle cx="498.8144805569403" cy="932.0378704008073" r="3.5" fill="#287F80" stroke-width="1.5" id="g248" />
+  <circle cx="464.21962680180127" cy="1068.3876497026754" r="3.5" fill="#287F80" stroke-width="1.5" id="g249" />
+  <circle cx="525.7803731981987" cy="769.6123502973246" r="3.5" fill="#287F80" stroke-width="1.5" id="g250" />
+  <circle cx="465.99018661959764" cy="1059.4759504121182" r="3.5" fill="#287F80" stroke-width="1.5" id="g251" />
+  <circle cx="524.0098133804024" cy="778.5240495878818" r="3.5" fill="#287F80" stroke-width="1.5" id="g252" />
+  <circle cx="505.9311555273255" cy="903.4329591385816" r="3.5" fill="#287F80" stroke-width="1.5" id="g253" />
+  <circle cx="484.0688444726745" cy="934.5670408614184" r="3.5" fill="#287F80" stroke-width="1.5" id="g254" />
+  <circle cx="505.2773017356709" cy="911.6131837599277" r="3.5" fill="#287F80" stroke-width="1.5" id="g255" />
+  <circle cx="484.7226982643291" cy="926.3868162400723" r="3.5" fill="#287F80" stroke-width="1.5" id="g256" />
+  <circle cx="520.0346825831723" cy="770.5163840956742" r="3.5" fill="#287F80" stroke-width="1.5" id="g257" />
+  <circle cx="469.9653174168277" cy="1067.4836159043257" r="3.5" fill="#287F80" stroke-width="1.5" id="g258" />
+  <circle cx="476.6782528046914" cy="939.620219902163" r="3.5" fill="#287F80" stroke-width="1.5" id="g259" />
+  <circle cx="513.3217471953086" cy="898.379780097837" r="3.5" fill="#287F80" stroke-width="1.5" id="g260" />
+  <circle cx="528.3617030706944" cy="812.6926630575041" r="3.5" fill="#287F80" stroke-width="1.5" id="g261" />
+  <circle cx="461.6382969293056" cy="1025.307336942496" r="3.5" fill="#287F80" stroke-width="1.5" id="g262" />
+  <circle cx="472.18324419522116" cy="1060.902437787563" r="3.5" fill="#287F80" stroke-width="1.5" id="g263" />
+  <circle cx="517.8167558047788" cy="777.0975622124369" r="3.5" fill="#287F80" stroke-width="1.5" id="g264" />
+  <circle cx="526.4244151786457" cy="839.7581901090874" r="3.5" fill="#287F80" stroke-width="1.5" id="g265" />
+  <circle cx="463.57558482135425" cy="998.2418098909126" r="3.5" fill="#287F80" stroke-width="1.5" id="g266" />
+  <circle cx="512.1214348397281" cy="917.2133629430746" r="3.5" fill="#287F80" stroke-width="1.5" id="g267" />
+  <circle cx="477.87856516027193" cy="920.7866370569254" r="3.5" fill="#287F80" stroke-width="1.5" id="g268" />
+  <circle cx="457.5922686500945" cy="1007.4997269321485" r="3.5" fill="#287F80" stroke-width="1.5" id="g269" />
+  <circle cx="532.4077313499055" cy="830.5002730678515" r="3.5" fill="#287F80" stroke-width="1.5" id="g270" />
+  <circle cx="505.97239191817056" cy="904.8534090015946" r="3.5" fill="#287F80" stroke-width="1.5" id="g271" />
+  <circle cx="484.02760808182944" cy="933.1465909984054" r="3.5" fill="#287F80" stroke-width="1.5" id="g272" />
+  <circle cx="492.58532898349665" cy="893.83117854349" r="3.5" fill="#287F80" stroke-width="1.5" id="g273" />
+  <circle cx="497.41467101650335" cy="944.16882145651" r="3.5" fill="#287F80" stroke-width="1.5" id="g274" />
+  <circle cx="472.53014978153607" cy="992.1291689374652" r="3.5" fill="#287F80" stroke-width="1.5" id="g275" />
+  <circle cx="517.469850218464" cy="845.8708310625348" r="3.5" fill="#287F80" stroke-width="1.5" id="g276" />
+  <circle cx="498.3698251210308" cy="883.761054814452" r="3.5" fill="#287F80" stroke-width="1.5" id="g277" />
+  <circle cx="491.6301748789692" cy="954.238945185548" r="3.5" fill="#287F80" stroke-width="1.5" id="g278" />
+  <circle cx="521.1925600406323" cy="850.6571572772149" r="3.5" fill="#287F80" stroke-width="1.5" id="g279" />
+  <circle cx="468.8074399593677" cy="987.3428427227851" r="3.5" fill="#287F80" stroke-width="1.5" id="g280" />
+  <circle cx="460.0617689687946" cy="1022.4182384234124" r="3.5" fill="#287F80" stroke-width="1.5" id="g281" />
+  <circle cx="529.9382310312054" cy="815.5817615765876" r="3.5" fill="#287F80" stroke-width="1.5" id="g282" />
+  <circle cx="529.6324418593964" cy="802.5207426024142" r="3.5" fill="#287F80" stroke-width="1.5" id="g283" />
+  <circle cx="460.36755814060353" cy="1035.4792573975858" r="3.5" fill="#287F80" stroke-width="1.5" id="g284" />
+  <circle cx="506.53343814243493" cy="818.4614269692661" r="3.5" fill="#287F80" stroke-width="1.5" id="g285" />
+  <circle cx="483.46656185756507" cy="1019.5385730307339" r="3.5" fill="#287F80" stroke-width="1.5" id="g286" />
+  <circle cx="530.2525757767461" cy="815.7248917767228" r="3.5" fill="#287F80" stroke-width="1.5" id="g287" />
+  <circle cx="459.7474242232539" cy="1022.2751082232772" r="3.5" fill="#287F80" stroke-width="1.5" id="g288" />
+  <circle cx="490.39348933014907" cy="891.7324474787471" r="3.5" fill="#287F80" stroke-width="1.5" id="g289" />
+  <circle cx="499.60651066985093" cy="946.2675525212529" r="3.5" fill="#287F80" stroke-width="1.5" id="g290" />
+  <circle cx="460.38906165933025" cy="1038.24583176132" r="3.5" fill="#287F80" stroke-width="1.5" id="g291" />
+  <circle cx="529.6109383406697" cy="799.75416823868" r="3.5" fill="#287F80" stroke-width="1.5" id="g292" />
+  <circle cx="505.75179819092114" cy="920.0769492662615" r="3.5" fill="#287F80" stroke-width="1.5" id="g293" />
+  <circle cx="484.24820180907886" cy="917.9230507337385" r="3.5" fill="#287F80" stroke-width="1.5" id="g294" />
+  <circle cx="494.57336933330566" cy="976.7236541229465" r="3.5" fill="#287F80" stroke-width="1.5" id="g295" />
+  <circle cx="495.42663066669434" cy="861.2763458770535" r="3.5" fill="#287F80" stroke-width="1.5" id="g296" />
+  <circle cx="443.0515711116774" cy="1077.007968228279" r="3.5" fill="#287F80" stroke-width="1.5" id="g297" />
+  <circle cx="546.9484288883226" cy="760.9920317717211" r="3.5" fill="#287F80" stroke-width="1.5" id="g298" />
+  <circle cx="518.7412597600298" cy="835.5834306864836" r="3.5" fill="#287F80" stroke-width="1.5" id="g299" />
+  <circle cx="471.25874023997017" cy="1002.4165693135164" r="3.5" fill="#287F80" stroke-width="1.5" id="g300" />
+  <circle cx="519.8572126713444" cy="852.0463338842759" r="3.5" fill="#287F80" stroke-width="1.5" id="g301" />
+  <circle cx="470.1427873286556" cy="985.9536661157241" r="3.5" fill="#287F80" stroke-width="1.5" id="g302" />
+  <circle cx="481.06580305256426" cy="912.8476308648" r="3.5" fill="#287F80" stroke-width="1.5" id="g303" />
+  <circle cx="508.93419694743574" cy="925.1523691352" r="3.5" fill="#287F80" stroke-width="1.5" id="g304" />
+  <circle cx="509.8963963133506" cy="837.5650766961443" r="3.5" fill="#287F80" stroke-width="1.5" id="g305" />
+  <circle cx="480.1036036866494" cy="1000.4349233038557" r="3.5" fill="#287F80" stroke-width="1.5" id="g306" />
+  <circle cx="249.60122571073285" cy="938.4082216961331" r="3.5" fill="#527DA6" stroke-width="1.5" id="g307" />
+  <circle cx="308.3987742892672" cy="899.5917783038669" r="3.5" fill="#527DA6" stroke-width="1.5" id="g308" />
+  <circle cx="248.15543222074783" cy="939.2797003290498" r="3.5" fill="#527DA6" stroke-width="1.5" id="g309" />
+  <circle cx="309.8445677792522" cy="898.7202996709502" r="3.5" fill="#527DA6" stroke-width="1.5" id="g310" />
+  <circle cx="305.74426133429506" cy="901.5050030295599" r="3.5" fill="#527DA6" stroke-width="1.5" id="g311" />
+  <circle cx="252.25573866570497" cy="936.4949969704401" r="3.5" fill="#527DA6" stroke-width="1.5" id="g312" />
+  <circle cx="275.08313219978254" cy="921.5762974500952" r="3.5" fill="#527DA6" stroke-width="1.5" id="g313" />
+  <circle cx="282.91686780021746" cy="916.4237025499048" r="3.5" fill="#527DA6" stroke-width="1.5" id="g314" />
+  <circle cx="236.61161326934067" cy="946.8640375689288" r="3.5" fill="#527DA6" stroke-width="1.5" id="g315" />
+  <circle cx="321.3883867306593" cy="891.1359624310712" r="3.5" fill="#527DA6" stroke-width="1.5" id="g316" />
+  <path d="M 387.0 911.0 L 395.0 919.0 L 387.0 927.0 L 379.0 919.0 Z" stroke="#596B79" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g317" />
+  <path d="M 473.4 911.0 L 481.4 919.0 L 473.4 927.0 L 465.4 919.0 Z" stroke="#BE6F60" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g318" />
+  <line x1="86" y1="767" x2="116" y2="767" stroke="#596B79" stroke-width="4" stroke-dasharray="7 7" id="g319" />
+  <text id="t32" x="128" y="774" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">均衡参考 PC1</text>
+  <line x1="309" y1="767" x2="339" y2="767" stroke="#BE6F60" stroke-width="4" id="g321" />
+  <text id="t33" x="351" y="774" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">失衡重算 PC1</text>
+  <text id="t34" x="85" y="1121" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">重心 x：0.0 → 0.8；例中 PC1 转动 51.3°</text>
+  <rect x="812" y="646" width="740" height="514" rx="19" fill="#ECF1F3" id="g324" />
+  <rect x="812" y="642" width="740" height="514" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g325" />
+  <rect x="834" y="664" width="34" height="34" rx="9" fill="#25384B" id="g326" />
+  <text id="t35" x="851" y="689" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D</text>
+  <text id="t36" x="884" y="689" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">参考投影｜新样本沿固定基底落点</text>
+  <text id="t37" x="836" y="724" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">均衡参考样本拟合中心和载荷；新样本复用同一标准化与轴</text>
+  <line x1="916.96" y1="917" x2="1456.96" y2="917" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g330" />
+  <line x1="1174" y1="1081.16" x2="1174" y2="772.28" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g331" />
+  <text id="t38" x="1441.84" y="953.72" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PC1</text>
+  <text id="t39" x="1191.28" y="812.24" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PC2</text>
+  <circle cx="1310.6149676294144" cy="886.2791161568643" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g334" />
+  <circle cx="1249.8811101789975" cy="986.4690052949084" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g335" />
+  <circle cx="1329.8178387993844" cy="800.543035027906" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g336" />
+  <circle cx="1230.6782390090275" cy="1072.2050864238668" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g337" />
+  <circle cx="1234.7993842294263" cy="1064.8365792105287" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g338" />
+  <circle cx="1325.6966935789858" cy="807.911542241244" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g339" />
+  <circle cx="1250.804983245952" cy="990.7258247922247" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g340" />
+  <circle cx="1309.69109456246" cy="882.0222966595479" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g341" />
+  <circle cx="1309.2865396916968" cy="844.93505292489" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g342" />
+  <circle cx="1251.209538116715" cy="1027.8130685268827" r="4.4" fill="#287F80" stroke="white" stroke-width="1.2" id="g343" />
+  <circle cx="1035.3484594277907" cy="911.4454934915702" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g344" />
+  <circle cx="1100.1554627637975" cy="883.8063850566571" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g345" />
+  <circle cx="1033.7697853266163" cy="912.0434750177022" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g346" />
+  <circle cx="1101.7341368649718" cy="883.2084035305251" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g347" />
+  <circle cx="1097.2007986181545" cy="885.2123820927741" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g348" />
+  <circle cx="1038.3031235734336" cy="910.0394964554533" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g349" />
+  <circle cx="1063.4364715988845" cy="899.4577996175382" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g350" />
+  <circle cx="1072.0674505927036" cy="895.7940789306891" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g351" />
+  <circle cx="1021.0526785182531" cy="917.4339408394808" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g352" />
+  <circle cx="1114.451243673335" cy="877.8179377087465" r="4.4" fill="#527DA6" stroke="white" stroke-width="1.2" id="g353" />
+  <path d="M 1313.8032681968666 859.7439854199026 L 1320.8032681968666 866.7439854199026 L 1313.8032681968666 873.7439854199026 L 1306.8032681968666 866.7439854199026 Z" stroke="#BE6F60" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g354" />
+  <path d="M 1249.2928430551315 1014.8475645147532 L 1256.2928430551315 1021.8475645147532 L 1249.2928430551315 1028.8475645147532 L 1242.2928430551315 1021.8475645147532 Z" stroke="#BE6F60" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g355" />
+  <path d="M 1080.6140608223366 862.2326726317481 L 1087.6140608223366 869.2326726317481 L 1080.6140608223366 876.2326726317481 L 1073.6140608223366 869.2326726317481 Z" stroke="#BE6F60" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g356" />
+  <path d="M 1027.7466298214233 917.3631319021339 L 1034.7466298214233 924.3631319021339 L 1027.7466298214233 931.3631319021339 L 1020.7466298214233 924.3631319021339 Z" stroke="#BE6F60" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g357" />
+  <circle cx="855" cy="767" r="5" fill="#287F80" stroke-width="1.5" id="g358" />
+  <text id="t40" x="873" y="774" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考 PopA</text>
+  <circle cx="1009" cy="767" r="5" fill="#527DA6" stroke-width="1.5" id="g360" />
+  <text id="t41" x="1027" y="774" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考 PopB</text>
+  <path d="M 1163 761 L 1169 767 L 1163 773 L 1157 767 Z" stroke="#BE6F60" stroke-width="2.4" fill="white" stroke-linecap="round" stroke-linejoin="round" id="g362" />
+  <text id="t42" x="1180" y="774" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">新样本 / 古样本的投影示意</text>
+  <text id="t43" x="850" y="1121" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">新增样本只计算得分，不改变参考轴。</text>
+  <line x1="48" y1="1192" x2="1552" y2="1192" stroke="#DFE7EC" stroke-width="1.5" id="g365" />
+  <text id="t44" x="54" y="1226" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">A 为单个位点算例；B 为合成诊断图；C、D 的主轴与投影由图中合成点计算。古 DNA 投影还需检查缺失及收缩偏差。</text>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;model&quot;:&quot;ESM3&quot;,&quot;reference&quot;:&quot;Hayes et al., Science 2025&quot;,&quot;tracks&quot;:[&quot;sequence&quot;,&quot;structure_VQVAE&quot;,&quot;function&quot;],&quot;example_generated_protein&quot;:&quot;esmGFP&quot;}">
+  <title id="title">多模态蛋白生成跃迁：ESM3 序列、结构与功能三轨道统一 Token</title>
+  <desc id="desc">Hayes 等 (Science 2025) 用 VQ-VAE 将三维骨架离散成词汇，打破先造骨架再填序列的两步割裂限制。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多模态蛋白生成跃迁：ESM3 序列、结构与功能三轨道统一 Token</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hayes 等 (Science 2025) 用 VQ-VAE 将三维骨架离散成词汇，打破先造骨架再填序列的两步割裂限制</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三轨道离散化统一表示（Sequence + Structure + Function）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同进单个掩码生成式 Transformer 协同预测任意条件缺失轨道</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两步串联路线（RFdiffusion → ProteinMPNN）vs 统一推理</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从零跨越进化距离生成荧光蛋白 esmGFP 的实战流程边界</text>
+  <rect x="78" y="268" width="678" height="122" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="300" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">轨道 1：序列（Sequence Tokens）</text>
+  <text id="t10" x="98" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">20 种标准氨基酸残基字符；可直接固定核心活性催化残基，屏蔽其余自由生成。</text>
+  <rect x="78" y="408" width="678" height="122" rx="12" fill="#E8F3F0" id="g21" />
+  <text id="t11" x="98" y="440" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">轨道 2：离散 3D 结构（Structure VQ-VAE）</text>
+  <text id="t12" x="98" y="468" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">借几何 VQ-VAE 把连续主链三维坐标压缩量化为离散骨架局域结构词汇。</text>
+  <rect x="78" y="548" width="678" height="122" rx="12" fill="#F6F0E3" id="g24" />
+  <text id="t13" x="98" y="580" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">轨道 3：功能标签（Function Keywords）</text>
+  <text id="t14" x="98" y="608" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纳入 InterPro 结构域、GO 注释与配体结合词表，实现语义化直接控向生成。</text>
+  <rect x="78" y="686" width="678" height="128" rx="12" fill="#F4F7F8" id="g27" />
+  <text id="t15" x="98" y="718" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统一掩码生成推理核心优势</text>
+  <text id="t16" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单一 Transformer 同时注意任意给定序列片段、局部几何原子与功能提示，并</text>
+  <text id="t17" x="98" y="772" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">行迭代补全全部缺失位。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#EBF1F7" id="g31" />
+  <text id="t18" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统级联 vs 原生统一大模型协同设计</text>
+  <text id="t19" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 经典串行（见专题八）：先用扩散模型画定硬骨架再进 ProteinMPNN 反推序列</text>
+  <text id="t20" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，前期几何定死难回调；</text>
+  <text id="t21" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ESM3 联合推理：允许边推演活性中心微调边协同寻找全局匹配序列与功能。</text>
+  <rect x="842" y="458" width="678" height="174" rx="12" fill="#E8F3F0" id="g36" />
+  <text id="t22" x="862" y="490" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">突破序列同源暮光区：人工新型荧光蛋白 esmGFP</text>
+  <text id="t23" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依托模拟跨 5 亿年演化分布，成功生成序列相似度远低于已知天然家族却稳定发</text>
+  <text id="t24" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">光的新型功能分子。</text>
+  <rect x="842" y="650" width="678" height="164" rx="12" fill="#F7ECE8" id="g40" />
+  <text id="t25" x="862" y="682" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">湿实验前必经质检守门人（不可跳过物理验证）</text>
+  <text id="t26" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">大模型吐出的高分序列仍然存在局部折叠张力与假口袋可能，必须配合独立折叠</text>
+  <text id="t27" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">自洽 scRMSD &lt; 2 Å 与 SPR/酶活实测！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g44" />
+  <text id="t28" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">详见 Hayes et al., Science 2025 (387:850–858)；与专题八结构折叠/自由能流水线衔接互补。</text>
+</svg>

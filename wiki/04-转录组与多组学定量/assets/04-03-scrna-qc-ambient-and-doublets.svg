@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;seed&quot;:4031,&quot;fixed_mt_percent&quot;:5,&quot;cardiomyocyte_center_mt_percent&quot;:15,&quot;high_metabolism_mt_percent&quot;:[15,25],&quot;nuclear_mt_typical_below_percent&quot;:2,&quot;mad&quot;:{&quot;scale&quot;:1.4826,&quot;genes_k&quot;:5,&quot;mt_k&quot;:3,&quot;log10_ngenes&quot;:[2.886052089074324,4.500553247625488],&quot;mt_upper_percent&quot;:22.476160136431016},&quot;synthetic_cells&quot;:{&quot;healthy&quot;:[[3.835874755534506,17.20663392675712],[3.7335875437206494,15.354981533600826],[3.7334423654696107,15.976308943119061],[3.8701475206744975,13.553759316048001],[3.7629101759211254,14.78262452844573],[3.723488338542717,17.338453448552077],[3.696340502604283,15.381593944312263],[3.820750260908807,12.232661474460645],[3.5980581668001337,17.349382450552156],[3.827158290620091,17.377643078455623],[3.6378860322745985,15.08462766375659],[3.6495773305316113,16.803152734196654],[3.649205959775842,15.500903227480535],[3.724122379467581,14.283485005145538],[3.5312933736061254,15.607480869624533],[3.7026080389820315,14.420553637506123],[3.8501074340686925,13.463514722820777],[3.690264834095529,14.872390831807722],[3.77412249488833,12.232331528630603],[3.832755574970542,16.60474265144577],[3.5832344487590277,16.606257140306592],[3.8367136908269655,12.905684914706203],[3.706520009702349,13.120694804568984],[3.6891422242284158,14.862015848309508],[3.601273522777959,13.723911429792574],[3.713448068064223,13.84312132822446],[3.796910499237471,15.896731970963366],[3.649053357990805,13.197304525319302],[3.624705221945542,13.062810086197114],[3.850218121267166,14.292483340958686],[3.72817331416993,15.365976448670716],[3.801027671280431,14.529465431303139],[3.8699647287596575,12.889847428537124],[3.7989599926623305,14.924326143669012],[3.7899866677200147,12.379049132251223],[3.7972641836841654,13.418751829968087],[3.653010864689924,15.968743255014566],[3.866375775149227,14.735166986680046],[3.582962625548738,12.785801314818569],[3.577621073938687,13.550304009949036],[3.6441781396106063,14.324737373126212],[3.725141496238811,13.139205987055766],[3.7977616739296973,14.371948604433392],[3.827496178832291,12.759275086874503],[3.7478497622431655,14.220254214735235],[3.684199823714652,16.00023999412344],[3.8516033561218066,12.989716120056123],[3.527319379646755,14.152621266076771],[3.5676892355212697,14.386469475747367]],&quot;damaged&quot;:[[2.2089667259436188,28.908825996623104],[2.4190373300381816,32.2907780796372],[2.4676989120660218,28.040891737873924],[2.2163819831951623,30.212468869162],[2.400209133090822,29.045706306591352],[2.3523963444914333,29.11293509251118],[2.2548528149348273,32.53142547990624],[2.3919319130223826,31.269154503119736],[2.362850584242643,32.43361197679466],[2.3645055542487423,27.51306050002853],[2.438388535160929,25.989211082006882],[2.4723324163163567,25.986671250600338],[2.3620750395225976,31.43465521837929]]},&quot;within_capture_channel&quot;:true,&quot;doublet_example&quot;:{&quot;per_cells&quot;:1000,&quot;percentage_points&quot;:0.8,&quot;cells&quot;:10000,&quot;percent&quot;:8}}">
+  <title id="title">单细胞质控｜联合看复杂度与线粒体比例</title>
+  <desc id="desc">按独立捕获通道估计质控边界、去环境 RNA 并检测双胞体。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单细胞质控｜联合看复杂度与线粒体比例</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按独立捕获通道估计质控边界、去环境 RNA 并检测双胞体</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高 mt% 有两种来源</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合成散点；边界仅示范该捕获通道的判读</text>
+  <rect x="812" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">环境 RNA 与异型双胞体</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">空液滴提供环境谱；双胞体模拟遵循物理共囊范围</text>
+  <text id="t9" x="140" y="311" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">pct_counts_mt（%）</text>
+  <line x1="140" y1="645.0" x2="719" y2="645.0" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="125" y="651.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="140" y1="602.2222222222222" x2="719" y2="602.2222222222222" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="125" y="608.2222222222222" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">5</text>
+  <line x1="140" y1="516.6666666666666" x2="719" y2="516.6666666666666" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="125" y="522.6666666666666" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">15</text>
+  <line x1="140" y1="431.1111111111111" x2="719" y2="431.1111111111111" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="125" y="437.1111111111111" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">25</text>
+  <line x1="140" y1="345.55555555555554" x2="719" y2="345.55555555555554" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="125" y="351.55555555555554" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">35</text>
+  <line x1="150.72222222222223" y1="645" x2="150.72222222222223" y2="651" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="150.72222222222223" y="675" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="257.94444444444446" y1="645" x2="257.94444444444446" y2="651" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="257.94444444444446" y="675" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2.5</text>
+  <line x1="365.16666666666663" y1="645" x2="365.16666666666663" y2="651" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="365.16666666666663" y="675" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="472.38888888888886" y1="645" x2="472.38888888888886" y2="651" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="472.38888888888886" y="675" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3.5</text>
+  <line x1="579.6111111111111" y1="645" x2="579.6111111111111" y2="651" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <text id="t19" x="579.6111111111111" y="675" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="686.8333333333333" y1="645" x2="686.8333333333333" y2="651" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <text id="t20" x="686.8333333333333" y="675" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4.5</text>
+  <line x1="140" y1="337" x2="140" y2="645" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <line x1="140" y1="645" x2="719" y2="645" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t21" x="429.5" y="710" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">log10(nGenes)</text>
+  <line x1="140.0" y1="602.2222222222222" x2="719.0" y2="602.2222222222222" stroke="#AA853D" stroke-width="2" stroke-dasharray="4 5" id="g44" />
+  <line x1="340.7311702126051" y1="645.0" x2="340.7311702126051" y2="337.0" stroke="#527DA6" stroke-width="2" stroke-dasharray="8 5" id="g45" />
+  <line x1="686.9519742130212" y1="645.0" x2="686.9519742130212" y2="337.0" stroke="#527DA6" stroke-width="2" stroke-dasharray="8 5" id="g46" />
+  <line x1="140.0" y1="452.7039632772013" x2="719.0" y2="452.7039632772013" stroke="#527DA6" stroke-width="2" stroke-dasharray="8 5" id="g47" />
+  <circle cx="544.4153642423996" cy="497.7876875155224" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g48" />
+  <circle cx="522.4804399312059" cy="513.6296024347484" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g49" />
+  <circle cx="522.4493072618164" cy="508.3138012644258" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g50" />
+  <circle cx="551.76496832242" cy="529.0400591849227" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g51" />
+  <circle cx="528.7685155030858" cy="518.5264345899643" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g52" />
+  <circle cx="520.3147214874937" cy="496.6598982734989" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g53" />
+  <circle cx="514.4930188918073" cy="513.4019184764395" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g54" />
+  <circle cx="541.1720003948885" cy="540.3427851629478" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g55" />
+  <circle cx="493.4169179915842" cy="496.56639458972046" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g56" />
+  <circle cx="542.5461667663083" cy="496.32460921765744" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g57" />
+  <circle cx="501.95778247666385" cy="515.9426299878603" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g58" />
+  <circle cx="504.4649164362233" cy="501.2396932740953" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g59" />
+  <circle cx="504.38527804081946" cy="512.3811612759998" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g60" />
+  <circle cx="520.4506880413812" cy="522.7968505115326" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g61" />
+  <circle cx="479.0995790066469" cy="511.46933033765674" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g62" />
+  <circle cx="515.837057248369" cy="521.6241522124476" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g63" />
+  <circle cx="547.4674830836195" cy="529.8121518158666" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g64" />
+  <circle cx="513.1901255338189" cy="517.7584339945339" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g65" />
+  <circle cx="531.1729350149419" cy="540.345608032827" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g66" />
+  <circle cx="543.7464732992385" cy="502.9372017598529" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g67" />
+  <circle cx="490.23805401165816" cy="502.9242444662658" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g68" />
+  <circle cx="544.5952692551159" cy="534.5846957297358" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g69" />
+  <circle cx="516.6759576361703" cy="532.7451666720209" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g70" />
+  <circle cx="512.949388084538" cy="517.8471977422408" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g71" />
+  <circle cx="494.1064332179401" cy="527.5843133228857" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g72" />
+  <circle cx="518.1616412626611" cy="526.5644064140796" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g73" />
+  <circle cx="536.059695947591" cy="508.9946264706467" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g74" />
+  <circle cx="504.35255343580593" cy="532.0897279500459" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g75" />
+  <circle cx="499.13123092832177" cy="533.2404025958691" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g76" />
+  <circle cx="547.4912193384034" cy="522.7198647495757" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g77" />
+  <circle cx="521.3193884831071" cy="513.5355348280394" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g78" />
+  <circle cx="536.9426006190258" cy="520.6923513099621" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g79" />
+  <circle cx="551.7257696117932" cy="534.7201942225157" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g80" />
+  <circle cx="536.4991984264775" cy="517.3140985486095" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g81" />
+  <circle cx="534.5749187444031" cy="539.0903574240729" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g82" />
+  <circle cx="536.135541612271" cy="530.1951232324952" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g83" />
+  <circle cx="505.2012187612837" cy="508.3785299293198" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g84" />
+  <circle cx="550.9561384486676" cy="518.9324602250707" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g85" />
+  <circle cx="490.17976303434045" cy="535.6103665287744" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g86" />
+  <circle cx="489.03429696685174" cy="529.0696212482138" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g87" />
+  <circle cx="503.3070899387189" cy="522.4439135854757" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g88" />
+  <circle cx="520.6692319712117" cy="532.5867932218562" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g89" />
+  <circle cx="536.2422256315906" cy="522.0399952731809" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g90" />
+  <circle cx="542.618625016258" cy="535.8373131456292" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g91" />
+  <circle cx="525.5388934588121" cy="523.3378250517096" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g92" />
+  <circle cx="511.889517752142" cy="508.10905782805503" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g93" />
+  <circle cx="547.7882752572318" cy="533.8657620839642" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g94" />
+  <circle cx="478.24737807980404" cy="523.9164625013432" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g95" />
+  <circle cx="486.90446939511673" cy="521.9157611519393" r="5" fill="#287F80" stroke="white" stroke-width="1" id="g96" />
+  <rect x="190.53397567457603" y="392.6689331400023" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g97" />
+  <rect x="235.58244966374338" y="363.7344542075484" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g98" />
+  <rect x="246.01765558749133" y="400.09459290930084" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g99" />
+  <rect x="192.1241363962959" y="381.5155441193918" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g100" />
+  <rect x="231.5448474294763" y="391.4978460436073" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g101" />
+  <rect x="221.2916605409407" y="390.92266643073765" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g102" />
+  <rect x="200.37399253602408" y="361.6755820052466" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g103" />
+  <rect x="229.7698435703554" y="372.47501147330894" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g104" />
+  <rect x="223.53351417647792" y="362.5124308652013" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g105" />
+  <rect x="223.88841330000807" y="404.6104823886448" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g106" />
+  <rect x="239.73220809562144" y="417.64786074283" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g107" />
+  <rect x="247.01128483228538" y="417.6695904115304" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g108" />
+  <rect x="223.3672029198459" y="371.05906090942165" width="10" height="10" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g109" />
+  <circle cx="99" cy="270" r="6" fill="#287F80" stroke="white" stroke-width="1" id="g110" />
+  <text id="t22" x="115" y="277" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">健康心肌中心 15%</text>
+  <rect x="299" y="264" width="12" height="12" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g112" />
+  <text id="t23" x="321" y="277" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">破损／低复杂度</text>
+  <text id="t24" x="530" y="277" fill="#AA853D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">点线：固定 mt% &lt; 5%</text>
+  <text id="t25" x="89" y="749" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蓝虚线  median ± k × MAD（MAD 已乘 1.4826）</text>
+  <text id="t26" x="89" y="782" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">示例：复杂度 k = 5；mt% 仅筛高尾，k = 3</text>
+  <rect x="86" y="806" width="664" height="77" rx="12" fill="#EBF1F7" id="g117" />
+  <text id="t27" x="105" y="838" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">scRNA-seq 完整细胞  /  snRNA-seq 细胞核</text>
+  <text id="t28" x="105" y="868" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全细胞多胞质成熟 mRNA；核富内含子，mt% 常 &lt; 2%</text>
+  <text id="t29" x="850" y="281" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">环境 RNA｜HBB / ALB 从破损细胞泄漏</text>
+  <path d="M 968 358 A 45 45 0 1 0 968 422" stroke="#BE6F60" stroke-width="3" fill="#F7ECE8" stroke-linecap="round" stroke-linejoin="round" id="g121" />
+  <rect x="917" y="380" width="20" height="20" rx="0" fill="#BE6F60" stroke="white" stroke-width="1" id="g122" />
+  <polygon points="914,367 919,372 914,377 909,372" fill="#AA853D" stroke="white" stroke-width="1" id="g123" />
+  <polygon points="947,362 952,367 947,372 942,367" fill="#AA853D" stroke="white" stroke-width="1" id="g124" />
+  <polygon points="919,402 924,407 919,412 914,407" fill="#AA853D" stroke="white" stroke-width="1" id="g125" />
+  <text id="t30" x="935" y="467" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">破损细胞</text>
+  <circle cx="1168" cy="390" r="45" fill="white" stroke="#527DA6" stroke-width="2" id="g127" />
+  <polygon points="1147,367 1152,372 1147,377 1142,372" fill="#AA853D" stroke="white" stroke-width="1" id="g128" />
+  <polygon points="1180,362 1185,367 1180,372 1175,367" fill="#AA853D" stroke="white" stroke-width="1" id="g129" />
+  <polygon points="1152,402 1157,407 1152,412 1147,407" fill="#AA853D" stroke="white" stroke-width="1" id="g130" />
+  <text id="t31" x="1168" y="467" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">空液滴</text>
+  <circle cx="1401" cy="390" r="45" fill="white" stroke="#527DA6" stroke-width="2" id="g132" />
+  <circle cx="1409" cy="395" r="17" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g133" />
+  <polygon points="1380,367 1385,372 1380,377 1375,372" fill="#AA853D" stroke="white" stroke-width="1" id="g134" />
+  <polygon points="1413,362 1418,367 1413,372 1408,367" fill="#AA853D" stroke="white" stroke-width="1" id="g135" />
+  <polygon points="1385,402 1390,407 1385,412 1380,407" fill="#AA853D" stroke="white" stroke-width="1" id="g136" />
+  <text id="t32" x="1401" y="467" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">其他细胞</text>
+  <line x1="991" y1="390" x2="1100" y2="390" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g138" />
+  <line x1="1226" y1="390" x2="1335" y2="390" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g139" />
+  <text id="t33" x="850" y="507" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CellBender / SoupX 估计并剥离环境背景</text>
+  <line x1="846" y1="534" x2="1514" y2="534" stroke="#DFE7EC" stroke-width="1.5" id="g141" />
+  <text id="t34" x="850" y="574" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">双胞体｜每个独立建库通道内模拟并打分</text>
+  <rect x="850" y="607" width="318" height="136" rx="12" fill="#EBF1F7" id="g143" />
+  <text id="t35" x="866" y="638" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">通道 1</text>
+  <circle cx="888" cy="677" r="11" fill="#527DA6" stroke="white" stroke-width="1" id="g145" />
+  <circle cx="930" cy="677" r="11" fill="#287F80" stroke="white" stroke-width="1" id="g146" />
+  <line x1="959" y1="677" x2="1038" y2="677" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g147" />
+  <circle cx="1083" cy="677" r="29" fill="white" stroke="#596B79" stroke-width="1.7" id="g148" />
+  <circle cx="1073" cy="673" r="9" fill="#527DA6" stroke="white" stroke-width="1" id="g149" />
+  <circle cx="1092" cy="682" r="9" fill="#287F80" stroke="white" stroke-width="1" id="g150" />
+  <text id="t36" x="1009" y="725" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同通道单细胞 → 模拟双胞体</text>
+  <rect x="1189" y="607" width="318" height="136" rx="12" fill="#E8F3F0" id="g152" />
+  <text id="t37" x="1205" y="638" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">通道 2</text>
+  <rect x="1216" y="666" width="22" height="22" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g154" />
+  <rect x="1258" y="666" width="22" height="22" rx="0" fill="#287F80" stroke="white" stroke-width="1" id="g155" />
+  <line x1="1298" y1="677" x2="1377" y2="677" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g156" />
+  <circle cx="1422" cy="677" r="29" fill="white" stroke="#596B79" stroke-width="1.7" id="g157" />
+  <rect x="1403" y="664" width="18" height="18" rx="0" fill="#527DA6" stroke="white" stroke-width="1" id="g158" />
+  <rect x="1422" y="673" width="18" height="18" rx="0" fill="#287F80" stroke="white" stroke-width="1" id="g159" />
+  <text id="t38" x="1348" y="725" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同通道单细胞 → 模拟双胞体</text>
+  <text id="t39" x="850" y="781" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">scDblFinder / Scrublet：禁止混拼多通道后统一模拟</text>
+  <rect x="850" y="806" width="658" height="77" rx="12" fill="#F6F0E3" id="g162" />
+  <text id="t40" x="869" y="838" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">每多捕获 1,000 个细胞，双胞体率约增 0.8 个百分点</text>
+  <text id="t41" x="869" y="868" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">捕获 10,000 个时约 8%；经验值随上样量和平台变化</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g165" />
+  <text id="t42" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高代谢组织可有 15%–25% mt%；质控阈值须随通道与组织调整。图中 MAD 边界使用 log10，正文工作流示范 log1p。</text>
+</svg>

@@ -1,8 +1,0 @@
-chrToy	99	100	before_plus	chrToy	100	460	gPlus	0	+	1
-chrToy	100	101	first_plus	chrToy	100	460	gPlus	0	+	0
-chrToy	459	460	last_plus	chrToy	100	460	gPlus	0	+	0
-chrToy	460	461	after_plus	chrToy	100	460	gPlus	0	+	1
-chrToy	579	581	tie_window	chrToy	100	460	gPlus	0	+	120
-chrToy	579	581	tie_window	chrToy	700	1000	gMinus	0	-	120
-chrToy	999	1000	first_minus	chrToy	700	1000	gMinus	0	-	0
-chrToy	1000	1001	before_minus	chrToy	700	1000	gMinus	0	-	1

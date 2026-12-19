@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1440" viewBox="0 0 1600 1440" role="img" aria-labelledby="title desc">
+  <title id="title">基因组变异全景：从碱基差异到染色体剂量</title>
+  <desc id="desc">尺度、变异类型与检测证据是三个维度；同一个事件可以同时属于多个类别。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1440" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因组变异全景：从碱基差异到染色体剂量</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">尺度、变异类型与检测证据是三个维度；同一个事件可以同时属于多个类别</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="690" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="690" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">连续的尺度，交叠的类别</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">横轴为事件跨度 / 长度的 log₁₀ 尺度；范围为概念示意，不是检出能力边界</text>
+  <text id="t6" x="87" y="289" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">变异类别 / 解释维度</text>
+  <line x1="400.0" y1="305" x2="400.0" y2="778" stroke="#DFE7EC" stroke-width="1" stroke-dasharray="2 6" id="g13" />
+  <text id="t7" x="400.0" y="287" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1 bp</text>
+  <line x1="533.0" y1="305" x2="533.0" y2="778" stroke="#DFE7EC" stroke-width="1" stroke-dasharray="2 6" id="g15" />
+  <text id="t8" x="533.0" y="287" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10 bp</text>
+  <line x1="625.9630105766905" y1="305" x2="625.9630105766905" y2="778" stroke="#BE6F60" stroke-width="1.5" stroke-dasharray="5 5" id="g17" />
+  <text id="t9" x="625.9630105766905" y="287" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50 bp</text>
+  <line x1="799.0" y1="305" x2="799.0" y2="778" stroke="#DFE7EC" stroke-width="1" stroke-dasharray="2 6" id="g19" />
+  <text id="t10" x="799.0" y="287" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1 kb</text>
+  <line x1="1065.0" y1="305" x2="1065.0" y2="778" stroke="#DFE7EC" stroke-width="1" stroke-dasharray="2 6" id="g21" />
+  <text id="t11" x="1065.0" y="287" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100 kb</text>
+  <line x1="1331.0" y1="305" x2="1331.0" y2="778" stroke="#DFE7EC" stroke-width="1" stroke-dasharray="2 6" id="g23" />
+  <text id="t12" x="1331.0" y="287" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10 Mb</text>
+  <line x1="1464.0" y1="305" x2="1464.0" y2="778" stroke="#DFE7EC" stroke-width="1" stroke-dasharray="2 6" id="g25" />
+  <text id="t13" x="1464.0" y="287" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100 Mb+</text>
+  <line x1="400.0" y1="305" x2="1464.0" y2="305" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="87" y="353" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SNV / MNV</text>
+  <text id="t15" x="87" y="377" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单碱基 / 邻近联合替换</text>
+  <rect x="400.0" y="340" width="92.96301057669052" height="24" rx="9" fill="#E4EEEE" id="g30" />
+  <line x1="400.0" y1="352" x2="492.9630105766905" y2="352" stroke="#287F80" stroke-width="4" id="g31" />
+  <circle cx="400.0" cy="352" r="5" fill="#287F80" stroke="white" stroke-width="1.5" id="g32" />
+  <circle cx="492.9630105766905" cy="352" r="5" fill="#287F80" stroke="white" stroke-width="1.5" id="g33" />
+  <text id="t16" x="87" y="415" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Indel</text>
+  <text id="t17" x="87" y="439" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">小插入 / 缺失：1–49 bp</text>
+  <rect x="400.0" y="402" width="224.79607864379227" height="24" rx="9" fill="#E7EEF4" id="g36" />
+  <line x1="400.0" y1="414" x2="624.7960786437923" y2="414" stroke="#527DA6" stroke-width="4" id="g37" />
+  <circle cx="400.0" cy="414" r="5" fill="#527DA6" stroke="white" stroke-width="1.5" id="g38" />
+  <circle cx="624.7960786437923" cy="414" r="5" fill="#527DA6" stroke="white" stroke-width="1.5" id="g39" />
+  <text id="t18" x="87" y="477" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">STR / VNTR</text>
+  <text id="t19" x="87" y="501" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">重复单元 2–100+ bp；总跨度可更大</text>
+  <rect x="440.0369894233095" y="464" width="624.9630105766905" height="24" rx="9" fill="#E7EEF4" id="g42" />
+  <line x1="440.0369894233095" y1="476" x2="1065.0" y2="476" stroke="#527DA6" stroke-width="4" stroke-dasharray="9 6" id="g43" />
+  <circle cx="440.0369894233095" cy="476" r="5" fill="#527DA6" stroke="white" stroke-width="1.5" id="g44" />
+  <circle cx="1065.0" cy="476" r="5" fill="#527DA6" stroke="white" stroke-width="1.5" id="g45" />
+  <text id="t20" x="87" y="539" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TE 插入</text>
+  <text id="t21" x="87" y="563" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">人类示例：Alu ≈300 bp；LINE ≈6 kb</text>
+  <rect x="729.4571268777152" y="526" width="173.03698942330948" height="24" rx="9" fill="#F4E7E2" id="g48" />
+  <line x1="729.4571268777152" y1="538" x2="902.4941163010246" y2="538" stroke="#BE6F60" stroke-width="4" id="g49" />
+  <circle cx="729.4571268777152" cy="538" r="5" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g50" />
+  <circle cx="902.4941163010246" cy="538" r="5" fill="#BE6F60" stroke="white" stroke-width="1.5" id="g51" />
+  <text id="t22" x="87" y="601" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SV</text>
+  <text id="t23" x="87" y="625" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">≥50 bp：DEL / INS / INV / DUP / TRA</text>
+  <rect x="625.9630105766905" y="588" width="705.0369894233095" height="24" rx="9" fill="#E4EEEE" id="g54" />
+  <line x1="625.9630105766905" y1="600" x2="1331.0" y2="600" stroke="#287F80" stroke-width="4" id="g55" />
+  <circle cx="625.9630105766905" cy="600" r="5" fill="#287F80" stroke="white" stroke-width="1.5" id="g56" />
+  <circle cx="1331.0" cy="600" r="5" fill="#287F80" stroke="white" stroke-width="1.5" id="g57" />
+  <text id="t24" x="87" y="663" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CNV / PAV</text>
+  <text id="t25" x="87" y="687" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">剂量 / 序列有无；无统一长度下限</text>
+  <rect x="400.0" y="650" width="931.0" height="24" rx="9" fill="#E7EEF4" id="g60" />
+  <line x1="400.0" y1="662" x2="1331.0" y2="662" stroke="#527DA6" stroke-width="4" stroke-dasharray="9 6" id="g61" />
+  <circle cx="400.0" cy="662" r="5" fill="#527DA6" stroke="white" stroke-width="1.5" id="g62" />
+  <circle cx="1331.0" cy="662" r="5" fill="#527DA6" stroke="white" stroke-width="1.5" id="g63" />
+  <text id="t26" x="87" y="725" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">染色体非整倍体</text>
+  <text id="t27" x="87" y="749" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">整条染色体的拷贝数异常</text>
+  <rect x="1331.0" y="712" width="133.0" height="24" rx="9" fill="#F4E7E2" id="g66" />
+  <line x1="1331.0" y1="724" x2="1464.0" y2="724" stroke="#25384B" stroke-width="4" id="g67" />
+  <circle cx="1331.0" cy="724" r="5" fill="#25384B" stroke="white" stroke-width="1.5" id="g68" />
+  <circle cx="1464.0" cy="724" r="5" fill="#25384B" stroke="white" stroke-width="1.5" id="g69" />
+  <text id="t28" x="638.9630105766905" y="777" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">50 bp：操作分界，不是生物学断点</text>
+  <text id="t29" x="87" y="820" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">类别不能相加：TE 插入可同时是 SV / PAV；大片段缺失可同时是 DEL / CNV。</text>
+  <rect x="48" y="878" width="1504" height="480" rx="19" fill="#ECF1F3" id="g72" />
+  <rect x="48" y="874" width="1504" height="480" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g73" />
+  <rect x="70" y="896" width="34" height="34" rx="9" fill="#25384B" id="g74" />
+  <text id="t30" x="87" y="921" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t31" x="120" y="921" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从证据选择方法，而不是仅凭变异长度选工具</text>
+  <text id="t32" x="72" y="956" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">下列为主要证据与常用工具示例；实际检测常融合多种信号，且依赖参考与模型适配</text>
+  <text id="t33" x="87" y="992" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">证据信号</text>
+  <text id="t34" x="550" y="992" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">主要解释对象</text>
+  <text id="t35" x="1055" y="992" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">平台与工具（示例）</text>
+  <line x1="84" y1="1010" x2="1517" y2="1010" stroke="#DFE7EC" stroke-width="1.5" id="g81" />
+  <rect x="87" y="1023" width="6" height="42" rx="3" fill="#287F80" id="g82" />
+  <text id="t36" x="109" y="1041" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">碱基堆叠 / 局部组装</text>
+  <text id="t37" x="550" y="1041" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SNV · MNV · 小 Indel</text>
+  <text id="t38" x="1055" y="1036" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">短读长 / HiFi / ONT</text>
+  <text id="t39" x="1055" y="1064" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">bcftools · HaplotypeCaller · Clair3</text>
+  <line x1="84" y1="1089" x2="1517" y2="1089" stroke="#DFE7EC" stroke-width="1.5" id="g87" />
+  <rect x="87" y="1102" width="6" height="42" rx="3" fill="#527DA6" id="g88" />
+  <text id="t40" x="109" y="1120" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">异常读对 / 分裂比对</text>
+  <text id="t41" x="550" y="1120" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">DEL · INS · INV · DUP · TRA</text>
+  <text id="t42" x="1055" y="1115" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">双端短读长为主</text>
+  <text id="t43" x="1055" y="1143" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Manta · DELLY</text>
+  <line x1="84" y1="1168" x2="1517" y2="1168" stroke="#DFE7EC" stroke-width="1.5" id="g93" />
+  <rect x="87" y="1181" width="6" height="42" rx="3" fill="#287F80" id="g94" />
+  <text id="t44" x="109" y="1199" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">覆盖深度分段</text>
+  <text id="t45" x="550" y="1199" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拷贝数变化 · 染色体剂量</text>
+  <text id="t46" x="1055" y="1194" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">WGS / WES（需匹配模型）</text>
+  <text id="t47" x="1055" y="1222" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CNVnator · CNVkit</text>
+  <line x1="84" y1="1247" x2="1517" y2="1247" stroke="#DFE7EC" stroke-width="1.5" id="g99" />
+  <rect x="87" y="1260" width="6" height="42" rx="3" fill="#527DA6" id="g100" />
+  <text id="t48" x="109" y="1278" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">长读长跨越 / 组装比较</text>
+  <text id="t49" x="550" y="1278" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SV · 重复扩增 · TE · PAV</text>
+  <text id="t50" x="1055" y="1273" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">HiFi / ONT；单倍型组装</text>
+  <text id="t51" x="1055" y="1301" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Sniffles2 · cuteSV · SyRI</text>
+  <line x1="48" y1="1372" x2="1552" y2="1372" stroke="#DFE7EC" stroke-width="1.5" id="g105" />
+  <text id="t52" x="54" y="1406" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨度条为概念范围；STR / VNTR 的重复单元长度不等于整个变异长度。Alu / LINE 为人类示例，不代表鸡的转座子谱。</text>
+</svg>

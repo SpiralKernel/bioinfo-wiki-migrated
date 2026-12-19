@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260" role="img" aria-labelledby="title desc" data-model="{&quot;genes&quot;:[[0,1000],[1200,2000]],&quot;query&quot;:900,&quot;body_distances&quot;:[0,300],&quot;tss_distances&quot;:[900,300],&quot;closed&quot;:[101,200],&quot;half_open&quot;:[100,200],&quot;overlaps&quot;:[5,0],&quot;annotation_rows&quot;:6}">
+  <title id="title">从坐标重叠到候选靶基因</title>
+  <desc id="desc">最近基因取决于距离定义；靶基因优先级还需要整合分子和功能证据。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1260" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从坐标重叠到候选靶基因</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">最近基因取决于距离定义；靶基因优先级还需要整合分子和功能证据</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="527" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="527" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">坐标基准、基因体距离与 TSS 距离</text>
+  <rect x="83" y="226" width="1434" height="63" rx="12" fill="#EBF1F7" id="g11" />
+  <text id="t5" x="105" y="265" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1 基闭区间 [101, 200]  →  BED 0 基半开 [100, 200)，长度均为 100 bp</text>
+  <text id="t6" x="758" y="265" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">[10, 20) 与 [15, 25) 重叠 5 bp，与 [20, 30) 重叠 0 bp</text>
+  <line x1="107.0" y1="402" x2="1059.0" y2="402" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g14" />
+  <rect x="107.0" y="375" width="470.0" height="23" rx="0" fill="#E8F3F0" id="g15" />
+  <line x1="111.0" y1="387" x2="569.0" y2="387" stroke="#287F80" stroke-width="2.5" marker-end="url(#arrow)" id="g16" />
+  <circle cx="107.0" cy="387" r="6" fill="#287F80" stroke-width="1.5" id="g17" />
+  <text id="t7" x="120.0" y="356" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因 A（+） [0, 1000)</text>
+  <rect x="671.0" y="375" width="376.0" height="23" rx="0" fill="#EBF1F7" id="g19" />
+  <line x1="675.0" y1="387" x2="1039.0" y2="387" stroke="#527DA6" stroke-width="2.5" marker-end="url(#arrow)" id="g20" />
+  <circle cx="671.0" cy="387" r="6" fill="#527DA6" stroke-width="1.5" id="g21" />
+  <text id="t8" x="684.0" y="356" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因 B（+） [1200, 2000)</text>
+  <line x1="107.0" y1="402" x2="107.0" y2="410" stroke="#596B79" stroke-width="1.5" id="g23" />
+  <text id="t9" x="107.0" y="434" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="530.0" y1="402" x2="530.0" y2="410" stroke="#596B79" stroke-width="1.5" id="g25" />
+  <text id="t10" x="530.0" y="434" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">900</text>
+  <line x1="577.0" y1="402" x2="577.0" y2="410" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t11" x="577.0" y="434" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1000</text>
+  <line x1="671.0" y1="402" x2="671.0" y2="410" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t12" x="671.0" y="434" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1200</text>
+  <line x1="1047.0" y1="402" x2="1047.0" y2="410" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t13" x="1047.0" y="434" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2000</text>
+  <line x1="530.0" y1="337" x2="530.0" y2="403" stroke="#BE6F60" stroke-width="2" stroke-dasharray="5 4" id="g33" />
+  <text id="t14" x="530.0" y="324" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">pos = 900</text>
+  <text id="t15" x="125.0" y="471" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TSS A</text>
+  <text id="t16" x="671.0" y="471" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TSS B</text>
+  <line x1="107.0" y1="490" x2="530.0" y2="490" stroke="#287F80" stroke-width="1.7" id="g37" />
+  <line x1="530.0" y1="490" x2="671.0" y2="490" stroke="#527DA6" stroke-width="1.7" id="g38" />
+  <line x1="107.0" y1="484" x2="107.0" y2="496" stroke="#287F80" stroke-width="1.7" id="g39" />
+  <line x1="530.0" y1="484" x2="530.0" y2="496" stroke="#BE6F60" stroke-width="1.7" id="g40" />
+  <line x1="671.0" y1="484" x2="671.0" y2="496" stroke="#527DA6" stroke-width="1.7" id="g41" />
+  <text id="t17" x="318.5" y="521" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">900 bp</text>
+  <text id="t18" x="600.5" y="521" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">300 bp</text>
+  <rect x="1092" y="324" width="425" height="176" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t19" x="1114" y="366" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按基因体距离选 A</text>
+  <text id="t20" x="1114" y="398" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">A：0 bp     B：300 bp</text>
+  <text id="t21" x="1114" y="443" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按 TSS 距离选 B</text>
+  <text id="t22" x="1114" y="475" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">A：900 bp     B：300 bp</text>
+  <line x1="84" y1="548" x2="1517" y2="548" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t23" x="86" y="609" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">负链基因（−）</text>
+  <rect x="283" y="588" width="334" height="25" rx="0" fill="#EBF1F7" id="g51" />
+  <line x1="607" y1="600" x2="293" y2="600" stroke="#527DA6" stroke-width="2.5" marker-end="url(#arrow)" id="g52" />
+  <circle cx="617" cy="600" r="6" fill="#527DA6" stroke-width="1.5" id="g53" />
+  <text id="t24" x="283" y="644" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">start</text>
+  <text id="t25" x="617" y="644" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">end</text>
+  <text id="t26" x="680" y="595" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TSS 在坐标较大端：以 1 基坐标表示为 end；对应的 0 基碱基索引为 end − 1。</text>
+  <text id="t27" x="680" y="637" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一坐标系内，以 TSS 为 t：正链下游偏移 x − t，负链下游偏移 t − x。</text>
+  <rect x="48" y="715" width="1504" height="444" rx="19" fill="#ECF1F3" id="g58" />
+  <rect x="48" y="711" width="1504" height="444" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g59" />
+  <rect x="70" y="733" width="34" height="34" rx="9" fill="#25384B" id="g60" />
+  <text id="t28" x="87" y="758" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t29" x="120" y="758" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">L2G 式靶基因优先排序</text>
+  <text id="t30" x="72" y="793" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">阶梯展示证据由位置到功能的递进；实际权重取决于组织、性状和模型</text>
+  <rect x="284.0" y="808" width="490" height="54" rx="9" fill="#E8F3F0" id="g64" />
+  <rect x="294.0" y="819" width="5" height="32" rx="2" fill="#287F80" id="g65" />
+  <text id="t31" x="529" y="843" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">精细定位高 PIP ＋ 编码后果</text>
+  <rect x="233.0" y="877" width="592" height="54" rx="9" fill="#EBF1F7" id="g67" />
+  <rect x="243.0" y="888" width="5" height="32" rx="2" fill="#527DA6" id="g68" />
+  <text id="t32" x="529" y="912" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">eQTL / sQTL 共定位</text>
+  <rect x="182.0" y="946" width="694" height="54" rx="9" fill="#F6F0E3" id="g70" />
+  <rect x="192.0" y="957" width="5" height="32" rx="2" fill="#AA853D" id="g71" />
+  <text id="t33" x="529" y="981" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">染色质三维接触 / ABC</text>
+  <rect x="131.0" y="1015" width="796" height="54" rx="9" fill="#F4F7F8" id="g73" />
+  <rect x="141.0" y="1026" width="5" height="32" rx="2" fill="#596B79" id="g74" />
+  <text id="t34" x="529" y="1050" fill="#596B79" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因体 / TSS 距离与区间覆盖</text>
+  <rect x="1000" y="819" width="517" height="247" rx="12" fill="#EBF1F7" id="g76" />
+  <text id="t35" x="1022" y="858" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多对多连接会增加注释行</text>
+  <text id="t36" x="1022" y="905" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="500">1 个变异 × 2 个转录本 × 3 条注释 = 6 行</text>
+  <text id="t37" x="1022" y="955" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统计前按目标单位去重：</text>
+  <text id="t38" x="1022" y="994" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">变异、区域、变异–基因对、基因</text>
+  <text id="t39" x="1022" y="1034" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每个单位的计数含义各不相同。</text>
+  <line x1="48" y1="1192" x2="1552" y2="1192" stroke="#DFE7EC" stroke-width="1.5" id="g82" />
+  <text id="t40" x="54" y="1226" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因体示例按图示坐标边界计算几何距离。真实分析需统一参考版本、坐标基准与距离定义。</text>
+</svg>

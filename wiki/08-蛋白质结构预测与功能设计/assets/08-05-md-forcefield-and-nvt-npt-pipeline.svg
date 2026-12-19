@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;force_field&quot;:{&quot;force&quot;:&quot;negative potential gradient&quot;,&quot;bonded&quot;:[&quot;bond stretch&quot;,&quot;angle bend&quot;,&quot;dihedral torsion&quot;],&quot;nonbonded&quot;:[&quot;short-range Lennard-Jones 12-6&quot;,&quot;periodic long-range electrostatics via PME&quot;]},&quot;integration&quot;:{&quot;bonds&quot;:[&quot;O–H&quot;,&quot;C–H&quot;],&quot;approximate_period_fs&quot;:10,&quot;empirical_rule&quot;:{&quot;step_fs_above&quot;:1,&quot;recommended_constraint&quot;:&quot;HBonds (covalent bonds to hydrogen)&quot;},&quot;constraints&quot;:[&quot;SHAKE&quot;,&quot;LINCS&quot;],&quot;constrained_bonds&quot;:&quot;HBonds&quot;,&quot;step_fs&quot;:2,&quot;hmr_step_fs&quot;:4},&quot;sampling&quot;:{&quot;duration_ns&quot;:100,&quot;integration_steps&quot;:50000000,&quot;save_interval_ps&quot;:10,&quot;trajectory_frames&quot;:10000},&quot;preparation&quot;:{&quot;water_padding_min_nm&quot;:1.0,&quot;NaCl_M&quot;:0.15,&quot;pH&quot;:7.4},&quot;stages&quot;:[{&quot;name&quot;:&quot;EM&quot;},{&quot;name&quot;:&quot;NVT&quot;,&quot;temperature_K&quot;:300,&quot;heavy_atom_restraints&quot;:true},{&quot;name&quot;:&quot;NPT&quot;,&quot;pressure_bar&quot;:1,&quot;heavy_atom_restraints&quot;:true,&quot;bond_constraints&quot;:&quot;HBonds&quot;},{&quot;name&quot;:&quot;Production&quot;,&quot;heavy_atom_restraints&quot;:false,&quot;bond_constraints&quot;:&quot;HBonds&quot;}]}">
+  <title id="title">全原子 MD 的力场、积分步长与平衡流程</title>
+  <desc id="desc">势能梯度决定原子受力；从显式水体系制备到生产模拟，每一步解决不同的稳定性问题。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="960" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全原子 MD 的力场、积分步长与平衡流程</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">势能梯度决定原子受力；从显式水体系制备到生产模拟，每一步解决不同的稳定性问题。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="700" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="700" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">势能分解与最快振动</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AMBER / CHARMM  ·  F = −∇U</text>
+  <rect x="812" y="162" width="740" height="700" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="700" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从水盒到生产轨迹</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">体系制备在前，随后依次执行四个阶段</text>
+  <rect x="83" y="265" width="325" height="122" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="103" y="298" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">键合项</text>
+  <text id="t10" x="103" y="330" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">键伸缩、键角弯曲</text>
+  <text id="t11" x="103" y="360" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">二面角扭转</text>
+  <rect x="428" y="265" width="325" height="122" rx="12" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="448" y="298" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非键项</text>
+  <text id="t13" x="448" y="330" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">LJ 12-6 短程范德华</text>
+  <text id="t14" x="448" y="360" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PME 周期长程静电</text>
+  <text id="t15" x="94" y="430" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">O–H / C–H 伸缩</text>
+  <line x1="106" y1="518" x2="488" y2="518" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <path d="M 106.000,518.000 L 109.820,514.491 L 113.640,511.037 L 117.460,507.693 L 121.280,504.511 L 125.100,501.542 L 128.920,498.833 L 132.740,496.426 L 136.560,494.359 L 140.380,492.665 L 144.200,491.370 L 148.020,490.496 L 151.840,490.055 L 155.660,490.055 L 159.480,490.496 L 163.300,491.370 L 167.120,492.665 L 170.940,494.359 L 174.760,496.426 L 178.580,498.833 L 182.400,501.542 L 186.220,504.511 L 190.040,507.693 L 193.860,511.037 L 197.680,514.491 L 201.500,518.000 L 205.320,521.509 L 209.140,524.963 L 212.960,528.307 L 216.780,531.489 L 220.600,534.458 L 224.420,537.167 L 228.240,539.574 L 232.060,541.641 L 235.880,543.335 L 239.700,544.630 L 243.520,545.504 L 247.340,545.945 L 251.160,545.945 L 254.980,545.504 L 258.800,544.630 L 262.620,543.335 L 266.440,541.641 L 270.260,539.574 L 274.080,537.167 L 277.900,534.458 L 281.720,531.489 L 285.540,528.307 L 289.360,524.963 L 293.180,521.509 L 297.000,518.000 L 300.820,514.491 L 304.640,511.037 L 308.460,507.693 L 312.280,504.511 L 316.100,501.542 L 319.920,498.833 L 323.740,496.426 L 327.560,494.359 L 331.380,492.665 L 335.200,491.370 L 339.020,490.496 L 342.840,490.055 L 346.660,490.055 L 350.480,490.496 L 354.300,491.370 L 358.120,492.665 L 361.940,494.359 L 365.760,496.426 L 369.580,498.833 L 373.400,501.542 L 377.220,504.511 L 381.040,507.693 L 384.860,511.037 L 388.680,514.491 L 392.500,518.000 L 396.320,521.509 L 400.140,524.963 L 403.960,528.307 L 407.780,531.489 L 411.600,534.458 L 415.420,537.167 L 419.240,539.574 L 423.060,541.641 L 426.880,543.335 L 430.700,544.630 L 434.520,545.504 L 438.340,545.945 L 442.160,545.945 L 445.980,545.504 L 449.800,544.630 L 453.620,543.335 L 457.440,541.641 L 461.260,539.574 L 465.080,537.167 L 468.900,534.458 L 472.720,531.489 L 476.540,528.307 L 480.360,524.963 L 484.180,521.509 L 488.000,518.000" stroke="#527DA6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g28" />
+  <line x1="153.75" y1="570" x2="344.75" y2="570" stroke="#527DA6" stroke-width="1.7" id="g29" />
+  <line x1="153.75" y1="557" x2="153.75" y2="576" stroke="#527DA6" stroke-width="1.7" id="g30" />
+  <line x1="344.75" y1="557" x2="344.75" y2="576" stroke="#527DA6" stroke-width="1.7" id="g31" />
+  <text id="t16" x="249.25" y="600" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">一个周期 ≈ 10 fs</text>
+  <text id="t17" x="517" y="480" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">经验规则：Δt &gt; 1 fs</text>
+  <text id="t18" x="517" y="515" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">需约束含氢共价键</text>
+  <text id="t19" x="517" y="560" fill="#AA853D" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HMR 可扩至 4 fs</text>
+  <text id="t20" x="517" y="594" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">氢质量重分配</text>
+  <rect x="83" y="629" width="670" height="55" rx="9" fill="#E8F3F0" id="g37" />
+  <text id="t21" x="418.0" y="663.76" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SHAKE / LINCS（HBonds）约束含氢共价键  →  2 fs</text>
+  <rect x="83" y="712" width="670" height="107" rx="12" fill="#EBF1F7" id="g39" />
+  <text id="t22" x="103" y="745" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100 ns ÷ 2 fs = 5 × 10⁷ 步</text>
+  <text id="t23" x="103" y="777" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每 10 ps 保存一帧，共 10,000 帧。</text>
+  <rect x="847" y="265" width="670" height="85" rx="12" fill="#EBF1F7" id="g42" />
+  <text id="t24" x="867" y="298" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">体系制备</text>
+  <text id="t25" x="867" y="330" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">水盒缓冲 ≥ 1.0 nm  ·  0.15 M NaCl  ·  pH 7.4</text>
+  <path d="M 1182.000,354.000 L 1182.000,373.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g45" />
+  <rect x="847" y="378" width="670" height="85" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t26" x="867" y="411" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">EM  ·  能量最小化</text>
+  <text id="t27" x="867" y="443" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">消除初始空间冲突与不良氢位置</text>
+  <path d="M 1182.000,467.000 L 1182.000,486.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g49" />
+  <rect x="847" y="491" width="670" height="85" rx="12" fill="#F6F0E3" id="g50" />
+  <text id="t28" x="867" y="524" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">NVT  ·  300 K</text>
+  <text id="t29" x="867" y="556" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定体积升温，保持蛋白重原子位置约束</text>
+  <path d="M 1182.000,580.000 L 1182.000,599.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g53" />
+  <rect x="847" y="604" width="670" height="85" rx="12" fill="#EBF1F7" id="g54" />
+  <text id="t30" x="867" y="637" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">NPT  ·  1 bar</text>
+  <text id="t31" x="867" y="669" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保留重原子位置约束，使水盒密度松弛</text>
+  <path d="M 1182.000,693.000 L 1182.000,712.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g57" />
+  <rect x="847" y="717" width="670" height="85" rx="12" fill="#E8F3F0" id="g58" />
+  <text id="t32" x="867" y="750" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Production  ·  生产模拟</text>
+  <text id="t33" x="867" y="782" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">撤掉重原子位置约束，保留 HBonds 键长约束</text>
+  <line x1="48" y1="892" x2="1552" y2="892" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t34" x="54" y="926" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HBonds 指含氢共价键的键长约束，不是非共价氢键，也不同于限制重原子位置的约束。</text>
+</svg>

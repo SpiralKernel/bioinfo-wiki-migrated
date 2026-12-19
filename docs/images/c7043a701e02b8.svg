@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1170" viewBox="0 0 1600 1170" role="img" aria-labelledby="title desc" data-model="{&quot;beta&quot;:0.4,&quot;fold&quot;:1.3195079107728942,&quot;expression&quot;:[2.0,2.4,2.8],&quot;junction_counts&quot;:[[20,80],[50,50],[80,20]]}">
+  <title id="title">分子 QTL｜表达量、剪接比例与细胞组成</title>
+  <desc id="desc">基因型关联的读法取决于分子表型的尺度，也取决于组织样本测到了什么。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1170" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分子 QTL｜表达量、剪接比例与细胞组成</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因型关联的读法取决于分子表型的尺度，也取决于组织样本测到了什么</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="510" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="510" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一基因型剂量，两类分子表型</text>
+  <line x1="800" y1="231" x2="800" y2="637" stroke="#DFE7EC" stroke-width="1.5" id="g11" />
+  <text id="t5" x="86" y="259" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">eQTL｜每份效应等位基因的斜率</text>
+  <text id="t6" x="839" y="259" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">sQTL｜接缝比例改变，总读数恒定</text>
+  <text id="t7" x="150" y="302" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">log₂ 表达量</text>
+  <line x1="150" y1="476.54545454545456" x2="710" y2="476.54545454545456" stroke="#DFE7EC" stroke-width="1.5" id="g15" />
+  <text id="t8" x="135" y="482.54545454545456" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2.0</text>
+  <line x1="150" y1="414.00000000000006" x2="710" y2="414.00000000000006" stroke="#DFE7EC" stroke-width="1.5" id="g17" />
+  <text id="t9" x="135" y="420.00000000000006" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2.4</text>
+  <line x1="150" y1="351.4545454545455" x2="710" y2="351.4545454545455" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="135" y="357.4545454545455" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2.8</text>
+  <line x1="196.66666666666666" y1="500" x2="196.66666666666666" y2="506" stroke="#596B79" stroke-width="1.5" id="g21" />
+  <text id="t11" x="196.66666666666666" y="530" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="429.99999999999994" y1="500" x2="429.99999999999994" y2="506" stroke="#596B79" stroke-width="1.5" id="g23" />
+  <text id="t12" x="429.99999999999994" y="530" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="663.3333333333333" y1="500" x2="663.3333333333333" y2="506" stroke="#596B79" stroke-width="1.5" id="g25" />
+  <text id="t13" x="663.3333333333333" y="530" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="150" y1="328" x2="150" y2="500" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <line x1="150" y1="500" x2="710" y2="500" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="430.0" y="565" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">效应等位基因剂量</text>
+  <path d="M 196.667,476.545 L 430.000,414.000 L 663.333,351.455" stroke="#527DA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g30" />
+  <circle cx="196.66666666666666" cy="476.54545454545456" r="8" fill="#527DA6" stroke="white" stroke-width="2" id="g31" />
+  <circle cx="429.99999999999994" cy="414.00000000000006" r="8" fill="#527DA6" stroke="white" stroke-width="2" id="g32" />
+  <circle cx="663.3333333333333" cy="351.4545454545455" r="8" fill="#527DA6" stroke="white" stroke-width="2" id="g33" />
+  <rect x="86" y="583" width="660" height="65" rx="12" fill="#EBF1F7" id="g34" />
+  <text id="t15" x="108" y="609" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">log₂ 表达量：β = 0.4，每份等位基因对应 1.32×</text>
+  <text id="t16" x="108" y="634" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RINT 表达量：β 表示秩逆正态分数差</text>
+  <text id="t17" x="909" y="302" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">接缝读数（reads）</text>
+  <line x1="909" y1="500.0" x2="1469" y2="500.0" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t18" x="894" y="506.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="909" y1="418.8679245283019" x2="1469" y2="418.8679245283019" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t19" x="894" y="424.8679245283019" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="909" y1="337.7358490566038" x2="1469" y2="337.7358490566038" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
+  <text id="t20" x="894" y="343.7358490566038" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="1014.0" y1="500" x2="1014.0" y2="506" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t21" x="1014.0" y="530" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1189.0" y1="500" x2="1189.0" y2="506" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t22" x="1189.0" y="530" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1364.0" y1="500" x2="1364.0" y2="506" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t23" x="1364.0" y="530" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="909" y1="328" x2="909" y2="500" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <line x1="909" y1="500" x2="1469" y2="500" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <text id="t24" x="1189.0" y="565" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">效应等位基因剂量</text>
+  <rect x="967.0" y="467.54716981132077" width="94" height="32.45283018867923" rx="0" fill="#287F80" id="g53" />
+  <rect x="967.0" y="337.7358490566038" width="94" height="129.81132075471697" rx="0" fill="#527DA6" id="g54" />
+  <text id="t25" x="1014.0" y="489.77358490566036" fill="white" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20</text>
+  <text id="t26" x="1014.0" y="408.64150943396226" fill="white" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">80</text>
+  <rect x="1142.0" y="418.8679245283019" width="94" height="81.1320754716981" rx="0" fill="#287F80" id="g57" />
+  <rect x="1142.0" y="337.7358490566038" width="94" height="81.1320754716981" rx="0" fill="#527DA6" id="g58" />
+  <text id="t27" x="1189.0" y="465.4339622641509" fill="white" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">50</text>
+  <text id="t28" x="1189.0" y="384.3018867924528" fill="white" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">50</text>
+  <rect x="1317.0" y="370.188679245283" width="94" height="129.81132075471697" rx="0" fill="#287F80" id="g61" />
+  <rect x="1317.0" y="337.7358490566038" width="94" height="32.45283018867923" rx="0" fill="#527DA6" id="g62" />
+  <text id="t29" x="1364.0" y="441.09433962264154" fill="white" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">80</text>
+  <text id="t30" x="1364.0" y="359.9622641509434" fill="white" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20</text>
+  <rect x="1242" y="288" width="16" height="16" rx="3" fill="#287F80" id="g65" />
+  <text id="t31" x="1267" y="302" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">J1</text>
+  <rect x="1320" y="288" width="16" height="16" rx="3" fill="#527DA6" id="g67" />
+  <text id="t32" x="1345" y="302" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">J2</text>
+  <rect x="839" y="583" width="660" height="65" rx="12" fill="#E8F3F0" id="g69" />
+  <text id="t33" x="861" y="609" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">J1 / (J1 + J2)     0.20  →  0.50  →  0.80</text>
+  <text id="t34" x="861" y="634" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每个基因型的接缝总读数均为 100</text>
+  <rect x="48" y="698" width="1504" height="369" rx="19" fill="#ECF1F3" id="g72" />
+  <rect x="48" y="694" width="1504" height="369" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g73" />
+  <rect x="70" y="716" width="34" height="34" rx="9" fill="#25384B" id="g74" />
+  <text id="t35" x="87" y="741" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t36" x="120" y="741" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Bulk eQTL｜两条路径都可改变组织均值</text>
+  <line x1="800" y1="773" x2="800" y2="941" stroke="#DFE7EC" stroke-width="1.5" id="g77" />
+  <text id="t37" x="86" y="805" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">路径 A｜细胞内表达调控</text>
+  <rect x="86.0" y="837" width="122" height="50" rx="10" fill="#E8F3F0" id="g79" />
+  <text id="t38" x="147" y="869" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因型</text>
+  <rect x="305.5" y="837" width="217" height="50" rx="10" fill="#E8F3F0" id="g81" />
+  <text id="t39" x="414" y="869" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A 型细胞表达改变</text>
+  <rect x="623.0" y="837" width="124" height="50" rx="10" fill="#E8F3F0" id="g83" />
+  <text id="t40" x="685" y="869" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Bulk 均值</text>
+  <line x1="217" y1="862" x2="294" y2="862" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g85" />
+  <line x1="534" y1="862" x2="612" y2="862" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g86" />
+  <text id="t41" x="414" y="925" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">细胞比例 c 固定</text>
+  <text id="t42" x="839" y="805" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">路径 B｜细胞组成效应</text>
+  <rect x="839.0" y="837" width="122" height="50" rx="10" fill="#F7ECE8" id="g89" />
+  <text id="t43" x="900" y="869" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因型</text>
+  <rect x="1058.5" y="837" width="217" height="50" rx="10" fill="#F7ECE8" id="g91" />
+  <text id="t44" x="1167" y="869" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A 型比例 c 改变</text>
+  <rect x="1376.0" y="837" width="124" height="50" rx="10" fill="#F7ECE8" id="g93" />
+  <text id="t45" x="1438" y="869" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Bulk 均值</text>
+  <line x1="970" y1="862" x2="1047" y2="862" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g95" />
+  <line x1="1287" y1="862" x2="1365" y2="862" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g96" />
+  <text id="t46" x="1167" y="925" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">两类细胞各自的表达固定</text>
+  <rect x="391" y="959" width="818" height="71" rx="13" fill="#EBF1F7" id="g98" />
+  <text id="t47" x="800" y="1003" fill="#527DA6" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">混合表达均值  y = c·e<tspan baseline-shift="sub" font-size="72%">A</tspan> + (1 − c)·e<tspan baseline-shift="sub" font-size="72%">B</tspan>
+  </text>
+  <line x1="48" y1="1102" x2="1552" y2="1102" stroke="#DFE7EC" stroke-width="1.5" id="g100" />
+  <text id="t48" x="54" y="1136" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">接缝读数为教学计数。路径 B 可形成真实的 Bulk 关联，但细胞内表达在模型中保持不变。</text>
+</svg>

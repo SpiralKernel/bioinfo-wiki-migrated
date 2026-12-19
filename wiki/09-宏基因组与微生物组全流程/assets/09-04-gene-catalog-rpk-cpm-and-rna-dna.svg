@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;chapter worked examples&quot;,&quot;catalog&quot;:{&quot;orf_caller&quot;:&quot;Prodigal -p meta&quot;,&quot;exclude_orfs_shorter_than_bp&quot;:100,&quot;cluster_tools&quot;:[&quot;MMseqs2 linclust&quot;,&quot;CD-HIT&quot;],&quot;identity_pct_min&quot;:95,&quot;shorter_sequence_coverage_pct_min&quot;:90,&quot;representative&quot;:&quot;longest sequence&quot;,&quot;representative_protein_extraction&quot;:{&quot;ids_from&quot;:&quot;nr_genes_rep_seq.fasta&quot;,&quot;proteins_from&quot;:&quot;proteins.faa&quot;,&quot;match&quot;:&quot;Prodigal sequence ID&quot;},&quot;annotation&quot;:{&quot;eggNOG-mapper&quot;:[&quot;KO&quot;,&quot;COG&quot;,&quot;GO&quot;],&quot;dbCAN&quot;:[&quot;CAZy&quot;]}},&quot;rpk_example&quot;:{&quot;length_kb&quot;:1.5,&quot;reads&quot;:3000,&quot;rpk&quot;:2000.0,&quot;formula&quot;:&quot;reads / length_kb&quot;},&quot;normalization&quot;:{&quot;formula&quot;:&quot;RPK / sample_total_RPK * 1000000&quot;,&quot;scale&quot;:1000000,&quot;units&quot;:[&quot;TPM&quot;,&quot;HUMAnN CPM&quot;],&quot;raw_count_cpm&quot;:false},&quot;paired_activity&quot;:{&quot;metric&quot;:&quot;RNA CPM / DNA CPM&quot;,&quot;pathways&quot;:[{&quot;pathway&quot;:&quot;X&quot;,&quot;dna_cpm&quot;:100,&quot;rna_cpm&quot;:500,&quot;rna_dna_ratio&quot;:5.0},{&quot;pathway&quot;:&quot;Y&quot;,&quot;dna_cpm&quot;:100,&quot;rna_cpm&quot;:25,&quot;rna_dna_ratio&quot;:0.25}],&quot;fold_difference&quot;:20.0,&quot;fold_direction&quot;:&quot;X / Y&quot;,&quot;dna_abundance_equal&quot;:true,&quot;rna_only_population_size_confound_example_fold&quot;:2}}">
+  <title id="title">非冗余基因目录：先校正长度，再区分 DNA 与 RNA</title>
+  <desc id="desc">同样的 DNA 相对丰度不代表同样的转录活性；比较配对数据中的 RNA/DNA。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非冗余基因目录：先校正长度，再区分 DNA 与 RNA</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同样的 DNA 相对丰度不代表同样的转录活性；比较配对数据中的 RNA/DNA。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">组装 → 基因目录 → 定量</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按开放阅读框预测、聚类去冗余、注释和读段回帖。</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">配对宏基因组与宏转录组｜同一 CPM 刻度</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">通路 X 和 Y 的 DNA 均为 100 CPM，但 RNA 丰度不同。</text>
+  <rect x="84" y="263" width="668" height="92" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="104" y="296" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">01   Prodigal -p meta 预测 ORF</text>
+  <text id="t10" x="104" y="328" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输入组装 contigs；示例先过滤 &lt; 100 bp 的短 ORF。</text>
+  <line x1="418.0" y1="360" x2="418.0" y2="372" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g21" />
+  <rect x="84" y="380" width="668" height="92" rx="12" fill="#E8F3F0" id="g22" />
+  <text id="t11" x="104" y="413" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">02   95% 一致性 / 90% 短序列覆盖度</text>
+  <text id="t12" x="104" y="445" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MMseqs2 linclust 或 CD-HIT 聚类，以最长序列为代表。</text>
+  <line x1="418.0" y1="477" x2="418.0" y2="489" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g25" />
+  <rect x="84" y="497" width="668" height="112" rx="12" fill="#EBF1F7" id="g26" />
+  <text id="t13" x="104" y="530" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">03   提取代表蛋白、注释并回帖</text>
+  <text id="t14" x="104" y="562" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按 nr_genes_rep_seq.fasta 的 ID 从 Prodigal 的 proteins.faa 提取蛋白。</text>
+  <text id="t15" x="104" y="592" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 eggNOG-mapper 或 dbCAN 注释，将读段回帖到基因目录。</text>
+  <rect x="84" y="617" width="668" height="92" rx="12" fill="#F6F0E3" id="g30" />
+  <text id="t16" x="104" y="650" fill="#795B25" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3,000 reads ÷ 1.5 kb = 2,000 RPK</text>
+  <text id="t17" x="104" y="682" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RPK：将读段计数除以基因长度（kb）。</text>
+  <rect x="84" y="727" width="668" height="90" rx="12" fill="#F4F7F8" id="g33" />
+  <text id="t18" x="104" y="760" fill="#596B79" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TPM / HUMAnN CPM：按样本总 RPK 缩放</text>
+  <text id="t19" x="104" y="792" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RPK ÷ 全目录 RPK 之和 × 1,000,000；不是 raw-count CPM。</text>
+  <line x1="853" y1="282" x2="880" y2="282" stroke="#527DA6" stroke-width="3.5" id="g36" />
+  <text id="t20" x="891" y="288" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DNA</text>
+  <line x1="999" y1="282" x2="1026" y2="282" stroke="#287F80" stroke-width="3.5" id="g38" />
+  <text id="t21" x="1037" y="288" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RNA</text>
+  <text id="t22" x="909" y="330" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">丰度（CPM）</text>
+  <line x1="909" y1="634.0" x2="1487" y2="634.0" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t23" x="894" y="640.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="909" y1="585.2280701754386" x2="1487" y2="585.2280701754386" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t24" x="894" y="591.2280701754386" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="909" y1="536.4561403508771" x2="1487" y2="536.4561403508771" stroke="#DFE7EC" stroke-width="1.5" id="g45" />
+  <text id="t25" x="894" y="542.4561403508771" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">200</text>
+  <line x1="909" y1="487.6842105263158" x2="1487" y2="487.6842105263158" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t26" x="894" y="493.6842105263158" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">300</text>
+  <line x1="909" y1="438.9122807017544" x2="1487" y2="438.9122807017544" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t27" x="894" y="444.9122807017544" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">400</text>
+  <line x1="909" y1="390.140350877193" x2="1487" y2="390.140350877193" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
+  <text id="t28" x="894" y="396.140350877193" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">500</text>
+  <line x1="909" y1="356" x2="909" y2="634" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <line x1="909" y1="634" x2="1487" y2="634" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t29" x="1198.0" y="699" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">配对样本中的通路</text>
+  <rect x="979.5" y="585.2280701754386" width="62" height="48.771929824561425" rx="3" fill="#527DA6" id="g56" />
+  <text id="t30" x="1010.5" y="573.2280701754386" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">100</text>
+  <rect x="1065.5" y="390.140350877193" width="62" height="243.859649122807" rx="3" fill="#287F80" id="g58" />
+  <text id="t31" x="1096.5" y="378.140350877193" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">500</text>
+  <text id="t32" x="1053.5" y="663" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">通路 X</text>
+  <text id="t33" x="1053.5" y="729" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RNA/DNA = 5.0</text>
+  <rect x="1268.5" y="585.2280701754386" width="62" height="48.771929824561425" rx="3" fill="#527DA6" id="g62" />
+  <text id="t34" x="1299.5" y="573.2280701754386" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">100</text>
+  <rect x="1354.5" y="621.8070175438596" width="62" height="12.192982456140385" rx="3" fill="#287F80" id="g64" />
+  <text id="t35" x="1385.5" y="609.8070175438596" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">25</text>
+  <text id="t36" x="1342.5" y="663" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">通路 Y</text>
+  <text id="t37" x="1342.5" y="729" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RNA/DNA = 0.25</text>
+  <rect x="848" y="752" width="668" height="65" rx="12" fill="#E8F3F0" id="g68" />
+  <text id="t38" x="868" y="785" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两条通路 RNA/DNA 比值相除（20 倍）</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g70" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RNA/DNA 是相对转录活性的代理，不是代谢通量；仅看 RNA 时，菌量翻倍可能被误读为转录上调。</text>
+</svg>

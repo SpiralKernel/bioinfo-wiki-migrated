@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc" data-model="{&quot;plddt&quot;:{&quot;range&quot;:[0,100],&quot;bands&quot;:[{&quot;min&quot;:90,&quot;max&quot;:100,&quot;min_inclusive&quot;:false,&quot;max_inclusive&quot;:true,&quot;color&quot;:&quot;#0053D6&quot;,&quot;label&quot;:&quot;pLDDT &gt; 90&quot;,&quot;confidence&quot;:&quot;极高置信&quot;},{&quot;min&quot;:70,&quot;max&quot;:90,&quot;min_inclusive&quot;:true,&quot;max_inclusive&quot;:true,&quot;color&quot;:&quot;#65CBF3&quot;,&quot;label&quot;:&quot;70 ≤ pLDDT ≤ 90&quot;,&quot;confidence&quot;:&quot;骨架可信&quot;},{&quot;min&quot;:50,&quot;max&quot;:70,&quot;min_inclusive&quot;:true,&quot;max_inclusive&quot;:false,&quot;color&quot;:&quot;#FFDB13&quot;,&quot;label&quot;:&quot;50 ≤ pLDDT &lt; 70&quot;,&quot;confidence&quot;:&quot;低置信&quot;},{&quot;min&quot;:0,&quot;max&quot;:50,&quot;min_inclusive&quot;:true,&quot;max_inclusive&quot;:false,&quot;color&quot;:&quot;#FF7D45&quot;,&quot;label&quot;:&quot;pLDDT &lt; 50&quot;,&quot;confidence&quot;:&quot;极低置信&quot;}],&quot;fixed_coordinate_docking&quot;:{&quot;avoid_below&quot;:50}},&quot;pae&quot;:{&quot;schematic&quot;:true,&quot;shape&quot;:[200,200],&quot;units&quot;:&quot;Å&quot;,&quot;domains&quot;:{&quot;D1&quot;:[1,100],&quot;D2&quot;:[101,200]},&quot;axes&quot;:{&quot;x&quot;:&quot;scored residue&quot;,&quot;y&quot;:&quot;alignment reference residue&quot;},&quot;domain_plddt&quot;:{&quot;D1&quot;:93,&quot;D2&quot;:93},&quot;threshold_matrix_A&quot;:[[2,25],[25,2]],&quot;comparison_matrix&quot;:[[&quot;&lt;&quot;,&quot;&gt;&quot;],[&quot;&gt;&quot;,&quot;&lt;&quot;]],&quot;within_domain&quot;:{&quot;op&quot;:&quot;&lt;&quot;,&quot;value_A&quot;:2},&quot;across_domains&quot;:{&quot;op&quot;:&quot;&gt;&quot;,&quot;value_A&quot;:25}}}">
+  <title id="title">pLDDT 读局部可靠性，PAE 读相对摆放</title>
+  <desc id="desc">即使两个域的局部 pLDDT 都很高，它们之间的取向和距离仍可能不确定。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pLDDT 读局部可靠性，PAE 读相对摆放</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即使两个域的局部 pLDDT 都很高，它们之间的取向和距离仍可能不确定。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="713" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="713" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pLDDT · 局部结构置信度</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐残基色带 0–100，数值越高表示局部结构越可靠</text>
+  <rect x="812" y="162" width="740" height="713" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="713" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PAE · 200 × 200 双域矩阵</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">横轴是待评估残基，纵轴是对齐基准残基</text>
+  <rect x="683.6" y="294" width="66.4" height="31" rx="0" fill="#0053D6" id="g18" />
+  <rect x="550.8" y="294" width="132.8" height="31" rx="0" fill="#65CBF3" id="g19" />
+  <rect x="418.0" y="294" width="132.8" height="31" rx="0" fill="#FFDB13" id="g20" />
+  <rect x="86.0" y="294" width="332.0" height="31" rx="0" fill="#FF7D45" id="g21" />
+  <line x1="86.0" y1="328" x2="86.0" y2="337" stroke="#596B79" stroke-width="1.5" id="g22" />
+  <text id="t9" x="86.0" y="360" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="418.0" y1="328" x2="418.0" y2="337" stroke="#596B79" stroke-width="1.5" id="g24" />
+  <text id="t10" x="418.0" y="360" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="550.8" y1="328" x2="550.8" y2="337" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t11" x="550.8" y="360" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">70</text>
+  <line x1="683.6" y1="328" x2="683.6" y2="337" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t12" x="683.6" y="360" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">90</text>
+  <line x1="750.0" y1="328" x2="750.0" y2="337" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t13" x="750.0" y="360" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <rect x="82" y="388" width="672" height="72" rx="9" fill="#F4F7F8" id="g32" />
+  <rect x="100" y="403" width="37" height="42" rx="5" fill="#0053D6" id="g33" />
+  <text id="t14" x="155" y="419" fill="#194885" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pLDDT &gt; 90</text>
+  <text id="t15" x="410" y="419" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">极高置信</text>
+  <text id="t16" x="155" y="446" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">主链及多数侧链可用于精细结构分析。</text>
+  <rect x="82" y="469" width="672" height="72" rx="9" fill="#F4F7F8" id="g37" />
+  <rect x="100" y="484" width="37" height="42" rx="5" fill="#65CBF3" id="g38" />
+  <text id="t17" x="155" y="500" fill="#245B78" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">70 ≤ pLDDT ≤ 90</text>
+  <text id="t18" x="410" y="500" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">骨架可信</text>
+  <text id="t19" x="155" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">适合比较二级结构与主链拓扑。</text>
+  <rect x="82" y="550" width="672" height="72" rx="9" fill="#F4F7F8" id="g42" />
+  <rect x="100" y="565" width="37" height="42" rx="5" fill="#FFDB13" id="g43" />
+  <text id="t20" x="155" y="581" fill="#665010" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">50 ≤ pLDDT &lt; 70</text>
+  <text id="t21" x="410" y="581" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低置信</text>
+  <text id="t22" x="155" y="608" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常见于柔性环或欠稳定片段。</text>
+  <rect x="82" y="631" width="672" height="72" rx="9" fill="#F4F7F8" id="g47" />
+  <rect x="100" y="646" width="37" height="42" rx="5" fill="#FF7D45" id="g48" />
+  <text id="t23" x="155" y="662" fill="#904023" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pLDDT &lt; 50</text>
+  <text id="t24" x="410" y="662" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">极低置信</text>
+  <text id="t25" x="155" y="689" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可能对应固有无序或未被可靠建模的片段。</text>
+  <rect x="82" y="730" width="672" height="103" rx="12" fill="#F7ECE8" id="g52" />
+  <text id="t26" x="102" y="763" fill="#904023" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pLDDT &lt; 50 的橙色飘带不可用作固定对接坐标</text>
+  <text id="t27" x="102" y="795" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">建模或设对接盒前，可按研究问题屏蔽该片段。</text>
+  <rect x="1004" y="343" width="190" height="190" rx="0" fill="#216558" stroke="#FFFFFF" stroke-width="2" id="g55" />
+  <text id="t28" x="1099.0" y="423" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D1 × D1</text>
+  <text id="t29" x="1099.0" y="459" fill="#FFFFFF" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&lt; 2 Å</text>
+  <text id="t30" x="1099.0" y="490" fill="#FFFFFF" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">域内误差</text>
+  <rect x="1194" y="343" width="190" height="190" rx="0" fill="#F0F3F2" stroke="#FFFFFF" stroke-width="2" id="g59" />
+  <text id="t31" x="1289.0" y="423" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D1 × D2</text>
+  <text id="t32" x="1289.0" y="459" fill="#25384B" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&gt; 25 Å</text>
+  <text id="t33" x="1289.0" y="490" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">域间误差</text>
+  <rect x="1004" y="533" width="190" height="190" rx="0" fill="#F0F3F2" stroke="#FFFFFF" stroke-width="2" id="g63" />
+  <text id="t34" x="1099.0" y="613" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D2 × D1</text>
+  <text id="t35" x="1099.0" y="649" fill="#25384B" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&gt; 25 Å</text>
+  <text id="t36" x="1099.0" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">域间误差</text>
+  <rect x="1194" y="533" width="190" height="190" rx="0" fill="#216558" stroke="#FFFFFF" stroke-width="2" id="g67" />
+  <text id="t37" x="1289.0" y="613" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D2 × D2</text>
+  <text id="t38" x="1289.0" y="649" fill="#FFFFFF" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&lt; 2 Å</text>
+  <text id="t39" x="1289.0" y="680" fill="#FFFFFF" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">域内误差</text>
+  <text id="t40" x="1099.0" y="294" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D1</text>
+  <text id="t41" x="1099.0" y="321" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1–100</text>
+  <text id="t42" x="985" y="435.0" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">D1</text>
+  <text id="t43" x="985" y="461.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1–100</text>
+  <text id="t44" x="1289.0" y="294" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D2</text>
+  <text id="t45" x="1289.0" y="321" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">101–200</text>
+  <text id="t46" x="985" y="625.0" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">D2</text>
+  <text id="t47" x="985" y="651.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">101–200</text>
+  <rect x="846" y="747" width="672" height="86" rx="12" fill="#E8F3F0" id="g79" />
+  <text id="t48" x="866" y="780" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">D1、D2 的域内 pLDDT 均为 93</text>
+  <text id="t49" x="866" y="812" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">域间 PAE &gt; 25 Å 时，避免测跨域距离或在域间定位口袋。</text>
+  <line x1="48" y1="912" x2="1552" y2="912" stroke="#DFE7EC" stroke-width="1.5" id="g82" />
+  <text id="t50" x="54" y="946" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每格概括 100 × 100 个残基对，标签按「对齐域 × 待评估域」排列。真实 PAE 的两个方向可能不对称。</text>
+</svg>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;spliceai&quot;:{&quot;flank_each_side_nt&quot;:5000,&quot;total_context_nt&quot;:10000,&quot;delta_thresholds&quot;:[0.2,0.5,0.8]},&quot;pangolin&quot;:{&quot;context_nt&quot;:10000,&quot;tissues&quot;:[&quot;heart&quot;,&quot;liver&quot;,&quot;brain&quot;,&quot;testis&quot;]}}">
+  <title id="title">万碱基前体剪接解码：SpliceAI 与组织特异 Pangolin</title>
+  <desc id="desc">借空洞残差卷积看穿上下游 ±5,000 nt（共 10,000 nt）调控窗，捉出深内含子隐匿剪接突变。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">万碱基前体剪接解码：SpliceAI 与组织特异 Pangolin</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">借空洞残差卷积看穿上下游 ±5,000 nt（共 10,000 nt）调控窗，捉出深内含子隐匿剪接突变</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpliceAI（Cell 2019）：10,000 nt 感受野抓隐匿剪接</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">±5,000 nt 侧翼上下文发现远离开显子交界的深内含子突变</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pangolin（Genome Biol 2022）：四器官特异剪接预测</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">融合跨物种预训练识别脑、心、肝、睾丸差异剪接改变</text>
+  <rect x="78" y="266" width="678" height="198" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpliceAI-10k 感受野几何：目标位点前后各看 ±5,000 nt</text>
+  <rect x="128" y="354" width="578" height="26" rx="4" fill="#E8F3F0" stroke="#287F80" id="g20" />
+  <rect x="374.0" y="352.0" width="86" height="30" rx="8" fill="#BE6F60" id="g21" />
+  <text id="t10" x="417" y="371.9" fill="#FFFFFF" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">目标突变点</text>
+  <text id="t11" x="132" y="410" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">← 5,000 nt 上游侧翼（5k）</text>
+  <text id="t12" x="702" y="410" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">下游侧翼（5k）→</text>
+  <text id="t13" x="417" y="444" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">总上下文 = 10,000 nt（捕获深内含子隐匿供体/受体活化）</text>
+  <rect x="78" y="482" width="678" height="54" rx="5" fill="#EBF1F7" id="g26" />
+  <text id="t14" x="164.0" y="514.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ΔScore 阈值分层</text>
+  <text id="t15" x="335.0" y="514.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">假阳性率特征</text>
+  <text id="t16" x="588.0" y="514.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">临床/遗传病解释参考定位</text>
+  <rect x="78" y="538" width="678" height="54" rx="5" fill="#F2F6F7" id="g30" />
+  <text id="t17" x="164.0" y="570.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">≥ 0.2（高灵敏）</text>
+  <text id="t18" x="335.0" y="570.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">偏宽容筛查</text>
+  <text id="t19" x="588.0" y="570.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">初筛候选变异，必配家系与表达核实</text>
+  <rect x="78" y="594" width="678" height="54" rx="5" fill="#E8F3F0" id="g34" />
+  <text id="t20" x="164.0" y="626.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">≥ 0.5（常规）</text>
+  <text id="t21" x="335.0" y="626.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">精确-召回平衡</text>
+  <text id="t22" x="588.0" y="626.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">多数高置信隐匿/丧失剪接经典入选线</text>
+  <rect x="78" y="650" width="678" height="54" rx="5" fill="#E8F3F0" id="g38" />
+  <text id="t23" x="164.0" y="682.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">≥ 0.8（高特异）</text>
+  <text id="t24" x="335.0" y="682.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">强假阳控制</text>
+  <text id="t25" x="588.0" y="682.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">极强序列剪接破坏，仍需 NMD 与组织核实</text>
+  <rect x="78" y="706" width="678" height="108" rx="12" fill="#F4F7F8" id="g42" />
+  <text id="t26" x="98" y="738" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">经典 80/400/2k/10k 四模型集成策略</text>
+  <text id="t27" x="98" y="766" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">标准 spliceai 默认将 80, 400, 2,000, 10,000 nt 四尺度输出求均稳健汇报。</text>
+  <rect x="842" y="266" width="678" height="168" rx="12" fill="#E8F3F0" id="g45" />
+  <text id="t28" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pangolin 突破 1：多物种进化序列预训练</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不仅看单个人类参考，同时学习猕猴、小鼠、大鼠同源前体 mRNA，放大保守顺式</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">顺剪元件识别能力。</text>
+  <rect x="842" y="452" width="678" height="178" rx="12" fill="#EBF1F7" id="g49" />
+  <text id="t31" x="862" y="484" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pangolin 突破 2：四大组织器官剪接使用率剖面</text>
+  <text id="t32" x="862" y="512" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">针对神经系统或遗传性心肌病等外周血根本测不到的病灶外显子，</text>
+  <text id="t33" x="862" y="538" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">直接分别输出 大脑、心脏、肝脏、睾丸 4 种组织各自的增减概率评分。</text>
+  <rect x="842" y="648" width="678" height="166" rx="12" fill="#F7ECE8" id="g53" />
+  <text id="t34" x="862" y="680" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不可替代临床转录组实测警告</text>
+  <text id="t35" x="862" y="708" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">任何仅凭基因组序列的剪接打分均不知道样本在该器官该基因本身是否真实转录</text>
+  <text id="t36" x="862" y="734" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Jaganathan et al., Cell 2019 (SpliceAI); Zeng &amp; Li, Genome Biol 2022 (Pangolin)。</text>
+</svg>

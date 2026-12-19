@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;text&quot;:&quot;banana$&quot;,&quot;pattern&quot;:&quot;ana&quot;,&quot;rotations&quot;:[&quot;$banana&quot;,&quot;a$banan&quot;,&quot;ana$ban&quot;,&quot;anana$b&quot;,&quot;banana$&quot;,&quot;na$bana&quot;,&quot;nana$ba&quot;],&quot;suffix_array&quot;:[6,5,3,1,0,4,2],&quot;F&quot;:&quot;$aaabnn&quot;,&quot;L&quot;:&quot;annb$aa&quot;,&quot;C&quot;:{&quot;$&quot;:0,&quot;a&quot;:1,&quot;b&quot;:4,&quot;n&quot;:5},&quot;LF&quot;:[1,5,6,4,0,2,3],&quot;index_base&quot;:0,&quot;interval_endpoints&quot;:&quot;inclusive&quot;,&quot;intervals&quot;:[[1,3],[5,6],[2,3]],&quot;steps&quot;:[{&quot;base&quot;:&quot;a&quot;,&quot;suffix&quot;:&quot;a&quot;,&quot;rank&quot;:[1,2,3],&quot;L_rows&quot;:[0,5,6],&quot;interval&quot;:[1,3]},{&quot;base&quot;:&quot;n&quot;,&quot;suffix&quot;:&quot;na&quot;,&quot;rank&quot;:[1,2],&quot;L_rows&quot;:[1,2],&quot;interval&quot;:[5,6]},{&quot;base&quot;:&quot;a&quot;,&quot;suffix&quot;:&quot;ana&quot;,&quot;rank&quot;:[2,3],&quot;L_rows&quot;:[5,6],&quot;interval&quot;:[2,3]}],&quot;matching_rows&quot;:[&quot;ana$ban&quot;,&quot;anana$b&quot;],&quot;matching_positions&quot;:[1,3]}">
+  <title id="title">从 BWT 排序矩阵反向检索 ana</title>
+  <desc id="desc">同一个字符在首列与尾列的出现秩一一对应，由此可逐字符向左扩展模式串。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从 BWT 排序矩阵反向检索 ana</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个字符在首列与尾列的出现秩一一对应，由此可逐字符向左扩展模式串。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="735" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="735" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">banana$ 的七个循环移位与 LF 映射</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">字典序 $ &lt; a &lt; b &lt; n，行号从 0 开始</text>
+  <rect x="812" y="162" width="740" height="735" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="735" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FM-index 的三步区间搜索</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从模式最右端读入字符，区间包含两个端点</text>
+  <text id="t9" x="88" y="288" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">F = $aaabnn     L = annb$aa</text>
+  <rect x="88" y="314" width="586" height="43" rx="5" fill="#EBF1F7" id="g19" />
+  <text id="t10" x="113.5" y="342.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">行</text>
+  <text id="t11" x="184.5" y="342.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">首列 F</text>
+  <text id="t12" x="401.0" y="342.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">中间字符</text>
+  <text id="t13" x="623.0" y="342.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">尾列 L</text>
+  <rect x="88" y="359" width="586" height="43" rx="5" fill="#F2F6F7" id="g24" />
+  <text id="t14" x="113.5" y="387.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0</text>
+  <text id="t15" x="184.5" y="387.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">$</text>
+  <text id="t16" x="401.0" y="387.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">banan</text>
+  <text id="t17" x="623.0" y="387.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a</text>
+  <rect x="88" y="404" width="586" height="43" rx="5" fill="#FAFCFC" id="g29" />
+  <text id="t18" x="113.5" y="432.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t19" x="184.5" y="432.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a</text>
+  <text id="t20" x="401.0" y="432.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">$bana</text>
+  <text id="t21" x="623.0" y="432.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n</text>
+  <rect x="88" y="449" width="586" height="43" rx="5" fill="#F2F6F7" id="g34" />
+  <text id="t22" x="113.5" y="477.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <text id="t23" x="184.5" y="477.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a₂</text>
+  <text id="t24" x="401.0" y="477.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">na$ba</text>
+  <text id="t25" x="623.0" y="477.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n</text>
+  <rect x="88" y="494" width="586" height="43" rx="5" fill="#FAFCFC" id="g39" />
+  <text id="t26" x="113.5" y="522.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <text id="t27" x="184.5" y="522.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a₃</text>
+  <text id="t28" x="401.0" y="522.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">nana$</text>
+  <text id="t29" x="623.0" y="522.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">b</text>
+  <rect x="88" y="539" width="586" height="43" rx="5" fill="#F2F6F7" id="g44" />
+  <text id="t30" x="113.5" y="567.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <text id="t31" x="184.5" y="567.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">b</text>
+  <text id="t32" x="401.0" y="567.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">anana</text>
+  <text id="t33" x="623.0" y="567.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">$</text>
+  <rect x="88" y="584" width="586" height="43" rx="5" fill="#FAFCFC" id="g49" />
+  <text id="t34" x="113.5" y="612.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">5</text>
+  <text id="t35" x="184.5" y="612.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n</text>
+  <text id="t36" x="401.0" y="612.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a$ban</text>
+  <text id="t37" x="623.0" y="612.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a₂</text>
+  <rect x="88" y="629" width="586" height="43" rx="5" fill="#F2F6F7" id="g54" />
+  <text id="t38" x="113.5" y="657.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">6</text>
+  <text id="t39" x="184.5" y="657.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n</text>
+  <text id="t40" x="401.0" y="657.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">ana$b</text>
+  <text id="t41" x="623.0" y="657.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">a₃</text>
+  <rect x="593" y="589.5" width="60" height="35" rx="6" fill="#E8F3F0" stroke="#287F80" fill-opacity="0" id="g59" />
+  <rect x="167" y="454.5" width="36" height="35" rx="6" fill="#E8F3F0" stroke="#287F80" fill-opacity="0" id="g60" />
+  <path d="M 656.000,606.500 L 745.000,606.500 L 745.000,715.000 L 145.000,715.000 L 145.000,471.500" stroke="#287F80" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g61" />
+  <line x1="145" y1="471.5" x2="165" y2="471.5" stroke="#287F80" stroke-width="2.1" marker-end="url(#arrow)" id="g62" />
+  <rect x="593" y="634.5" width="60" height="35" rx="6" fill="#EBF1F7" stroke="#527DA6" fill-opacity="0" id="g63" />
+  <rect x="167" y="499.5" width="36" height="35" rx="6" fill="#EBF1F7" stroke="#527DA6" fill-opacity="0" id="g64" />
+  <path d="M 656.000,651.500 L 715.000,651.500 L 715.000,689.000 L 159.000,689.000 L 159.000,516.500" stroke="#527DA6" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" id="g65" />
+  <line x1="159" y1="516.5" x2="165" y2="516.5" stroke="#527DA6" stroke-width="2.1" marker-end="url(#arrow)" id="g66" />
+  <rect x="85" y="756" width="666" height="110" rx="12" fill="#E8F3F0" id="g67" />
+  <text id="t42" x="105" y="789" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同字符、同出现秩</text>
+  <text id="t43" x="105" y="821" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">L[5] → F[2] 为第二个 a，L[6] → F[3] 为第三个 a。</text>
+  <text id="t44" x="849" y="287" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C[$] = 0     C[a] = 1     C[b] = 4     C[n] = 5</text>
+  <rect x="849" y="318" width="666" height="114" rx="11" fill="#EBF1F7" id="g71" />
+  <text id="t45" x="868" y="350" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1   a → [1, 3]</text>
+  <text id="t46" x="868" y="386" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">F 中的全部 a</text>
+  <rect x="1158" y="360" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g74" />
+  <text id="t47" x="1178" y="385" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <rect x="1205" y="360" width="40" height="36" rx="5" fill="#527DA6" id="g76" />
+  <text id="t48" x="1225" y="385" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <rect x="1252" y="360" width="40" height="36" rx="5" fill="#527DA6" id="g78" />
+  <text id="t49" x="1272" y="385" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <rect x="1299" y="360" width="40" height="36" rx="5" fill="#527DA6" id="g80" />
+  <text id="t50" x="1319" y="385" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <rect x="1346" y="360" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g82" />
+  <text id="t51" x="1366" y="385" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <rect x="1393" y="360" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g84" />
+  <text id="t52" x="1413" y="385" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <rect x="1440" y="360" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g86" />
+  <text id="t53" x="1460" y="385" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="1179" y1="436" x2="1179" y2="454" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g88" />
+  <rect x="849" y="457" width="666" height="114" rx="11" fill="#EBF1F7" id="g89" />
+  <text id="t54" x="868" y="489" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2   na → [5, 6]</text>
+  <text id="t55" x="868" y="525" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">L[1..3] 中的 n₁、n₂</text>
+  <rect x="1158" y="499" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g92" />
+  <text id="t56" x="1178" y="524" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <rect x="1205" y="499" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g94" />
+  <text id="t57" x="1225" y="524" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <rect x="1252" y="499" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g96" />
+  <text id="t58" x="1272" y="524" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <rect x="1299" y="499" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g98" />
+  <text id="t59" x="1319" y="524" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <rect x="1346" y="499" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g100" />
+  <text id="t60" x="1366" y="524" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <rect x="1393" y="499" width="40" height="36" rx="5" fill="#527DA6" id="g102" />
+  <text id="t61" x="1413" y="524" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">5</text>
+  <rect x="1440" y="499" width="40" height="36" rx="5" fill="#527DA6" id="g104" />
+  <text id="t62" x="1460" y="524" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">6</text>
+  <line x1="1179" y1="575" x2="1179" y2="593" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g106" />
+  <rect x="849" y="596" width="666" height="114" rx="11" fill="#E8F3F0" id="g107" />
+  <text id="t63" x="868" y="628" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3   ana → [2, 3]</text>
+  <text id="t64" x="868" y="664" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">L[5..6] 中的 a₂、a₃</text>
+  <rect x="1158" y="638" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g110" />
+  <text id="t65" x="1178" y="663" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <rect x="1205" y="638" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g112" />
+  <text id="t66" x="1225" y="663" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <rect x="1252" y="638" width="40" height="36" rx="5" fill="#287F80" id="g114" />
+  <text id="t67" x="1272" y="663" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <rect x="1299" y="638" width="40" height="36" rx="5" fill="#287F80" id="g116" />
+  <text id="t68" x="1319" y="663" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <rect x="1346" y="638" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g118" />
+  <text id="t69" x="1366" y="663" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <rect x="1393" y="638" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g120" />
+  <text id="t70" x="1413" y="663" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <rect x="1440" y="638" width="40" height="36" rx="5" fill="#FFFFFF" stroke="#DFE7EC" id="g122" />
+  <text id="t71" x="1460" y="663" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <rect x="849" y="746" width="666" height="121" rx="12" fill="#E8F3F0" id="g124" />
+  <text id="t72" x="869" y="779" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">精确命中 2 处</text>
+  <text id="t73" x="869" y="811" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">第 2 行 ana$ban · 第 3 行 anana$b</text>
+  <text id="t74" x="869" y="841" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 banana 中起始于下标 1 与 3。</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g128" />
+  <text id="t75" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">a₂、a₃ 表示该列第二、第三次出现的 a。C 记录字符在 F 列块中的起始行。</text>
+</svg>

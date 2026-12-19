@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc" data-model="{&quot;scale_schematic&quot;:true,&quot;regenie_step1&quot;:[[&quot;块内 L2 岭回归&quot;,&quot;在质控后的代表标记块上生成低维预测量&quot;],[&quot;跨块全基因组回归&quot;,&quot;数量性状用岭回归，二分类用 Logistic 岭回归&quot;],[&quot;输出留一染色体预测   ŷ(−c)（LOCO）&quot;,&quot;汇总其他染色体的贡献，供扫描第 c 条染色体使用&quot;]],&quot;output_column&quot;:&quot;LOG10P&quot;,&quot;log10p_sign&quot;:-1}">
+  <title id="title">GWAS 引擎选型与 REGENIE 两步机制</title>
+  <desc id="desc">按样本规模、亲缘结构和性状类型选模型；两步回归复用分染色体的背景预测。A：规模 × 背景模型需求。B：分块拟合到逐位点关联。教学配图。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1040" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GWAS 引擎选型与 REGENIE 两步机制</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按样本规模、亲缘结构和性状类型选模型；两步回归复用分染色体的背景预测</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">规模 × 背景模型需求</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">典型使用场景示意；工具可用范围取决于数据与计算资源</text>
+  <rect x="812" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分块拟合到逐位点关联</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Step 1 拟合多基因背景，Step 2 在其条件下检验位点</text>
+  <text id="t9" x="288" y="303" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常见应用场景</text>
+  <text id="t10" x="385" y="348" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">中小规模</text>
+  <text id="t11" x="622.0" y="348" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">大规模至百万级</text>
+  <rect x="85" y="372" width="664" height="110" rx="9" fill="#F1F5F7" id="g21" />
+  <text id="t12" x="103" y="418" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">固定效应</text>
+  <text id="t13" x="103" y="449" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无明显近亲</text>
+  <line x1="266" y1="384" x2="266" y2="470" stroke="#DFE7EC" stroke-width="1.5" id="g24" />
+  <rect x="85" y="491" width="664" height="110" rx="9" fill="#F1F5F7" id="g25" />
+  <text id="t14" x="103" y="537" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">稠密 LMM</text>
+  <text id="t15" x="103" y="568" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">精细亲缘控制</text>
+  <line x1="266" y1="503" x2="266" y2="589" stroke="#DFE7EC" stroke-width="1.5" id="g28" />
+  <rect x="85" y="610" width="664" height="110" rx="9" fill="#F1F5F7" id="g29" />
+  <text id="t16" x="103" y="656" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">可扩展背景</text>
+  <text id="t17" x="103" y="687" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">稀疏 GRM／回归</text>
+  <line x1="266" y1="622" x2="266" y2="708" stroke="#DFE7EC" stroke-width="1.5" id="g32" />
+  <rect x="85" y="729" width="664" height="110" rx="9" fill="#F1F5F7" id="g33" />
+  <text id="t18" x="103" y="775" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">二分类失衡</text>
+  <text id="t19" x="103" y="806" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">侧重尾部校准</text>
+  <line x1="266" y1="741" x2="266" y2="827" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
+  <rect x="276" y="383" width="462" height="87" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g37" />
+  <text id="t20" x="296" y="416" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PLINK2 --glm</text>
+  <text id="t21" x="296" y="445" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无明显近亲时的快速固定效应回归</text>
+  <rect x="276" y="502" width="208" height="40" rx="9" fill="#EAF0F6" stroke="#DFE7EC" id="g40" />
+  <text id="t22" x="289" y="529" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GEMMA · 精确 LMM</text>
+  <rect x="276" y="548" width="208" height="40" rx="9" fill="#EAF0F6" stroke="#DFE7EC" id="g42" />
+  <text id="t23" x="289" y="575" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GCTA --mlma-loco</text>
+  <rect x="495" y="621" width="243" height="86" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g44" />
+  <text id="t24" x="515" y="654" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">fastGWA</text>
+  <text id="t25" x="515" y="683" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">稀疏 GRM，大队列</text>
+  <rect x="495" y="740" width="243" height="86" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g47" />
+  <text id="t26" x="515" y="773" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">REGENIE / SAIGE</text>
+  <text id="t27" x="515" y="802" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可处理失衡二分类</text>
+  <text id="t28" x="85" y="890" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">REGENIE 也用于数量性状；适用范围随样本和模型设定变化。</text>
+  <text id="t29" x="850" y="291" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 1   多基因背景预测</text>
+  <rect x="850" y="315" width="664" height="81" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g52" />
+  <text id="t30" x="870" y="348" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">块内 L2 岭回归</text>
+  <text id="t31" x="870" y="377" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在质控后的代表标记块上生成低维预测量</text>
+  <line x1="1182" y1="400" x2="1182" y2="420" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g55" />
+  <rect x="850" y="426" width="664" height="81" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g56" />
+  <text id="t32" x="870" y="459" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨块全基因组回归</text>
+  <text id="t33" x="870" y="488" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">数量性状用岭回归，二分类用 Logistic 岭回归</text>
+  <line x1="1182" y1="511" x2="1182" y2="531" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g59" />
+  <rect x="850" y="537" width="664" height="81" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g60" />
+  <text id="t34" x="870" y="570" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">输出留一染色体预测   ŷ(−c)（LOCO）</text>
+  <text id="t35" x="870" y="599" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">汇总其他染色体的贡献，供扫描第 c 条染色体使用</text>
+  <line x1="1182" y1="622" x2="1182" y2="648" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g63" />
+  <text id="t36" x="850" y="690" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 2   高密度或填充位点检验</text>
+  <rect x="850" y="713" width="664" height="83" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g65" />
+  <text id="t37" x="870" y="746" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">加载第 c 条染色体对应的 LOCO 预测</text>
+  <text id="t38" x="870" y="775" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">数量性状扣除背景预测，二分类作为线性预测量的偏移项</text>
+  <rect x="850" y="815" width="664" height="84" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g68" />
+  <text id="t39" x="870" y="848" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">输出列 LOG10P = −log₁₀(P)</text>
+  <text id="t40" x="870" y="877" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绘制 Manhattan 图或 QQ 图时可直接使用。</text>
+  <line x1="48" y1="972" x2="1552" y2="972" stroke="#DFE7EC" stroke-width="1.5" id="g71" />
+  <text id="t41" x="54" y="1006" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">选型图展示常见场景，不设硬性样本数门槛。先对齐分析样本、预处理、协变量和效应等位基因，再比较引擎结果。</text>
+</svg>

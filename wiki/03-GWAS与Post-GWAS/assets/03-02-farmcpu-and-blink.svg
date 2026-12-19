@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc" data-model="{&quot;n&quot;:100,&quot;models&quot;:[{&quot;name&quot;:&quot;A&quot;,&quot;rss&quot;:100,&quot;k&quot;:1,&quot;fit&quot;:0.0,&quot;penalty&quot;:4.605170185988092,&quot;bic&quot;:4.605170185988092},{&quot;name&quot;:&quot;B&quot;,&quot;rss&quot;:80,&quot;k&quot;:2,&quot;fit&quot;:-22.31435513142097,&quot;penalty&quot;:9.210340371976184,&quot;bic&quot;:-13.104014759444787},{&quot;name&quot;:&quot;C&quot;,&quot;rss&quot;:79,&quot;k&quot;:3,&quot;fit&quot;:-23.572233352106984,&quot;penalty&quot;:13.815510557964275,&quot;bic&quot;:-9.756722794142709}],&quot;minimum_bic_model&quot;:&quot;B&quot;}">
+  <title id="title">FarmCPU 与 BLINK 如何选择背景位点</title>
+  <desc id="desc">固定效应扫描与候选更新反复交替，BIC 在拟合改善和模型复杂度之间取舍。A：两种 pseudo-QTN 更新闭环。B：BIC 的拟合项、惩罚项与总分。教学配图。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1040" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FarmCPU 与 BLINK 如何选择背景位点</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">固定效应扫描与候选更新反复交替，BIC 在拟合改善和模型复杂度之间取舍</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两种 pseudo-QTN 更新闭环</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背景位点回代固定模型，对剩余位点进行条件检验</text>
+  <rect x="812" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BIC 的拟合项、惩罚项与总分</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">n = 100；BIC = n ln(RSS/n) + k ln n，越小越好</text>
+  <text id="t9" x="85" y="285" fill="#527DA6" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FarmCPU</text>
+  <rect x="85" y="310" width="204" height="83" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g19" />
+  <text id="t10" x="105" y="343" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">固定效应扫描</text>
+  <text id="t11" x="105" y="372" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐位点更新 P 值</text>
+  <line x1="293" y1="351" x2="310" y2="351" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g22" />
+  <rect x="315" y="310" width="204" height="83" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g23" />
+  <text id="t12" x="335" y="343" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物理分箱</text>
+  <text id="t13" x="335" y="372" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每箱挑选显著代表</text>
+  <line x1="523" y1="351" x2="540" y2="351" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g26" />
+  <rect x="545" y="310" width="204" height="83" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g27" />
+  <text id="t14" x="565" y="343" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">随机模型择优</text>
+  <text id="t15" x="565" y="372" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">选出 pseudo-QTN</text>
+  <path d="M 647 404 V 431 H 187 V 405" stroke="#527DA6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g30" />
+  <text id="t16" x="417" y="468" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">将更新后的背景位点带入下一轮扫描</text>
+  <text id="t17" x="85" y="543" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BLINK</text>
+  <rect x="85" y="568" width="204" height="83" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g33" />
+  <text id="t18" x="105" y="601" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">固定效应扫描</text>
+  <text id="t19" x="105" y="630" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐位点更新 P 值</text>
+  <line x1="293" y1="609" x2="310" y2="609" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g36" />
+  <rect x="315" y="568" width="204" height="83" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g37" />
+  <text id="t20" x="335" y="601" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按实测 LD 去冗余</text>
+  <text id="t21" x="335" y="630" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按 |r| 阈值过滤候选</text>
+  <line x1="523" y1="609" x2="540" y2="609" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g40" />
+  <rect x="545" y="568" width="204" height="83" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g41" />
+  <text id="t22" x="565" y="601" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">固定效应 BIC 择优</text>
+  <text id="t23" x="565" y="630" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">选出 pseudo-QTN</text>
+  <path d="M 647 662 V 689 H 187 V 663" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g44" />
+  <text id="t24" x="417" y="726" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">将更新后的背景位点带入下一轮扫描</text>
+  <rect x="85" y="809" width="664" height="84" rx="12" fill="#F6F0E3" stroke="#DFE7EC" id="g46" />
+  <text id="t25" x="105" y="842" fill="#806022" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pseudo-QTN 是条件分析的统计代理</text>
+  <text id="t26" x="105" y="871" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">候选位点的因果身份需要独立证据。</text>
+  <text id="t27" x="917" y="336" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">BIC 分值</text>
+  <line x1="917" y1="625.1428571428571" x2="1470" y2="625.1428571428571" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t28" x="902" y="631.1428571428571" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-20</text>
+  <line x1="917" y1="552.047619047619" x2="1470" y2="552.047619047619" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t29" x="902" y="558.047619047619" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-10</text>
+  <line x1="917" y1="478.95238095238096" x2="1470" y2="478.95238095238096" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t30" x="902" y="484.95238095238096" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="917" y1="405.85714285714283" x2="1470" y2="405.85714285714283" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t31" x="902" y="411.85714285714283" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="917" y1="362" x2="917" y2="669" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <line x1="917" y1="669" x2="1470" y2="669" stroke="#596B79" stroke-width="1.5" id="g59" />
+  <text id="t32" x="1193.5" y="734" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="1110.5" y="362" width="166" height="307" rx="0" fill="#E8F2F0" fill-opacity=".55" id="g61" />
+  <line x1="917.0" y1="478.95238095238096" x2="1470.0" y2="478.95238095238096" stroke="#596B79" stroke-width="1.8" id="g62" />
+  <rect x="850" y="279" width="23" height="14" rx="2" fill="#527DA6" id="g63" />
+  <text id="t33" x="883" y="293" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拟合项</text>
+  <rect x="1038" y="279" width="23" height="14" rx="2" fill="#AA853D" id="g65" />
+  <text id="t34" x="1071" y="293" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">惩罚项</text>
+  <line x1="1228" y1="287" x2="1262" y2="287" stroke="#25384B" stroke-width="3.5" id="g67" />
+  <text id="t35" x="1274" y="293" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">BIC 总分</text>
+  <line x1="973.1129032258065" y1="478.95238095238096" x2="1006.1129032258065" y2="478.95238095238096" stroke="#527DA6" stroke-width="3" id="g69" />
+  <rect x="1024.1129032258063" y="445.2907798309918" width="33" height="33.66160112138914" rx="2" fill="#AA853D" id="g70" />
+  <rect x="1151.5" y="478.95238095238096" width="33" height="163.10731012729138" rx="2" fill="#527DA6" id="g71" />
+  <rect x="1202.5" y="411.6291787096026" width="33" height="67.32320224277834" rx="2" fill="#AA853D" id="g72" />
+  <rect x="1329.8870967741937" y="478.95238095238096" width="33" height="172.30180093087722" rx="2" fill="#527DA6" id="g73" />
+  <rect x="1380.8870967741937" y="377.96757758821354" width="33" height="100.98480336416742" rx="2" fill="#AA853D" id="g74" />
+  <path d="M 1015.113,445.291 L 1193.500,574.736 L 1371.887,550.269" stroke="#25384B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g75" />
+  <circle cx="1015.1129032258065" cy="445.2907798309918" r="7" fill="#25384B" stroke="white" stroke-width="2" id="g76" />
+  <text id="t36" x="1015.1129032258065" y="706" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">模型 A</text>
+  <text id="t37" x="1015.1129032258065" y="738" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">RSS = 100   k = 1</text>
+  <text id="t38" x="1015.1129032258065" y="776" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+4.605</text>
+  <circle cx="1193.5" cy="574.7364888368941" r="7" fill="#287F80" stroke="white" stroke-width="2" id="g80" />
+  <text id="t39" x="1193.5" y="706" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">模型 B</text>
+  <text id="t40" x="1193.5" y="738" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">RSS = 80   k = 2</text>
+  <text id="t41" x="1193.5" y="776" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−13.104</text>
+  <circle cx="1371.8870967741937" cy="550.2693785190908" r="7" fill="#25384B" stroke="white" stroke-width="2" id="g84" />
+  <text id="t42" x="1371.8870967741937" y="706" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">模型 C</text>
+  <text id="t43" x="1371.8870967741937" y="738" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">RSS = 79   k = 3</text>
+  <text id="t44" x="1371.8870967741937" y="776" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−9.757</text>
+  <rect x="850" y="809" width="664" height="84" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g88" />
+  <text id="t45" x="870" y="842" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">模型 B 得分最低：−13.104</text>
+  <text id="t46" x="870" y="871" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从 B 到 C：拟合项再降 1.258，惩罚项却增加 4.605。</text>
+  <line x1="48" y1="972" x2="1552" y2="972" stroke="#DFE7EC" stroke-width="1.5" id="g91" />
+  <text id="t47" x="54" y="1006" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">BIC 算例在同一组样本中比较三个候选模型。k 为公式中计入惩罚的参数数，模型 B 在这三者中最优。</text>
+</svg>

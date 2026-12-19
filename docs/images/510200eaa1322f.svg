@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;v3_v4&quot;:{&quot;platform&quot;:&quot;PE250&quot;,&quot;raw_read_length_bp&quot;:250,&quot;primers&quot;:[&quot;341F&quot;,&quot;785R/805R&quot;],&quot;primer_lengths_nt&quot;:[17,21],&quot;max_post_primer_read_lengths_bp&quot;:[233,229],&quot;untrimmed_amplicon_approx_bp&quot;:458,&quot;post_primer_insert_bp&quot;:420,&quot;post_primer_insert_is_representative&quot;:true,&quot;min_overlap_bp&quot;:12,&quot;recommended_overlap_reserve_bp&quot;:[20,40],&quot;overlap_formula&quot;:&quot;forward_retained_bp + reverse_retained_bp - insert_bp&quot;,&quot;assumed_retained_lengths_after_primer_removal&quot;:true,&quot;cases&quot;:[{&quot;trunc_len_bp&quot;:[230,220],&quot;combined_length_bp&quot;:450,&quot;overlap_bp&quot;:30,&quot;gap_bp&quot;:0,&quot;within_read_limits&quot;:true,&quot;passes_min_overlap&quot;:true},{&quot;trunc_len_bp&quot;:[220,190],&quot;combined_length_bp&quot;:410,&quot;overlap_bp&quot;:-10,&quot;gap_bp&quot;:10,&quot;within_read_limits&quot;:true,&quot;passes_min_overlap&quot;:false}],&quot;long_insert_case&quot;:{&quot;insert_bp&quot;:435,&quot;trunc_len_bp&quot;:[230,220],&quot;overlap_bp&quot;:15,&quot;passes_min_overlap&quot;:true},&quot;short_v4&quot;:{&quot;insert_approx_bp&quot;:253,&quot;platforms&quot;:[&quot;PE150&quot;,&quot;PE250&quot;]}},&quot;its&quot;:{&quot;length_range_bp&quot;:[200,600],&quot;upper_bound_can_be_exceeded&quot;:true,&quot;fixed_truncation&quot;:false,&quot;trunc_len_bp&quot;:[0,0],&quot;trunc_q&quot;:2,&quot;min_len_bp&quot;:50,&quot;short_fragment_example&quot;:{&quot;length_bp&quot;:200,&quot;fixed_forward_trunc_len_bp&quot;:230,&quot;would_be_discarded&quot;:true},&quot;primer_trimming&quot;:&quot;cutadapt, including reverse-complement primers on read-through&quot;,&quot;over_merge_limit&quot;:&quot;evaluate a single-end fallback&quot;}}">
+  <title id="title">双端拼接先算重叠：16S 与 ITS 的截长边界</title>
+  <desc id="desc">用去引物之后的扩增子长度；保留读长之和减去插入长度，才是几何重叠。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">双端拼接先算重叠：16S 与 ITS 的截长边界</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用去引物之后的扩增子长度；保留读长之和减去插入长度，才是几何重叠。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="425" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="425" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PE250 · 16S V3–V4（341F+785R/805R）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">代表性去引物后插入为 420 bp；剪去 17 / 21 nt 引物后，R1 / R2 最多保留 233 / 229 bp。</text>
+  <text id="t6" x="81" y="294" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">满足重叠</text>
+  <text id="t7" x="81" y="327" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">truncLen = [230, 220]</text>
+  <rect x="767.0" y="275" width="66.0" height="85" rx="0" fill="#E8F3F0" id="g14" />
+  <line x1="327" y1="315" x2="1251.0" y2="315" stroke="#596B79" stroke-width="1.5" id="g15" />
+  <line x1="327" y1="307" x2="327" y2="323" stroke="#596B79" stroke-width="1.5" id="g16" />
+  <line x1="1251.0" y1="307" x2="1251.0" y2="323" stroke="#596B79" stroke-width="1.5" id="g17" />
+  <line x1="327" y1="288" x2="833.0" y2="288" stroke="#527DA6" stroke-width="4" marker-end="url(#arrow)" id="g18" />
+  <line x1="1251.0" y1="342" x2="767.0" y2="342" stroke="#287F80" stroke-width="4" marker-end="url(#arrow)" id="g19" />
+  <text id="t8" x="580.0" y="282" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R1 · 230 bp</text>
+  <text id="t9" x="1009.0" y="368" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R2 · 220 bp</text>
+  <text id="t10" x="1282" y="303" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">+30 bp</text>
+  <text id="t11" x="1282" y="334" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">450 − 420 bp</text>
+  <text id="t12" x="81" y="433" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无法拼接</text>
+  <text id="t13" x="81" y="466" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">truncLen = [220, 190]</text>
+  <rect x="811.0" y="414" width="22.0" height="85" rx="0" fill="#F7ECE8" id="g26" />
+  <line x1="327" y1="454" x2="1251.0" y2="454" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <line x1="327" y1="446" x2="327" y2="462" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <line x1="1251.0" y1="446" x2="1251.0" y2="462" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <line x1="327" y1="427" x2="811.0" y2="427" stroke="#527DA6" stroke-width="4" marker-end="url(#arrow)" id="g30" />
+  <line x1="1251.0" y1="481" x2="833.0" y2="481" stroke="#287F80" stroke-width="4" marker-end="url(#arrow)" id="g31" />
+  <text id="t14" x="569.0" y="421" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R1 · 220 bp</text>
+  <text id="t15" x="1042.0" y="507" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R2 · 190 bp</text>
+  <text id="t16" x="1282" y="442" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">−10 bp</text>
+  <text id="t17" x="1282" y="473" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">410 &lt; 420 bp</text>
+  <text id="t18" x="85" y="555" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">默认 minOverlap = 12 bp；建议预留 20–40 bp。若去引物后插入长达 435 bp，450 bp 合计读长仍有 +15 bp 重叠。</text>
+  <rect x="48" y="611" width="1504" height="223" rx="19" fill="#ECF1F3" id="g37" />
+  <rect x="48" y="607" width="1504" height="223" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g38" />
+  <rect x="70" y="629" width="34" height="34" rx="9" fill="#25384B" id="g39" />
+  <text id="t19" x="87" y="654" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t20" x="120" y="654" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">真菌 ITS / ITS1 / ITS2 · 保留变长信息</text>
+  <text id="t21" x="72" y="689" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">天然长度可从 200 bp 到 600+ bp。短片段可能读穿；固定截长会删除不够长的读段。</text>
+  <rect x="81" y="708" width="464" height="96" rx="12" fill="#EBF1F7" id="g43" />
+  <text id="t22" x="101" y="741" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">① 双端去引物</text>
+  <text id="t23" x="101" y="773" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">cutadapt 同时处理读穿的反向互补尾端。</text>
+  <rect x="568" y="708" width="464" height="96" rx="12" fill="#E8F3F0" id="g46" />
+  <text id="t24" x="588" y="741" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">② 不设固定截长</text>
+  <text id="t25" x="588" y="773" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">truncLen = (0, 0)，truncQ = 2，minLen = 50。</text>
+  <rect x="1055" y="708" width="464" height="96" rx="12" fill="#F6F0E3" id="g49" />
+  <text id="t26" x="1075" y="741" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">③ 检查不可合并片段</text>
+  <text id="t27" x="1075" y="773" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">超出双端覆盖极限时，审慎采用单端回退。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t28" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">截长指去引物后保留的读长。实跑应核对插入长度分布、实际可保留的读长与双端质量。</text>
+</svg>

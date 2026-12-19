@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;kraken2&quot;:{&quot;nucleotide_kmer_bp&quot;:35,&quot;nucleotide_minimizer_bp&quot;:31,&quot;example_read_length_bp&quot;:150,&quot;default_confidence&quot;:0.0,&quot;chapter_confidence_example&quot;:0.1,&quot;chapter_confidence_range&quot;:[0.05,0.15],&quot;lca_example&quot;:{&quot;shared_by&quot;:[&quot;species A&quot;,&quot;species B&quot;],&quot;lca&quot;:&quot;genus G&quot;},&quot;chapter_cross_genus_example&quot;:{&quot;shared_by&quot;:[&quot;Escherichia coli&quot;,&quot;Shigella flexneri&quot;],&quot;lca_depends_on_database_taxonomy&quot;:true}},&quot;bracken&quot;:{&quot;schematic&quot;:true,&quot;taxa&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;level&quot;:&quot;species&quot;,&quot;distribution_read_length_bp&quot;:150,&quot;classification_likelihood_source&quot;:&quot;same Kraken2 k-mer database at the sample read length&quot;,&quot;species_abundance_prior_source&quot;:&quot;sample direct counts corrected by direct classification rates&quot;,&quot;direct_species_reads&quot;:[80,40],&quot;genus_unassigned_to_species_reads&quot;:60,&quot;p_direct_given_species&quot;:[0.8,0.5],&quot;p_genus_given_species&quot;:[0.2,0.5],&quot;prior_weight_counts&quot;:[100,80],&quot;prior&quot;:[&quot;5/9&quot;,&quot;4/9&quot;],&quot;posterior_species_given_genus&quot;:[&quot;1/3&quot;,&quot;2/3&quot;],&quot;redistributed_reads&quot;:[20,40],&quot;estimated_species_reads&quot;:[100,80],&quot;total_reads&quot;:180}}">
+  <title id="title">从 k-mer 的最低共同祖先到物种读数重估</title>
+  <desc id="desc">Kraken2 用多个窗口的命中证据分类；Bracken 在读数层面重估，不给每条共享读段强行指定物种。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从 k-mer 的最低共同祖先到物种读数重估</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Kraken2 用多个窗口的命中证据分类；Bracken 在读数层面重估，不给每条共享读段强行指定物种。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="672" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="672" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Kraken2 · 共享命中上移到 LCA</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以同一属 G 的物种 A / B 为例；窗口与树不按实际尺度</text>
+  <rect x="812" y="162" width="740" height="672" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="672" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Bracken · 估计属级读数来自谁</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用同一 Kraken2 k-mer 库，按样本读长估计各物种的分类似然</text>
+  <text id="t9" x="86" y="282" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">150 bp read → 重叠 35-mer 窗口</text>
+  <rect x="98" y="305" width="635" height="13" rx="5" fill="#DFE7EC" id="g19" />
+  <rect x="101" y="335" width="165" height="17" rx="4" fill="#EBF1F7" stroke="#527DA6" id="g20" />
+  <rect x="112" y="339" width="140" height="9" rx="3" fill="#287F80" id="g21" />
+  <rect x="157" y="360" width="165" height="17" rx="4" fill="#EBF1F7" stroke="#527DA6" id="g22" />
+  <rect x="171" y="364" width="140" height="9" rx="3" fill="#287F80" id="g23" />
+  <rect x="213" y="385" width="165" height="17" rx="4" fill="#EBF1F7" stroke="#527DA6" id="g24" />
+  <rect x="230" y="389" width="140" height="9" rx="3" fill="#287F80" id="g25" />
+  <text id="t10" x="430" y="381" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">31-mer minimizer → 查哈希表</text>
+  <line x1="421" y1="411" x2="421" y2="451" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g27" />
+  <rect x="274" y="460" width="294" height="62" rx="12" fill="#F6F0E3" id="g28" />
+  <text id="t11" x="294" y="493" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">属 G · 共享命中的 LCA</text>
+  <path d="M 421.000,522.000 L 421.000,561.000 L 220.000,561.000 L 220.000,593.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g30" />
+  <path d="M 421.000,522.000 L 421.000,561.000 L 622.000,561.000 L 622.000,593.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g31" />
+  <rect x="88" y="593" width="264" height="83" rx="12" fill="#EBF1F7" id="g32" />
+  <text id="t12" x="108" y="626" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物种 A</text>
+  <text id="t13" x="108" y="658" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">物种特有命中</text>
+  <rect x="490" y="593" width="264" height="83" rx="12" fill="#E8F3F0" id="g35" />
+  <text id="t14" x="510" y="626" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物种 B</text>
+  <text id="t15" x="510" y="658" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">物种特有命中</text>
+  <text id="t16" x="87" y="731" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若一条 read 缺少足够的种级证据，可停在属 G。</text>
+  <text id="t17" x="87" y="778" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">confidence：默认 0.0；正文示例用 0.10（常试 0.05–0.15）。</text>
+  <text id="t18" x="848" y="286" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Kraken2 直接计数：A 80，B 40，属 G 60 条</text>
+  <rect x="847" y="312" width="671" height="44" rx="5" fill="#EBF1F7" id="g41" />
+  <text id="t19" x="990.0" y="341.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">来自该种的读段</text>
+  <text id="t20" x="1229.0" y="341.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">物种 A</text>
+  <text id="t21" x="1421.5" y="341.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">物种 B</text>
+  <rect x="847" y="358" width="671" height="44" rx="5" fill="#F2F6F7" id="g45" />
+  <text id="t22" x="990.0" y="387.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P(直达该种 | 来自该种)</text>
+  <text id="t23" x="1229.0" y="387.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">80%</text>
+  <text id="t24" x="1421.5" y="387.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50%</text>
+  <rect x="847" y="404" width="671" height="44" rx="5" fill="#FAFCFC" id="g49" />
+  <text id="t25" x="990.0" y="433.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P(停在 G | 来自该种)</text>
+  <text id="t26" x="1229.0" y="433.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20%</text>
+  <text id="t27" x="1421.5" y="433.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50%</text>
+  <rect x="847" y="450" width="671" height="44" rx="5" fill="#F2F6F7" id="g53" />
+  <text id="t28" x="990.0" y="479.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">样本先验 ∝ 直接计数 / 直达率</text>
+  <text id="t29" x="1229.0" y="479.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <text id="t30" x="1421.5" y="479.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">80</text>
+  <text id="t31" x="849" y="537" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">P(物种 | G) ∝ P(G | 物种) × P(物种)</text>
+  <text id="t32" x="849" y="577" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">后验权重 A 为 1/3，B 为 2/3；按权重分配 60 条属级读段。</text>
+  <rect x="848" y="624" width="326" height="113" rx="12" fill="#EBF1F7" id="g59" />
+  <text id="t33" x="868" y="657" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A · 100 条估计读数</text>
+  <text id="t34" x="868" y="689" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">80 直接 + 20 重分配</text>
+  <rect x="1190" y="624" width="326" height="113" rx="12" fill="#E8F3F0" id="g62" />
+  <text id="t35" x="1210" y="657" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B · 80 条估计读数</text>
+  <text id="t36" x="1210" y="689" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">40 直接 + 40 重分配</text>
+  <text id="t37" x="849" y="783" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">总数守恒：180 条；估计受数据库、读长与分类误差影响。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">库提供分类似然 P(G | 物种) 等，样本计数估计物种先验，两者共同给出 P(物种 | G)。右图为两物种教学算例。</text>
+</svg>

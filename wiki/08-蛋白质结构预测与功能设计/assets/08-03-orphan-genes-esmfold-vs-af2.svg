@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="899" viewBox="0 0 1600 899" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;qualitative trend and throughput workflow&quot;,&quot;reference&quot;:&quot;10.1126/science.ade2574&quot;,&quot;precision_plot&quot;:{&quot;schematic&quot;:true,&quot;x_axis&quot;:&quot;available MSA effective depth&quot;,&quot;x_transform&quot;:&quot;log10 of positive depth including the query&quot;,&quot;no_additional_homologs_depth&quot;:1,&quot;display_tick_labels&quot;:[&quot;仅查询/无额外同源 (MSA=1)&quot;,&quot;10&quot;,&quot;100&quot;,&quot;1,000+&quot;],&quot;depth_ticks&quot;:[1,10,100,1000],&quot;y_units&quot;:null,&quot;esmfold_input_msa&quot;:false,&quot;shallow_advantage&quot;:&quot;ESMFold can outperform AF2&quot;,&quot;deep_advantage&quot;:&quot;AF2 with a deep MSA&quot;},&quot;workflow&quot;:[&quot;single sequence&quot;,&quot;ESMFold GPU screening&quot;,&quot;AF2/AF3 review of shortlisted targets&quot;],&quot;approximate_speed_order_range&quot;:[1,2],&quot;speed_baseline&quot;:&quot;AF2 pipeline including MSA search&quot;,&quot;oom_warning&quot;:{&quot;sequence_length_aa_gt&quot;:1500,&quot;hardware_and_settings_dependent&quot;:true}}">
+  <title id="title">MSA 深度影响单序列折叠与 AlphaFold2 的取舍</title>
+  <desc id="desc">同源序列稀少时，单序列语言模型提供隐式约束。深 MSA 可提高 AlphaFold2 的精度上限。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="899" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MSA 深度影响单序列折叠与 AlphaFold2 的取舍</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同源序列稀少时，单序列语言模型提供隐式约束。深 MSA 可提高 AlphaFold2 的精度上限。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="639" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="639" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">预测精度随 MSA 深度的变化</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定性趋势示意，纵轴不对应实测 GDT 或 TM-score</text>
+  <rect x="812" y="162" width="740" height="639" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="639" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GPU 初筛与关键靶标复核</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按吞吐量与证据需求分配算力</text>
+  <line x1="88" y1="274" x2="115" y2="274" stroke="#287F80" stroke-width="3.5" id="g18" />
+  <text id="t9" x="126" y="280" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ESMFold · 单序列输入</text>
+  <line x1="405" y1="274" x2="432" y2="274" stroke="#527DA6" stroke-width="3.5" stroke-dasharray="9 6" id="g20" />
+  <text id="t10" x="443" y="280" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AlphaFold2 · MSA 驱动</text>
+  <rect x="139" y="338" width="116.19757832629676" height="267" rx="0" fill="#E8F3F0" id="g22" />
+  <line x1="139" y1="605" x2="139" y2="338" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g23" />
+  <line x1="139" y1="605" x2="718" y2="605" stroke="#596B79" stroke-width="1.5" id="g24" />
+  <text id="t11" x="94" y="326" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对预测精度</text>
+  <line x1="139.0" y1="605" x2="139.0" y2="612" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t12" x="85" y="636" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅查询/无额外同源 (MSA=1)</text>
+  <line x1="332.0" y1="605" x2="332.0" y2="612" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t13" x="332.0" y="636" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="525.0" y1="605" x2="525.0" y2="612" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t14" x="525.0" y="636" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="718.0" y1="605" x2="718.0" y2="612" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t15" x="718.0" y="636" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1,000+</text>
+  <text id="t16" x="429" y="674" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">可用 MSA 有效深度（对数刻度）</text>
+  <line x1="139.0" y1="444.8" x2="718.0" y2="444.8" stroke="#287F80" stroke-width="4" id="g35" />
+  <path d="M 139.000,547.781 L 143.825,547.490 L 148.650,547.178 L 153.475,546.842 L 158.300,546.482 L 163.125,546.095 L 167.950,545.680 L 172.775,545.234 L 177.600,544.757 L 182.425,544.245 L 187.250,543.696 L 192.075,543.108 L 196.900,542.479 L 201.725,541.806 L 206.550,541.086 L 211.375,540.317 L 216.200,539.495 L 221.025,538.618 L 225.850,537.682 L 230.675,536.684 L 235.500,535.622 L 240.325,534.492 L 245.150,533.290 L 249.975,532.013 L 254.800,530.658 L 259.625,529.223 L 264.450,527.703 L 269.275,526.095 L 274.100,524.398 L 278.925,522.608 L 283.750,520.723 L 288.575,518.741 L 293.400,516.660 L 298.225,514.480 L 303.050,512.198 L 307.875,509.815 L 312.700,507.332 L 317.525,504.748 L 322.350,502.066 L 327.175,499.288 L 332.000,496.417 L 336.825,493.456 L 341.650,490.410 L 346.475,487.285 L 351.300,484.085 L 356.125,480.818 L 360.950,477.491 L 365.775,474.112 L 370.600,470.690 L 375.425,467.233 L 380.250,463.750 L 385.075,460.252 L 389.900,456.748 L 394.725,453.248 L 399.550,449.762 L 404.375,446.299 L 409.200,442.869 L 414.025,439.481 L 418.850,436.143 L 423.675,432.863 L 428.500,429.650 L 433.325,426.509 L 438.150,423.446 L 442.975,420.468 L 447.800,417.579 L 452.625,414.782 L 457.450,412.080 L 462.275,409.477 L 467.100,406.973 L 471.925,404.570 L 476.750,402.269 L 481.575,400.068 L 486.400,397.967 L 491.225,395.965 L 496.050,394.061 L 500.875,392.252 L 505.700,390.537 L 510.525,388.912 L 515.350,387.374 L 520.175,385.922 L 525.000,384.552 L 529.825,383.260 L 534.650,382.043 L 539.475,380.898 L 544.300,379.823 L 549.125,378.813 L 553.950,377.865 L 558.775,376.976 L 563.600,376.143 L 568.425,375.364 L 573.250,374.634 L 578.075,373.952 L 582.900,373.314 L 587.725,372.718 L 592.550,372.162 L 597.375,371.643 L 602.200,371.159 L 607.025,370.707 L 611.850,370.286 L 616.675,369.893 L 621.500,369.528 L 626.325,369.187 L 631.150,368.870 L 635.975,368.575 L 640.800,368.301 L 645.625,368.045 L 650.450,367.807 L 655.275,367.586 L 660.100,367.381 L 664.925,367.190 L 669.750,367.012 L 674.575,366.847 L 679.400,366.693 L 684.225,366.551 L 689.050,366.418 L 693.875,366.295 L 698.700,366.181 L 703.525,366.075 L 708.350,365.976 L 713.175,365.884 L 718.000,365.799" stroke="#527DA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6" id="g36" />
+  <text id="t17" x="155" y="414" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">孤儿区</text>
+  <text id="t18" x="706" y="354" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">深 MSA 区</text>
+  <rect x="85" y="700" width="669" height="77" rx="12" fill="#E8F3F0" id="g39" />
+  <text id="t19" x="105" y="733" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MSA 仅含查询时，ESMFold 可反超单序列 AF2</text>
+  <text id="t20" x="105" y="765" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">例如宏基因组或病毒来源的孤儿蛋白。</text>
+  <rect x="850" y="264" width="665" height="90" rx="12" fill="#EBF1F7" id="g42" />
+  <text id="t21" x="870" y="297" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单条氨基酸序列</text>
+  <text id="t22" x="870" y="329" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跳过 HHblits / MMseqs2 同源搜索和 MSA 构建。</text>
+  <line x1="1182" y1="360" x2="1182" y2="379" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g45" />
+  <rect x="850" y="386" width="665" height="110" rx="12" fill="#E8F3F0" id="g46" />
+  <text id="t23" x="870" y="419" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ESMFold 在 GPU 上批量预测骨架</text>
+  <text id="t24" x="870" y="451" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ESM-2 表征 → Folding Trunk → 原子级结构。</text>
+  <text id="t25" x="870" y="481" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">较含 MSA 搜索的 AF2 全流程快约 1–2 个数量级。</text>
+  <line x1="1182" y1="502" x2="1182" y2="521" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g50" />
+  <rect x="850" y="528" width="665" height="99" rx="12" fill="#EBF1F7" id="g51" />
+  <text id="t26" x="870" y="561" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AF2 / AF3 精修并复核关键靶标</text>
+  <text id="t27" x="870" y="593" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">海量骨架先粗筛，再复核候选。深 MSA 可用时优先利用同源约束。</text>
+  <rect x="850" y="669" width="665" height="108" rx="12" fill="#F7ECE8" id="g54" />
+  <text id="t28" x="870" y="702" fill="#8F493D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">长链显存警示 · &gt; 1,500 aa</text>
+  <text id="t29" x="870" y="734" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可能显存耗尽（OOM），具体取决于硬件与推理设置。</text>
+  <line x1="48" y1="831" x2="1552" y2="831" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t30" x="54" y="865" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MSA 深度计入查询序列；无额外同源时深度为 1。折叠精度与推理加速均受输入和设置影响。</text>
+</svg>

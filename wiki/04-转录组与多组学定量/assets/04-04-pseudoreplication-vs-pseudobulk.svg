@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;donors&quot;:[{&quot;id&quot;:&quot;A1&quot;,&quot;cells&quot;:100,&quot;mean&quot;:1},{&quot;id&quot;:&quot;A2&quot;,&quot;cells&quot;:10,&quot;mean&quot;:9},{&quot;id&quot;:&quot;B1&quot;,&quot;cells&quot;:100,&quot;mean&quot;:4},{&quot;id&quot;:&quot;B2&quot;,&quot;cells&quot;:10,&quot;mean&quot;:6}],&quot;cells_per_condition&quot;:[110,110],&quot;independent_donors_per_condition&quot;:[2,2],&quot;pooled_means&quot;:[1.7272727272727273,4.181818181818182],&quot;donor_equal_means&quot;:[5,5],&quot;pooled_fold&quot;:2.4210526315789473,&quot;raw_integer_umi&quot;:true}">
+  <title id="title">伪重复｜细胞数失衡可制造表观表达差异</title>
+  <desc id="desc">同一供体内的细胞共享背景；条件分配与生物重复都在供体层级。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">伪重复｜细胞数失衡可制造表观表达差异</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一供体内的细胞共享背景；条件分配与生物重复都在供体层级</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">四名供体，同一细胞类型</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">柱高为供体内细胞基因均值；n 为捕获细胞数</text>
+  <rect x="812" y="162" width="740" height="740" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="740" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pseudobulk｜按供体和细胞类型求和</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每名有该类型表达观测的供体对应计数矩阵的一列</text>
+  <text id="t9" x="143" y="285" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因表达均值</text>
+  <line x1="143" y1="564.0" x2="721" y2="564.0" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="128" y="570.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="143" y1="516.2641509433962" x2="721" y2="516.2641509433962" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="128" y="522.2641509433962" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="143" y1="468.52830188679246" x2="721" y2="468.52830188679246" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="128" y="474.52830188679246" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">4</text>
+  <line x1="143" y1="420.79245283018867" x2="721" y2="420.79245283018867" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="128" y="426.79245283018867" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">6</text>
+  <line x1="143" y1="373.0566037735849" x2="721" y2="373.0566037735849" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="128" y="379.0566037735849" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8</text>
+  <line x1="143" y1="325.3207547169811" x2="721" y2="325.3207547169811" stroke="#DFE7EC" stroke-width="1.5" id="g29" />
+  <text id="t15" x="128" y="331.3207547169811" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="143" y1="311" x2="143" y2="564" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <line x1="143" y1="564" x2="721" y2="564" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <rect x="194.57142857142858" y="540.1320754716982" width="62" height="23.86792452830184" rx="0" fill="#527DA6" id="g34" />
+  <circle cx="225.57142857142858" cy="540.1320754716982" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g35" />
+  <text id="t17" x="271.57142857142856" y="532.1320754716982" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t18" x="225.57142857142858" y="591" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A1</text>
+  <text id="t19" x="225.57142857142858" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n = 100</text>
+  <rect x="332.19047619047626" y="349.18867924528297" width="62" height="214.81132075471703" rx="0" fill="#527DA6" id="g39" />
+  <circle cx="363.19047619047626" cy="349.18867924528297" r="6" fill="#527DA6" stroke="white" stroke-width="1" id="g40" />
+  <text id="t20" x="409.19047619047626" y="341.18867924528297" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">9</text>
+  <text id="t21" x="363.19047619047626" y="591" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A2</text>
+  <text id="t22" x="363.19047619047626" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n = 10</text>
+  <rect x="469.80952380952385" y="468.52830188679246" width="62" height="95.47169811320754" rx="0" fill="#287F80" id="g44" />
+  <rect x="494.80952380952385" y="462.52830188679246" width="12" height="12" rx="0" fill="#287F80" stroke="white" stroke-width="1" id="g45" />
+  <text id="t23" x="546.8095238095239" y="460.52830188679246" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <text id="t24" x="500.80952380952385" y="591" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B1</text>
+  <text id="t25" x="500.80952380952385" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n = 100</text>
+  <rect x="607.4285714285716" y="420.79245283018867" width="62" height="143.20754716981133" rx="0" fill="#287F80" id="g49" />
+  <rect x="632.4285714285716" y="414.79245283018867" width="12" height="12" rx="0" fill="#287F80" stroke="white" stroke-width="1" id="g50" />
+  <text id="t26" x="684.4285714285716" y="412.79245283018867" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">6</text>
+  <text id="t27" x="638.4285714285716" y="591" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B2</text>
+  <text id="t28" x="638.4285714285716" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">n = 10</text>
+  <text id="t29" x="294.3809523809524" y="642" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">对照 A</text>
+  <text id="t30" x="569.6190476190477" y="642" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">处理 B</text>
+  <rect x="86" y="661" width="664" height="86" rx="12" fill="#F7ECE8" id="g56" />
+  <text id="t31" x="105" y="693" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">细胞混池   1.73 vs 4.18   ｜   表观 2.42×</text>
+  <text id="t32" x="105" y="723" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按细胞数加权，捕获 100 颗的 A1／B1 主导组均值。</text>
+  <rect x="86" y="763" width="664" height="86" rx="12" fill="#E8F3F0" id="g59" />
+  <text id="t33" x="105" y="795" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">供体等权   5.00 vs 5.00   ｜   本例均值相同</text>
+  <text id="t34" x="105" y="825" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每组有 2 名独立供体；相同均值是描述性结果。</text>
+  <rect x="850" y="266" width="664" height="80" rx="12" fill="#EBF1F7" id="g62" />
+  <text id="t35" x="869" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">选定细胞类型 t，按供体 i 分组</text>
+  <text id="t36" x="869" y="328" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输入为基因 × 细胞的原始整数 UMI 计数</text>
+  <rect x="850" y="377" width="664" height="80" rx="12" fill="#E8F3F0" id="g65" />
+  <text id="t37" x="869" y="411" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">K<tspan baseline-shift="sub" font-size="68%">gi</tspan>
+    <tspan baseline-shift="super" font-size="68%">(t)</tspan> = Σ<tspan baseline-shift="sub" font-size="68%">c ∈ (i, t)</tspan> K<tspan baseline-shift="sub" font-size="68%">gic</tspan>
+  </text>
+  <text id="t38" x="869" y="439" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对属于供体 i、且细胞类型为 t 的所有细胞求和</text>
+  <rect x="850" y="488" width="664" height="80" rx="12" fill="#EBF1F7" id="g68" />
+  <text id="t39" x="869" y="520" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DESeq2 / edgeR-LRT</text>
+  <text id="t40" x="869" y="550" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基因 × 供体计数矩阵，以批次和条件构建设计</text>
+  <line x1="1182" y1="350" x2="1182" y2="372" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g71" />
+  <line x1="1182" y1="461" x2="1182" y2="483" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g72" />
+  <rect x="850" y="623" width="664" height="226" rx="12" fill="#F7ECE8" id="g73" />
+  <text id="t41" x="870" y="658" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三条推断边界</text>
+  <text id="t42" x="870" y="704" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">① 禁止对 log1p(CP10K) 矩阵取均值替代计数求和。</text>
+  <text id="t43" x="870" y="749" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">② 未捕获类型 t 的供体无该类型表达观测，禁止填 0。</text>
+  <text id="t44" x="870" y="794" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">③ 禁止用同一表达数据聚类后检验证实该簇（Double Dipping）。</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g78" />
+  <text id="t45" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左图供体等权均值用于说明加权偏差；右图伪批量以原始 UMI 求和并重新建模。2.42× 是表观效应，算例没有进行显著性检验。</text>
+</svg>

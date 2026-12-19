@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;spatialdata&quot;:{&quot;format&quot;:&quot;OME-NGFF Zarr&quot;,&quot;elements&quot;:[&quot;images&quot;,&quot;labels&quot;,&quot;points&quot;,&quot;shapes&quot;,&quot;tables&quot;],&quot;check_axes_and_scale&quot;:true},&quot;cohort_pseudoreplication_example&quot;:{&quot;patients&quot;:6,&quot;slides_per_patient&quot;:2,&quot;spots_per_slide&quot;:1000,&quot;total_spot_observations&quot;:12000,&quot;true_independent_n&quot;:6},&quot;valid_strategies&quot;:[&quot;patient-grouped cross-validation&quot;,&quot;patient-by-cell-type/niche pseudobulk&quot;,&quot;hierarchical mixed-effects model with Patient_ID random intercept&quot;]}">
+  <title id="title">SpatialData (OME-NGFF Zarr) 多模态容器与患者级临床统计防线</title>
+  <desc id="desc">SpatialData 借仿射变换统一图像/点/掩膜/表坐标；队列假设检验的独立样本数永远看患者人数而非万级 Spot。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpatialData (OME-NGFF Zarr) 多模态容器与患者级临床统计防线</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SpatialData 借仿射变换统一图像/点/掩膜/表坐标；队列假设检验的独立样本数永远看患者人数而非万级 Spot</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SpatialData（Marconato 等, Nat Methods 2025）容器底座</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Zarr / OME-NGFF 承载五大异构元素与跨尺度坐标转换</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床转化终极护栏：严防 Spot 与切片级伪重复！</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">6 名患者 × 2 张切片 × 1,000 Spot = 12,000 观测，真实 n 仅等于 6</text>
+  <rect x="78" y="266" width="678" height="46" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="138.0" y="294.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Zarr 容器槽位</text>
+  <text id="t10" x="331.0" y="294.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">承载的多模态物理实体</text>
+  <text id="t11" x="610.0" y="294.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">工程配准防错核查要点</text>
+  <rect x="78" y="314" width="678" height="46" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="138.0" y="342.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">images</text>
+  <text id="t13" x="331.0" y="342.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">H&amp;E WSI / CODEX 金字塔</text>
+  <text id="t14" x="610.0" y="342.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">查 (c, y, x) 轴序与金字塔尺度</text>
+  <rect x="78" y="362" width="678" height="46" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="138.0" y="390.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">labels</text>
+  <text id="t16" x="331.0" y="390.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Cellpose/Baysor 整数细胞掩码</text>
+  <text id="t17" x="610.0" y="390.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">整型 ID 与 table.obs 一一映射</text>
+  <rect x="78" y="410" width="678" height="46" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="138.0" y="438.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">points</text>
+  <text id="t19" x="331.0" y="438.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Xenium/MERSCOPE 单分子点</text>
+  <text id="t20" x="610.0" y="438.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">核查空间坐标单位与转换方向</text>
+  <rect x="78" y="458" width="678" height="46" rx="5" fill="#FAFCFC" id="g34" />
+  <text id="t21" x="138.0" y="486.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">shapes</text>
+  <text id="t22" x="331.0" y="486.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Visium 圆点或分区多边形</text>
+  <text id="t23" x="610.0" y="486.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">对齐圆形半径与原点坐标系</text>
+  <rect x="78" y="506" width="678" height="46" rx="5" fill="#E8F3F0" id="g38" />
+  <text id="t24" x="138.0" y="534.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">tables</text>
+  <text id="t25" x="331.0" y="534.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">AnnData 基因/蛋白/代谢矩阵</text>
+  <text id="t26" x="610.0" y="534.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">经 region_key 与 instance_key 挂载</text>
+  <rect x="78" y="570" width="678" height="244" rx="12" fill="#E8F3F0" id="g42" />
+  <text id="t27" x="98" y="602" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">显式全局对齐检查（SpatialData Transformations）</text>
+  <text id="t28" x="98" y="630" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• get_transformation(elem, to_coordinate_system="global") 查缩放或</text>
+  <text id="t29" x="98" y="656" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仿射矩阵；</text>
+  <text id="t30" x="98" y="682" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• transform_to_coordinate_system("global")：切忌默认原点重合，</text>
+  <text id="t31" x="98" y="708" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  图像数组轴 (y, x) 与坐标散点 (x, y) 颠倒是跨模态配准翻转最常见隐形 Bug</text>
+  <text id="t32" x="98" y="734" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">。</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#EBF1F7" id="g49" />
+  <text id="t33" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床队列嵌套结构真实数字对照</text>
+  <text id="t34" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">队列：6 位独立患者（例如 3 例有效 vs 3 例耐药）× 每人 2 张切片 × 每片 1,</text>
+  <text id="t35" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">000 Spot</text>
+  <text id="t36" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">表面矩阵行数 = 6 × 2 × 1,000 = 12,000 个 Spot 观测！</text>
+  <rect x="842" y="462" width="330" height="178" rx="12" fill="#F7ECE8" id="g54" />
+  <text id="t37" x="862" y="494" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">错把 n=12,000 当独立样本</text>
+  <text id="t38" x="862" y="522" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 错拿 Spot-level 跑统计或随机划分 CV</text>
+  <text id="t39" x="862" y="548" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t40" x="862" y="574" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 同人高相关刷出 p=10⁻⁵⁰、幻觉</text>
+  <text id="t41" x="862" y="600" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AUC=0.98，上线测试即崩！</text>
+  <rect x="1190" y="462" width="330" height="178" rx="12" fill="#E8F3F0" id="g60" />
+  <text id="t42" x="1210" y="494" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">合规：n=6 患者级独立口径</text>
+  <text id="t43" x="1210" y="522" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 按 Patient_ID 分组划分交叉验证（严</text>
+  <text id="t44" x="1210" y="548" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">防泄漏）；</text>
+  <text id="t45" x="1210" y="574" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 聚合患者×微生态 Pseudobulk 或建嵌</text>
+  <text id="t46" x="1210" y="600" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">套随机效应混合模型。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F6F0E3" id="g66" />
+  <text id="t47" x="862" y="692" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">总结审稿铁律：样本量取决于独立人头，而非 Spot 数量</text>
+  <text id="t48" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">增加切片与提高空间分辨率扩充单人微区精度，绝不能代替扩大真实独立患者数</text>
+  <text id="t49" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g70" />
+  <text id="t50" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">防伪重复原理见 Zimmerman et al., Nat Commun 2021 与 Squair et al., Nat Commun 2021；专题十全链路闭环完成。</text>
+</svg>

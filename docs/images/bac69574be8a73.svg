@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc" data-model="{&quot;variances&quot;:[1,1],&quot;genotype_norm_sq&quot;:100,&quot;comparisons&quot;:[{&quot;background&quot;:&quot;全基因组 GRM&quot;,&quot;kappa&quot;:4,&quot;info&quot;:20.0,&quot;se&quot;:0.22360679774997896},{&quot;background&quot;:&quot;LOCO 背景 GRM&quot;,&quot;kappa&quot;:1,&quot;info&quot;:50.0,&quot;se&quot;:0.1414213562373095}],&quot;total_markers&quot;:1000,&quot;removed_markers&quot;:100,&quot;retained_markers&quot;:900}">
+  <title id="title">LOCO 释放被近端背景吸收的检验信息</title>
+  <desc id="desc">扫描第 c 条染色体时，背景 GRM 由其余染色体的标记构建。A：同一基因型方向上的信息量。B：按标记数加权重建背景 GRM。教学配图。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1040" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LOCO 释放被近端背景吸收的检验信息</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">扫描第 c 条染色体时，背景 GRM 由其余染色体的标记构建</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一基因型方向上的信息量</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">固定 σg² = σₑ² = 1，gᵀg = 100；g 与协变量正交</text>
+  <rect x="812" y="162" width="740" height="767" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="767" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按标记数加权重建背景 GRM</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一批样本、相同的标记标准化与按位点平均方式</text>
+  <text id="t9" x="85" y="295" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Info = gᵀV⁻¹g = 100 / (κ + 1)</text>
+  <text id="t10" x="270" y="370" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">κ 为待检方向上的 GRM 特征值</text>
+  <line x1="270.0" y1="678" x2="270.0" y2="684" stroke="#596B79" stroke-width="1.5" id="g20" />
+  <text id="t11" x="270.0" y="708" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="350.9090909090909" y1="678" x2="350.9090909090909" y2="684" stroke="#596B79" stroke-width="1.5" id="g22" />
+  <text id="t12" x="350.9090909090909" y="708" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="431.8181818181818" y1="678" x2="431.8181818181818" y2="684" stroke="#596B79" stroke-width="1.5" id="g24" />
+  <text id="t13" x="431.8181818181818" y="708" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="512.7272727272727" y1="678" x2="512.7272727272727" y2="684" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t14" x="512.7272727272727" y="708" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">30</text>
+  <line x1="593.6363636363636" y1="678" x2="593.6363636363636" y2="684" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t15" x="593.6363636363636" y="708" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">40</text>
+  <line x1="674.5454545454545" y1="678" x2="674.5454545454545" y2="684" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t16" x="674.5454545454545" y="708" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="270" y1="396" x2="270" y2="678" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <line x1="270" y1="678" x2="715" y2="678" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="492.5" y="743" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Fisher 信息量（Info）</text>
+  <text id="t18" x="88" y="450.22" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全基因组 GRM</text>
+  <text id="t19" x="88" y="483.22" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">κ = 4</text>
+  <rect x="270.0" y="432.22" width="161.8181818181818" height="48" rx="5" fill="#BE6F60" id="g37" />
+  <text id="t20" x="444.8181818181818" y="461.22" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">20.0</text>
+  <rect x="85" y="774" width="327" height="84" rx="12" fill="#F8EDE9" stroke="#DFE7EC" id="g39" />
+  <text id="t21" x="105" y="807" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SE = 0.2236</text>
+  <text id="t22" x="105" y="836" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1 / √20</text>
+  <text id="t23" x="88" y="571.48" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LOCO 背景 GRM</text>
+  <text id="t24" x="88" y="604.48" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">κ = 1</text>
+  <rect x="270.0" y="553.48" width="404.5454545454545" height="48" rx="5" fill="#287F80" id="g44" />
+  <text id="t25" x="687.5454545454545" y="582.48" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">50.0</text>
+  <rect x="422" y="774" width="327" height="84" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g46" />
+  <text id="t26" x="442" y="807" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SE = 0.1414</text>
+  <text id="t27" x="442" y="836" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1 / √50</text>
+  <text id="t28" x="85" y="894" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">本例 LOCO 的信息量为全基因组 GRM 的 2.5 倍。</text>
+  <text id="t29" x="850" y="293" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">待检 chr c</text>
+  <text id="t30" x="1514" y="293" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">其余染色体</text>
+  <rect x="850" y="317" width="66.39999999999998" height="39" rx="0" fill="#BE6F60" id="g52" />
+  <rect x="916.4" y="317" width="597.6" height="39" rx="0" fill="#287F80" id="g53" />
+  <text id="t31" x="850" y="388" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100 个位点</text>
+  <text id="t32" x="1514" y="388" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">900 个位点</text>
+  <text id="t33" x="850" y="439" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">总位点和减去 chr c 的位点和，再按剩余位点数取平均</text>
+  <rect x="850" y="467" width="664" height="149" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g57" />
+  <text id="t34" x="1182" y="520" fill="#287F80" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">M · K(all) − M(c) · K(c)</text>
+  <line x1="990" y1="536" x2="1374" y2="536" stroke="#287F80" stroke-width="1.8" id="g59" />
+  <text id="t35" x="1182" y="579" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">M − M(c)</text>
+  <text id="t36" x="961" y="550" fill="#287F80" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">K(−c)  =</text>
+  <text id="t37" x="1182" y="661" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">(1000 K(all) − 100 K(c)) / 900</text>
+  <rect x="850" y="709" width="664" height="84" rx="12" fill="#E8F2F0" stroke="#DFE7EC" id="g63" />
+  <text id="t38" x="870" y="742" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LOCO 留出第 c 条染色体的标记列</text>
+  <text id="t39" x="870" y="771" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">所有分析样本的表型仍在模型内。</text>
+  <rect x="850" y="811" width="664" height="84" rx="12" fill="#EAF0F6" stroke="#DFE7EC" id="g66" />
+  <text id="t40" x="870" y="844" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">样本留一交叉验证（LOOCV）留出一行</text>
+  <text id="t41" x="870" y="873" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">训练时留出该样本，用于评估泛化预测误差。</text>
+  <line x1="48" y1="972" x2="1552" y2="972" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t42" x="54" y="1006" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">信息量是固定方差组分、且待测基因型与协变量正交的教学算例。重建公式假设 GRM 按同一方式对标记取平均。</text>
+</svg>

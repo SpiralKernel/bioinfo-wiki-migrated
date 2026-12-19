@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1460" viewBox="0 0 1600 1460" role="img" aria-labelledby="title desc" data-gene-model="{&quot;gene&quot;: [101, 510], &quot;tx1&quot;: [[101, 160], [301, 360], [451, 510]], &quot;tx2&quot;: [[101, 160], [401, 420], [451, 510]], &quot;negative_exons&quot;: [[101, 104, &quot;AGTC&quot;], [201, 204, &quot;TTAC&quot;]], &quot;negative_transcript&quot;: &quot;GTAAGACT&quot;, &quot;cds&quot;: [[101, 104, &quot;ATGA&quot;, 0], [201, 208, &quot;AATTTTAA&quot;, 2]], &quot;codons&quot;: [&quot;ATG&quot;, &quot;AAA&quot;, &quot;TTT&quot;, &quot;TAA&quot;]}">
+  <title id="title">基因模型：坐标、转录方向与 CDS phase 各司其职</title>
+  <desc id="desc">gene → transcript → exon / CDS；先按链方向拼接，再按完整 CDS 解释跨边界密码子。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1460" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因模型：坐标、转录方向与 CDS phase 各司其职</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">gene → transcript → exon / CDS；先按链方向拼接，再按完整 CDS 解释跨边界密码子</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="730" height="1176" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="730" height="1176" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">一个基因，四种“长度”</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">g1 为正链；外显子按基因组坐标比例绘制</text>
+  <text id="t6" x="89" y="298" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">gene g1</text>
+  <line x1="226.0" y1="290" x2="700.4399999999999" y2="290" stroke="#25384B" stroke-width="3" marker-end="url(#arrow)" id="g13" />
+  <text id="t7" x="226.0" y="327" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">101</text>
+  <text id="t8" x="700.4399999999999" y="327" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">510</text>
+  <text id="t9" x="89" y="423" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">tx1</text>
+  <line x1="226.0" y1="412" x2="700.4399999999999" y2="412" stroke="#287F80" stroke-width="2" id="g17" />
+  <rect x="226.0" y="398" width="69.6" height="29" rx="4" fill="#287F80" id="g18" />
+  <text id="t10" x="260.8" y="460" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">101–160</text>
+  <rect x="458.0" y="398" width="69.6" height="29" rx="4" fill="#287F80" id="g20" />
+  <text id="t11" x="492.79999999999995" y="460" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">301–360</text>
+  <rect x="632.0" y="398" width="69.6" height="29" rx="4" fill="#287F80" id="g22" />
+  <text id="t12" x="666.8" y="460" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">451–510</text>
+  <text id="t13" x="89" y="557" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">tx2</text>
+  <line x1="226.0" y1="546" x2="700.4399999999999" y2="546" stroke="#527DA6" stroke-width="2" id="g25" />
+  <rect x="226.0" y="532" width="69.6" height="29" rx="4" fill="#527DA6" id="g26" />
+  <text id="t14" x="260.8" y="594" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">101–160</text>
+  <rect x="574.0" y="532" width="23.2" height="29" rx="4" fill="#527DA6" id="g28" />
+  <text id="t15" x="585.6" y="594" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">401–420</text>
+  <rect x="632.0" y="532" width="69.6" height="29" rx="4" fill="#527DA6" id="g30" />
+  <text id="t16" x="666.8" y="594" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">451–510</text>
+  <text id="t17" x="89" y="654" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">外显子并集</text>
+  <rect x="226.0" y="682" width="69.6" height="20" rx="3" fill="#25384B" id="g33" />
+  <rect x="458.0" y="682" width="69.6" height="20" rx="3" fill="#25384B" id="g34" />
+  <rect x="574.0" y="682" width="23.2" height="20" rx="3" fill="#25384B" id="g35" />
+  <rect x="632.0" y="682" width="69.6" height="20" rx="3" fill="#25384B" id="g36" />
+  <line x1="89" y1="733" x2="737" y2="733" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t18" x="89" y="765" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">基因跨度</text>
+  <text id="t19" x="735" y="765" fill="#25384B" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">410 bp</text>
+  <text id="t20" x="89" y="802" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">510 − 101 + 1</text>
+  <line x1="89" y1="836" x2="737" y2="836" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t21" x="89" y="868" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">成熟转录本</text>
+  <text id="t22" x="735" y="868" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">180 / 140 nt</text>
+  <text id="t23" x="89" y="905" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">tx1：60+60+60；tx2：60+20+60</text>
+  <line x1="89" y1="939" x2="737" y2="939" stroke="#DFE7EC" stroke-width="1.5" id="g45" />
+  <text id="t24" x="89" y="971" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">外显子简单累加</text>
+  <text id="t25" x="735" y="971" fill="#BE6F60" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">320 bp</text>
+  <text id="t26" x="89" y="1008" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">180 + 140；共享首尾被重复计数</text>
+  <line x1="89" y1="1042" x2="737" y2="1042" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t27" x="89" y="1074" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">非冗余外显子并集</text>
+  <text id="t28" x="735" y="1074" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">200 bp</text>
+  <text id="t29" x="89" y="1111" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">60 + 60 + 20 + 60</text>
+  <rect x="89" y="1173" width="648" height="119" rx="12" fill="#EDF4F3" id="g53" />
+  <text id="t30" x="109" y="1208" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">GFF3 101–160  ⇄  BED [100, 160)</text>
+  <text id="t31" x="109" y="1245" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1-based 闭区间 → start−1；end 不变</text>
+  <text id="t32" x="109" y="1277" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">负链同样 start ≤ end；链由 strand 字段标记</text>
+  <rect x="804" y="162" width="748" height="499" rx="19" fill="#ECF1F3" id="g57" />
+  <rect x="804" y="158" width="748" height="499" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g58" />
+  <rect x="826" y="180" width="34" height="34" rx="9" fill="#25384B" id="g59" />
+  <text id="t33" x="843" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t34" x="876" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">负链：高坐标先转录，再反向互补</text>
+  <text id="t35" x="828" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两外显子以参考正链书写；此面板结构不按比例</text>
+  <text id="t36" x="847" y="287" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">101–104</text>
+  <rect x="847" y="310" width="55" height="39" rx="6" fill="#287F80" id="g64" />
+  <text id="t37" x="874.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="907" y="310" width="55" height="39" rx="6" fill="#287F80" id="g66" />
+  <text id="t38" x="934.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="967" y="310" width="55" height="39" rx="6" fill="#287F80" id="g68" />
+  <text id="t39" x="994.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1027" y="310" width="55" height="39" rx="6" fill="#287F80" id="g70" />
+  <text id="t40" x="1054.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <text id="t41" x="1230" y="287" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">201–204</text>
+  <rect x="1230" y="310" width="55" height="39" rx="6" fill="#287F80" id="g73" />
+  <text id="t42" x="1257.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1290" y="310" width="55" height="39" rx="6" fill="#287F80" id="g75" />
+  <text id="t43" x="1317.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1350" y="310" width="55" height="39" rx="6" fill="#287F80" id="g77" />
+  <text id="t44" x="1377.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="1410" y="310" width="55" height="39" rx="6" fill="#287F80" id="g79" />
+  <text id="t45" x="1437.5" y="338" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <line x1="1458" y1="388" x2="865" y2="388" stroke="#527DA6" stroke-width="2.4" marker-end="url(#arrow)" id="g81" />
+  <text id="t46" x="1162" y="423" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">转录方向：高坐标 → 低坐标</text>
+  <rect x="846" y="449" width="663" height="101" rx="12" fill="#EAF0F5" id="g83" />
+  <text id="t47" x="866" y="486" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">revcomp(TTAC) + revcomp(AGTC)</text>
+  <text id="t48" x="866" y="526" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">5′– GTAA + GACT = GTAAGACT –3′</text>
+  <text id="t49" x="847" y="594" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">参考正链 VCF：G&gt;A  →  负链 cDNA：C&gt;T</text>
+  <text id="t50" x="847" y="627" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">碱基互补方向示例；完整 HGVSc 还需要转录本坐标</text>
+  <rect x="804" y="688" width="748" height="650" rx="19" fill="#ECF1F3" id="g88" />
+  <rect x="804" y="684" width="748" height="650" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g89" />
+  <rect x="826" y="706" width="34" height="34" rx="9" fill="#25384B" id="g90" />
+  <text id="t51" x="843" y="731" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t52" x="876" y="731" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CDS phase：下一个完整密码子从哪里开始？</text>
+  <text id="t53" x="828" y="766" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">正链两段 CDS；段首碱基可先补齐上一段的残缺密码子</text>
+  <text id="t54" x="847" y="817" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">101–104：ATGA</text>
+  <text id="t55" x="1478" y="817" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">phase=0</text>
+  <rect x="847" y="841" width="49" height="39" rx="6" fill="#287F80" id="g96" />
+  <text id="t56" x="871.5" y="869" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="901" y="841" width="49" height="39" rx="6" fill="#287F80" id="g98" />
+  <text id="t57" x="925.5" y="869" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="955" y="841" width="49" height="39" rx="6" fill="#287F80" id="g100" />
+  <text id="t58" x="979.5" y="869" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="1009" y="841" width="49" height="39" rx="6" fill="#BE6F60" id="g102" />
+  <text id="t59" x="1033.5" y="869" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <text id="t60" x="1110" y="868" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ATG 完整；余 1 个 A</text>
+  <text id="t61" x="847" y="929" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">201–208：AATTTTAA</text>
+  <text id="t62" x="1478" y="929" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">phase=2</text>
+  <rect x="847" y="951" width="49" height="39" rx="6" fill="#BE6F60" id="g107" />
+  <text id="t63" x="871.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="901" y="951" width="49" height="39" rx="6" fill="#BE6F60" id="g109" />
+  <text id="t64" x="925.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="955" y="951" width="49" height="39" rx="6" fill="#287F80" id="g111" />
+  <text id="t65" x="979.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1009" y="951" width="49" height="39" rx="6" fill="#287F80" id="g113" />
+  <text id="t66" x="1033.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1063" y="951" width="49" height="39" rx="6" fill="#287F80" id="g115" />
+  <text id="t67" x="1087.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1117" y="951" width="49" height="39" rx="6" fill="#287F80" id="g117" />
+  <text id="t68" x="1141.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="1171" y="951" width="49" height="39" rx="6" fill="#287F80" id="g119" />
+  <text id="t69" x="1195.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="1225" y="951" width="49" height="39" rx="6" fill="#287F80" id="g121" />
+  <text id="t70" x="1249.5" y="979" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <text id="t71" x="847" y="1032" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">前 2 个 A 补齐 AAA，随后从第 3 个碱基读 TTT</text>
+  <path d="M 1028 884 L 1028 899 L 832 899 L 832 1003 L 900 1003 L 900 995" stroke="#BE6F60" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrCoral)" id="g124" />
+  <rect x="847" y="1072" width="149" height="59" rx="8" fill="#287F80" id="g125" />
+  <text id="t72" x="921" y="1111" fill="white" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ATG</text>
+  <text id="t73" x="921" y="1164" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">Met</text>
+  <rect x="1013" y="1072" width="149" height="59" rx="8" fill="#BE6F60" id="g128" />
+  <text id="t74" x="1087" y="1111" fill="white" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AAA</text>
+  <text id="t75" x="1087" y="1164" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">Lys · 跨边界</text>
+  <rect x="1179" y="1072" width="149" height="59" rx="8" fill="#527DA6" id="g131" />
+  <text id="t76" x="1253" y="1111" fill="white" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TTT</text>
+  <text id="t77" x="1253" y="1164" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">Phe</text>
+  <rect x="1345" y="1072" width="149" height="59" rx="8" fill="#25384B" id="g134" />
+  <text id="t78" x="1419" y="1111" fill="white" font-size="29" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TAA</text>
+  <text id="t79" x="1419" y="1164" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">Stop</text>
+  <text id="t80" x="847" y="1220" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">p = (3 − (Lprev mod 3)) mod 3 = 2</text>
+  <text id="t81" x="847" y="1256" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">本例起始 phase=0；Lprev 为此前累计 CDS 长度</text>
+  <text id="t82" x="847" y="1292" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">phase 碱基参与翻译，不能逐段删去后再拼接！</text>
+  <line x1="48" y1="1392" x2="1552" y2="1392" stroke="#DFE7EC" stroke-width="1.5" id="g140" />
+  <text id="t83" x="54" y="1426" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">序列为教学构造；phase 沿转录方向从各段 5′ 端计数，不是基因组坐标 mod 3。转录本模型需与参考组装匹配。</text>
+</svg>

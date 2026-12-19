@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="946" viewBox="0 0 1600 946" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;worked example&quot;,&quot;base_order&quot;:[&quot;A&quot;,&quot;C&quot;,&quot;G&quot;,&quot;T&quot;],&quot;positions&quot;:[1,2,3],&quot;example_N&quot;:4,&quot;pseudocount&quot;:0,&quot;pfm_by_position&quot;:[[4,0,0,0],[2,0,2,0],[1,1,1,1]],&quot;ppm_by_position&quot;:[[1.0,0.0,0.0,0.0],[0.5,0.0,0.5,0.0],[0.25,0.25,0.25,0.25]],&quot;information_content_bits&quot;:[2.0,1.0,0.0],&quot;ic_formula&quot;:&quot;2 - H = 2 + sum(p*log2(p))&quot;,&quot;ic_background&quot;:&quot;uniform (q = 0.25 per base)&quot;,&quot;nonuniform_background_information&quot;:&quot;D_KL(p || q)&quot;,&quot;logo_height_bits&quot;:[[2.0,0.0,0.0,0.0],[0.5,0.0,0.5,0.0],[0.0,0.0,0.0,0.0]],&quot;pwm&quot;:{&quot;p_G&quot;:0.8,&quot;formula&quot;:&quot;log2(p/q)&quot;,&quot;comparisons&quot;:[{&quot;background&quot;:&quot;AT 富集背景&quot;,&quot;q_G&quot;:0.2,&quot;log2_odds&quot;:2.0,&quot;displayed&quot;:2.0},{&quot;background&quot;:&quot;高 GC 启动子背景&quot;,&quot;q_G&quot;:0.35,&quot;log2_odds&quot;:1.192645077942396,&quot;displayed&quot;:1.19}]}}">
+  <title id="title">基序信息含量与 PWM 背景打分</title>
+  <desc id="desc">序列标识图用概率计算每列信息量。PWM 再按背景碱基频率衡量同一匹配有多罕见。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="946" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基序信息含量与 PWM 背景打分</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">序列标识图用概率计算每列信息量。PWM 再按背景碱基频率衡量同一匹配有多罕见。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="677" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="677" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从 PFM 到 PPM 与 Sequence Logo</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">四条等长序列的三个位点，按 A、C、G、T 排列</text>
+  <rect x="812" y="162" width="740" height="677" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="677" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一结合偏好，两种背景得分</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一位点的 G 概率 p(i,G) = 0.80</text>
+  <rect x="88" y="270" width="660" height="45" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="155.5" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">矩阵 / 位点</text>
+  <text id="t10" x="310.5" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">位置 1</text>
+  <text id="t11" x="485.5" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">位置 2</text>
+  <text id="t12" x="660.5" y="299.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">位置 3</text>
+  <rect x="88" y="317" width="660" height="45" rx="5" fill="#F2F6F7" id="g23" />
+  <text id="t13" x="155.5" y="346.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PFM 计数</text>
+  <text id="t14" x="310.5" y="346.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4, 0, 0, 0</text>
+  <text id="t15" x="485.5" y="346.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2, 0, 2, 0</text>
+  <text id="t16" x="660.5" y="346.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1, 1, 1, 1</text>
+  <rect x="88" y="364" width="660" height="45" rx="5" fill="#FAFCFC" id="g28" />
+  <text id="t17" x="155.5" y="393.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PPM 概率</text>
+  <text id="t18" x="310.5" y="393.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1, 0, 0, 0</text>
+  <text id="t19" x="485.5" y="393.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.50, 0, 0.50, 0</text>
+  <text id="t20" x="660.5" y="393.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25 × 4</text>
+  <text id="t21" x="92" y="453" fill="#25384B" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">均匀背景下 ICᵢ = 2 − Hᵢ</text>
+  <text id="t22" x="748" y="453" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">字母高度 = p × ICᵢ</text>
+  <text id="t23" x="223" y="482" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">总高度（bits）</text>
+  <line x1="223" y1="688.0" x2="748" y2="688.0" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
+  <text id="t24" x="208" y="694.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="223" y1="611.4042553191489" x2="748" y2="611.4042553191489" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t25" x="208" y="617.4042553191489" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="223" y1="534.8085106382979" x2="748" y2="534.8085106382979" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t26" x="208" y="540.8085106382979" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="310.5" y1="688" x2="310.5" y2="694" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t27" x="310.5" y="718" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="485.5" y1="688" x2="485.5" y2="694" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t28" x="485.5" y="718" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="660.5" y1="688" x2="660.5" y2="694" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t29" x="660.5" y="718" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="223" y1="508" x2="223" y2="688" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <line x1="223" y1="688" x2="748" y2="688" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <text id="t30" x="485.5" y="753" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">基序内位置</text>
+  <path d="M 0 100 L 30 0 H 70 L 100 100 H 75 L 69 77 H 31 L 24 100 Z M 37 60 H 63 L 50 23 Z" stroke="none" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" transform="translate(264.5,534.8085106382979) scale(.92,1.531914893617021)" aria-label="A" id="g51" />
+  <text id="t31" x="310.5" y="520.8085106382979" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2.00 bits</text>
+  <path d="M 0 100 L 30 0 H 70 L 100 100 H 75 L 69 77 H 31 L 24 100 Z M 37 60 H 63 L 50 23 Z" stroke="none" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" transform="translate(439.5,649.7021276595744) scale(.92,0.38297872340425554)" aria-label="A" id="g53" />
+  <path d="M 93 22 L 73 36 Q 66 20 51 20 Q 24 20 24 50 Q 24 80 51 80 Q 69 80 76 65 H 54 V 49 H 100 V 65 Q 91 100 51 100 Q 0 100 0 50 Q 0 0 51 0 Q 80 0 93 22 Z" stroke="none" stroke-width="0" fill="#527DA6" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" transform="translate(439.5,611.4042553191489) scale(.92,0.38297872340425554)" aria-label="G" id="g54" />
+  <text id="t32" x="485.5" y="597.4042553191489" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1.00 bits</text>
+  <text id="t33" x="660.5" y="674.0" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.00 bits</text>
+  <text id="t34" x="91" y="771" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">算例设 pseudocount = 0，取 0 log₂ 0 = 0。</text>
+  <text id="t35" x="91" y="803" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背景非均匀时，可用 D_KL(p ∥ q) 计算相对信息量。</text>
+  <text id="t36" x="855" y="304" fill="#25384B" font-size="30" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">W(i,G) = log₂(p / q)</text>
+  <text id="t37" x="927" y="379" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PWM 对数优势分（bits）</text>
+  <line x1="927" y1="688.0" x2="1483" y2="688.0" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t38" x="912" y="694.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="927" y1="628.546218487395" x2="1483" y2="628.546218487395" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
+  <text id="t39" x="912" y="634.546218487395" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="927" y1="569.09243697479" x2="1483" y2="569.09243697479" stroke="#DFE7EC" stroke-width="1.5" id="g65" />
+  <text id="t40" x="912" y="575.09243697479" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="927" y1="509.63865546218483" x2="1483" y2="509.63865546218483" stroke="#DFE7EC" stroke-width="1.5" id="g67" />
+  <text id="t41" x="912" y="515.6386554621848" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.5</text>
+  <line x1="927" y1="450.1848739495798" x2="1483" y2="450.1848739495798" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t42" x="912" y="456.1848739495798" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="927" y1="405" x2="927" y2="688" stroke="#596B79" stroke-width="1.5" id="g71" />
+  <line x1="927" y1="688" x2="1483" y2="688" stroke="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t43" x="1205.0" y="753" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">G 的背景频率 q(G)</text>
+  <rect x="1013.0" y="450.1848739495798" width="106" height="237.8151260504202" rx="4" fill="#527DA6" id="g74" />
+  <text id="t44" x="1066.0" y="437.1848739495798" fill="#527DA6" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+2.00</text>
+  <text id="t45" x="1066.0" y="719" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AT 富集背景 · 0.20</text>
+  <rect x="1291.0" y="546.185480227858" width="106" height="141.81451977214203" rx="4" fill="#287F80" id="g77" />
+  <text id="t46" x="1344.0" y="533.185480227858" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+1.19</text>
+  <text id="t47" x="1344.0" y="719" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">高 GC 启动子背景 · 0.35</text>
+  <text id="t48" x="857" y="791" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背景中的 G 越常见，同一位置匹配 G 的得分越低。</text>
+  <line x1="48" y1="878" x2="1552" y2="878" stroke="#DFE7EC" stroke-width="1.5" id="g81" />
+  <text id="t49" x="54" y="912" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">手算示例。实际 PPM 可加伪计数 p = (c + ε/4) / (N + ε)，候选序列总分为各位置的对数优势分之和。</text>
+</svg>

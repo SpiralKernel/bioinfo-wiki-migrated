@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="952" viewBox="0 0 1600 952" role="img" aria-labelledby="title desc" data-model="{&quot;coordinate_system&quot;:&quot;schematic SVG x&quot;,&quot;transcript_exons&quot;:[[131,229],[290,353],[421,510]],&quot;cds_intervals&quot;:[[153,229],[290,353],[421,489]],&quot;candidate_ab_initio_exons&quot;:[[575,625],[671,715]],&quot;evidence&quot;:[{&quot;source&quot;:[&quot;RNA-seq&quot;,&quot;Iso-seq&quot;],&quot;support&quot;:[&quot;splice&quot;,&quot;UTR&quot;],&quot;blind_spot&quot;:&quot;low expression or unsampled tissue&quot;},{&quot;source&quot;:&quot;OrthoDB&quot;,&quot;support&quot;:&quot;CDS&quot;,&quot;boundary_review_tool&quot;:&quot;miniprot&quot;,&quot;blind_spot&quot;:&quot;species-specific genes&quot;},{&quot;source&quot;:[&quot;GeneMark-ETP&quot;,&quot;AUGUSTUS&quot;],&quot;training&quot;:&quot;species-specific&quot;,&quot;tool_for_model_selection&quot;:&quot;TSEBRA&quot;}],&quot;fusion&quot;:{&quot;utr_3prime_overlap&quot;:[1154,1228],&quot;true_cds&quot;:[[[876,939],[1005,1073],[1105,1154]],[[1228,1277],[1313,1371],[1435,1495]]],&quot;strands&quot;:[&quot;+&quot;,&quot;-&quot;],&quot;orientation_examples&quot;:[&quot;convergent&quot;,&quot;same-strand&quot;],&quot;unstranded_gene_count&quot;:1,&quot;corrected_gene_count&quot;:2,&quot;resolution&quot;:[&quot;stranded RNA-seq&quot;,&quot;protein boundaries&quot;,&quot;full-length transcripts&quot;]}}">
+  <title id="title">BRAKER3 怎样用三路证据拼合基因结构</title>
+  <desc id="desc">剪接、转录末端和编码框提供不同约束。相邻基因的重叠末端需要独立辨认。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="952" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BRAKER3 怎样用三路证据拼合基因结构</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">剪接、转录末端和编码框提供不同约束。相邻基因的重叠末端需要独立辨认。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="689" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="689" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">转录、同源蛋白与从头预测</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两段示意基因座共用坐标。彩色块为 CDS，细块为 UTR。</text>
+  <rect x="812" y="162" width="740" height="689" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="689" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">重叠 3′ UTR 如何造成假融合</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以相向转录为例，同向紧邻基因也可能在重叠末端被误拼</text>
+  <line x1="131" y1="271" x2="131" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g18" />
+  <line x1="229" y1="271" x2="229" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g19" />
+  <line x1="290" y1="271" x2="290" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g20" />
+  <line x1="353" y1="271" x2="353" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g21" />
+  <line x1="421" y1="271" x2="421" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g22" />
+  <line x1="510" y1="271" x2="510" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g23" />
+  <line x1="575" y1="271" x2="575" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g24" />
+  <line x1="715" y1="271" x2="715" y2="293" stroke="#DFE7EC" stroke-width="1.2" id="g25" />
+  <line x1="104" y1="283" x2="741" y2="283" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g26" />
+  <text id="t9" x="320" y="269" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">有转录与蛋白证据</text>
+  <text id="t10" x="645" y="269" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">候选新基因</text>
+  <rect x="83" y="304" width="670" height="93" rx="8" fill="#EBF1F7" id="g29" />
+  <text id="t11" x="102" y="332" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RNA-seq / Iso-seq</text>
+  <text id="t12" x="731" y="332" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">剪接 + UTR</text>
+  <line x1="131" y1="349" x2="131" y2="389" stroke="#D1DDE2" stroke-width="1" id="g32" />
+  <line x1="229" y1="349" x2="229" y2="389" stroke="#D1DDE2" stroke-width="1" id="g33" />
+  <line x1="290" y1="349" x2="290" y2="389" stroke="#D1DDE2" stroke-width="1" id="g34" />
+  <line x1="353" y1="349" x2="353" y2="389" stroke="#D1DDE2" stroke-width="1" id="g35" />
+  <line x1="421" y1="349" x2="421" y2="389" stroke="#D1DDE2" stroke-width="1" id="g36" />
+  <line x1="510" y1="349" x2="510" y2="389" stroke="#D1DDE2" stroke-width="1" id="g37" />
+  <line x1="575" y1="349" x2="575" y2="389" stroke="#D1DDE2" stroke-width="1" id="g38" />
+  <line x1="715" y1="349" x2="715" y2="389" stroke="#D1DDE2" stroke-width="1" id="g39" />
+  <line x1="229" y1="370" x2="290" y2="370" stroke="#527DA6" stroke-width="2.2" id="g40" />
+  <line x1="353" y1="370" x2="421" y2="370" stroke="#527DA6" stroke-width="2.2" id="g41" />
+  <rect x="131" y="365.5" width="98" height="9" rx="3" fill="#527DA6" id="g42" />
+  <rect x="290" y="365.5" width="63" height="9" rx="3" fill="#527DA6" id="g43" />
+  <rect x="421" y="365.5" width="89" height="9" rx="3" fill="#527DA6" id="g44" />
+  <rect x="153" y="359.0" width="76" height="22" rx="3" fill="#527DA6" id="g45" />
+  <rect x="290" y="359.0" width="63" height="22" rx="3" fill="#527DA6" id="g46" />
+  <rect x="421" y="359.0" width="68" height="22" rx="3" fill="#527DA6" id="g47" />
+  <text id="t13" x="645" y="377" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">低表达可漏检</text>
+  <rect x="83" y="406" width="670" height="93" rx="8" fill="#F6F0E3" id="g49" />
+  <text id="t14" x="102" y="434" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">OrthoDB 同源蛋白</text>
+  <text id="t15" x="731" y="434" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">锚定 CDS</text>
+  <line x1="131" y1="451" x2="131" y2="491" stroke="#D1DDE2" stroke-width="1" id="g52" />
+  <line x1="229" y1="451" x2="229" y2="491" stroke="#D1DDE2" stroke-width="1" id="g53" />
+  <line x1="290" y1="451" x2="290" y2="491" stroke="#D1DDE2" stroke-width="1" id="g54" />
+  <line x1="353" y1="451" x2="353" y2="491" stroke="#D1DDE2" stroke-width="1" id="g55" />
+  <line x1="421" y1="451" x2="421" y2="491" stroke="#D1DDE2" stroke-width="1" id="g56" />
+  <line x1="510" y1="451" x2="510" y2="491" stroke="#D1DDE2" stroke-width="1" id="g57" />
+  <line x1="575" y1="451" x2="575" y2="491" stroke="#D1DDE2" stroke-width="1" id="g58" />
+  <line x1="715" y1="451" x2="715" y2="491" stroke="#D1DDE2" stroke-width="1" id="g59" />
+  <line x1="229" y1="472" x2="290" y2="472" stroke="#AA853D" stroke-width="2.2" id="g60" />
+  <line x1="353" y1="472" x2="421" y2="472" stroke="#AA853D" stroke-width="2.2" id="g61" />
+  <rect x="153" y="461.0" width="76" height="22" rx="3" fill="#AA853D" id="g62" />
+  <rect x="290" y="461.0" width="63" height="22" rx="3" fill="#AA853D" id="g63" />
+  <rect x="421" y="461.0" width="68" height="22" rx="3" fill="#AA853D" id="g64" />
+  <text id="t16" x="645" y="479" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">物种特异可无同源</text>
+  <rect x="83" y="508" width="670" height="93" rx="8" fill="#E8F3F0" id="g66" />
+  <text id="t17" x="102" y="536" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GeneMark-ETP / AUGUSTUS</text>
+  <text id="t18" x="731" y="536" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">本物种训练的 HMM</text>
+  <line x1="131" y1="553" x2="131" y2="593" stroke="#D1DDE2" stroke-width="1" id="g69" />
+  <line x1="229" y1="553" x2="229" y2="593" stroke="#D1DDE2" stroke-width="1" id="g70" />
+  <line x1="290" y1="553" x2="290" y2="593" stroke="#D1DDE2" stroke-width="1" id="g71" />
+  <line x1="353" y1="553" x2="353" y2="593" stroke="#D1DDE2" stroke-width="1" id="g72" />
+  <line x1="421" y1="553" x2="421" y2="593" stroke="#D1DDE2" stroke-width="1" id="g73" />
+  <line x1="510" y1="553" x2="510" y2="593" stroke="#D1DDE2" stroke-width="1" id="g74" />
+  <line x1="575" y1="553" x2="575" y2="593" stroke="#D1DDE2" stroke-width="1" id="g75" />
+  <line x1="715" y1="553" x2="715" y2="593" stroke="#D1DDE2" stroke-width="1" id="g76" />
+  <line x1="229" y1="574" x2="290" y2="574" stroke="#287F80" stroke-width="2.2" id="g77" />
+  <line x1="353" y1="574" x2="421" y2="574" stroke="#287F80" stroke-width="2.2" id="g78" />
+  <rect x="153" y="563.0" width="76" height="22" rx="3" fill="#287F80" id="g79" />
+  <rect x="290" y="563.0" width="63" height="22" rx="3" fill="#287F80" id="g80" />
+  <rect x="421" y="563.0" width="68" height="22" rx="3" fill="#287F80" id="g81" />
+  <rect x="575" y="563" width="50" height="22" rx="3" fill="#FFFFFF" stroke="#287F80" stroke-width="1.8" id="g82" />
+  <rect x="671" y="563" width="44" height="22" rx="3" fill="#FFFFFF" stroke="#287F80" stroke-width="1.8" id="g83" />
+  <line x1="625" y1="574" x2="671" y2="574" stroke="#287F80" stroke-width="2" stroke-dasharray="4 4" id="g84" />
+  <rect x="83" y="633" width="670" height="93" rx="8" fill="#E8F3F0" id="g85" />
+  <text id="t19" x="102" y="661" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TSEBRA 筛选后的结构模型</text>
+  <text id="t20" x="731" y="661" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">整合支持</text>
+  <line x1="131" y1="678" x2="131" y2="718" stroke="#D1DDE2" stroke-width="1" id="g88" />
+  <line x1="229" y1="678" x2="229" y2="718" stroke="#D1DDE2" stroke-width="1" id="g89" />
+  <line x1="290" y1="678" x2="290" y2="718" stroke="#D1DDE2" stroke-width="1" id="g90" />
+  <line x1="353" y1="678" x2="353" y2="718" stroke="#D1DDE2" stroke-width="1" id="g91" />
+  <line x1="421" y1="678" x2="421" y2="718" stroke="#D1DDE2" stroke-width="1" id="g92" />
+  <line x1="510" y1="678" x2="510" y2="718" stroke="#D1DDE2" stroke-width="1" id="g93" />
+  <line x1="575" y1="678" x2="575" y2="718" stroke="#D1DDE2" stroke-width="1" id="g94" />
+  <line x1="715" y1="678" x2="715" y2="718" stroke="#D1DDE2" stroke-width="1" id="g95" />
+  <line x1="229" y1="699" x2="290" y2="699" stroke="#287F80" stroke-width="2.2" id="g96" />
+  <line x1="353" y1="699" x2="421" y2="699" stroke="#287F80" stroke-width="2.2" id="g97" />
+  <rect x="131" y="694.5" width="98" height="9" rx="3" fill="#287F80" id="g98" />
+  <rect x="290" y="694.5" width="63" height="9" rx="3" fill="#287F80" id="g99" />
+  <rect x="421" y="694.5" width="89" height="9" rx="3" fill="#287F80" id="g100" />
+  <rect x="153" y="688.0" width="76" height="22" rx="3" fill="#287F80" id="g101" />
+  <rect x="290" y="688.0" width="63" height="22" rx="3" fill="#287F80" id="g102" />
+  <rect x="421" y="688.0" width="68" height="22" rx="3" fill="#287F80" id="g103" />
+  <rect x="575" y="688" width="50" height="22" rx="3" fill="#FFFFFF" stroke="#287F80" stroke-width="1.8" id="g104" />
+  <rect x="671" y="688" width="44" height="22" rx="3" fill="#FFFFFF" stroke="#287F80" stroke-width="1.8" id="g105" />
+  <line x1="625" y1="699" x2="671" y2="699" stroke="#287F80" stroke-width="2" stroke-dasharray="4 4" id="g106" />
+  <line x1="419" y1="608" x2="419" y2="626" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g107" />
+  <text id="t21" x="89" y="768" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">miniprot 可独立复核蛋白与基因组的剪接比对及 CDS 边界。</text>
+  <text id="t22" x="89" y="806" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">空心外显子代表仅预测支持，需进一步验证。</text>
+  <rect x="845" y="269" width="673" height="208" rx="11" fill="#F7ECE8" id="g110" />
+  <text id="t23" x="866" y="303" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非链特异组装 · 两基因被拼成一条</text>
+  <rect x="1154" y="327" width="74" height="113" rx="4" fill="#F6F0E3" id="g112" />
+  <rect x="845" y="509" width="673" height="208" rx="11" fill="#EBF1F7" id="g113" />
+  <text id="t24" x="866" y="543" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">链特异性文库 + 蛋白边界 · 分开建模</text>
+  <rect x="1154" y="567" width="74" height="113" rx="4" fill="#F6F0E3" id="g115" />
+  <text id="t25" x="1191" y="353" fill="#8F493D" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">重叠窗口</text>
+  <line x1="939" y1="392" x2="1005" y2="392" stroke="#BE6F60" stroke-width="2.2" id="g117" />
+  <line x1="1073" y1="392" x2="1105" y2="392" stroke="#BE6F60" stroke-width="2.2" id="g118" />
+  <line x1="1277" y1="392" x2="1313" y2="392" stroke="#BE6F60" stroke-width="2.2" id="g119" />
+  <line x1="1371" y1="392" x2="1435" y2="392" stroke="#BE6F60" stroke-width="2.2" id="g120" />
+  <rect x="876" y="382.0" width="63" height="20" rx="3" fill="#BE6F60" id="g121" />
+  <rect x="1005" y="382.0" width="68" height="20" rx="3" fill="#BE6F60" id="g122" />
+  <rect x="1105" y="382.0" width="172" height="20" rx="3" fill="#BE6F60" id="g123" />
+  <rect x="1313" y="382.0" width="58" height="20" rx="3" fill="#BE6F60" id="g124" />
+  <rect x="1435" y="382.0" width="60" height="20" rx="3" fill="#BE6F60" id="g125" />
+  <line x1="880" y1="428" x2="1492" y2="428" stroke="#BE6F60" stroke-width="1.8" marker-end="url(#arrow)" id="g126" />
+  <text id="t26" x="1186" y="457" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">错误模型 · 单一转录方向</text>
+  <line x1="939" y1="605" x2="1005" y2="605" stroke="#527DA6" stroke-width="2.2" id="g128" />
+  <line x1="1073" y1="605" x2="1105" y2="605" stroke="#527DA6" stroke-width="2.2" id="g129" />
+  <rect x="876" y="595.0" width="63" height="20" rx="3" fill="#527DA6" id="g130" />
+  <rect x="1005" y="595.0" width="68" height="20" rx="3" fill="#527DA6" id="g131" />
+  <rect x="1105" y="595.0" width="49" height="20" rx="3" fill="#527DA6" id="g132" />
+  <line x1="1154" y1="605" x2="1228" y2="605" stroke="#527DA6" stroke-width="7" id="g133" />
+  <line x1="881" y1="579" x2="1141" y2="579" stroke="#527DA6" stroke-width="1.6" marker-end="url(#arrow)" id="g134" />
+  <line x1="1277" y1="658" x2="1313" y2="658" stroke="#287F80" stroke-width="2.2" id="g135" />
+  <line x1="1371" y1="658" x2="1435" y2="658" stroke="#287F80" stroke-width="2.2" id="g136" />
+  <rect x="1228" y="648.0" width="49" height="20" rx="3" fill="#287F80" id="g137" />
+  <rect x="1313" y="648.0" width="58" height="20" rx="3" fill="#287F80" id="g138" />
+  <rect x="1435" y="648.0" width="60" height="20" rx="3" fill="#287F80" id="g139" />
+  <line x1="1228" y1="658" x2="1154" y2="658" stroke="#287F80" stroke-width="7" id="g140" />
+  <line x1="1489" y1="683" x2="1239" y2="683" stroke="#287F80" stroke-width="1.6" marker-end="url(#arrow)" id="g141" />
+  <text id="t27" x="868" y="684" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因 1（+）</text>
+  <text id="t28" x="1492" y="580" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">基因 2（−）</text>
+  <rect x="845" y="735" width="673" height="85" rx="12" fill="#E8F3F0" id="g144" />
+  <text id="t29" x="865" y="768" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3′ UTR 可重叠，CDS 边界分属两个基因</text>
+  <text id="t30" x="865" y="800" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同向紧邻时，再用全长转录本确认各自的转录末端。</text>
+  <line x1="48" y1="884" x2="1552" y2="884" stroke="#DFE7EC" stroke-width="1.5" id="g147" />
+  <text id="t31" x="54" y="918" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CDS = 编码序列；UTR = 非翻译区；HMM = 隐马尔可夫模型。坐标和结构为教学示意。</text>
+</svg>

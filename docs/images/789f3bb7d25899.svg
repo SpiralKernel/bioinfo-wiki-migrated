@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;folding&quot;:{&quot;convention&quot;:&quot;dG_fold(mutant) - dG_fold(wild type)&quot;,&quot;dG_fold_definition&quot;:&quot;G_folded - G_unfolded&quot;,&quot;unit&quot;:&quot;kcal/mol&quot;,&quot;wild_type&quot;:-8.0,&quot;variants&quot;:[{&quot;label&quot;:&quot;stabilizing&quot;,&quot;dG&quot;:-10.5,&quot;ddG&quot;:-2.5},{&quot;label&quot;:&quot;destabilizing&quot;,&quot;dG&quot;:-4.5,&quot;ddG&quot;:3.5}],&quot;tool_sign_can_be_reversed&quot;:true,&quot;positive_control_delta_Tm_C_example&quot;:[5,10]},&quot;tradeoff&quot;:{&quot;x&quot;:&quot;thermal stability Tm&quot;,&quot;y&quot;:&quot;catalytic efficiency kcat/Km&quot;,&quot;blind_catalytic_pocket_mutation&quot;:{&quot;example_Tm_C&quot;:85,&quot;catalytic_efficiency&quot;:0},&quot;protected_core_and_interface_radius_A&quot;:[5,8],&quot;protected_radius_is_illustrative&quot;:true,&quot;peripheral_options&quot;:[&quot;surface mutations&quot;,&quot;cavity filling&quot;],&quot;peripheral_goal&quot;:&quot;increase Tm while preserving kcat/Km&quot;}}">
+  <title id="title">突变稳定化需要核对 ΔΔG 符号并保住催化活性</title>
+  <desc id="desc">用相对于野生型的折叠自由能变化判断稳定方向，再用活性指标筛掉过度加固的方案。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1050" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">突变稳定化需要核对 ΔΔG 符号并保住催化活性</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用相对于野生型的折叠自由能变化判断稳定方向，再用活性指标筛掉过度加固的方案。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="790" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="790" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">折叠 ΔΔG 的符号</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一野生型参照，两个突变的手算示例</text>
+  <rect x="812" y="162" width="740" height="790" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="790" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">活性–稳定性权衡</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Activity–Stability Trade-off  ·  相对示意</text>
+  <rect x="85" y="264" width="668" height="58" rx="9" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="419.0" y="300.59" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ΔΔG折叠 = ΔG折叠(突变体) − ΔG折叠(野生型)</text>
+  <text id="t10" x="143" y="366" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ΔG折叠 = G折叠态 − G未折叠态（kcal/mol）</text>
+  <line x1="146" y1="393" x2="146" y2="637" stroke="#596B79" stroke-width="1.5" id="g21" />
+  <line x1="140" y1="637.0" x2="146" y2="637.0" stroke="#596B79" stroke-width="1.5" id="g22" />
+  <text id="t11" x="132" y="643.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">−12</text>
+  <line x1="140" y1="582.7777777777778" x2="146" y2="582.7777777777778" stroke="#596B79" stroke-width="1.5" id="g24" />
+  <text id="t12" x="132" y="588.7777777777778" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">−10</text>
+  <line x1="140" y1="528.5555555555555" x2="146" y2="528.5555555555555" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t13" x="132" y="534.5555555555555" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">−8</text>
+  <line x1="140" y1="474.33333333333337" x2="146" y2="474.33333333333337" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="132" y="480.33333333333337" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">−6</text>
+  <line x1="140" y1="420.1111111111111" x2="146" y2="420.1111111111111" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t15" x="132" y="426.1111111111111" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">−4</text>
+  <line x1="173" y1="528.5555555555555" x2="725" y2="528.5555555555555" stroke="#596B79" stroke-width="1.8" stroke-dasharray="6 5" id="g32" />
+  <text id="t16" x="171" y="513.5555555555555" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">野生型 ΔG = −8.0</text>
+  <line x1="268" y1="596.3333333333334" x2="435" y2="596.3333333333334" stroke="#287F80" stroke-width="4" id="g34" />
+  <path d="M 294.000,535.556 L 294.000,583.333" stroke="#287F80" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g35" />
+  <text id="t17" x="312" y="623.3333333333334" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ΔG = −10.5</text>
+  <text id="t18" x="319" y="557.4444444444445" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">稳定突变</text>
+  <text id="t19" x="319" y="584.4444444444445" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ΔΔG = −2.5</text>
+  <line x1="526" y1="433.66666666666663" x2="693" y2="433.66666666666663" stroke="#BE6F60" stroke-width="4" id="g39" />
+  <path d="M 552.000,521.556 L 552.000,446.667" stroke="#BE6F60" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrCoral)" id="g40" />
+  <text id="t20" x="570" y="406.66666666666663" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ΔG = −4.5</text>
+  <text id="t21" x="577" y="476.1111111111111" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">失稳突变</text>
+  <text id="t22" x="577" y="503.1111111111111" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ΔΔG = +3.5</text>
+  <rect x="85" y="676" width="668" height="87" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t23" x="105" y="709" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ΔΔG &lt; 0 表示稳定化</text>
+  <text id="t24" x="105" y="741" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">本例 −10.5 − (−8.0) = −2.5；−4.5 − (−8.0) = +3.5。</text>
+  <rect x="85" y="789" width="668" height="122" rx="12" fill="#F7ECE8" id="g47" />
+  <text id="t25" x="105" y="822" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">部分工具使用相反的符号约定</text>
+  <text id="t26" x="105" y="854" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先核对输出表头，再用已知稳定化突变做正对照。</text>
+  <text id="t27" x="105" y="884" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">例如用已验证能使 Tm 升高 5–10 °C 的突变检查方向。</text>
+  <line x1="909" y1="563" x2="1503" y2="563" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g51" />
+  <line x1="909" y1="563" x2="909" y2="323" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g52" />
+  <text id="t28" x="910" y="298" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">催化效率 kcat/Km</text>
+  <text id="t29" x="1206" y="596" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">热稳定性 Tm 增高 →</text>
+  <text id="t30" x="898" y="569" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <path d="M 979 444 C 1090 444 1190 444 1267 444" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g56" />
+  <path d="M 979 444 C 1185 453 1368 470 1457 563" stroke="#BE6F60" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#arrCoral)" id="g57" />
+  <circle cx="979" cy="444" r="5.8" fill="#25384B" stroke="#FFFFFF" stroke-width="1.5" id="g58" />
+  <circle cx="1267" cy="444" r="5.8" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g59" />
+  <circle cx="1457" cy="563" r="5.8" fill="#BE6F60" stroke="#FFFFFF" stroke-width="1.5" id="g60" />
+  <text id="t31" x="957" y="416" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">野生型</text>
+  <text id="t32" x="1223" y="390" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">外围加固</text>
+  <text id="t33" x="1223" y="419" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Tm 提高，催化效率保持</text>
+  <text id="t34" x="1337" y="517" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">盲改口袋</text>
+  <text id="t35" x="1337" y="544" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">示例：Tm 85 °C，催化归零</text>
+  <line x1="848" y1="624" x2="1517" y2="624" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t36" x="852" y="659" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">保护催化核心与功能界面</text>
+  <circle cx="1001" cy="789" r="80" fill="#E8F3F0" stroke="#287F80" stroke-width="1.6" id="g68" />
+  <circle cx="1001" cy="789" r="50" fill="#FFFFFF" stroke="#287F80" stroke-width="1.6" id="g69" />
+  <circle cx="987" cy="779" r="7.5" fill="#BE6F60" stroke-width="1.5" id="g70" />
+  <circle cx="1013" cy="780" r="7.5" fill="#BE6F60" stroke-width="1.5" id="g71" />
+  <circle cx="1000" cy="804" r="7.5" fill="#BE6F60" stroke-width="1.5" id="g72" />
+  <circle cx="901" cy="815" r="6" fill="#527DA6" stroke-width="1.5" id="g73" />
+  <circle cx="1098" cy="817" r="6" fill="#527DA6" stroke-width="1.5" id="g74" />
+  <circle cx="1078" cy="718" r="6" fill="#527DA6" stroke-width="1.5" id="g75" />
+  <line x1="1001" y1="817" x2="1001" y2="869" stroke="#287F80" stroke-width="2" id="g76" />
+  <circle cx="1001" cy="869" r="4.2" fill="#287F80" stroke-width="1.5" id="g77" />
+  <text id="t37" x="1118" y="736" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">示例保护半径：5–8 Å</text>
+  <text id="t38" x="1118" y="775" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">固定催化及界面关键位点。</text>
+  <text id="t39" x="1118" y="812" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从外围表面或空腔填充位点选点。</text>
+  <text id="t40" x="1118" y="849" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实验复核 Tm 与 kcat/Km。</text>
+  <line x1="48" y1="982" x2="1552" y2="982" stroke="#DFE7EC" stroke-width="1.5" id="g82" />
+  <text id="t41" x="54" y="1016" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">右图轨迹及位点分布为教学示意。蛋白工程的稳定性与催化效率应分别实测。</text>
+</svg>

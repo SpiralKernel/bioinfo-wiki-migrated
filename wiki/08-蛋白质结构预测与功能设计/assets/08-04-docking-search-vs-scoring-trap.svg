@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="942" viewBox="0 0 1600 942" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;thermodynamic worked example and schematic receptor pockets&quot;,&quot;thermodynamics&quot;:{&quot;temperature_K&quot;:298.15,&quot;R_kcal_per_mol_K&quot;:0.0019872,&quot;RT_kcal_per_mol&quot;:0.59248368,&quot;RT_display&quot;:0.5925,&quot;standard_state_M&quot;:1.0,&quot;formula&quot;:&quot;DeltaG_std = RT * ln(Kd / standard_state)&quot;,&quot;Kd_M&quot;:[1e-06,1e-09],&quot;deltaG_kcal_per_mol&quot;:[-8.185464536461525,-12.27819680469229],&quot;deltaG_display&quot;:[-8.1855,-12.2782],&quot;Kd_ratio&quot;:1000,&quot;deltaG_difference_kcal_per_mol&quot;:-4.092732268230764,&quot;deltaG_difference_order&quot;:&quot;1 nM minus 1 μM&quot;,&quot;deltaG_difference_display&quot;:-4.0927,&quot;plot_domain_kcal_per_mol&quot;:[-16,-4]},&quot;docking_error_band&quot;:{&quot;half_width_kcal_per_mol&quot;:[2,3],&quot;center_kd_M&quot;:1e-06,&quot;center_kcal_per_mol&quot;:-8.185464536461525,&quot;is_confidence_interval&quot;:false,&quot;interpretation&quot;:&quot;independent scoring errors on both candidates can reverse their ranking&quot;},&quot;receptor&quot;:{&quot;apo_rigid_false_negative&quot;:&quot;occluding side chain&quot;,&quot;holo&quot;:&quot;side-chain rearrangement via induced fit&quot;},&quot;scoring_limits&quot;:[&quot;conformational entropy&quot;,&quot;desolvation&quot;,&quot;bridging water&quot;,&quot;metal coordination polarization&quot;,&quot;cross-target score baseline&quot;]}">
+  <title id="title">对接打分误差可接近微摩尔与纳摩尔结合的能量差</title>
+  <desc id="desc">以标准结合自由能比较解离常数，再看刚性口袋与打分近似如何影响候选排序。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="942" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">对接打分误差可接近微摩尔与纳摩尔结合的能量差</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以标准结合自由能比较解离常数，再看刚性口袋与打分近似如何影响候选排序。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="682" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="682" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">室温下 Kd 与结合自由能的换算</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一温度和 1 M 标准态下的热力学手算</text>
+  <rect x="812" y="162" width="740" height="682" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="682" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">刚性空态口袋与打分近似</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">受体侧链的摆放可以改变配体能否进入口袋</text>
+  <text id="t9" x="88" y="287" fill="#25384B" font-size="30" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ΔG° = RT ln(Kd / 1 M)</text>
+  <text id="t10" x="89" y="325" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">T = 298.15 K   ·   RT ≈ 0.5925 kcal/mol</text>
+  <text id="t11" x="89" y="376" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">对接打分误差示意 · 量级 2–3 kcal/mol</text>
+  <rect x="358.33767477457764" y="396" width="304.4999999999999" height="32" rx="3" fill="#F6F0E3" id="g21" />
+  <rect x="409.0876747745776" y="396" width="203.00000000000006" height="32" rx="3" fill="#E5D6B1" id="g22" />
+  <line x1="510.5876747745776" y1="394" x2="510.5876747745776" y2="431" stroke="#795B25" stroke-width="2" id="g23" />
+  <text id="t12" x="510.5876747745776" y="456" fill="#795B25" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">以 1 μM 点为参照，内带 ±2，外带 ±3</text>
+  <line x1="114" y1="527" x2="723" y2="527" stroke="#596B79" stroke-width="1.7" id="g25" />
+  <line x1="114.0" y1="527" x2="114.0" y2="534" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t13" x="114.0" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−16</text>
+  <line x1="215.5" y1="527" x2="215.5" y2="534" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="215.5" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−14</text>
+  <line x1="317.0" y1="527" x2="317.0" y2="534" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t15" x="317.0" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−12</text>
+  <line x1="418.5" y1="527" x2="418.5" y2="534" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t16" x="418.5" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−10</text>
+  <line x1="520.0" y1="527" x2="520.0" y2="534" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="520.0" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−8</text>
+  <line x1="621.5" y1="527" x2="621.5" y2="534" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="621.5" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−6</text>
+  <line x1="723.0" y1="527" x2="723.0" y2="534" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="723.0" y="557" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">−4</text>
+  <text id="t20" x="418" y="585" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">标准结合自由能 ΔG°（kcal/mol）</text>
+  <circle cx="302.88151216186634" cy="527" r="7.5" fill="#287F80" stroke="#FFFFFF" stroke-width="1.6" id="g41" />
+  <text id="t21" x="302.88151216186634" y="484" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1 nM</text>
+  <text id="t22" x="302.88151216186634" y="510" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−12.2782</text>
+  <circle cx="510.5876747745776" cy="527" r="7.5" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.6" id="g44" />
+  <text id="t23" x="510.5876747745776" y="484" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1 μM</text>
+  <text id="t24" x="510.5876747745776" y="510" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−8.1855</text>
+  <line x1="302.88151216186634" y1="613" x2="510.5876747745776" y2="613" stroke="#25384B" stroke-width="1.6" id="g47" />
+  <line x1="302.88151216186634" y1="606" x2="302.88151216186634" y2="620" stroke="#25384B" stroke-width="1.6" id="g48" />
+  <line x1="510.5876747745776" y1="606" x2="510.5876747745776" y2="620" stroke="#25384B" stroke-width="1.6" id="g49" />
+  <text id="t25" x="406.734593468222" y="652" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1 nM − 1 μM：−4.0927 kcal/mol</text>
+  <rect x="85" y="693" width="668" height="115" rx="12" fill="#E8F3F0" id="g51" />
+  <text id="t26" x="105" y="726" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">解离常数相差 1,000 倍</text>
+  <text id="t27" x="105" y="758" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">独立打分误差带可能令排序反转。</text>
+  <text id="t28" x="105" y="788" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">图中只画出 1 μM 一侧的误差带。</text>
+  <rect x="851" y="262" width="326" height="202" rx="10" fill="#F7ECE8" id="g55" />
+  <text id="t29" x="1014" y="295" fill="#8F493D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">刚性 Apo / AF2</text>
+  <path d="M 8 16 Q 60 -11 112 19 Q 97 49 123 77 Q 156 101 183 77 Q 211 49 194 19 Q 242 -9 288 16 L 288 104 L 8 104 Z" stroke="#527DA6" stroke-width="2.1" fill="#EBF1F7" stroke-linecap="round" stroke-linejoin="round" transform="translate(866 312)" id="g57" />
+  <path d="M 205 29 L 179 43 L 154 38" stroke="#8F493D" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(866 312)" id="g58" />
+  <path d="M 1020.250,337.000 L 1012.125,351.073 L 995.875,351.073 L 987.750,337.000 L 995.875,322.927 L 1012.125,322.927 L 1020.250,337.000" stroke="#8F493D" stroke-width="2.275" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" id="g59" />
+  <path d="M 1020.250,337.000 L 1033.250,337.000 L 1042.350,328.550" stroke="#8F493D" stroke-width="2.275" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g60" />
+  <circle cx="1042.35" cy="328.55" r="3.055" fill="#8F493D" stroke-width="1.5" id="g61" />
+  <line x1="1030" y1="341" x2="1046" y2="359" stroke="#8F493D" stroke-width="2.8" id="g62" />
+  <line x1="1046" y1="341" x2="1030" y2="359" stroke="#8F493D" stroke-width="2.8" id="g63" />
+  <text id="t30" x="1014" y="445" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">侧链阻塞，真阳性可能漏筛</text>
+  <rect x="1189" y="262" width="326" height="202" rx="10" fill="#E8F3F0" id="g65" />
+  <text id="t31" x="1352" y="295" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">结合态口袋</text>
+  <path d="M 8 16 Q 60 -11 112 19 Q 97 49 123 77 Q 156 101 183 77 Q 211 49 194 19 Q 242 -9 288 16 L 288 104 L 8 104 Z" stroke="#527DA6" stroke-width="2.1" fill="#EBF1F7" stroke-linecap="round" stroke-linejoin="round" transform="translate(1204 312)" id="g67" />
+  <path d="M 205 29 L 224 55 L 246 49" stroke="#527DA6" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(1204 312)" id="g68" />
+  <path d="M 1358.250,363.000 L 1350.125,377.073 L 1333.875,377.073 L 1325.750,363.000 L 1333.875,348.927 L 1350.125,348.927 L 1358.250,363.000" stroke="#287F80" stroke-width="2.275" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" id="g69" />
+  <path d="M 1358.250,363.000 L 1371.250,363.000 L 1380.350,354.550" stroke="#287F80" stroke-width="2.275" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g70" />
+  <circle cx="1380.35" cy="354.55" r="3.055" fill="#287F80" stroke-width="1.5" id="g71" />
+  <text id="t32" x="1352" y="445" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">诱导契合，侧链让出空间</text>
+  <text id="t33" x="851" y="508" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">经验分数容易忽略的贡献</text>
+  <rect x="850" y="530" width="665" height="76" rx="9" fill="#EBF1F7" id="g74" />
+  <text id="t34" x="869" y="559" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">构象熵损失</text>
+  <text id="t35" x="869" y="587" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合限制可旋转单键，柔性配体的熵罚可能被低估。</text>
+  <rect x="850" y="617" width="665" height="76" rx="9" fill="#E8F3F0" id="g77" />
+  <text id="t36" x="869" y="646" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">去溶剂化与水网络</text>
+  <text id="t37" x="869" y="674" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">脱水有代价。桥接水与金属配位极化也可能遗漏。</text>
+  <rect x="850" y="704" width="665" height="76" rx="9" fill="#F6F0E3" id="g80" />
+  <text id="t38" x="869" y="733" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨靶标比较</text>
+  <text id="t39" x="869" y="761" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">口袋性质改变分数基线，直接横向比较会误导排序。</text>
+  <text id="t40" x="851" y="805" fill="#8F493D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">对接打分用于候选排序。Kd 和 ΔG° 需独立测定或估计。</text>
+  <line x1="48" y1="874" x2="1552" y2="874" stroke="#DFE7EC" stroke-width="1.5" id="g84" />
+  <text id="t41" x="54" y="908" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用未舍入的 RT 计算，图中显示四位小数。误差带只表示教学量级，各靶标的对接打分误差须单独评估。</text>
+</svg>

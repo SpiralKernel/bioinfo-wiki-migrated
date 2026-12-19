@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;pySCENIC&quot;:{&quot;input&quot;:[&quot;scRNA&quot;],&quot;tss_flank_kb&quot;:10},&quot;SCENIC_plus&quot;:{&quot;input&quot;:[&quot;scRNA&quot;,&quot;scATAC&quot;],&quot;assay&quot;:&quot;10x Multiome&quot;,&quot;alternative_pairing&quot;:&quot;matched metacells&quot;,&quot;eRegulon&quot;:[&quot;TF&quot;,&quot;Region&quot;,&quot;Gene&quot;],&quot;evidence&quot;:[&quot;TF expression&quot;,&quot;open enhancer with matching TF motif&quot;,&quot;region-to-gene importance from accessibility predicting expression&quot;,&quot;region-to-gene correlation&quot;],&quot;output&quot;:&quot;candidate network&quot;,&quot;in_silico_perturbation&quot;:true,&quot;schematic_loop_distance_kb&quot;:[50,500]},&quot;independent_simulation&quot;:{&quot;method&quot;:&quot;CellOracle&quot;,&quot;input&quot;:&quot;independently inferred GRN&quot;,&quot;perturbation&quot;:&quot;in silico TF knockout&quot;,&quot;output&quot;:&quot;predicted cell-state transition vectors&quot;}}">
+  <title id="title">SCENIC+ 用增强子关联 TF 与靶基因</title>
+  <desc id="desc">联合 RNA 表达、染色质可及性和顺式基序，将远端区域纳入候选调控网络。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="990" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SCENIC+ 用增强子关联 TF 与靶基因</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">联合 RNA 表达、染色质可及性和顺式基序，将远端区域纳入候选调控网络。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="737" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="737" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pySCENIC  ·  固定 TSS 窗口</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纯 scRNA 输入  ·  表达共变与近端基序</text>
+  <rect x="812" y="162" width="740" height="737" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="737" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SCENIC+  ·  增强子驱动的 eRegulon</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同细胞 10x Multiome  ·  scRNA + scATAC</text>
+  <text id="t9" x="86" y="285" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因组上的顺式搜索范围</text>
+  <rect x="512" y="331" width="156" height="113" rx="7" fill="#EBF1F7" id="g19" />
+  <text id="t10" x="590" y="357" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TSS ±10 kb</text>
+  <path d="M 180 408 C 221 303 498 303 590 405" stroke="#86739B" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" id="g21" />
+  <text id="t11" x="371" y="313" fill="#86739B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">染色质成环  ·  距离示意 50–500 kb</text>
+  <line x1="91" y1="409" x2="747" y2="409" stroke="#596B79" stroke-width="2" id="g23" />
+  <rect x="150" y="397" width="60" height="24" rx="4" fill="#F2EDF6" stroke="#86739B" id="g24" />
+  <line x1="590" y1="380" x2="590" y2="435" stroke="#527DA6" stroke-width="3" id="g25" />
+  <path d="M 592.000,381.000 L 626.000,381.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g26" />
+  <text id="t12" x="180" y="452" fill="#86739B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">远端增强子</text>
+  <text id="t13" x="590" y="480" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">靶基因 TSS</text>
+  <rect x="85" y="526" width="666" height="130" rx="12" fill="#EBF1F7" id="g29" />
+  <text id="t14" x="105" y="559" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">固定窗口内｜按基序为表达候选边排序</text>
+  <text id="t15" x="105" y="591" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">顺式排名库聚焦 TSS 周边的搜索区域。</text>
+  <text id="t16" x="105" y="621" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RNA 表达提供 TF 与候选靶基因的共变信息。</text>
+  <rect x="85" y="683" width="666" height="153" rx="12" fill="#F7ECE8" id="g33" />
+  <text id="t17" x="105" y="716" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">窗口外｜远端调控可能漏检</text>
+  <text id="t18" x="105" y="748" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">增强子可经染色质成环跨越示意窗口。</text>
+  <text id="t19" x="105" y="778" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纯 RNA 数据无法直接判定该峰在当前细胞中是否开放。</text>
+  <rect x="844" y="295" width="206" height="82" rx="10" fill="#EBF1F7" id="g37" />
+  <text id="t20" x="947" y="329" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TF 表达量</text>
+  <text id="t21" x="947" y="358" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">scRNA</text>
+  <rect x="1078" y="295" width="206" height="82" rx="10" fill="#F2EDF6" id="g40" />
+  <text id="t22" x="1181" y="329" fill="#86739B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">开放增强子峰</text>
+  <text id="t23" x="1181" y="358" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">scATAC + TF 基序</text>
+  <rect x="1312" y="295" width="206" height="82" rx="10" fill="#E8F3F0" id="g43" />
+  <text id="t24" x="1415" y="329" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">靶基因表达</text>
+  <text id="t25" x="1415" y="358" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">scRNA</text>
+  <path d="M 1053.000,334.000 L 1074.000,334.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g46" />
+  <path d="M 1287.000,334.000 L 1308.000,334.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g47" />
+  <path d="M 947.000,385.000 L 947.000,401.000 L 1415.000,401.000 L 1415.000,385.000" stroke="#596B79" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g48" />
+  <path d="M 1181.000,385.000 L 1181.000,463.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g49" />
+  <text id="t26" x="1007" y="432" fill="#86739B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TF 基序匹配</text>
+  <text id="t27" x="1351" y="432" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">区域–基因重要性与相关性</text>
+  <rect x="927" y="472" width="508" height="61" rx="9" fill="#E8F3F0" id="g52" />
+  <text id="t28" x="1181.0" y="510.09" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">eRegulon  ·  TF → Region → Gene</text>
+  <line x1="845" y1="565" x2="1518" y2="565" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t29" x="848" y="605" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">独立的模拟工具  ·  CellOracle</text>
+  <text id="t30" x="848" y="643" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">in silico TF 敲除</text>
+  <text id="t31" x="848" y="676" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比较扰动前后的预测状态转移。</text>
+  <path d="M 1190.000,764.000 L 1275.000,732.000 L 1372.000,670.000 L 1483.000,638.000" stroke="#287F80" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g58" />
+  <path d="M 1190.000,764.000 L 1283.000,777.000 L 1392.000,799.000 L 1483.000,776.000" stroke="#BE6F60" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#arrCoral)" id="g59" />
+  <circle cx="1190" cy="764" r="7" fill="#25384B" stroke-width="1.5" id="g60" />
+  <text id="t32" x="1188" y="805" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">起始状态</text>
+  <text id="t33" x="1504" y="684" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">基线轨迹</text>
+  <text id="t34" x="1504" y="839" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">敲除后的预测轨迹</text>
+  <line x1="48" y1="922" x2="1552" y2="922" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t35" x="54" y="956" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SCENIC+ 可推断候选网络并模拟扰动。CellOracle 也可独立推断网络和模拟扰动。成环距离与轨迹为示意。</text>
+</svg>

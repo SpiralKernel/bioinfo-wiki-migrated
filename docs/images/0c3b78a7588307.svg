@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="862" viewBox="0 0 1600 862" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;method comparison schematic&quot;,&quot;references&quot;:[&quot;10.1002/jcc.21334&quot;,&quot;https://arxiv.org/abs/2210.01776&quot;,&quot;10.1039/D3SC04185A&quot;],&quot;vina&quot;:{&quot;methods&quot;:[&quot;Smina&quot;,&quot;AutoDock Vina&quot;],&quot;search_box&quot;:true,&quot;pose_degrees_of_freedom&quot;:[&quot;translation&quot;,&quot;rotation&quot;,&quot;torsion&quot;],&quot;scoring&quot;:&quot;empirical&quot;,&quot;terms&quot;:[&quot;hydrogen bond&quot;,&quot;hydrophobic&quot;,&quot;steric repulsion&quot;,&quot;rotatable bond penalty&quot;],&quot;optional_rescore&quot;:&quot;GNINA CNNscore&quot;},&quot;diffdock&quot;:{&quot;methods&quot;:[&quot;DiffDock&quot;,&quot;DiffDock-L&quot;],&quot;search_box&quot;:false,&quot;sampling&quot;:&quot;denoising diffusion on translation, rotation and torsion&quot;,&quot;confidence_target&quot;:&quot;pose correctness&quot;,&quot;confidence_is_kd&quot;:false},&quot;posebusters&quot;:{&quot;checks&quot;:[&quot;bond lengths&quot;,&quot;bond angles&quot;,&quot;ring planarity&quot;,&quot;chirality&quot;,&quot;intramolecular clashes&quot;,&quot;protein-ligand van der Waals clashes&quot;],&quot;geometric_reference_rmsd_A_lt&quot;:2,&quot;is_separate_from_rmsd&quot;:true,&quot;rmsd_validation&quot;:{&quot;context&quot;:&quot;redocking against an experimental co-crystal ligand pose&quot;,&quot;reference_ligand_option&quot;:&quot;-l&quot;}}}">
+  <title id="title">分子对接的三项工作：采样、排序与物理质检</title>
+  <desc id="desc">Smina / Vina 和 DiffDock 用不同方法产生并排序候选构象，PoseBusters 审查构象的物理化学合理性。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="862" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分子对接的三项工作：采样、排序与物理质检</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Smina / Vina 和 DiffDock 用不同方法产生并排序候选构象，PoseBusters 审查构象的物理化学合理性。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="488" height="602" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="488" height="602" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Smina / AutoDock Vina</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">局部构象搜索与经验评分</text>
+  <rect x="80" y="263" width="424" height="187" rx="11" fill="#EBF1F7" id="g12" />
+  <rect x="556" y="162" width="488" height="602" rx="19" fill="#ECF1F3" id="g13" />
+  <rect x="556" y="158" width="488" height="602" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g14" />
+  <rect x="578" y="180" width="34" height="34" rx="9" fill="#25384B" id="g15" />
+  <text id="t6" x="595" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="628" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DiffDock / DiffDock-L</text>
+  <text id="t8" x="580" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">盲对接与扩散生成</text>
+  <rect x="588" y="263" width="424" height="187" rx="11" fill="#E8F3F0" id="g19" />
+  <rect x="1064" y="162" width="488" height="602" rx="19" fill="#ECF1F3" id="g20" />
+  <rect x="1064" y="158" width="488" height="602" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g21" />
+  <rect x="1086" y="180" width="34" height="34" rx="9" fill="#25384B" id="g22" />
+  <text id="t9" x="1103" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t10" x="1136" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PoseBusters</text>
+  <text id="t11" x="1088" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">候选构象的物理化学检查</text>
+  <rect x="1096" y="263" width="424" height="187" rx="11" fill="#F7ECE8" id="g26" />
+  <path d="M 105 382 C 135 317 166 307 205 332 C 236 359 274 362 313 320 C 358 275 405 299 479 332 L 479 411 H 105 Z" stroke="#527DA6" stroke-width="2" fill="#DCE9F2" stroke-linecap="round" stroke-linejoin="round" id="g27" />
+  <rect x="200" y="292" width="163" height="113" rx="0" fill="none" stroke="#527DA6" stroke-width="2" stroke-dasharray="8 5" id="g28" />
+  <path d="M 276.208,319.171 L 274.884,337.122 L 258.676,344.951 L 243.792,334.829 L 245.116,316.878 L 261.324,309.049 L 276.208,319.171" stroke="#527DA6" stroke-width="2.52" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" id="g29" />
+  <path d="M 276.208,319.171 L 289.174,312.907 L 294.180,300.094" stroke="#527DA6" stroke-width="2.52" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g30" />
+  <circle cx="294.1797155086606" cy="300.0944792329339" r="3.384" fill="#527DA6" stroke-width="1.5" id="g31" />
+  <path d="M 613 380 C 652 331 688 337 717 357 C 747 380 771 398 799 375 C 840 338 890 291 987 335 L 987 411 H 613 Z" stroke="#287F80" stroke-width="2" fill="#D8EBE7" stroke-linecap="round" stroke-linejoin="round" id="g32" />
+  <path d="M 661.110,303.083 L 662.045,315.297 L 651.935,322.214 L 640.890,316.917 L 639.955,304.703 L 650.065,297.786 L 661.110,303.083" stroke="#527DA6" stroke-width="1.7149999999999999" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" id="g33" />
+  <path d="M 661.110,303.083 L 669.199,297.550 L 671.264,288.419" stroke="#527DA6" stroke-width="1.7149999999999999" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g34" />
+  <circle cx="671.2636800715125" cy="288.4187982271749" r="2.303" fill="#527DA6" stroke-width="1.5" id="g35" />
+  <path d="M 918.677,311.675 L 920.290,299.532 L 931.612,294.857 L 941.323,302.325 L 939.710,314.468 L 928.388,319.143 L 918.677,311.675" stroke="#527DA6" stroke-width="1.7149999999999999" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" id="g36" />
+  <path d="M 918.677,311.675 L 909.619,315.416 L 905.710,323.922" stroke="#527DA6" stroke-width="1.7149999999999999" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g37" />
+  <circle cx="905.7095987531088" cy="323.9216254321217" r="2.303" fill="#527DA6" stroke-width="1.5" id="g38" />
+  <line x1="692" y1="314" x2="763" y2="352" stroke="#596B79" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrow)" id="g39" />
+  <line x1="880" y1="326" x2="819" y2="351" stroke="#596B79" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrow)" id="g40" />
+  <path d="M 796.171,359.722 L 790.924,375.366 L 774.753,378.644 L 763.829,366.278 L 769.076,350.634 L 785.247,347.356 L 796.171,359.722" stroke="#287F80" stroke-width="2.31" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" id="g41" />
+  <path d="M 796.171,359.722 L 809.108,357.100 L 816.459,346.855" stroke="#287F80" stroke-width="2.31" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g42" />
+  <circle cx="816.4592096829164" cy="346.85484502096244" r="3.1020000000000003" fill="#287F80" stroke-width="1.5" id="g43" />
+  <circle cx="1267" cy="345" r="53" fill="#DAA99B" stroke="#BE6F60" stroke-width="2" id="g44" />
+  <circle cx="1326" cy="355" r="43" fill="#F1D7CE" stroke="#8F493D" stroke-width="2" id="g45" />
+  <line x1="1291" y1="337" x2="1309" y2="355" stroke="#8F493D" stroke-width="3" id="g46" />
+  <line x1="1309" y1="337" x2="1291" y2="355" stroke="#8F493D" stroke-width="3" id="g47" />
+  <text id="t12" x="1308" y="426" fill="#8F493D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">配体–蛋白原子间距过小</text>
+  <text id="t13" x="82" y="492" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">指定口袋与网格盒</text>
+  <text id="t14" x="82" y="527" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在盒内优化配体平移、旋转与单键扭转。</text>
+  <text id="t15" x="82" y="614" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">经验打分</text>
+  <text id="t16" x="82" y="649" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">氢键、疏水、空间排斥与扭转熵罚分。</text>
+  <text id="t17" x="82" y="679" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可用 GNINA CNNscore 重打分。</text>
+  <line x1="82" y1="574" x2="504" y2="574" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t18" x="590" y="492" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无需指定口袋或搜索盒</text>
+  <text id="t19" x="590" y="527" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对平移、旋转和扭转逐步去噪。</text>
+  <text id="t20" x="590" y="557" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从随机姿态生成多个候选构象。</text>
+  <text id="t21" x="590" y="614" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Confidence 排序</text>
+  <text id="t22" x="590" y="649" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">衡量预测结合姿态的可信度。</text>
+  <text id="t23" x="590" y="679" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合亲和力 Kd 需要独立测量。</text>
+  <line x1="590" y1="574" x2="1012" y2="574" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t24" x="1098" y="492" fill="#8F493D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">检查配体化学几何</text>
+  <text id="t25" x="1098" y="527" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核对键长、键角、环平面性、手性和分子内自撞。</text>
+  <text id="t26" x="1098" y="614" fill="#8F493D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">排除范德华碰撞</text>
+  <text id="t27" x="1098" y="649" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检查配体与蛋白原子间距，过滤穿模构象。</text>
+  <text id="t28" x="1098" y="679" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实验共晶重对接（-l）：RMSD &lt; 2 Å</text>
+  <text id="t29" x="1098" y="709" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">命中参照姿态也不能替代物理质检。</text>
+  <line x1="1098" y1="574" x2="1520" y2="574" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <line x1="48" y1="794" x2="1552" y2="794" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t30" x="54" y="828" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两个对接方法的候选构象均可用 PoseBusters 检查。图中口袋、配体与范德华包络为机制示意。</text>
+</svg>

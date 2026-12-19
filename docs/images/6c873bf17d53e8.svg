@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" role="img" aria-labelledby="title desc" data-model="{&quot;time_tree_newick&quot;:&quot;((A:36,B:36):24,(C:24,D:24):36);&quot;,&quot;time_unit&quot;:&quot;Mya&quot;,&quot;age_Mya&quot;:{&quot;root&quot;:60,&quot;AB&quot;:36,&quot;CD&quot;:24,&quot;A&quot;:0,&quot;B&quot;:0,&quot;C&quot;:0,&quot;D&quot;:0},&quot;copies&quot;:{&quot;root&quot;:8,&quot;AB&quot;:8,&quot;CD&quot;:8,&quot;A&quot;:16,&quot;B&quot;:8,&quot;C&quot;:3,&quot;D&quot;:8},&quot;edges&quot;:[[&quot;root&quot;,&quot;AB&quot;],[&quot;root&quot;,&quot;CD&quot;],[&quot;AB&quot;,&quot;A&quot;],[&quot;AB&quot;,&quot;B&quot;],[&quot;CD&quot;,&quot;C&quot;],[&quot;CD&quot;,&quot;D&quot;]],&quot;root_to_tip_Mya&quot;:60,&quot;branch_length_Myr&quot;:{&quot;AB&quot;:24,&quot;CD&quot;:36,&quot;A&quot;:36,&quot;B&quot;:36,&quot;C&quot;:24,&quot;D&quot;:24},&quot;significant_branches&quot;:{&quot;A&quot;:{&quot;change&quot;:8,&quot;illustrative&quot;:true},&quot;C&quot;:{&quot;change&quot;:-5,&quot;illustrative&quot;:true}},&quot;significance_context&quot;:&quot;hypothetical test outcomes under the illustrated dated tree and copy counts&quot;,&quot;lambda_model&quot;:&quot;birth and death rate&quot;,&quot;gamma&quot;:{&quot;flag&quot;:&quot;-k&quot;,&quot;categories&quot;:3},&quot;filtering&quot;:{&quot;stage&quot;:&quot;background lambda estimation&quot;,&quot;exclusion_rule&quot;:&quot;max_copy &gt; 100&quot;,&quot;max_copy_definition&quot;:&quot;maximum copy count across species&quot;,&quot;extreme_family&quot;:{&quot;A&quot;:120,&quot;B&quot;:0,&quot;C&quot;:0,&quot;D&quot;:0}},&quot;error_model&quot;:{&quot;flag&quot;:&quot;-e&quot;,&quot;parameter&quot;:&quot;epsilon&quot;,&quot;observation_example&quot;:{&quot;true_count&quot;:8,&quot;missing_count&quot;:1,&quot;observed_count&quot;:7}}}">
+  <title id="title">CAFE5 用定年树推断基因家族生灭</title>
+  <desc id="desc">沿时间尺度估计家族拷贝数变化；异常家族与观测误差都可能改变显著性判断。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1010" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CAFE5 用定年树推断基因家族生灭</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">沿时间尺度估计家族拷贝数变化；异常家族与观测误差都可能改变显著性判断。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="752" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="752" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">超度量树｜重建祖先拷贝数</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">教学家族：所有现生叶尖同为 0 Mya；枝长以百万年计</text>
+  <rect x="812" y="162" width="740" height="752" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="752" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">估计 λ｜过滤异常家族与建模漏注</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输入为直系同源组的物种拷贝数表，以及定年物种树</text>
+  <line x1="125.0" y1="472" x2="125.0" y2="369" stroke="#596B79" stroke-width="4" id="g18" />
+  <line x1="125.0" y1="369" x2="327.0" y2="369" stroke="#25384B" stroke-width="4" id="g19" />
+  <line x1="125.0" y1="472" x2="125.0" y2="575" stroke="#596B79" stroke-width="4" id="g20" />
+  <line x1="125.0" y1="575" x2="428.0" y2="575" stroke="#25384B" stroke-width="4" id="g21" />
+  <line x1="327.0" y1="369" x2="327.0" y2="318" stroke="#596B79" stroke-width="4" id="g22" />
+  <line x1="327.0" y1="318" x2="630.0" y2="318" stroke="#448B77" stroke-width="4" id="g23" />
+  <line x1="327.0" y1="369" x2="327.0" y2="420" stroke="#596B79" stroke-width="4" id="g24" />
+  <line x1="327.0" y1="420" x2="630.0" y2="420" stroke="#25384B" stroke-width="4" id="g25" />
+  <line x1="428.0" y1="575" x2="428.0" y2="524" stroke="#596B79" stroke-width="4" id="g26" />
+  <line x1="428.0" y1="524" x2="630.0" y2="524" stroke="#BE6F60" stroke-width="4" id="g27" />
+  <line x1="428.0" y1="575" x2="428.0" y2="626" stroke="#596B79" stroke-width="4" id="g28" />
+  <line x1="428.0" y1="626" x2="630.0" y2="626" stroke="#25384B" stroke-width="4" id="g29" />
+  <circle cx="125.0" cy="472" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="2" id="g30" />
+  <text id="t9" x="139.0" y="479" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">根部 · 8</text>
+  <circle cx="327.0" cy="369" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="2" id="g32" />
+  <text id="t10" x="341.0" y="376" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">祖先 AB · 8</text>
+  <circle cx="428.0" cy="575" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="2" id="g34" />
+  <text id="t11" x="442.0" y="582" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">祖先 CD · 8</text>
+  <circle cx="630.0" cy="318" r="6" fill="#448B77" stroke="#FFFFFF" stroke-width="2" id="g36" />
+  <text id="t12" x="648.0" y="325" fill="#448B77" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A · 16</text>
+  <circle cx="630.0" cy="420" r="6" fill="#25384B" stroke="#FFFFFF" stroke-width="2" id="g38" />
+  <text id="t13" x="648.0" y="427" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B · 8</text>
+  <circle cx="630.0" cy="524" r="6" fill="#BE6F60" stroke="#FFFFFF" stroke-width="2" id="g40" />
+  <text id="t14" x="648.0" y="531" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C · 3</text>
+  <circle cx="630.0" cy="626" r="6" fill="#25384B" stroke="#FFFFFF" stroke-width="2" id="g42" />
+  <text id="t15" x="648.0" y="633" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">D · 8</text>
+  <text id="t16" x="485" y="298" fill="#448B77" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">显著扩张 +8*</text>
+  <text id="t17" x="485" y="504" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">显著收缩 −5*</text>
+  <line x1="125.0" y1="688" x2="125.0" y2="696" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t18" x="125.0" y="721" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">60</text>
+  <line x1="251.25" y1="688" x2="251.25" y2="696" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t19" x="251.25" y="721" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">45</text>
+  <line x1="377.5" y1="688" x2="377.5" y2="696" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t20" x="377.5" y="721" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">30</text>
+  <line x1="503.75" y1="688" x2="503.75" y2="696" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <text id="t21" x="503.75" y="721" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">15</text>
+  <line x1="630.0" y1="688" x2="630.0" y2="696" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t22" x="630.0" y="721" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="125" y1="688" x2="630" y2="688" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <text id="t23" x="377.5" y="754" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">距今时间（Mya）</text>
+  <rect x="84" y="787" width="670" height="115" rx="12" fill="#EBF1F7" id="g58" />
+  <text id="t24" x="104" y="820" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">定年树提供生灭过程的时间尺度</text>
+  <text id="t25" x="104" y="852" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ML 树的替换枝长须先校准为时间，并检验超度量性。</text>
+  <text id="t26" x="104" y="882" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">* 在图示定年树与假设拷贝数下，示意分支检验判为显著。</text>
+  <rect x="845" y="263" width="672" height="108" rx="12" fill="#EBF1F7" id="g62" />
+  <text id="t27" x="865" y="296" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">λ 量化基因获得 / 丢失的背景速率</text>
+  <text id="t28" x="865" y="328" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">-k 3：用 3 个离散 Gamma 速率档拟合家族间异质性。</text>
+  <text id="t29" x="865" y="358" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先用质控后的家族估背景速率，再评估候选家族。</text>
+  <rect x="845" y="396" width="672" height="39" rx="5" fill="#EBF1F7" id="g66" />
+  <text id="t30" x="963.0" y="422.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">示例拷贝数</text>
+  <text id="t31" x="1132.5" y="422.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t32" x="1239.0" y="422.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t33" x="1349.0" y="422.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t34" x="1460.5" y="422.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D</text>
+  <rect x="845" y="437" width="672" height="39" rx="5" fill="#F2F6F7" id="g72" />
+  <text id="t35" x="963.0" y="463.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基础家族</text>
+  <text id="t36" x="1132.5" y="463.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">16</text>
+  <text id="t37" x="1239.0" y="463.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <text id="t38" x="1349.0" y="463.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <text id="t39" x="1460.5" y="463.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <rect x="845" y="478" width="672" height="39" rx="5" fill="#FAFCFC" id="g78" />
+  <text id="t40" x="963.0" y="504.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">极端家族</text>
+  <text id="t41" x="1132.5" y="504.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">120</text>
+  <text id="t42" x="1239.0" y="504.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <text id="t43" x="1349.0" y="504.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <text id="t44" x="1460.5" y="504.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <rect x="845" y="538" width="327" height="118" rx="11" fill="#F7ECE8" id="g84" />
+  <rect x="1190" y="538" width="327" height="118" rx="11" fill="#E8F3F0" id="g85" />
+  <text id="t45" x="864" y="571" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未过滤｜带入 120 拷贝</text>
+  <text id="t46" x="864" y="601" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">极端转移可拉偏背景 λ，</text>
+  <text id="t47" x="864" y="629" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">并使全局家族 P 值失真。</text>
+  <text id="t48" x="1209" y="571" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">过滤后｜估计背景 λ</text>
+  <text id="t49" x="1209" y="601" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">剔除条件  max_copy &gt; 100</text>
+  <text id="t50" x="1209" y="629" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单独核查极端家族的质量。</text>
+  <rect x="845" y="675" width="672" height="71" rx="12" fill="#F6F0E3" id="g92" />
+  <text id="t51" x="865" y="708" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">-e｜引入拷贝数观测误差模型 ε</text>
+  <rect x="845" y="758" width="190" height="74" rx="8" fill="#EBF1F7" id="g94" />
+  <text id="t52" x="940" y="789" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">8 拷贝</text>
+  <text id="t53" x="940" y="815" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">潜在真实数</text>
+  <line x1="1041" y1="795" x2="1079" y2="795" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g97" />
+  <rect x="1086" y="758" width="190" height="74" rx="8" fill="#F6F0E3" id="g98" />
+  <text id="t54" x="1181" y="789" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">漏注 1</text>
+  <text id="t55" x="1181" y="815" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">草图组装示意</text>
+  <line x1="1282" y1="795" x2="1320" y2="795" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g101" />
+  <rect x="1327" y="758" width="190" height="74" rx="8" fill="#F7ECE8" id="g102" />
+  <text id="t56" x="1422" y="789" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">7 拷贝</text>
+  <text id="t57" x="1422" y="815" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">输入观测数</text>
+  <text id="t58" x="845" y="875" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在似然中允许少量计数偏差，降低把漏注判为收缩的风险。</text>
+  <line x1="48" y1="942" x2="1552" y2="942" stroke="#DFE7EC" stroke-width="1.5" id="g106" />
+  <text id="t59" x="54" y="976" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">显著性还取决于拟合的生灭模型和检验。max_copy 为家族在各物种中的最大拷贝数，剔除条件用于本例估计背景速率。</text>
+</svg>

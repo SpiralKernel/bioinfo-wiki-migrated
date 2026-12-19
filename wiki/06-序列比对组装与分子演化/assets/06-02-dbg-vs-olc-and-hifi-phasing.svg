@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;graphs&quot;:{&quot;DBG&quot;:[{&quot;k&quot;:21,&quot;failure&quot;:&quot;repeat collapse / ambiguous paths&quot;},{&quot;k&quot;:81,&quot;failure&quot;:&quot;coverage gap&quot;}],&quot;OLC&quot;:{&quot;reads&quot;:[&quot;HiFi&quot;,&quot;ONT&quot;],&quot;repeat&quot;:&quot;TE&quot;,&quot;one_read_spans_repeat&quot;:true}},&quot;phasing&quot;:{&quot;unpurged&quot;:&quot;haplotig duplication&quot;,&quot;example_type&quot;:&quot;teaching&quot;,&quot;single_assembly_size_multiplier&quot;:[1.5,2.0],&quot;example_BUSCO_duplicated_percent_lower_bound&quot;:40,&quot;technology&quot;:[&quot;HiFi&quot;,&quot;Hi-C&quot;],&quot;assembler&quot;:&quot;hifiasm&quot;,&quot;hic_input_options&quot;:[&quot;--h1&quot;,&quot;--h2&quot;],&quot;outputs&quot;:[&quot;hap1&quot;,&quot;hap2&quot;]}}">
+  <title id="title">组装图中的重复与二倍体单倍型</title>
+  <desc id="desc">长读段用独特侧翼锚定重复。来自同一个体的 Hi-C 远程连接可帮助分开单倍型。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">组装图中的重复与二倍体单倍型</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">长读段用独特侧翼锚定重复。来自同一个体的 Hi-C 远程连接可帮助分开单倍型。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="735" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="735" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">de Bruijn 图与 OLC / String Graph</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">短读段依赖 k-mer 连通性，长读段利用整段重叠</text>
+  <rect x="812" y="162" width="740" height="735" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="735" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单倍型冗余与原生分相</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个杂合气泡，按单套输出与按两套输出的解释不同</text>
+  <line x1="413" y1="273" x2="413" y2="716" stroke="#DFE7EC" stroke-width="1.5" id="g18" />
+  <text id="t9" x="85" y="296" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短读段 · de Bruijn 图</text>
+  <text id="t10" x="85" y="346" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">k = 21 · 重复路径合并</text>
+  <path d="M 99.000,379.000 L 242.000,431.000 L 382.000,490.000" stroke="#527DA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g21" />
+  <path d="M 99.000,490.000 L 242.000,431.000 L 382.000,379.000" stroke="#287F80" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g22" />
+  <path d="M 242,431 C 190,362 294,362 253,420" stroke="#AA853D" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g23" />
+  <circle cx="99" cy="379" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g24" />
+  <circle cx="99" cy="490" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g25" />
+  <circle cx="382" cy="490" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g26" />
+  <circle cx="382" cy="379" r="7" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g27" />
+  <circle cx="242" cy="431" r="7" fill="#AA853D" stroke="#FFFFFF" stroke-width="1.5" id="g28" />
+  <text id="t11" x="244" y="476" fill="#AA853D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">共享重复</text>
+  <line x1="85" y1="521" x2="389" y2="521" stroke="#DFE7EC" stroke-width="1.5" id="g30" />
+  <text id="t12" x="85" y="560" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">k = 81 · 低覆盖处断开</text>
+  <line x1="98" y1="616" x2="180" y2="#527DA6" stroke="3" stroke-width="1.5" id="g32" />
+  <circle cx="98" cy="616" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g33" />
+  <circle cx="139" cy="616" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g34" />
+  <circle cx="180" cy="616" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g35" />
+  <line x1="288" y1="616" x2="379" y2="#527DA6" stroke="3" stroke-width="1.5" id="g36" />
+  <circle cx="288" cy="616" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g37" />
+  <circle cx="333" cy="616" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g38" />
+  <circle cx="379" cy="616" r="7" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g39" />
+  <line x1="193" y1="616" x2="275" y2="616" stroke="#BE6F60" stroke-width="1.6" stroke-dasharray="4 6" id="g40" />
+  <text id="t13" x="234" y="654" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">缺少桥接 k-mer</text>
+  <text id="t14" x="439" y="296" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HiFi / ONT · 长读段</text>
+  <text id="t15" x="439" y="346" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">一条读段跨越整个 TE</text>
+  <rect x="441" y="371" width="86" height="44" rx="4" fill="#EBF1F7" id="g44" />
+  <text id="t16" x="484.0" y="400" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">左侧翼</text>
+  <rect x="528" y="371" width="121" height="44" rx="4" fill="#F6F0E3" id="g46" />
+  <text id="t17" x="588.5" y="400" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TE 重复</text>
+  <rect x="650" y="371" width="94" height="44" rx="4" fill="#EBF1F7" id="g48" />
+  <text id="t18" x="697.0" y="400" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">右侧翼</text>
+  <line x1="472" y1="424" x2="472" y2="481" stroke="#596B79" stroke-width="1" stroke-dasharray="4 4" id="g50" />
+  <line x1="713" y1="424" x2="713" y2="481" stroke="#596B79" stroke-width="1" stroke-dasharray="4 4" id="g51" />
+  <line x1="440" y1="448" x2="507" y2="448" stroke="#527DA6" stroke-width="5" id="g52" />
+  <line x1="466" y1="478" x2="718" y2="478" stroke="#287F80" stroke-width="7" id="g53" />
+  <line x1="680" y1="508" x2="744" y2="508" stroke="#527DA6" stroke-width="5" id="g54" />
+  <text id="t19" x="439" y="560" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">String Graph · 重叠路径</text>
+  <line x1="471" y1="616" x2="577" y2="616" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g56" />
+  <line x1="609" y1="616" x2="714" y2="616" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g57" />
+  <circle cx="454" cy="616" r="10" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g58" />
+  <circle cx="593" cy="616" r="10" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g59" />
+  <circle cx="731" cy="616" r="10" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g60" />
+  <text id="t20" x="593" y="654" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">节点为读段，边为读段重叠</text>
+  <rect x="85" y="733" width="666" height="123" rx="12" fill="#F6F0E3" id="g62" />
+  <text id="t21" x="105" y="766" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">能同时锚定两个侧翼，才有证据跨过重复</text>
+  <text id="t22" x="105" y="798" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">短读段的 k 值权衡连通性与重复歧义。</text>
+  <text id="t23" x="105" y="828" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨越整段 TE 的长读段将两个独特侧翼连起来。</text>
+  <text id="t24" x="849" y="287" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单套组装混入冗余 haplotig</text>
+  <line x1="870" y1="367" x2="958" y2="367" stroke="#596B79" stroke-width="3" id="g67" />
+  <path d="M 958,367 C 1038,295 1108,295 1193,367" stroke="#287F80" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g68" />
+  <path d="M 958,367 C 1038,439 1108,439 1193,367" stroke="#527DA6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5" id="g69" />
+  <line x1="1193" y1="367" x2="1275" y2="367" stroke="#596B79" stroke-width="3" id="g70" />
+  <circle cx="958" cy="367" r="6" fill="#596B79" stroke-width="1.5" id="g71" />
+  <circle cx="1193" cy="367" r="6" fill="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t25" x="1075" y="374" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">杂合气泡</text>
+  <line x1="1285" y1="367" x2="1324" y2="367" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g74" />
+  <rect x="1333" y="318" width="177" height="98" rx="8" fill="#F7ECE8" id="g75" />
+  <text id="t26" x="1421.5" y="344" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">单套输出</text>
+  <line x1="1352" y1="365" x2="1490" y2="365" stroke="#287F80" stroke-width="5" id="g77" />
+  <line x1="1381" y1="390" x2="1461" y2="390" stroke="#527DA6" stroke-width="5" stroke-dasharray="9 5" id="g78" />
+  <rect x="849" y="448" width="666" height="118" rx="12" fill="#F7ECE8" id="g79" />
+  <text id="t27" x="869" y="481" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">次单倍型残留可推高 BUSCO Duplicated</text>
+  <text id="t28" x="869" y="513" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">教学情景中，单套组装总长度膨胀至 1.5×–2.0×，</text>
+  <text id="t29" x="869" y="543" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">BUSCO Duplicated 可超过 40%。</text>
+  <line x1="849" y1="575" x2="1515" y2="575" stroke="#DFE7EC" stroke-width="1.5" id="g83" />
+  <text id="t30" x="849" y="620" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">HiFi + Hi-C → hifiasm --h1/--h2</text>
+  <text id="t31" x="849" y="655" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">远程连锁支持将同一套单倍型的片段连在一起。</text>
+  <rect x="849" y="688" width="666" height="53" rx="8" fill="#E8F3F0" id="g86" />
+  <text id="t32" x="871" y="722" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">hap1</text>
+  <line x1="972" y1="714" x2="1488" y2="714" stroke="#287F80" stroke-width="4" id="g88" />
+  <circle cx="1028" cy="714" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g89" />
+  <circle cx="1210" cy="714" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g90" />
+  <circle cx="1402" cy="714" r="6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g91" />
+  <path d="M 1028,707 Q 1215,677 1402,707" stroke="#287F80" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" id="g92" />
+  <rect x="849" y="778" width="666" height="53" rx="8" fill="#EBF1F7" id="g93" />
+  <text id="t33" x="871" y="812" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">hap2</text>
+  <line x1="972" y1="804" x2="1488" y2="804" stroke="#527DA6" stroke-width="4" stroke-dasharray="9 5" id="g95" />
+  <circle cx="1028" cy="804" r="6" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g96" />
+  <circle cx="1210" cy="804" r="6" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g97" />
+  <circle cx="1402" cy="804" r="6" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g98" />
+  <path d="M 1028,797 Q 1215,767 1402,797" stroke="#527DA6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" id="g99" />
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g100" />
+  <text id="t34" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组装图和读段长度均为示意。BUSCO 重复还可来自真实基因复制，需结合覆盖度、频谱和组装目标判断。</text>
+</svg>

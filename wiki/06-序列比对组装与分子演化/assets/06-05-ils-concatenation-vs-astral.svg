@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" role="img" aria-labelledby="title desc" data-model="{&quot;three_taxa&quot;:{&quot;species_tree&quot;:&quot;((A,B),C);&quot;,&quot;genealogies&quot;:[&quot;((A,B),C)&quot;,&quot;((A,C),B)&quot;,&quot;((B,C),A)&quot;],&quot;probabilities&quot;:[0.35,0.325,0.325],&quot;coalescent_length&quot;:0.025317807984289786,&quot;coalescent_units&quot;:&quot;generations/(2*Ne)&quot;,&quot;matching_probability&quot;:&quot;1-(2/3)*exp(-t)&quot;,&quot;each_discordant_probability&quot;:&quot;exp(-t)/3&quot;,&quot;anomaly_zone&quot;:false},&quot;anomaly_zone&quot;:{&quot;minimum_taxa&quot;:4,&quot;four_taxon_species_tree&quot;:&quot;(((A,B),C),D);&quot;,&quot;four_taxon_condition&quot;:&quot;y &lt; a(x)&quot;,&quot;x&quot;:&quot;deeper internode&quot;,&quot;y&quot;:&quot;shallower internode&quot;,&quot;definition&quot;:&quot;a discordant rooted gene tree is more probable than the matching tree&quot;},&quot;astral&quot;:{&quot;quartets&quot;:[&quot;AB|CO&quot;,&quot;AC|BO&quot;,&quot;BC|AO&quot;],&quot;expected_split&quot;:&quot;AB|CO&quot;,&quot;collapse_bootstrap_lte_percent&quot;:10},&quot;branch_example_percent&quot;:{&quot;UFBoot&quot;:100,&quot;gCF&quot;:35,&quot;sCF&quot;:38},&quot;branch_example_context&quot;:{&quot;minimum_taxa&quot;:4,&quot;teaching&quot;:true,&quot;independent_of_three_taxon_msc&quot;:true,&quot;equal_35_percent_values_are_coincidental&quot;:true}}">
+  <title id="title">短内枝、基因树冲突与物种树推断</title>
+  <desc id="desc">快速辐射使许多谱系在祖先种群中才共祖；自举支持率与基因树一致性回答不同问题。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1010" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">短内枝、基因树冲突与物种树推断</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">快速辐射使许多谱系在祖先种群中才共祖；自举支持率与基因树一致性回答不同问题。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="752" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="752" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三物种 MSC｜基因树理论概率</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">t = ΔT / (2Nₑ)；ΔT 以世代计，Nₑ 为祖先有效群体大小</text>
+  <rect x="812" y="162" width="740" height="752" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="752" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">四物种以上｜独立教学例</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一分支的三种支持量，分别使用各自的分母或重采样单位</text>
+  <path d="M 102 372 H 223 V 326 H 300 V 304 H 401" stroke="#C7DEDF" stroke-width="42" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g18" />
+  <path d="M 300 326 V 350 H 401" stroke="#C7DEDF" stroke-width="42" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g19" />
+  <path d="M 223 372 V 430 H 401" stroke="#C7DEDF" stroke-width="42" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g20" />
+  <path d="M 102 372 H 223 V 326 H 300 V 304 H 401" stroke="#EBF1F7" stroke-width="36" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g21" />
+  <path d="M 300 326 V 350 H 401" stroke="#EBF1F7" stroke-width="36" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g22" />
+  <path d="M 223 372 V 430 H 401" stroke="#EBF1F7" stroke-width="36" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g23" />
+  <path d="M 119 372 H 175 C 197 372 203 317 248 317 C 290 317 300 304 321 304 H 401" stroke="#287F80" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g24" />
+  <path d="M 175 372 C 197 372 199 426 233 426 H 401" stroke="#287F80" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g25" />
+  <path d="M 143 372 C 176 371 181 334 210 334 H 263 Q 284 334 303 349 H 401" stroke="#BE6F60" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g26" />
+  <circle cx="143" cy="372" r="4" fill="#25384B" stroke-width="1.5" id="g27" />
+  <circle cx="175" cy="372" r="4" fill="#25384B" stroke-width="1.5" id="g28" />
+  <text id="t9" x="430" y="311" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A</text>
+  <text id="t10" x="430" y="357" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B</text>
+  <text id="t11" x="430" y="437" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C</text>
+  <text id="t12" x="87" y="278" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物种树 ((A,B),C)</text>
+  <line x1="223" y1="383" x2="223" y2="474" stroke="#596B79" stroke-width="1.5" stroke-dasharray="4 5" id="g33" />
+  <line x1="300" y1="375" x2="300" y2="474" stroke="#596B79" stroke-width="1.5" stroke-dasharray="4 5" id="g34" />
+  <line x1="223" y1="474" x2="300" y2="474" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t13" x="261" y="505" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">短内枝 ΔT</text>
+  <text id="t14" x="86" y="524" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">彩线示意一棵冲突基因树 (AC)B</text>
+  <text id="t15" x="469" y="305" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">((A,B),C)</text>
+  <rect x="567" y="290" width="123.55" height="17" rx="3" fill="#287F80" id="g39" />
+  <text id="t16" x="701" y="306" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">35%</text>
+  <text id="t17" x="469" y="367" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">((A,C),B)</text>
+  <rect x="567" y="352" width="114.72500000000001" height="17" rx="3" fill="#BE6F60" id="g42" />
+  <text id="t18" x="701" y="368" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">32.5%</text>
+  <text id="t19" x="469" y="429" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">((B,C),A)</text>
+  <rect x="567" y="414" width="114.72500000000001" height="17" rx="3" fill="#BE6F60" id="g45" />
+  <text id="t20" x="701" y="430" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">32.5%</text>
+  <text id="t21" x="469" y="487" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">P(匹配) = 1 − ⅔e⁻ᵗ</text>
+  <text id="t22" x="469" y="517" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">P(各冲突) = ⅓e⁻ᵗ</text>
+  <line x1="84" y1="546" x2="753" y2="546" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <rect x="84" y="562" width="669" height="124" rx="12" fill="#F7ECE8" id="g50" />
+  <text id="t23" x="104" y="595" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">四物种以上可出现异常区</text>
+  <text id="t24" x="104" y="627" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以四物种不对称树为例，深内枝 x、浅内枝 y 满足 y &lt; a(x)。</text>
+  <text id="t25" x="104" y="657" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">异常区内，有根冲突基因树可比匹配树更常见。</text>
+  <rect x="84" y="704" width="669" height="127" rx="12" fill="#E8F3F0" id="g54" />
+  <text id="t26" x="104" y="737" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ASTRAL → 汇总基因树中的无根四分体</text>
+  <text id="t27" x="104" y="769" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">加第四个类群 O：比较 AB | CO、AC | BO、BC | AO。</text>
+  <text id="t28" x="104" y="799" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在多物种共祖模型下，以全局四分体得分估计物种树。</text>
+  <text id="t29" x="85" y="872" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">三物种示例 t ≈ 0.0253。内枝越短，三个理论概率越接近 ⅓。</text>
+  <text id="t30" x="846" y="285" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">本例 gCF = 35%，与左图 35% 同数纯属巧合。</text>
+  <text id="t31" x="846" y="327" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">UFBoot</text>
+  <rect x="1001" y="309" width="448" height="22" rx="4" fill="#F4F7F8" id="g61" />
+  <rect x="1001" y="309" width="448.0" height="22" rx="4" fill="#527DA6" id="g62" />
+  <text id="t32" x="1515" y="327" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">100%</text>
+  <text id="t33" x="1001" y="359" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">自举重采样中恢复该分支的频率</text>
+  <text id="t34" x="846" y="431" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">gCF</text>
+  <rect x="1001" y="413" width="448" height="22" rx="4" fill="#F4F7F8" id="g66" />
+  <rect x="1001" y="413" width="156.8" height="22" rx="4" fill="#287F80" id="g67" />
+  <text id="t35" x="1515" y="431" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">35%</text>
+  <text id="t36" x="1001" y="463" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可判定基因树中支持该分支的比例</text>
+  <text id="t37" x="846" y="535" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">sCF</text>
+  <rect x="1001" y="517" width="448" height="22" rx="4" fill="#F4F7F8" id="g71" />
+  <rect x="1001" y="517" width="170.24" height="22" rx="4" fill="#AA853D" id="g72" />
+  <text id="t38" x="1515" y="535" fill="#AA853D" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">38%</text>
+  <text id="t39" x="1001" y="567" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">抽样四分体中可判定位点的一致性</text>
+  <line x1="1001.0" y1="581" x2="1001.0" y2="587" stroke="#596B79" stroke-width="1.5" id="g75" />
+  <text id="t40" x="1001.0" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1113.0" y1="581" x2="1113.0" y2="587" stroke="#596B79" stroke-width="1.5" id="g77" />
+  <text id="t41" x="1113.0" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="1225.0" y1="581" x2="1225.0" y2="587" stroke="#596B79" stroke-width="1.5" id="g79" />
+  <text id="t42" x="1225.0" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="1337.0" y1="581" x2="1337.0" y2="587" stroke="#596B79" stroke-width="1.5" id="g81" />
+  <text id="t43" x="1337.0" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="1449.0" y1="581" x2="1449.0" y2="587" stroke="#596B79" stroke-width="1.5" id="g83" />
+  <text id="t44" x="1449.0" y="612" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <rect x="845" y="642" width="672" height="109" rx="12" fill="#F6F0E3" id="g85" />
+  <text id="t45" x="865" y="675" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高自举、低一致性：检查快速辐射与 ILS</text>
+  <text id="t46" x="865" y="707" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同时检查基因树估计误差与其他冲突来源。</text>
+  <text id="t47" x="865" y="737" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">sCF ≈ ⅓ 表示对三种分割的位点支持接近均分。</text>
+  <rect x="845" y="773" width="672" height="114" rx="12" fill="#EBF1F7" id="g89" />
+  <text id="t48" x="865" y="806" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ASTRAL 输入前先折叠极低支持分支</text>
+  <text id="t49" x="865" y="838" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">示例阈值：单基因树自举支持 ≤ 10%。</text>
+  <text id="t50" x="865" y="868" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保留多分叉，再汇总跨基因的四分体信号。</text>
+  <line x1="48" y1="942" x2="1552" y2="942" stroke="#DFE7EC" stroke-width="1.5" id="g93" />
+  <text id="t51" x="54" y="976" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">三物种 MSC 中，t &gt; 0 时匹配树概率最高。某些多物种情形下，串联也可能给错误拓扑很高的自举支持。</text>
+</svg>

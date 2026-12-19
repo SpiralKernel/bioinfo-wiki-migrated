@@ -1,0 +1,14 @@
+{
+  "name":"biowiki-coast",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"node build.mjs","dev":"node build.mjs --dev"},
+  "dependencies":{
+    "markdown-it":"^14.1.0",
+    "katex":"^0.16.22",
+    "js-yaml":"^4.1.1",
+    "lucide-static":"^0.548.0",
+    "mermaid":"^11.12.0",
+    "highlight.js":"^11.11.1"
+  }
+}

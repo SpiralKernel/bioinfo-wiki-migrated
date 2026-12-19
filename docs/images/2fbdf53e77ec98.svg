@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1430" viewBox="0 0 1600 1430" role="img" aria-labelledby="title desc">
+  <title id="title">BND 方括号：用两个视角描述同一条新连接</title>
+  <desc id="desc">t 为本地锚定序列，p 为远端坐标；块内箭头表示参考正向序列在拼接产物中的方向。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1430" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BND 方括号：用两个视角描述同一条新连接</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">t 为本地锚定序列，p 为远端坐标；块内箭头表示参考正向序列在拼接产物中的方向</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="298" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="298" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">t[p[  ·  远端在 t 后</text>
+  <text id="t5" x="75" y="251" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">本地保留：左侧 + t</text>
+  <text id="t6" x="75" y="288" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">远端取段：p 及其右侧</text>
+  <path d="M 156 321 H 346 L 356 337 L 346 353 H 156 Z" stroke="#287F80" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" id="g13" />
+  <text id="t7" x="256.0" y="344" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">t</text>
+  <path d="M 464 321 H 654 L 664 337 L 654 353 H 464 Z" stroke="#527DA6" stroke-width="0" fill="#527DA6" stroke-linecap="round" stroke-linejoin="round" id="g15" />
+  <text id="t8" x="564.0" y="344" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">p</text>
+  <line x1="363" y1="337" x2="454" y2="337" stroke="#596B79" stroke-width="2" id="g17" />
+  <circle cx="408" cy="337" r="5" fill="#BE6F60" stroke-width="1.5" id="g18" />
+  <text id="t9" x="75" y="406" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">向右延伸 · 不反向互补</text>
+  <text id="t10" x="75" y="437" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拼接产物按页面从左到右阅读</text>
+  <rect x="812" y="162" width="740" height="298" rx="19" fill="#ECF1F3" id="g21" />
+  <rect x="812" y="158" width="740" height="298" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g22" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g23" />
+  <text id="t11" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t12" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">t]p]  ·  远端在 t 后</text>
+  <text id="t13" x="839" y="251" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">本地保留：左侧 + t</text>
+  <text id="t14" x="839" y="288" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">远端取段：p 及其左侧</text>
+  <path d="M 920 321 H 1110 L 1120 337 L 1110 353 H 920 Z" stroke="#287F80" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" id="g28" />
+  <text id="t15" x="1020.0" y="344" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">t</text>
+  <path d="M 1428 321 H 1238 L 1228 337 L 1238 353 H 1428 Z" stroke="#527DA6" stroke-width="0" fill="#527DA6" stroke-linecap="round" stroke-linejoin="round" id="g30" />
+  <text id="t16" x="1328.0" y="344" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">p</text>
+  <line x1="1127" y1="337" x2="1218" y2="337" stroke="#596B79" stroke-width="2" id="g32" />
+  <circle cx="1172" cy="337" r="5" fill="#BE6F60" stroke-width="1.5" id="g33" />
+  <text id="t17" x="839" y="406" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">反向互补后接在 t 后</text>
+  <text id="t18" x="839" y="437" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拼接产物按页面从左到右阅读</text>
+  <rect x="48" y="486" width="740" height="298" rx="19" fill="#ECF1F3" id="g36" />
+  <rect x="48" y="482" width="740" height="298" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g37" />
+  <rect x="70" y="504" width="34" height="34" rx="9" fill="#25384B" id="g38" />
+  <text id="t19" x="87" y="529" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t20" x="120" y="529" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">]p]t  ·  远端在 t 前</text>
+  <text id="t21" x="75" y="575" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">本地保留：t + 右侧</text>
+  <text id="t22" x="75" y="612" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">远端取段：p 及其左侧</text>
+  <path d="M 464 645 H 654 L 664 661 L 654 677 H 464 Z" stroke="#287F80" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" id="g43" />
+  <text id="t23" x="564.0" y="668" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">t</text>
+  <path d="M 156 645 H 346 L 356 661 L 346 677 H 156 Z" stroke="#527DA6" stroke-width="0" fill="#527DA6" stroke-linecap="round" stroke-linejoin="round" id="g45" />
+  <text id="t24" x="256.0" y="668" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">p</text>
+  <line x1="363" y1="661" x2="454" y2="661" stroke="#596B79" stroke-width="2" id="g47" />
+  <circle cx="408" cy="661" r="5" fill="#BE6F60" stroke-width="1.5" id="g48" />
+  <text id="t25" x="75" y="730" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">从左侧延伸至 p · 不反向互补</text>
+  <text id="t26" x="75" y="761" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拼接产物按页面从左到右阅读</text>
+  <rect x="812" y="486" width="740" height="298" rx="19" fill="#ECF1F3" id="g51" />
+  <rect x="812" y="482" width="740" height="298" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g52" />
+  <rect x="834" y="504" width="34" height="34" rx="9" fill="#25384B" id="g53" />
+  <text id="t27" x="851" y="529" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">D</text>
+  <text id="t28" x="884" y="529" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">[p[t  ·  远端在 t 前</text>
+  <text id="t29" x="839" y="575" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">本地保留：t + 右侧</text>
+  <text id="t30" x="839" y="612" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">远端取段：p 及其右侧</text>
+  <path d="M 1228 645 H 1418 L 1428 661 L 1418 677 H 1228 Z" stroke="#287F80" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" id="g58" />
+  <text id="t31" x="1328.0" y="668" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">t</text>
+  <path d="M 1120 645 H 930 L 920 661 L 930 677 H 1120 Z" stroke="#527DA6" stroke-width="0" fill="#527DA6" stroke-linecap="round" stroke-linejoin="round" id="g60" />
+  <text id="t32" x="1020.0" y="668" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">p</text>
+  <line x1="1127" y1="661" x2="1218" y2="661" stroke="#596B79" stroke-width="2" id="g62" />
+  <circle cx="1172" cy="661" r="5" fill="#BE6F60" stroke-width="1.5" id="g63" />
+  <text id="t33" x="839" y="730" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">反向互补后接在 t 前</text>
+  <text id="t34" x="839" y="761" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拼接产物按页面从左到右阅读</text>
+  <rect x="48" y="824" width="1504" height="500" rx="19" fill="#ECF1F3" id="g66" />
+  <rect x="48" y="820" width="1504" height="500" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g67" />
+  <rect x="70" y="842" width="34" height="34" rx="9" fill="#25384B" id="g68" />
+  <text id="t35" x="87" y="867" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">E</text>
+  <text id="t36" x="120" y="867" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Mate 案例：chr1 左段连接 chr2 右段</text>
+  <text id="t37" x="72" y="902" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两条记录互指 MATEID，分别以各自本地断端为锚；不是两次独立重排</text>
+  <path d="M 250 949 H 620 L 630 965 L 620 981 H 250 Z" stroke="#287F80" stroke-width="0" fill="#287F80" stroke-linecap="round" stroke-linejoin="round" id="g72" />
+  <text id="t38" x="440.0" y="972" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">chr1 ≤100</text>
+  <path d="M 688 949 H 1058 L 1068 965 L 1058 981 H 688 Z" stroke="#527DA6" stroke-width="0" fill="#527DA6" stroke-linecap="round" stroke-linejoin="round" id="g74" />
+  <text id="t39" x="878.0" y="972" fill="white" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">chr2 ≥200</text>
+  <line x1="632" y1="965" x2="687" y2="965" stroke="#BE6F60" stroke-width="3" id="g76" />
+  <circle cx="659" cy="965" r="6" fill="#BE6F60" stroke-width="1.5" id="g77" />
+  <text id="t40" x="1165" y="973" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一 junction</text>
+  <rect x="86" y="1026" width="1423" height="49" rx="8" fill="#EAF0F4" id="g79" />
+  <text id="t41" x="108" y="1058" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">b1</text>
+  <text id="t42" x="207" y="1058" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">chr1:100   REF=A   ALT=A[chr2:200[</text>
+  <text id="t43" x="1270" y="1058" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MATEID=b2</text>
+  <rect x="86" y="1089" width="1423" height="49" rx="8" fill="#EAF0F4" id="g83" />
+  <text id="t44" x="108" y="1121" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">b2</text>
+  <text id="t45" x="207" y="1121" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">chr2:200   REF=T   ALT=]chr1:100]T</text>
+  <text id="t46" x="1270" y="1121" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MATEID=b1</text>
+  <text id="t47" x="89" y="1193" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1 条新连接 = 2 行成对 BND；简单倒位的两个新连接完整编码时为 4 行。</text>
+  <text id="t48" x="89" y="1254" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">连接数 ≠ 事件数：复杂事件需结合 EVENT / 连接图去重，不能仅按行数汇总。</text>
+  <line x1="48" y1="1362" x2="1552" y2="1362" stroke="#DFE7EC" stroke-width="1.5" id="g89" />
+  <text id="t49" x="54" y="1396" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">图中仅示断端保留侧与方向，不表示两坐标之间整段受影响；反向互补针对远端取出的序列。</text>
+</svg>

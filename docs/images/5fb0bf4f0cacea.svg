@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;chapter threshold diagram, example MAGs and dereplication workflow&quot;,&quot;checkm2&quot;:{&quot;features&quot;:&quot;genome-wide annotation features&quot;,&quot;models&quot;:[&quot;gradient boosting&quot;,&quot;neural network&quot;],&quot;prior_lineage_required&quot;:false},&quot;mimag&quot;:{&quot;reference_doi&quot;:&quot;10.1038/nbt.3893&quot;,&quot;high_quality&quot;:{&quot;completeness_pct_gt&quot;:90,&quot;contamination_pct_lt&quot;:5,&quot;required_rrna&quot;:[&quot;23S&quot;,&quot;16S&quot;,&quot;5S&quot;],&quot;trna_types_min&quot;:18,&quot;trna_count_basis&quot;:&quot;distinct amino acids covered&quot;},&quot;medium_quality&quot;:{&quot;completeness_pct_min&quot;:50,&quot;contamination_pct_lt&quot;:10},&quot;outside_medium&quot;:{&quot;completeness_pct_lt&quot;:50,&quot;contamination_pct_gte&quot;:10,&quot;operator&quot;:&quot;or&quot;}},&quot;score&quot;:{&quot;formula&quot;:&quot;completeness_pct - 5 * contamination_pct&quot;,&quot;contamination_weight&quot;:5,&quot;examples&quot;:[{&quot;completeness_pct&quot;:94,&quot;contamination_pct&quot;:3.2,&quot;score&quot;:78.0,&quot;passes_medium_numeric_gate&quot;:true},{&quot;completeness_pct&quot;:92,&quot;contamination_pct&quot;:12,&quot;score&quot;:32,&quot;passes_medium_numeric_gate&quot;:false}]},&quot;chimeric_bin_example&quot;:{&quot;completeness_pct&quot;:60,&quot;contamination_pct&quot;:12},&quot;drep&quot;:{&quot;primary&quot;:{&quot;method&quot;:&quot;Mash&quot;,&quot;similarity_pct&quot;:90,&quot;flag&quot;:&quot;-pa 0.9&quot;},&quot;secondary&quot;:{&quot;methods&quot;:[&quot;FastANI&quot;],&quot;ani_pct&quot;:95,&quot;flag&quot;:&quot;-sa 0.95&quot;,&quot;algorithm_flag&quot;:&quot;--S_algorithm fastANI&quot;},&quot;representatives_per_secondary_cluster&quot;:1,&quot;taxonomy&quot;:&quot;GTDB-Tk&quot;}}">
+  <title id="title">从 CheckM2 估计到 MIMAG 分级与 dRep 去冗余</title>
+  <desc id="desc">完整度和污染度用于初筛；严格高质量还需核验 RNA 基因，合格箱才进入种级去冗余。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从 CheckM2 估计到 MIMAG 分级与 dRep 去冗余</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完整度和污染度用于初筛；严格高质量还需核验 RNA 基因，合格箱才进入种级去冗余。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CheckM2 × MIMAG｜完整度相近，污染风险不同</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CheckM2 用全基因组注释特征预测完整度和污染度，不要求先定谱系。</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">dRep → GTDB-Tk｜先聚类，再选代表</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按本篇种级工作流设置阈值；代表基因组交给 GTDB-Tk 定名。</text>
+  <rect x="139" y="320" width="556" height="260" rx="0" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="139" y="294" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">污染度（%）</text>
+  <line x1="139" y1="580.0" x2="695" y2="580.0" stroke="#DFE7EC" stroke-width="1.5" id="g20" />
+  <text id="t10" x="124" y="586.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="139" y1="493.3333333333333" x2="695" y2="493.3333333333333" stroke="#DFE7EC" stroke-width="1.5" id="g22" />
+  <text id="t11" x="124" y="499.3333333333333" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">5</text>
+  <line x1="139" y1="406.66666666666663" x2="695" y2="406.66666666666663" stroke="#DFE7EC" stroke-width="1.5" id="g24" />
+  <text id="t12" x="124" y="412.66666666666663" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="139" y1="320.0" x2="695" y2="320.0" stroke="#DFE7EC" stroke-width="1.5" id="g26" />
+  <text id="t13" x="124" y="326.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">15</text>
+  <line x1="139.0" y1="580" x2="139.0" y2="586" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t14" x="139.0" y="610" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="278.0" y1="580" x2="278.0" y2="586" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t15" x="278.0" y="610" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="417.0" y1="580" x2="417.0" y2="586" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t16" x="417.0" y="610" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="556.0" y1="580" x2="556.0" y2="586" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="556.0" y="610" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="639.4" y1="580" x2="639.4" y2="586" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="639.4" y="610" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">90</text>
+  <line x1="695.0" y1="580" x2="695.0" y2="586" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="695.0" y="610" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="139" y1="320" x2="139" y2="580" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <line x1="139" y1="580" x2="695" y2="580" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t20" x="417.0" y="645" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">完整度（%）</text>
+  <rect x="417.0" y="406.66666666666663" width="278.0" height="173.33333333333337" rx="0" fill="#F6F0E3" id="g43" />
+  <line x1="417.0" y1="580.0" x2="417.0" y2="406.66666666666663" stroke="#596B79" stroke-width="1.2" stroke-dasharray="4 5" id="g44" />
+  <line x1="417.0" y1="406.66666666666663" x2="695.0" y2="406.66666666666663" stroke="#596B79" stroke-width="1.2" stroke-dasharray="4 5" id="g45" />
+  <rect x="639.4" y="493.3333333333333" width="55.60000000000002" height="86.66666666666669" rx="0" fill="#E8F3F0" id="g46" />
+  <line x1="639.4" y1="580.0" x2="639.4" y2="493.3333333333333" stroke="#596B79" stroke-width="1.2" stroke-dasharray="4 5" id="g47" />
+  <line x1="639.4" y1="493.3333333333333" x2="695.0" y2="493.3333333333333" stroke="#596B79" stroke-width="1.2" stroke-dasharray="4 5" id="g48" />
+  <line x1="139.0" y1="580.0" x2="695.0" y2="580.0" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <circle cx="661.64" cy="524.5333333333333" r="7" fill="#287F80" stroke="white" stroke-width="1.4" id="g50" />
+  <text id="t21" x="626.64" y="529.5333333333333" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">94%, 3.2%</text>
+  <circle cx="650.52" cy="372.0" r="7" fill="#BE6F60" stroke="white" stroke-width="1.4" id="g52" />
+  <text id="t22" x="638.52" y="359.0" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">92%, 12%</text>
+  <circle cx="472.6" cy="372.0" r="7" fill="#BE6F60" stroke="white" stroke-width="1.4" id="g54" />
+  <text id="t23" x="460.6" y="359.0" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">60%, 12%</text>
+  <rect x="84" y="670" width="668" height="144" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t24" x="104" y="706" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高质量：完整度 &gt; 90%，污染度 &lt; 5%</text>
+  <text id="t25" x="104" y="734" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">另须检出 23S、16S、5S rRNA 和覆盖 ≥18 种氨基酸的 tRNA。</text>
+  <text id="t26" x="104" y="766" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">中质量：完整度 ≥ 50%，污染度 &lt; 10%</text>
+  <text id="t27" x="104" y="794" fill="#8F493D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不达中质量数值门槛：剔除或复核提纯。</text>
+  <rect x="848" y="262" width="668" height="92" rx="12" fill="#EBF1F7" id="g61" />
+  <text id="t28" x="868" y="295" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">01   Mash 粗聚 · 90%（-pa 0.90）</text>
+  <text id="t29" x="868" y="327" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对跨样本的合格 MAG 快速分组。</text>
+  <line x1="1182.0" y1="359" x2="1182.0" y2="378" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g64" />
+  <rect x="848" y="386" width="668" height="92" rx="12" fill="#E8F3F0" id="g65" />
+  <text id="t30" x="868" y="419" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">02   FastANI 精聚 · 95% ANI（-sa 0.95）</text>
+  <text id="t31" x="868" y="451" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 Mash 粗簇内用 --S_algorithm fastANI 比较。</text>
+  <line x1="1182.0" y1="483" x2="1182.0" y2="502" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g68" />
+  <rect x="848" y="510" width="668" height="92" rx="12" fill="#EBF1F7" id="g69" />
+  <text id="t32" x="868" y="543" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">03   每个精簇选一个代表 MAG</text>
+  <text id="t33" x="868" y="575" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">综合完整度、污染度等指标，之后用 GTDB-Tk 分类。</text>
+  <text id="t34" x="848" y="646" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">演示评分 = 完整度 − 5 × 污染度</text>
+  <rect x="848" y="673" width="320" height="106" rx="12" fill="#E8F3F0" id="g73" />
+  <text id="t35" x="868" y="706" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">94 − 5 × 3.2 = 78.0</text>
+  <text id="t36" x="868" y="738" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合格：仍需核验 RNA 基因</text>
+  <rect x="1196" y="673" width="320" height="106" rx="12" fill="#F7ECE8" id="g76" />
+  <text id="t37" x="1216" y="706" fill="#8F493D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">92 − 5 × 12 = 32.0</text>
+  <text id="t38" x="1216" y="738" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">污染超界：不进入 dRep</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g79" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绿区只表示高质量数值门槛；未核验 rRNA/tRNA 不称严格高质量。评分算例不等于 dRep 的全部打分项。</text>
+</svg>

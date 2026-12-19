@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;paper&quot;:&quot;Jain &amp; Wallace, NAACL 2019&quot;,&quot;title&quot;:&quot;Attention is not Explanation&quot;,&quot;recommended_attribution&quot;:[&quot;Integrated Gradients&quot;,&quot;In silico Saturation Mutagenesis&quot;,&quot;TF-MoDISco&quot;,&quot;CRISPRi_DMS&quot;]}">
+  <title id="title">模型可解释性边界：Attention ≠ 物理因果解释与正交归因路径</title>
+  <desc id="desc">Jain &amp; Wallace (2019) 证明注意力权重可对抗改写而不改输出；须联合综合梯度/ISM 诱变与实验复证。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">模型可解释性边界：Attention ≠ 物理因果解释与正交归因路径</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Jain &amp; Wallace (2019) 证明注意力权重可对抗改写而不改输出；须联合综合梯度/ISM 诱变与实验复证</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何不能直接把 Attention 权重当成增强子或结构相互作用？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">深层残差融合导致索引混杂；等价对抗注意力重构反证</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生物可解释性正规四步路径（从归因计算到湿实验坐实）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Integrated Gradients / ISM 饱和诱变 → TF-MoDISco → CRISPRi/DMS</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Jain &amp; Wallace (NAACL 2019) 震撼核心反证</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 注意力权重与真正决定输赢的梯度归因分数往往相关性极其微弱；</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 可以人工大幅改写、对抗重排注意力分配矩阵，而模型最终预测分类概率保持</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完全一致！</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">说明某处高亮 Attention weight 并非产生结论的充分或唯一解释原因。</text>
+  <rect x="78" y="468" width="678" height="166" rx="12" fill="#F6F0E3" id="g24" />
+  <text id="t14" x="98" y="500" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">深层 Transformer 残差混合导致的“位置错觉”</text>
+  <text id="t15" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">到第 10 层时，位置 j 的向量早就靠着前 9 层吸收了周围数万 bp 的综合信息；</text>
+  <text id="t16" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高权重指向 j 可能只说明 j 是个信息池化汇总中继站（如 [CLS] 或 GC 热点），</text>
+  <text id="t17" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不代表 j 本身是结合位点！</text>
+  <rect x="78" y="652" width="678" height="162" rx="12" fill="#F4F7F8" id="g29" />
+  <text id="t18" x="98" y="684" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构接触图额外边界</text>
+  <text id="t19" x="98" y="712" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅在专门受监督训练接触图的模型 Head 里可评估成对接触预测分，不可拿普通</text>
+  <text id="t20" x="98" y="738" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MLM 注意力头滥充接触图。</text>
+  <rect x="842" y="268" width="678" height="124" rx="12" fill="#EBF1F7" id="g33" />
+  <text id="t21" x="862" y="300" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 输入端特征敏感度归因（Integrated Gradients / DeepSHAP）</text>
+  <text id="t22" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">沿着基线输入到目标碱基直接求梯度积分，避免浅层饱和与中间隐藏层符号混淆</text>
+  <text id="t23" x="862" y="354" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">。</text>
+  <line x1="1181" y1="395" x2="1181" y2="407" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g37" />
+  <rect x="842" y="410" width="678" height="124" rx="12" fill="#E8F3F0" id="g38" />
+  <text id="t24" x="862" y="442" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 计算机饱和诱变（In silico Saturation Mutagenesis, ISM）</text>
+  <text id="t25" x="862" y="470" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逐一将全窗每个碱基替换为另外 3 种字母并观测模型输出真正偏移 Δŷ，直测功</text>
+  <text id="t26" x="862" y="496" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">能核心足迹。</text>
+  <line x1="1181" y1="537" x2="1181" y2="549" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g42" />
+  <rect x="842" y="552" width="678" height="120" rx="12" fill="#F6F0E3" id="g43" />
+  <text id="t27" x="862" y="584" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 序列模体汇总（TF-MoDISco）跨区域提炼顺式密码</text>
+  <text id="t28" x="862" y="612" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在海量高频 ISM/梯度高亮序列片段中聚类重现的 6–20 bp 真实转录因子基序</text>
+  <text id="t29" x="862" y="638" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核对先验数据库。</text>
+  <line x1="1181" y1="675" x2="1181" y2="687" stroke="#596B79" stroke-width="1.5" marker-end="url(#arrow)" id="g47" />
+  <rect x="842" y="690" width="678" height="124" rx="12" fill="#F7ECE8" id="g48" />
+  <text id="t30" x="862" y="722" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4. 最终物理/功能因果裁决（CRISPRi 敲除 / DMS / Hi-C）</text>
+  <text id="t31" x="862" y="750" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">一切计算机序列归因只是优先级假说生成器；最终机制成立与否永远以湿实验扰</text>
+  <text id="t32" x="862" y="776" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">动为准！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Jain &amp; Wallace, NAACL 2019 (pp. 3543–3556); 可解释归因工具链应聚焦输入灵敏度与实验反事实扰动。</text>
+</svg>

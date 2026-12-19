@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc" data-model="{&quot;hard_weights&quot;:[0,0,0.36,0,0,0,0,0],&quot;shrinkage_weights&quot;:[0.035,0.073,0.18,0.105,0.051,0.022,0.012,0.028],&quot;relative_delta_r2&quot;:[1.0,1.8,0.4],&quot;overlap&quot;:0.1}">
+  <title id="title">PRS｜怎样分配权重，怎样验证表现</title>
+  <desc id="desc">同一区块比较权重分配；独立目标样本用于评估预测表现与跨祖源迁移。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1120" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PRS｜怎样分配权重，怎样验证表现</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一区块比较权重分配；独立目标样本用于评估预测表现与跨祖源迁移</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="855" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="855" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">8 个关联 SNP｜硬截断与连续收缩</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一 LD 区块的教学权重；两图共用纵轴量程与 SNP 顺序</text>
+  <rect x="812" y="162" width="740" height="855" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="855" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相对 ΔR²｜数据泄漏与祖源迁移</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以同祖源、独立 Target 的增量 R² 为基准</text>
+  <text id="t9" x="87" y="280" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C+T｜区块内只保留 Lead SNP</text>
+  <text id="t10" x="152" y="319" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">效应权重</text>
+  <line x1="152" y1="492.0" x2="725" y2="492.0" stroke="#DFE7EC" stroke-width="1.5" id="g20" />
+  <text id="t11" x="137" y="498.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="152" y1="455.25" x2="725" y2="455.25" stroke="#DFE7EC" stroke-width="1.5" id="g22" />
+  <text id="t12" x="137" y="461.25" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.1</text>
+  <line x1="152" y1="418.5" x2="725" y2="418.5" stroke="#DFE7EC" stroke-width="1.5" id="g24" />
+  <text id="t13" x="137" y="424.5" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="152" y1="381.75" x2="725" y2="381.75" stroke="#DFE7EC" stroke-width="1.5" id="g26" />
+  <text id="t14" x="137" y="387.75" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+  <line x1="152" y1="345.0" x2="725" y2="345.0" stroke="#DFE7EC" stroke-width="1.5" id="g28" />
+  <text id="t15" x="137" y="351.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.4</text>
+  <line x1="193.9268292682927" y1="492" x2="193.9268292682927" y2="498" stroke="#596B79" stroke-width="1.5" id="g30" />
+  <text id="t16" x="193.9268292682927" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="263.8048780487805" y1="492" x2="263.8048780487805" y2="498" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t17" x="263.8048780487805" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="333.6829268292683" y1="492" x2="333.6829268292683" y2="498" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t18" x="333.6829268292683" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="403.56097560975616" y1="492" x2="403.56097560975616" y2="498" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t19" x="403.56097560975616" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="473.4390243902439" y1="492" x2="473.4390243902439" y2="498" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t20" x="473.4390243902439" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="543.3170731707316" y1="492" x2="543.3170731707316" y2="498" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t21" x="543.3170731707316" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="613.1951219512196" y1="492" x2="613.1951219512196" y2="498" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t22" x="613.1951219512196" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">7</text>
+  <line x1="683.0731707317074" y1="492" x2="683.0731707317074" y2="498" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t23" x="683.0731707317074" y="522" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <line x1="152" y1="345" x2="152" y2="492" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <line x1="152" y1="492" x2="725" y2="492" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t24" x="438.5" y="557" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">SNP 编号</text>
+  <line x1="183.9268292682927" y1="490.0" x2="203.9268292682927" y2="490.0" stroke="#527DA6" stroke-width="2" id="g49" />
+  <line x1="253.8048780487805" y1="490.0" x2="273.8048780487805" y2="490.0" stroke="#527DA6" stroke-width="2" id="g50" />
+  <rect x="317.6829268292683" y="359.70000000000005" width="32" height="132.29999999999995" rx="0" fill="#527DA6" id="g51" />
+  <line x1="393.56097560975616" y1="490.0" x2="413.56097560975616" y2="490.0" stroke="#527DA6" stroke-width="2" id="g52" />
+  <line x1="463.4390243902439" y1="490.0" x2="483.4390243902439" y2="490.0" stroke="#527DA6" stroke-width="2" id="g53" />
+  <line x1="533.3170731707316" y1="490.0" x2="553.3170731707316" y2="490.0" stroke="#527DA6" stroke-width="2" id="g54" />
+  <line x1="603.1951219512196" y1="490.0" x2="623.1951219512196" y2="490.0" stroke="#527DA6" stroke-width="2" id="g55" />
+  <line x1="673.0731707317074" y1="490.0" x2="693.0731707317074" y2="490.0" stroke="#527DA6" stroke-width="2" id="g56" />
+  <text id="t25" x="355.6829268292683" y="364.70000000000005" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Lead</text>
+  <text id="t26" x="87" y="600" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PRS-CS / LDpred2｜按 LD 联合收缩</text>
+  <text id="t27" x="152" y="639" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">效应权重</text>
+  <line x1="152" y1="812.0" x2="725" y2="812.0" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t28" x="137" y="818.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="152" y1="775.25" x2="725" y2="775.25" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t29" x="137" y="781.25" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.1</text>
+  <line x1="152" y1="738.5" x2="725" y2="738.5" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t30" x="137" y="744.5" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.2</text>
+  <line x1="152" y1="701.75" x2="725" y2="701.75" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t31" x="137" y="707.75" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+  <line x1="152" y1="665.0" x2="725" y2="665.0" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t32" x="137" y="671.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.4</text>
+  <line x1="193.9268292682927" y1="812" x2="193.9268292682927" y2="818" stroke="#596B79" stroke-width="1.5" id="g70" />
+  <text id="t33" x="193.9268292682927" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="263.8048780487805" y1="812" x2="263.8048780487805" y2="818" stroke="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t34" x="263.8048780487805" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="333.6829268292683" y1="812" x2="333.6829268292683" y2="818" stroke="#596B79" stroke-width="1.5" id="g74" />
+  <text id="t35" x="333.6829268292683" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="403.56097560975616" y1="812" x2="403.56097560975616" y2="818" stroke="#596B79" stroke-width="1.5" id="g76" />
+  <text id="t36" x="403.56097560975616" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="473.4390243902439" y1="812" x2="473.4390243902439" y2="818" stroke="#596B79" stroke-width="1.5" id="g78" />
+  <text id="t37" x="473.4390243902439" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="543.3170731707316" y1="812" x2="543.3170731707316" y2="818" stroke="#596B79" stroke-width="1.5" id="g80" />
+  <text id="t38" x="543.3170731707316" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="613.1951219512196" y1="812" x2="613.1951219512196" y2="818" stroke="#596B79" stroke-width="1.5" id="g82" />
+  <text id="t39" x="613.1951219512196" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">7</text>
+  <line x1="683.0731707317074" y1="812" x2="683.0731707317074" y2="818" stroke="#596B79" stroke-width="1.5" id="g84" />
+  <text id="t40" x="683.0731707317074" y="842" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <line x1="152" y1="665" x2="152" y2="812" stroke="#596B79" stroke-width="1.5" id="g86" />
+  <line x1="152" y1="812" x2="725" y2="812" stroke="#596B79" stroke-width="1.5" id="g87" />
+  <text id="t41" x="438.5" y="877" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">SNP 编号</text>
+  <rect x="177.9268292682927" y="799.1375" width="32" height="12.862499999999955" rx="0" fill="#287F80" id="g89" />
+  <rect x="247.8048780487805" y="785.1725" width="32" height="26.827499999999986" rx="0" fill="#287F80" id="g90" />
+  <rect x="317.6829268292683" y="745.85" width="32" height="66.14999999999998" rx="0" fill="#287F80" id="g91" />
+  <rect x="387.56097560975616" y="773.4125" width="32" height="38.58749999999998" rx="0" fill="#287F80" id="g92" />
+  <rect x="457.4390243902439" y="793.2575" width="32" height="18.74249999999995" rx="0" fill="#287F80" id="g93" />
+  <rect x="527.3170731707316" y="803.915" width="32" height="8.085000000000036" rx="0" fill="#287F80" id="g94" />
+  <rect x="597.1951219512196" y="807.59" width="32" height="4.409999999999968" rx="0" fill="#287F80" id="g95" />
+  <rect x="667.0731707317074" y="801.71" width="32" height="10.289999999999964" rx="0" fill="#287F80" id="g96" />
+  <rect x="86" y="916" width="664" height="60" rx="12" fill="#E8F3F0" id="g97" />
+  <text id="t42" x="108" y="953" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">评分  PRSᵢ = Σⱼ b̂ⱼ Gᵢⱼ   ｜   权重与剂量须使用同一效应等位基因</text>
+  <text id="t43" x="920" y="325" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对于独立同祖源基准（×）</text>
+  <line x1="920" y1="676.0" x2="1482" y2="676.0" stroke="#DFE7EC" stroke-width="1.5" id="g100" />
+  <text id="t44" x="905" y="682.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="920" y1="596.7317073170732" x2="1482" y2="596.7317073170732" stroke="#DFE7EC" stroke-width="1.5" id="g102" />
+  <text id="t45" x="905" y="602.7317073170732" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.5</text>
+  <line x1="920" y1="517.4634146341464" x2="1482" y2="517.4634146341464" stroke="#DFE7EC" stroke-width="1.5" id="g104" />
+  <text id="t46" x="905" y="523.4634146341464" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="920" y1="438.1951219512195" x2="1482" y2="438.1951219512195" stroke="#DFE7EC" stroke-width="1.5" id="g106" />
+  <text id="t47" x="905" y="444.1951219512195" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.5</text>
+  <line x1="920" y1="358.92682926829264" x2="1482" y2="358.92682926829264" stroke="#DFE7EC" stroke-width="1.5" id="g108" />
+  <text id="t48" x="905" y="364.92682926829264" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="920" y1="351" x2="920" y2="676" stroke="#596B79" stroke-width="1.5" id="g110" />
+  <line x1="920" y1="676" x2="1482" y2="676" stroke="#596B79" stroke-width="1.5" id="g111" />
+  <text id="t49" x="1201.0" y="781" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">目标样本情景</text>
+  <line x1="920.0" y1="517.4634146341464" x2="1482.0" y2="517.4634146341464" stroke="#527DA6" stroke-width="1.5" stroke-dasharray="6 5" id="g113" />
+  <rect x="972.7096774193549" y="517.4634146341464" width="94" height="158.53658536585363" rx="0" fill="#287F80" id="g114" />
+  <text id="t50" x="1019.7096774193549" y="550.4634146341464" fill="white" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1.0×</text>
+  <text id="t51" x="1019.7096774193549" y="715" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">同祖源</text>
+  <text id="t52" x="1019.7096774193549" y="747" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">独立测试</text>
+  <rect x="1154.0" y="390.6341463414634" width="94" height="285.3658536585366" rx="0" fill="#BE6F60" id="g118" />
+  <text id="t53" x="1201.0" y="423.6341463414634" fill="white" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1.8×</text>
+  <text id="t54" x="1201.0" y="715" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">同祖源</text>
+  <text id="t55" x="1201.0" y="747" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10% 样本重叠</text>
+  <rect x="1335.2903225806451" y="612.5853658536586" width="94" height="63.41463414634143" rx="0" fill="#AA853D" id="g122" />
+  <text id="t56" x="1382.2903225806451" y="645.5853658536586" fill="white" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.4×</text>
+  <text id="t57" x="1382.2903225806451" y="715" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">跨祖源</text>
+  <text id="t58" x="1382.2903225806451" y="747" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">独立测试</text>
+  <rect x="850" y="813" width="664" height="163" rx="12" fill="#F7ECE8" id="g126" />
+  <text id="t59" x="872" y="849" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">重叠组：发现 GWAS 泄漏至测试，表现可虚高。</text>
+  <text id="t60" x="872" y="892" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="500">跨祖源：LD 与频率变化会影响预测迁移。</text>
+  <text id="t61" x="872" y="939" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">三根柱高均为示意；重叠 10% 不决定膨胀幅度。</text>
+  <line x1="48" y1="1052" x2="1552" y2="1052" stroke="#DFE7EC" stroke-width="1.5" id="g130" />
+  <text id="t62" x="54" y="1086" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ΔR² 为加入 PRS 前后、相对于同一协变量模型的 R² 增量；权重和相对表现均为教学示意。</text>
+</svg>

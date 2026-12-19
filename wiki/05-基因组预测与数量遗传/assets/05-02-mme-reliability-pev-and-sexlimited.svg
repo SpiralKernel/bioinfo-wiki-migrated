@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="925" viewBox="0 0 1600 925" role="img" aria-labelledby="title desc" data-model="{&quot;ids&quot;:[1,2,3,4],&quot;phenotypes&quot;:[10,12,22,null],&quot;A_diagonal&quot;:[1,1,1,1.25],&quot;F&quot;:[0,0,0,0.25],&quot;sigma_a2&quot;:1,&quot;sigma_e2&quot;:3,&quot;PEV&quot;:[0.875,0.875,0.95,1.20625],&quot;PEV_display&quot;:[0.875,0.875,0.95,1.2063],&quot;REL&quot;:[0.125,0.125,0.05,0.035],&quot;accuracy&quot;:[0.3535533905932738,0.3535533905932738,0.22360679774997896,0.18708286933869708],&quot;accuracy_display&quot;:[0.3536,0.3536,0.2236,0.1871],&quot;no_inbreeding_correction&quot;:{&quot;individual&quot;:4,&quot;exact_REL&quot;:-0.20625,&quot;displayed_REL&quot;:-0.2063},&quot;sex_limited_sources&quot;:[&quot;母本&quot;,&quot;全同胞姐妹&quot;,&quot;女儿&quot;]}">
+  <title id="title">育种值可靠度：预测误差、近交修正与亲属信息</title>
+  <desc id="desc">可靠度量化模型下的误差方差降幅；没有自身表型不等于没有亲属信息。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="925" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">育种值可靠度：预测误差、近交修正与亲属信息</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可靠度量化模型下的误差方差降幅；没有自身表型不等于没有亲属信息。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="665" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="665" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PEV、REL 与 1 + Fᵢ 修正</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PEVᵢ = C²²ᵢᵢ σₑ²；RELᵢ = 1 − PEVᵢ / [(1 + Fᵢ) σₐ²]</text>
+  <rect x="812" y="162" width="740" height="665" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="665" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">性限性状：公畜 EBV 的信息从哪里来？</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">公鸡不产蛋、公牛不产奶；其亲属记录仍进入同一个 MME</text>
+  <rect x="85" y="268" width="666" height="48" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="116.0" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">个体</text>
+  <text id="t10" x="187.5" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">表型</text>
+  <text id="t11" x="267.5" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Aᵢᵢ</text>
+  <text id="t12" x="356.5" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PEV</text>
+  <text id="t13" x="452.0" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">REL</text>
+  <text id="t14" x="540.0" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">准确度 r</text>
+  <text id="t15" x="666.5" y="299.0" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">REL 条形</text>
+  <rect x="85" y="318" width="666" height="48" rx="5" fill="#F2F6F7" id="g26" />
+  <text id="t16" x="116.0" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1</text>
+  <text id="t17" x="187.5" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <text id="t18" x="267.5" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1.00</text>
+  <text id="t19" x="356.5" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.8750</text>
+  <text id="t20" x="452.0" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.1250</text>
+  <text id="t21" x="540.0" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.3536</text>
+  <text id="t22" x="666.5" y="349.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="85" y="368" width="666" height="48" rx="5" fill="#FAFCFC" id="g34" />
+  <text id="t23" x="116.0" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2</text>
+  <text id="t24" x="187.5" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">12</text>
+  <text id="t25" x="267.5" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1.00</text>
+  <text id="t26" x="356.5" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.8750</text>
+  <text id="t27" x="452.0" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.1250</text>
+  <text id="t28" x="540.0" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.3536</text>
+  <text id="t29" x="666.5" y="399.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="85" y="418" width="666" height="48" rx="5" fill="#F2F6F7" id="g42" />
+  <text id="t30" x="116.0" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3</text>
+  <text id="t31" x="187.5" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">22</text>
+  <text id="t32" x="267.5" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1.00</text>
+  <text id="t33" x="356.5" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.9500</text>
+  <text id="t34" x="452.0" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.0500</text>
+  <text id="t35" x="540.0" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.2236</text>
+  <text id="t36" x="666.5" y="449.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="85" y="468" width="666" height="48" rx="5" fill="#E8F3F0" id="g50" />
+  <text id="t37" x="116.0" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">4</text>
+  <text id="t38" x="187.5" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">无记录</text>
+  <text id="t39" x="267.5" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1.25</text>
+  <text id="t40" x="356.5" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1.2063</text>
+  <text id="t41" x="452.0" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.0350</text>
+  <text id="t42" x="540.0" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.1871</text>
+  <text id="t43" x="666.5" y="499.0" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="599" y="336" width="133.0" height="13" rx="3" fill="#287F80" id="g58" />
+  <rect x="599" y="386" width="133.0" height="13" rx="3" fill="#287F80" id="g59" />
+  <rect x="599" y="436" width="53.2" height="13" rx="3" fill="#287F80" id="g60" />
+  <rect x="599" y="486" width="37.24" height="13" rx="3" fill="#AA853D" id="g61" />
+  <text id="t44" x="749" y="532" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">条形尺度：0 至 0.1250</text>
+  <rect x="85" y="541" width="665" height="110" rx="12" fill="#E8F3F0" id="g63" />
+  <text id="t45" x="105" y="574" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4 号：保留分母 A₄₄ = 1.25（F₄ = 0.25）</text>
+  <text id="t46" x="105" y="606" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">REL = +0.0350；准确度 r = 0.1871。</text>
+  <rect x="85" y="674" width="665" height="110" rx="12" fill="#F7ECE8" id="g66" />
+  <text id="t47" x="105" y="707" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">漏乘 1 + F₄ 会得到负可靠度</text>
+  <text id="t48" x="105" y="739" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">错用分母 1：1 − 1.2063 = −0.2063。</text>
+  <rect x="845" y="272" width="189" height="54" rx="10" fill="#EBF1F7" id="g69" />
+  <text id="t49" x="939.5" y="306" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">母本表型</text>
+  <line x1="939.5" y1="327" x2="939.5" y2="355" stroke="#596B79" stroke-width="1.5" id="g71" />
+  <rect x="1087" y="272" width="189" height="54" rx="10" fill="#EBF1F7" id="g72" />
+  <text id="t50" x="1181.5" y="306" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">全同胞姐妹表型</text>
+  <line x1="1181.5" y1="327" x2="1181.5" y2="355" stroke="#596B79" stroke-width="1.5" id="g74" />
+  <rect x="1329" y="272" width="189" height="54" rx="10" fill="#EBF1F7" id="g75" />
+  <text id="t51" x="1423.5" y="306" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">女儿表型</text>
+  <line x1="1423.5" y1="327" x2="1423.5" y2="355" stroke="#596B79" stroke-width="1.5" id="g77" />
+  <line x1="939.5" y1="355" x2="1423.5" y2="355" stroke="#596B79" stroke-width="1.5" id="g78" />
+  <line x1="1181.5" y1="355" x2="1181.5" y2="381" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g79" />
+  <rect x="958" y="388" width="447" height="50" rx="10" fill="#EBF1F7" id="g80" />
+  <text id="t52" x="1181.5" y="420" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">表型进入 Zᵀy；A⁻¹ 把亲属与公畜相连</text>
+  <line x1="1181.5" y1="439" x2="1181.5" y2="469" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g82" />
+  <rect x="958" y="477" width="447" height="50" rx="10" fill="#E8F3F0" id="g83" />
+  <text id="t53" x="1181.5" y="510" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">公畜可有非零 EBV 与高可靠度</text>
+  <rect x="845" y="559" width="673" height="171" rx="12" fill="#F6F0E3" id="g85" />
+  <text id="t54" x="865" y="592" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生产报告三条红线</text>
+  <text id="t55" x="865" y="624" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">① 模型 REL 不等于交叉验证的表型相关 cor(y, ŷ)。</text>
+  <text id="t56" x="865" y="654" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">② 自身无产量记录不代表 EBV 为零，可靠度仍须看信息量。</text>
+  <text id="t57" x="865" y="684" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">③ 基础群体不同，不直接比较独立评估批次的原始 EBV。</text>
+  <line x1="48" y1="857" x2="1552" y2="857" stroke="#DFE7EC" stroke-width="1.5" id="g90" />
+  <text id="t58" x="54" y="891" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">表内 REL 与准确度使用未舍入的 PEV 计算；4 号 PEV = 1.20625，按正文显示 1.2063。</text>
+</svg>

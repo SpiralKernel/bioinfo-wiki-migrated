@@ -1,0 +1,339 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600" role="img" aria-labelledby="title desc" data-haplotypes="[{&quot;al&quot;: 300, &quot;cag&quot;: 100, &quot;caa&quot;: 0}, {&quot;al&quot;: 330, &quot;cag&quot;: 109, &quot;caa&quot;: 1}]">
+  <title id="title">STR 分型：短 reads 推断，长 reads 解析单倍型</title>
+  <desc id="desc">独特侧翼提供位点锚定；完整跨越决定能否直接观察阵列全长与内部中断。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1600" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">STR 分型：短 reads 推断，长 reads 解析单倍型</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">独特侧翼提供位点锚定；完整跨越决定能否直接观察阵列全长与内部中断</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="732" height="1316" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="732" height="1316" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">150 bp 短读长｜ExpansionHunter</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PCR-free WGS + JSON 目录；联合多类证据估计次数</text>
+  <rect x="806" y="162" width="746" height="1316" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="806" y="158" width="746" height="1316" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="828" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="845" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="878" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">15 kb HiFi｜TRGT</text>
+  <text id="t8" x="830" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HiFi + BED 目录；按跨越 reads 聚类等位共识</text>
+  <text id="t9" x="88" y="293" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">60 bp 阵列：单条 150 bp read 可跨越</text>
+  <rect x="199" y="334" width="112.5" height="32" rx="6" fill="#DFE8EF" id="g19" />
+  <text id="t10" x="255.25" y="357" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="386.5" y="334" width="112.5" height="32" rx="6" fill="#DFE8EF" id="g21" />
+  <text id="t11" x="442.75" y="357" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <rect x="311.5" y="334" width="75" height="32" rx="5" fill="#D1E6E1" id="g23" />
+  <line x1="326.5" y1="339" x2="326.5" y2="361" stroke="#98BFBA" stroke-width="1" id="g24" />
+  <line x1="341.5" y1="339" x2="341.5" y2="361" stroke="#98BFBA" stroke-width="1" id="g25" />
+  <line x1="356.5" y1="339" x2="356.5" y2="361" stroke="#98BFBA" stroke-width="1" id="g26" />
+  <line x1="371.5" y1="339" x2="371.5" y2="361" stroke="#98BFBA" stroke-width="1" id="g27" />
+  <text id="t12" x="349" y="319" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">60 bp</text>
+  <line x1="255.25" y1="411" x2="442.75" y2="411" stroke="#287F80" stroke-width="6" id="g29" />
+  <circle cx="255.25" cy="411" r="4" fill="#527DA6" stroke-width="1.5" id="g30" />
+  <circle cx="442.75" cy="411" r="4" fill="#527DA6" stroke-width="1.5" id="g31" />
+  <line x1="265.25" y1="445" x2="452.75" y2="445" stroke="#287F80" stroke-width="6" id="g32" />
+  <circle cx="265.25" cy="445" r="4" fill="#527DA6" stroke-width="1.5" id="g33" />
+  <circle cx="452.75" cy="445" r="4" fill="#527DA6" stroke-width="1.5" id="g34" />
+  <text id="t13" x="88" y="493" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Spanning：左右独特侧翼 + 完整阵列</text>
+  <line x1="88" y1="529" x2="738" y2="529" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
+  <text id="t14" x="88" y="579" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">300 bp 扩增：150 bp read 无法完整跨越</text>
+  <rect x="139" y="635" width="92" height="32" rx="6" fill="#DFE8EF" id="g38" />
+  <text id="t15" x="185.0" y="658" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="231" y="635" width="375" height="32" rx="5" fill="#D1E6E1" id="g40" />
+  <line x1="246" y1="640" x2="246" y2="662" stroke="#98BFBA" stroke-width="1" id="g41" />
+  <line x1="261" y1="640" x2="261" y2="662" stroke="#98BFBA" stroke-width="1" id="g42" />
+  <line x1="276" y1="640" x2="276" y2="662" stroke="#98BFBA" stroke-width="1" id="g43" />
+  <line x1="291" y1="640" x2="291" y2="662" stroke="#98BFBA" stroke-width="1" id="g44" />
+  <line x1="306" y1="640" x2="306" y2="662" stroke="#98BFBA" stroke-width="1" id="g45" />
+  <line x1="321" y1="640" x2="321" y2="662" stroke="#98BFBA" stroke-width="1" id="g46" />
+  <line x1="336" y1="640" x2="336" y2="662" stroke="#98BFBA" stroke-width="1" id="g47" />
+  <line x1="351" y1="640" x2="351" y2="662" stroke="#98BFBA" stroke-width="1" id="g48" />
+  <line x1="366" y1="640" x2="366" y2="662" stroke="#98BFBA" stroke-width="1" id="g49" />
+  <line x1="381" y1="640" x2="381" y2="662" stroke="#98BFBA" stroke-width="1" id="g50" />
+  <line x1="396" y1="640" x2="396" y2="662" stroke="#98BFBA" stroke-width="1" id="g51" />
+  <line x1="411" y1="640" x2="411" y2="662" stroke="#98BFBA" stroke-width="1" id="g52" />
+  <line x1="426" y1="640" x2="426" y2="662" stroke="#98BFBA" stroke-width="1" id="g53" />
+  <line x1="441" y1="640" x2="441" y2="662" stroke="#98BFBA" stroke-width="1" id="g54" />
+  <line x1="456" y1="640" x2="456" y2="662" stroke="#98BFBA" stroke-width="1" id="g55" />
+  <line x1="471" y1="640" x2="471" y2="662" stroke="#98BFBA" stroke-width="1" id="g56" />
+  <line x1="486" y1="640" x2="486" y2="662" stroke="#98BFBA" stroke-width="1" id="g57" />
+  <line x1="501" y1="640" x2="501" y2="662" stroke="#98BFBA" stroke-width="1" id="g58" />
+  <line x1="516" y1="640" x2="516" y2="662" stroke="#98BFBA" stroke-width="1" id="g59" />
+  <line x1="531" y1="640" x2="531" y2="662" stroke="#98BFBA" stroke-width="1" id="g60" />
+  <line x1="546" y1="640" x2="546" y2="662" stroke="#98BFBA" stroke-width="1" id="g61" />
+  <line x1="561" y1="640" x2="561" y2="662" stroke="#98BFBA" stroke-width="1" id="g62" />
+  <line x1="576" y1="640" x2="576" y2="662" stroke="#98BFBA" stroke-width="1" id="g63" />
+  <line x1="591" y1="640" x2="591" y2="662" stroke="#98BFBA" stroke-width="1" id="g64" />
+  <rect x="606" y="635" width="92" height="32" rx="6" fill="#DFE8EF" id="g65" />
+  <text id="t16" x="652.0" y="658" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <text id="t17" x="418.5" y="618" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">300 bp</text>
+  <line x1="171" y1="711" x2="358.5" y2="711" stroke="#527DA6" stroke-width="6" id="g68" />
+  <line x1="482" y1="750" x2="669.5" y2="750" stroke="#527DA6" stroke-width="6" id="g69" />
+  <text id="t18" x="88" y="795" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Flanking：锚定一侧；仅给出长度下限</text>
+  <line x1="150" y1="853" x2="206" y2="853" stroke="#527DA6" stroke-width="6" marker-end="url(#arrow)" id="g71" />
+  <line x1="214" y1="853" x2="349" y2="853" stroke="#596B79" stroke-width="1.5" stroke-dasharray="4 5" id="g72" />
+  <line x1="357" y1="853" x2="544.5" y2="853" stroke="#287F80" stroke-width="6" id="g73" />
+  <text id="t19" x="178" y="893" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">唯一侧翼 mate</text>
+  <text id="t20" x="457" y="893" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">IRR：150 bp 全在重复内</text>
+  <text id="t21" x="88" y="941" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IRR 需配对锚定；单独落在重复内不能定位。</text>
+  <rect x="88" y="980" width="650" height="245" rx="12" fill="#EDF4F3" id="g77" />
+  <text id="t22" x="110" y="1017" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">序列图 + 深度 + 插入片段分布</text>
+  <rect x="138" y="1073" width="90" height="43" rx="10" fill="#527DA6" id="g79" />
+  <text id="t23" x="183" y="1102" fill="white" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">L</text>
+  <rect x="368" y="1073" width="90" height="43" rx="10" fill="#287F80" id="g81" />
+  <text id="t24" x="413" y="1102" fill="white" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CAG</text>
+  <rect x="598" y="1073" width="90" height="43" rx="10" fill="#527DA6" id="g83" />
+  <text id="t25" x="643" y="1102" fill="white" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R</text>
+  <line x1="232" y1="1094" x2="358" y2="1094" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g85" />
+  <line x1="462" y1="1094" x2="588" y2="1094" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g86" />
+  <path d="M 438 1060 C 488 1019 338 1019 388 1060" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g87" />
+  <text id="t26" x="413" y="1177" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">重复次数 CN + 置信区间</text>
+  <text id="t27" x="88" y="1281" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">推断扩增 ≠ 完整测到扩增序列</text>
+  <text id="t28" x="88" y="1326" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">此短读长证据不能解析完整内部中断结构。</text>
+  <text id="t29" x="88" y="1383" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨越条件：read 长度 ≥ 阵列 + 两侧有效锚。</text>
+  <text id="t30" x="88" y="1426" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">此处 CN 为 motif 次数，不能当作 CNV 拷贝数。</text>
+  <text id="t31" x="846" y="293" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单条 HiFi 同时跨过阵列并锚定 L / R</text>
+  <text id="t32" x="846" y="335" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">下方为局部展开；15 kb read 的其余序列省略。</text>
+  <text id="t33" x="846" y="408" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单倍型 1</text>
+  <line x1="860" y1="470" x2="1488" y2="470" stroke="#527DA6" stroke-width="3" id="g96" />
+  <rect x="873" y="454" width="85" height="32" rx="6" fill="#DFE8EF" id="g97" />
+  <text id="t34" x="915.5" y="477" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="972" y="454" width="300" height="32" rx="5" fill="#D1E6E1" id="g99" />
+  <line x1="987" y1="459" x2="987" y2="481" stroke="#98BFBA" stroke-width="1" id="g100" />
+  <line x1="1002" y1="459" x2="1002" y2="481" stroke="#98BFBA" stroke-width="1" id="g101" />
+  <line x1="1017" y1="459" x2="1017" y2="481" stroke="#98BFBA" stroke-width="1" id="g102" />
+  <line x1="1032" y1="459" x2="1032" y2="481" stroke="#98BFBA" stroke-width="1" id="g103" />
+  <line x1="1047" y1="459" x2="1047" y2="481" stroke="#98BFBA" stroke-width="1" id="g104" />
+  <line x1="1062" y1="459" x2="1062" y2="481" stroke="#98BFBA" stroke-width="1" id="g105" />
+  <line x1="1077" y1="459" x2="1077" y2="481" stroke="#98BFBA" stroke-width="1" id="g106" />
+  <line x1="1092" y1="459" x2="1092" y2="481" stroke="#98BFBA" stroke-width="1" id="g107" />
+  <line x1="1107" y1="459" x2="1107" y2="481" stroke="#98BFBA" stroke-width="1" id="g108" />
+  <line x1="1122" y1="459" x2="1122" y2="481" stroke="#98BFBA" stroke-width="1" id="g109" />
+  <line x1="1137" y1="459" x2="1137" y2="481" stroke="#98BFBA" stroke-width="1" id="g110" />
+  <line x1="1152" y1="459" x2="1152" y2="481" stroke="#98BFBA" stroke-width="1" id="g111" />
+  <line x1="1167" y1="459" x2="1167" y2="481" stroke="#98BFBA" stroke-width="1" id="g112" />
+  <line x1="1182" y1="459" x2="1182" y2="481" stroke="#98BFBA" stroke-width="1" id="g113" />
+  <line x1="1197" y1="459" x2="1197" y2="481" stroke="#98BFBA" stroke-width="1" id="g114" />
+  <line x1="1212" y1="459" x2="1212" y2="481" stroke="#98BFBA" stroke-width="1" id="g115" />
+  <line x1="1227" y1="459" x2="1227" y2="481" stroke="#98BFBA" stroke-width="1" id="g116" />
+  <line x1="1242" y1="459" x2="1242" y2="481" stroke="#98BFBA" stroke-width="1" id="g117" />
+  <line x1="1257" y1="459" x2="1257" y2="481" stroke="#98BFBA" stroke-width="1" id="g118" />
+  <rect x="1287" y="454" width="85" height="32" rx="6" fill="#DFE8EF" id="g119" />
+  <text id="t35" x="1329.5" y="477" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="860" y1="503" x2="1488" y2="503" stroke="#527DA6" stroke-width="3" id="g121" />
+  <rect x="873" y="487" width="85" height="32" rx="6" fill="#DFE8EF" id="g122" />
+  <text id="t36" x="915.5" y="510" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="972" y="487" width="300" height="32" rx="5" fill="#D1E6E1" id="g124" />
+  <line x1="987" y1="492" x2="987" y2="514" stroke="#98BFBA" stroke-width="1" id="g125" />
+  <line x1="1002" y1="492" x2="1002" y2="514" stroke="#98BFBA" stroke-width="1" id="g126" />
+  <line x1="1017" y1="492" x2="1017" y2="514" stroke="#98BFBA" stroke-width="1" id="g127" />
+  <line x1="1032" y1="492" x2="1032" y2="514" stroke="#98BFBA" stroke-width="1" id="g128" />
+  <line x1="1047" y1="492" x2="1047" y2="514" stroke="#98BFBA" stroke-width="1" id="g129" />
+  <line x1="1062" y1="492" x2="1062" y2="514" stroke="#98BFBA" stroke-width="1" id="g130" />
+  <line x1="1077" y1="492" x2="1077" y2="514" stroke="#98BFBA" stroke-width="1" id="g131" />
+  <line x1="1092" y1="492" x2="1092" y2="514" stroke="#98BFBA" stroke-width="1" id="g132" />
+  <line x1="1107" y1="492" x2="1107" y2="514" stroke="#98BFBA" stroke-width="1" id="g133" />
+  <line x1="1122" y1="492" x2="1122" y2="514" stroke="#98BFBA" stroke-width="1" id="g134" />
+  <line x1="1137" y1="492" x2="1137" y2="514" stroke="#98BFBA" stroke-width="1" id="g135" />
+  <line x1="1152" y1="492" x2="1152" y2="514" stroke="#98BFBA" stroke-width="1" id="g136" />
+  <line x1="1167" y1="492" x2="1167" y2="514" stroke="#98BFBA" stroke-width="1" id="g137" />
+  <line x1="1182" y1="492" x2="1182" y2="514" stroke="#98BFBA" stroke-width="1" id="g138" />
+  <line x1="1197" y1="492" x2="1197" y2="514" stroke="#98BFBA" stroke-width="1" id="g139" />
+  <line x1="1212" y1="492" x2="1212" y2="514" stroke="#98BFBA" stroke-width="1" id="g140" />
+  <line x1="1227" y1="492" x2="1227" y2="514" stroke="#98BFBA" stroke-width="1" id="g141" />
+  <line x1="1242" y1="492" x2="1242" y2="514" stroke="#98BFBA" stroke-width="1" id="g142" />
+  <line x1="1257" y1="492" x2="1257" y2="514" stroke="#98BFBA" stroke-width="1" id="g143" />
+  <rect x="1287" y="487" width="85" height="32" rx="6" fill="#DFE8EF" id="g144" />
+  <text id="t37" x="1329.5" y="510" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="860" y1="536" x2="1488" y2="536" stroke="#527DA6" stroke-width="3" id="g146" />
+  <rect x="873" y="520" width="85" height="32" rx="6" fill="#DFE8EF" id="g147" />
+  <text id="t38" x="915.5" y="543" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="972" y="520" width="300" height="32" rx="5" fill="#D1E6E1" id="g149" />
+  <line x1="987" y1="525" x2="987" y2="547" stroke="#98BFBA" stroke-width="1" id="g150" />
+  <line x1="1002" y1="525" x2="1002" y2="547" stroke="#98BFBA" stroke-width="1" id="g151" />
+  <line x1="1017" y1="525" x2="1017" y2="547" stroke="#98BFBA" stroke-width="1" id="g152" />
+  <line x1="1032" y1="525" x2="1032" y2="547" stroke="#98BFBA" stroke-width="1" id="g153" />
+  <line x1="1047" y1="525" x2="1047" y2="547" stroke="#98BFBA" stroke-width="1" id="g154" />
+  <line x1="1062" y1="525" x2="1062" y2="547" stroke="#98BFBA" stroke-width="1" id="g155" />
+  <line x1="1077" y1="525" x2="1077" y2="547" stroke="#98BFBA" stroke-width="1" id="g156" />
+  <line x1="1092" y1="525" x2="1092" y2="547" stroke="#98BFBA" stroke-width="1" id="g157" />
+  <line x1="1107" y1="525" x2="1107" y2="547" stroke="#98BFBA" stroke-width="1" id="g158" />
+  <line x1="1122" y1="525" x2="1122" y2="547" stroke="#98BFBA" stroke-width="1" id="g159" />
+  <line x1="1137" y1="525" x2="1137" y2="547" stroke="#98BFBA" stroke-width="1" id="g160" />
+  <line x1="1152" y1="525" x2="1152" y2="547" stroke="#98BFBA" stroke-width="1" id="g161" />
+  <line x1="1167" y1="525" x2="1167" y2="547" stroke="#98BFBA" stroke-width="1" id="g162" />
+  <line x1="1182" y1="525" x2="1182" y2="547" stroke="#98BFBA" stroke-width="1" id="g163" />
+  <line x1="1197" y1="525" x2="1197" y2="547" stroke="#98BFBA" stroke-width="1" id="g164" />
+  <line x1="1212" y1="525" x2="1212" y2="547" stroke="#98BFBA" stroke-width="1" id="g165" />
+  <line x1="1227" y1="525" x2="1227" y2="547" stroke="#98BFBA" stroke-width="1" id="g166" />
+  <line x1="1242" y1="525" x2="1242" y2="547" stroke="#98BFBA" stroke-width="1" id="g167" />
+  <line x1="1257" y1="525" x2="1257" y2="547" stroke="#98BFBA" stroke-width="1" id="g168" />
+  <rect x="1287" y="520" width="85" height="32" rx="6" fill="#DFE8EF" id="g169" />
+  <text id="t39" x="1329.5" y="543" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="1160" y1="561" x2="1160" y2="584" stroke="#287F80" stroke-width="1.8" marker-end="url(#arrow)" id="g171" />
+  <rect x="972" y="603" width="300" height="32" rx="5" fill="#D1E6E1" id="g172" />
+  <line x1="987" y1="608" x2="987" y2="630" stroke="#98BFBA" stroke-width="1" id="g173" />
+  <line x1="1002" y1="608" x2="1002" y2="630" stroke="#98BFBA" stroke-width="1" id="g174" />
+  <line x1="1017" y1="608" x2="1017" y2="630" stroke="#98BFBA" stroke-width="1" id="g175" />
+  <line x1="1032" y1="608" x2="1032" y2="630" stroke="#98BFBA" stroke-width="1" id="g176" />
+  <line x1="1047" y1="608" x2="1047" y2="630" stroke="#98BFBA" stroke-width="1" id="g177" />
+  <line x1="1062" y1="608" x2="1062" y2="630" stroke="#98BFBA" stroke-width="1" id="g178" />
+  <line x1="1077" y1="608" x2="1077" y2="630" stroke="#98BFBA" stroke-width="1" id="g179" />
+  <line x1="1092" y1="608" x2="1092" y2="630" stroke="#98BFBA" stroke-width="1" id="g180" />
+  <line x1="1107" y1="608" x2="1107" y2="630" stroke="#98BFBA" stroke-width="1" id="g181" />
+  <line x1="1122" y1="608" x2="1122" y2="630" stroke="#98BFBA" stroke-width="1" id="g182" />
+  <line x1="1137" y1="608" x2="1137" y2="630" stroke="#98BFBA" stroke-width="1" id="g183" />
+  <line x1="1152" y1="608" x2="1152" y2="630" stroke="#98BFBA" stroke-width="1" id="g184" />
+  <line x1="1167" y1="608" x2="1167" y2="630" stroke="#98BFBA" stroke-width="1" id="g185" />
+  <line x1="1182" y1="608" x2="1182" y2="630" stroke="#98BFBA" stroke-width="1" id="g186" />
+  <line x1="1197" y1="608" x2="1197" y2="630" stroke="#98BFBA" stroke-width="1" id="g187" />
+  <line x1="1212" y1="608" x2="1212" y2="630" stroke="#98BFBA" stroke-width="1" id="g188" />
+  <line x1="1227" y1="608" x2="1227" y2="630" stroke="#98BFBA" stroke-width="1" id="g189" />
+  <line x1="1242" y1="608" x2="1242" y2="630" stroke="#98BFBA" stroke-width="1" id="g190" />
+  <line x1="1257" y1="608" x2="1257" y2="630" stroke="#98BFBA" stroke-width="1" id="g191" />
+  <text id="t40" x="846" y="629" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共识</text>
+  <text id="t41" x="846" y="675" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">(CAG)100</text>
+  <text id="t42" x="846" y="710" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单倍型 2</text>
+  <line x1="860" y1="772" x2="1488" y2="772" stroke="#287F80" stroke-width="3" id="g195" />
+  <rect x="873" y="756" width="85" height="32" rx="6" fill="#DFE8EF" id="g196" />
+  <text id="t43" x="915.5" y="779" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="972" y="756" width="330" height="32" rx="5" fill="#D1E6E1" id="g198" />
+  <line x1="987" y1="761" x2="987" y2="783" stroke="#98BFBA" stroke-width="1" id="g199" />
+  <line x1="1002" y1="761" x2="1002" y2="783" stroke="#98BFBA" stroke-width="1" id="g200" />
+  <line x1="1017" y1="761" x2="1017" y2="783" stroke="#98BFBA" stroke-width="1" id="g201" />
+  <line x1="1032" y1="761" x2="1032" y2="783" stroke="#98BFBA" stroke-width="1" id="g202" />
+  <line x1="1047" y1="761" x2="1047" y2="783" stroke="#98BFBA" stroke-width="1" id="g203" />
+  <line x1="1062" y1="761" x2="1062" y2="783" stroke="#98BFBA" stroke-width="1" id="g204" />
+  <line x1="1077" y1="761" x2="1077" y2="783" stroke="#98BFBA" stroke-width="1" id="g205" />
+  <line x1="1092" y1="761" x2="1092" y2="783" stroke="#98BFBA" stroke-width="1" id="g206" />
+  <line x1="1107" y1="761" x2="1107" y2="783" stroke="#98BFBA" stroke-width="1" id="g207" />
+  <line x1="1122" y1="761" x2="1122" y2="783" stroke="#98BFBA" stroke-width="1" id="g208" />
+  <line x1="1137" y1="761" x2="1137" y2="783" stroke="#98BFBA" stroke-width="1" id="g209" />
+  <line x1="1152" y1="761" x2="1152" y2="783" stroke="#98BFBA" stroke-width="1" id="g210" />
+  <line x1="1167" y1="761" x2="1167" y2="783" stroke="#98BFBA" stroke-width="1" id="g211" />
+  <line x1="1182" y1="761" x2="1182" y2="783" stroke="#98BFBA" stroke-width="1" id="g212" />
+  <line x1="1197" y1="761" x2="1197" y2="783" stroke="#98BFBA" stroke-width="1" id="g213" />
+  <line x1="1212" y1="761" x2="1212" y2="783" stroke="#98BFBA" stroke-width="1" id="g214" />
+  <line x1="1227" y1="761" x2="1227" y2="783" stroke="#98BFBA" stroke-width="1" id="g215" />
+  <line x1="1242" y1="761" x2="1242" y2="783" stroke="#98BFBA" stroke-width="1" id="g216" />
+  <line x1="1257" y1="761" x2="1257" y2="783" stroke="#98BFBA" stroke-width="1" id="g217" />
+  <line x1="1272" y1="761" x2="1272" y2="783" stroke="#98BFBA" stroke-width="1" id="g218" />
+  <line x1="1287" y1="761" x2="1287" y2="783" stroke="#98BFBA" stroke-width="1" id="g219" />
+  <rect x="1134.3" y="756" width="12" height="32" rx="2" fill="#BE6F60" id="g220" />
+  <rect x="1317" y="756" width="85" height="32" rx="6" fill="#DFE8EF" id="g221" />
+  <text id="t44" x="1359.5" y="779" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="860" y1="805" x2="1488" y2="805" stroke="#287F80" stroke-width="3" id="g223" />
+  <rect x="873" y="789" width="85" height="32" rx="6" fill="#DFE8EF" id="g224" />
+  <text id="t45" x="915.5" y="812" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="972" y="789" width="330" height="32" rx="5" fill="#D1E6E1" id="g226" />
+  <line x1="987" y1="794" x2="987" y2="816" stroke="#98BFBA" stroke-width="1" id="g227" />
+  <line x1="1002" y1="794" x2="1002" y2="816" stroke="#98BFBA" stroke-width="1" id="g228" />
+  <line x1="1017" y1="794" x2="1017" y2="816" stroke="#98BFBA" stroke-width="1" id="g229" />
+  <line x1="1032" y1="794" x2="1032" y2="816" stroke="#98BFBA" stroke-width="1" id="g230" />
+  <line x1="1047" y1="794" x2="1047" y2="816" stroke="#98BFBA" stroke-width="1" id="g231" />
+  <line x1="1062" y1="794" x2="1062" y2="816" stroke="#98BFBA" stroke-width="1" id="g232" />
+  <line x1="1077" y1="794" x2="1077" y2="816" stroke="#98BFBA" stroke-width="1" id="g233" />
+  <line x1="1092" y1="794" x2="1092" y2="816" stroke="#98BFBA" stroke-width="1" id="g234" />
+  <line x1="1107" y1="794" x2="1107" y2="816" stroke="#98BFBA" stroke-width="1" id="g235" />
+  <line x1="1122" y1="794" x2="1122" y2="816" stroke="#98BFBA" stroke-width="1" id="g236" />
+  <line x1="1137" y1="794" x2="1137" y2="816" stroke="#98BFBA" stroke-width="1" id="g237" />
+  <line x1="1152" y1="794" x2="1152" y2="816" stroke="#98BFBA" stroke-width="1" id="g238" />
+  <line x1="1167" y1="794" x2="1167" y2="816" stroke="#98BFBA" stroke-width="1" id="g239" />
+  <line x1="1182" y1="794" x2="1182" y2="816" stroke="#98BFBA" stroke-width="1" id="g240" />
+  <line x1="1197" y1="794" x2="1197" y2="816" stroke="#98BFBA" stroke-width="1" id="g241" />
+  <line x1="1212" y1="794" x2="1212" y2="816" stroke="#98BFBA" stroke-width="1" id="g242" />
+  <line x1="1227" y1="794" x2="1227" y2="816" stroke="#98BFBA" stroke-width="1" id="g243" />
+  <line x1="1242" y1="794" x2="1242" y2="816" stroke="#98BFBA" stroke-width="1" id="g244" />
+  <line x1="1257" y1="794" x2="1257" y2="816" stroke="#98BFBA" stroke-width="1" id="g245" />
+  <line x1="1272" y1="794" x2="1272" y2="816" stroke="#98BFBA" stroke-width="1" id="g246" />
+  <line x1="1287" y1="794" x2="1287" y2="816" stroke="#98BFBA" stroke-width="1" id="g247" />
+  <rect x="1134.3" y="789" width="12" height="32" rx="2" fill="#BE6F60" id="g248" />
+  <rect x="1317" y="789" width="85" height="32" rx="6" fill="#DFE8EF" id="g249" />
+  <text id="t46" x="1359.5" y="812" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="860" y1="838" x2="1488" y2="838" stroke="#287F80" stroke-width="3" id="g251" />
+  <rect x="873" y="822" width="85" height="32" rx="6" fill="#DFE8EF" id="g252" />
+  <text id="t47" x="915.5" y="845" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L</text>
+  <rect x="972" y="822" width="330" height="32" rx="5" fill="#D1E6E1" id="g254" />
+  <line x1="987" y1="827" x2="987" y2="849" stroke="#98BFBA" stroke-width="1" id="g255" />
+  <line x1="1002" y1="827" x2="1002" y2="849" stroke="#98BFBA" stroke-width="1" id="g256" />
+  <line x1="1017" y1="827" x2="1017" y2="849" stroke="#98BFBA" stroke-width="1" id="g257" />
+  <line x1="1032" y1="827" x2="1032" y2="849" stroke="#98BFBA" stroke-width="1" id="g258" />
+  <line x1="1047" y1="827" x2="1047" y2="849" stroke="#98BFBA" stroke-width="1" id="g259" />
+  <line x1="1062" y1="827" x2="1062" y2="849" stroke="#98BFBA" stroke-width="1" id="g260" />
+  <line x1="1077" y1="827" x2="1077" y2="849" stroke="#98BFBA" stroke-width="1" id="g261" />
+  <line x1="1092" y1="827" x2="1092" y2="849" stroke="#98BFBA" stroke-width="1" id="g262" />
+  <line x1="1107" y1="827" x2="1107" y2="849" stroke="#98BFBA" stroke-width="1" id="g263" />
+  <line x1="1122" y1="827" x2="1122" y2="849" stroke="#98BFBA" stroke-width="1" id="g264" />
+  <line x1="1137" y1="827" x2="1137" y2="849" stroke="#98BFBA" stroke-width="1" id="g265" />
+  <line x1="1152" y1="827" x2="1152" y2="849" stroke="#98BFBA" stroke-width="1" id="g266" />
+  <line x1="1167" y1="827" x2="1167" y2="849" stroke="#98BFBA" stroke-width="1" id="g267" />
+  <line x1="1182" y1="827" x2="1182" y2="849" stroke="#98BFBA" stroke-width="1" id="g268" />
+  <line x1="1197" y1="827" x2="1197" y2="849" stroke="#98BFBA" stroke-width="1" id="g269" />
+  <line x1="1212" y1="827" x2="1212" y2="849" stroke="#98BFBA" stroke-width="1" id="g270" />
+  <line x1="1227" y1="827" x2="1227" y2="849" stroke="#98BFBA" stroke-width="1" id="g271" />
+  <line x1="1242" y1="827" x2="1242" y2="849" stroke="#98BFBA" stroke-width="1" id="g272" />
+  <line x1="1257" y1="827" x2="1257" y2="849" stroke="#98BFBA" stroke-width="1" id="g273" />
+  <line x1="1272" y1="827" x2="1272" y2="849" stroke="#98BFBA" stroke-width="1" id="g274" />
+  <line x1="1287" y1="827" x2="1287" y2="849" stroke="#98BFBA" stroke-width="1" id="g275" />
+  <rect x="1134.3" y="822" width="12" height="32" rx="2" fill="#BE6F60" id="g276" />
+  <rect x="1317" y="822" width="85" height="32" rx="6" fill="#DFE8EF" id="g277" />
+  <text id="t48" x="1359.5" y="845" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="1160" y1="863" x2="1160" y2="886" stroke="#287F80" stroke-width="1.8" marker-end="url(#arrow)" id="g279" />
+  <rect x="972" y="905" width="330" height="32" rx="5" fill="#D1E6E1" id="g280" />
+  <line x1="987" y1="910" x2="987" y2="932" stroke="#98BFBA" stroke-width="1" id="g281" />
+  <line x1="1002" y1="910" x2="1002" y2="932" stroke="#98BFBA" stroke-width="1" id="g282" />
+  <line x1="1017" y1="910" x2="1017" y2="932" stroke="#98BFBA" stroke-width="1" id="g283" />
+  <line x1="1032" y1="910" x2="1032" y2="932" stroke="#98BFBA" stroke-width="1" id="g284" />
+  <line x1="1047" y1="910" x2="1047" y2="932" stroke="#98BFBA" stroke-width="1" id="g285" />
+  <line x1="1062" y1="910" x2="1062" y2="932" stroke="#98BFBA" stroke-width="1" id="g286" />
+  <line x1="1077" y1="910" x2="1077" y2="932" stroke="#98BFBA" stroke-width="1" id="g287" />
+  <line x1="1092" y1="910" x2="1092" y2="932" stroke="#98BFBA" stroke-width="1" id="g288" />
+  <line x1="1107" y1="910" x2="1107" y2="932" stroke="#98BFBA" stroke-width="1" id="g289" />
+  <line x1="1122" y1="910" x2="1122" y2="932" stroke="#98BFBA" stroke-width="1" id="g290" />
+  <line x1="1137" y1="910" x2="1137" y2="932" stroke="#98BFBA" stroke-width="1" id="g291" />
+  <line x1="1152" y1="910" x2="1152" y2="932" stroke="#98BFBA" stroke-width="1" id="g292" />
+  <line x1="1167" y1="910" x2="1167" y2="932" stroke="#98BFBA" stroke-width="1" id="g293" />
+  <line x1="1182" y1="910" x2="1182" y2="932" stroke="#98BFBA" stroke-width="1" id="g294" />
+  <line x1="1197" y1="910" x2="1197" y2="932" stroke="#98BFBA" stroke-width="1" id="g295" />
+  <line x1="1212" y1="910" x2="1212" y2="932" stroke="#98BFBA" stroke-width="1" id="g296" />
+  <line x1="1227" y1="910" x2="1227" y2="932" stroke="#98BFBA" stroke-width="1" id="g297" />
+  <line x1="1242" y1="910" x2="1242" y2="932" stroke="#98BFBA" stroke-width="1" id="g298" />
+  <line x1="1257" y1="910" x2="1257" y2="932" stroke="#98BFBA" stroke-width="1" id="g299" />
+  <line x1="1272" y1="910" x2="1272" y2="932" stroke="#98BFBA" stroke-width="1" id="g300" />
+  <line x1="1287" y1="910" x2="1287" y2="932" stroke="#98BFBA" stroke-width="1" id="g301" />
+  <rect x="1134.3" y="905" width="12" height="32" rx="2" fill="#BE6F60" id="g302" />
+  <text id="t49" x="846" y="931" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共识</text>
+  <text id="t50" x="846" y="977" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">(CAG)55 CAA (CAG)54</text>
+  <text id="t51" x="1455" y="933" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CAA</text>
+  <line x1="1149.3" y1="920" x2="1419" y2="920" stroke="#BE6F60" stroke-width="1.4" id="g306" />
+  <rect x="840" y="1030" width="678" height="193" rx="12" fill="#EAF1F4" id="g307" />
+  <text id="t52" x="864" y="1066" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">等位</text>
+  <text id="t53" x="1053" y="1066" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">AL（bp）</text>
+  <text id="t54" x="1291" y="1066" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">MC（CAG）</text>
+  <text id="t55" x="864" y="1120" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">H1</text>
+  <text id="t56" x="1089" y="1120" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">300</text>
+  <text id="t57" x="1346" y="1120" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">100</text>
+  <text id="t58" x="864" y="1181" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">H2</text>
+  <text id="t59" x="1089" y="1181" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">330</text>
+  <text id="t60" x="1346" y="1181" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">109</text>
+  <rect x="840" y="1260" width="678" height="183" rx="12" fill="#F6ECE7" id="g317" />
+  <text id="t61" x="864" y="1299" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">极长扩增：短等位基因跨越抽样偏高</text>
+  <text id="t62" x="864" y="1344" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">长等位更易失去完整跨越支持；检查侧翼读段。</text>
+  <text id="t63" x="864" y="1384" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">报告两条等位、支持数与置信度，保留未知状态。</text>
+  <text id="t64" x="864" y="1421" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AL 不含 padding；MC 按目录 motif 定义读取。</text>
+  <line x1="48" y1="1532" x2="1552" y2="1532" stroke="#DFE7EC" stroke-width="1.5" id="g322" />
+  <text id="t65" x="54" y="1566" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">合成序列与 read 布局；左侧阵列 / reads 使用相同 bp 比例，右侧为局部展开。是否可跨越还取决于有效锚、覆盖与比对。</text>
+</svg>

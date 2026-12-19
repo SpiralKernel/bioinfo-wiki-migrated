@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc" data-model="{&quot;ranking&quot;:{&quot;method&quot;:&quot;AF2-Multimer&quot;,&quot;formula&quot;:&quot;0.8 * ipTM + 0.2 * pTM&quot;,&quot;weights&quot;:{&quot;ipTM&quot;:0.8,&quot;pTM&quot;:0.2},&quot;complexes&quot;:{&quot;A&quot;:{&quot;pTM&quot;:0.85,&quot;ipTM&quot;:0.25,&quot;chain_lengths_aa&quot;:[400,400],&quot;example&quot;:&quot;low-confidence interface&quot;,&quot;label&quot;:&quot;低界面置信候选 A (low-confidence interface)&quot;,&quot;ipTM_contribution&quot;:0.2,&quot;pTM_contribution&quot;:0.17,&quot;ranking&quot;:0.37},&quot;B&quot;:{&quot;pTM&quot;:0.82,&quot;ipTM&quot;:0.85,&quot;example&quot;:&quot;high-confidence interface&quot;,&quot;label&quot;:&quot;高界面置信候选 B (high-confidence interface)&quot;,&quot;ipTM_contribution&quot;:0.68,&quot;pTM_contribution&quot;:0.164,&quot;ranking&quot;:0.844}},&quot;af3_complex_ranking&quot;:{&quot;additional_terms&quot;:&quot;+ 0.5 * fraction_disordered - 100 * has_clash&quot;,&quot;applied_to_examples&quot;:false},&quot;iptm_bands&quot;:[{&quot;min&quot;:0,&quot;max&quot;:0.6,&quot;min_inclusive&quot;:true,&quot;max_inclusive&quot;:false,&quot;label&quot;:&quot;&lt; 0.6&quot;,&quot;interpretation&quot;:&quot;低置信&quot;},{&quot;min&quot;:0.6,&quot;max&quot;:0.8,&quot;min_inclusive&quot;:true,&quot;max_inclusive&quot;:true,&quot;label&quot;:&quot;0.6–0.8&quot;,&quot;interpretation&quot;:&quot;灰区&quot;},{&quot;min&quot;:0.8,&quot;max&quot;:1,&quot;min_inclusive&quot;:false,&quot;max_inclusive&quot;:true,&quot;label&quot;:&quot;&gt; 0.8&quot;,&quot;interpretation&quot;:&quot;高置信&quot;}],&quot;gray_zone_cross_chain_pae_example&quot;:{&quot;op&quot;:&quot;&lt;&quot;,&quot;value_A&quot;:5}},&quot;msa_subsampling&quot;:{&quot;schematic&quot;:true,&quot;full_msa_state&quot;:&quot;DFG-in&quot;,&quot;example&quot;:&quot;kinase&quot;,&quot;colabfold_max_msa&quot;:&quot;16:32&quot;,&quot;colabfold_option&quot;:&quot;--max-msa 16:32&quot;,&quot;af_cluster&quot;:&quot;cluster MSA sequences by similarity and predict per cluster&quot;,&quot;sampled_states&quot;:[&quot;DFG-in&quot;,&quot;DFG-out&quot;],&quot;alternative_state&quot;:&quot;DFG-out&quot;}}">
+  <title id="title">界面排序与多构象采样</title>
+  <desc id="desc">左图用 AF2-Multimer 排序；AF3 复合物排序另加 + 0.5 × fraction_disordered − 100 × has_clash。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">界面排序与多构象采样</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左图用 AF2-Multimer 排序；AF3 复合物排序另加 + 0.5 × fraction_disordered − 100 × has_clash。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="734" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="734" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AF2-Multimer 界面算例</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">pTM 评估整体结构，ipTM 侧重链间相对位置</text>
+  <rect x="812" y="162" width="740" height="734" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="734" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MSA 子采样与 AF-Cluster</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以激酶 DFG-in / DFG-out 为两种候选状态示意</text>
+  <text id="t9" x="84" y="279" fill="#25384B" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">排序分 = 0.8 × ipTM + 0.2 × pTM</text>
+  <rect x="82" y="301" width="672" height="41" rx="5" fill="#EBF1F7" id="g19" />
+  <text id="t10" x="181.0" y="328.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">复合物</text>
+  <text id="t11" x="350.5" y="328.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">pTM</text>
+  <text id="t12" x="483.5" y="328.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ipTM</text>
+  <text id="t13" x="650.0" y="328.5" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">排序分</text>
+  <rect x="82" y="344" width="672" height="41" rx="5" fill="#F2F6F7" id="g24" />
+  <text id="t14" x="181.0" y="371.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t15" x="350.5" y="371.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.85</text>
+  <text id="t16" x="483.5" y="371.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25</text>
+  <text id="t17" x="650.0" y="371.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.370</text>
+  <rect x="82" y="387" width="672" height="41" rx="5" fill="#E8F3F0" id="g29" />
+  <text id="t18" x="181.0" y="414.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t19" x="350.5" y="414.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.82</text>
+  <text id="t20" x="483.5" y="414.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.85</text>
+  <text id="t21" x="650.0" y="414.5" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.844</text>
+  <rect x="102" y="454" width="24" height="13" rx="2" fill="#287F80" id="g34" />
+  <text id="t22" x="137" y="467" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">界面项 0.8 × ipTM</text>
+  <rect x="355" y="454" width="24" height="13" rx="2" fill="#527DA6" id="g36" />
+  <text id="t23" x="390" y="467" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">整体项 0.2 × pTM</text>
+  <text id="t24" x="105" y="506" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="137" y="486" width="505" height="26" rx="0" fill="#F4F7F8" id="g39" />
+  <rect x="137" y="486" width="101.0" height="26" rx="0" fill="#287F80" id="g40" />
+  <rect x="238.0" y="486" width="85.85000000000001" height="26" rx="0" fill="#527DA6" id="g41" />
+  <line x1="238.0" y1="486" x2="238.0" y2="512" stroke="#FFFFFF" stroke-width="1.5" id="g42" />
+  <text id="t25" x="334.85" y="506" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">0.370</text>
+  <text id="t26" x="105" y="565" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <rect x="137" y="545" width="505" height="26" rx="0" fill="#F4F7F8" id="g45" />
+  <rect x="137" y="545" width="343.40000000000003" height="26" rx="0" fill="#287F80" id="g46" />
+  <rect x="480.40000000000003" y="545" width="82.82000000000001" height="26" rx="0" fill="#527DA6" id="g47" />
+  <line x1="480.40000000000003" y1="545" x2="480.40000000000003" y2="571" stroke="#FFFFFF" stroke-width="1.5" id="g48" />
+  <text id="t27" x="574.22" y="565" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">0.844</text>
+  <line x1="137" y1="585" x2="642" y2="585" stroke="#596B79" stroke-width="1.4" id="g50" />
+  <line x1="137" y1="585" x2="137" y2="591" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <text id="t28" x="137" y="614" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="263.25" y1="585" x2="263.25" y2="591" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t29" x="263.25" y="614" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25</text>
+  <line x1="389.5" y1="585" x2="389.5" y2="591" stroke="#596B79" stroke-width="1.5" id="g55" />
+  <text id="t30" x="389.5" y="614" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="515.75" y1="585" x2="515.75" y2="591" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <text id="t31" x="515.75" y="614" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.75</text>
+  <line x1="642" y1="585" x2="642" y2="591" stroke="#596B79" stroke-width="1.5" id="g59" />
+  <text id="t32" x="642" y="614" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <text id="t33" x="84" y="654" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低界面置信候选 A (low-confidence interface)</text>
+  <text id="t34" x="84" y="690" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高界面置信候选 B (high-confidence interface)</text>
+  <text id="t35" x="84" y="737" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ipTM 判读参考</text>
+  <rect x="82" y="753" width="220" height="68" rx="8" fill="#F7ECE8" id="g64" />
+  <text id="t36" x="192" y="780" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&lt; 0.6</text>
+  <text id="t37" x="192" y="807" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">低置信</text>
+  <rect x="308" y="753" width="220" height="68" rx="8" fill="#F6F0E3" id="g67" />
+  <text id="t38" x="418" y="780" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.6–0.8</text>
+  <text id="t39" x="418" y="807" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">灰区</text>
+  <rect x="534" y="753" width="220" height="68" rx="8" fill="#E8F3F0" id="g70" />
+  <text id="t40" x="644" y="780" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">&gt; 0.8</text>
+  <text id="t41" x="644" y="807" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">高置信</text>
+  <text id="t42" x="84" y="855" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">灰区结合跨链界面 PAE（如 &lt; 5 Å）和独立证据复核。</text>
+  <rect x="846" y="266" width="672" height="137" rx="12" fill="#EBF1F7" id="g74" />
+  <text id="t43" x="866" y="299" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全量深 MSA</text>
+  <text id="t44" x="866" y="331" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">预测可能集中在单一构象。</text>
+  <text id="t45" x="866" y="361" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">本例集中于 DFG-in。</text>
+  <rect x="1263" y="305" width="9" height="7" rx="1" fill="#BFCFDB" id="g78" />
+  <rect x="1277" y="305" width="9" height="7" rx="1" fill="#527DA6" id="g79" />
+  <rect x="1291" y="305" width="9" height="7" rx="1" fill="#BFCFDB" id="g80" />
+  <rect x="1305" y="305" width="9" height="7" rx="1" fill="#BFCFDB" id="g81" />
+  <rect x="1319" y="305" width="9" height="7" rx="1" fill="#BFCFDB" id="g82" />
+  <rect x="1333" y="305" width="9" height="7" rx="1" fill="#527DA6" id="g83" />
+  <rect x="1347" y="305" width="9" height="7" rx="1" fill="#BFCFDB" id="g84" />
+  <rect x="1263" y="316" width="9" height="7" rx="1" fill="#BFCFDB" id="g85" />
+  <rect x="1277" y="316" width="9" height="7" rx="1" fill="#527DA6" id="g86" />
+  <line x1="1291" y1="320" x2="1300" y2="320" stroke="#DFE7EC" stroke-width="1" id="g87" />
+  <line x1="1305" y1="320" x2="1314" y2="320" stroke="#DFE7EC" stroke-width="1" id="g88" />
+  <rect x="1319" y="316" width="9" height="7" rx="1" fill="#BFCFDB" id="g89" />
+  <rect x="1333" y="316" width="9" height="7" rx="1" fill="#527DA6" id="g90" />
+  <rect x="1347" y="316" width="9" height="7" rx="1" fill="#BFCFDB" id="g91" />
+  <rect x="1263" y="327" width="9" height="7" rx="1" fill="#BFCFDB" id="g92" />
+  <rect x="1277" y="327" width="9" height="7" rx="1" fill="#527DA6" id="g93" />
+  <rect x="1291" y="327" width="9" height="7" rx="1" fill="#BFCFDB" id="g94" />
+  <rect x="1305" y="327" width="9" height="7" rx="1" fill="#BFCFDB" id="g95" />
+  <rect x="1319" y="327" width="9" height="7" rx="1" fill="#BFCFDB" id="g96" />
+  <rect x="1333" y="327" width="9" height="7" rx="1" fill="#527DA6" id="g97" />
+  <rect x="1347" y="327" width="9" height="7" rx="1" fill="#BFCFDB" id="g98" />
+  <rect x="1263" y="338" width="9" height="7" rx="1" fill="#BFCFDB" id="g99" />
+  <rect x="1277" y="338" width="9" height="7" rx="1" fill="#527DA6" id="g100" />
+  <rect x="1291" y="338" width="9" height="7" rx="1" fill="#BFCFDB" id="g101" />
+  <rect x="1305" y="338" width="9" height="7" rx="1" fill="#BFCFDB" id="g102" />
+  <rect x="1319" y="338" width="9" height="7" rx="1" fill="#BFCFDB" id="g103" />
+  <line x1="1333" y1="342" x2="1342" y2="342" stroke="#DFE7EC" stroke-width="1" id="g104" />
+  <rect x="1347" y="338" width="9" height="7" rx="1" fill="#BFCFDB" id="g105" />
+  <rect x="1263" y="349" width="9" height="7" rx="1" fill="#BFCFDB" id="g106" />
+  <rect x="1277" y="349" width="9" height="7" rx="1" fill="#527DA6" id="g107" />
+  <rect x="1291" y="349" width="9" height="7" rx="1" fill="#BFCFDB" id="g108" />
+  <rect x="1305" y="349" width="9" height="7" rx="1" fill="#BFCFDB" id="g109" />
+  <rect x="1319" y="349" width="9" height="7" rx="1" fill="#BFCFDB" id="g110" />
+  <line x1="1333" y1="353" x2="1342" y2="353" stroke="#DFE7EC" stroke-width="1" id="g111" />
+  <rect x="1347" y="349" width="9" height="7" rx="1" fill="#BFCFDB" id="g112" />
+  <line x1="1367" y1="332" x2="1390" y2="332" stroke="#596B79" stroke-width="1.6" marker-end="url(#arrow)" id="g113" />
+  <path d="M 1405 322 c -14 -24 19 -45 43 -32 c 13 7 15 19 24 14 c 19 -10 37 -1 36 16 c -2 8 -10 15 -17 17" stroke="#527DA6" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g114" />
+  <path d="M 1404 332 c 4 26 24 40 47 39 c 28 0 44 -10 55 -27" stroke="#527DA6" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g115" />
+  <path d="M 1424 346 q 13 -20 32 -13 q 9 1 25 8" stroke="#287F80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g116" />
+  <circle cx="1461" cy="334" r="5" fill="#287F80" stroke="#FFFFFF" stroke-width="1.1" id="g117" />
+  <line x1="1182" y1="410" x2="1182" y2="447" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g118" />
+  <rect x="846" y="455" width="672" height="122" rx="12" fill="#E8F3F0" id="g119" />
+  <text id="t46" x="866" y="488" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">改变输入 MSA 后重复预测</text>
+  <text id="t47" x="866" y="520" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ColabFold  ·  --max-msa 16:32，限制 MSA 深度</text>
+  <text id="t48" x="866" y="550" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AF-Cluster  ·  按序列相似性聚类，分组输入 MSA</text>
+  <path d="M 1007.000,621.000 L 1007.000,601.000 L 1357.000,601.000 L 1357.000,621.000" stroke="#596B79" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g123" />
+  <line x1="1182" y1="583" x2="1182" y2="601" stroke="#596B79" stroke-width="1.8" id="g124" />
+  <rect x="846" y="627" width="322" height="173" rx="11" fill="#EBF1F7" id="g125" />
+  <path d="M 956 681 c -14 -24 19 -45 43 -32 c 13 7 15 19 24 14 c 19 -10 37 -1 36 16 c -2 8 -10 15 -17 17" stroke="#527DA6" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g126" />
+  <path d="M 955 691 c 4 26 24 40 47 39 c 28 0 44 -10 55 -27" stroke="#527DA6" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g127" />
+  <path d="M 975 705 q 13 -20 32 -13 q 9 1 25 8" stroke="#287F80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g128" />
+  <circle cx="1012" cy="693" r="5" fill="#287F80" stroke="#FFFFFF" stroke-width="1.1" id="g129" />
+  <text id="t49" x="1007" y="755" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">DFG-in</text>
+  <text id="t50" x="1007" y="782" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">保留原候选</text>
+  <rect x="1196" y="627" width="322" height="173" rx="11" fill="#F7ECE8" id="g132" />
+  <path d="M 1306 681 c -14 -24 19 -45 43 -32 c 13 7 15 19 24 14 c 19 -10 37 -1 36 16 c -2 8 -10 15 -17 17" stroke="#527DA6" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g133" />
+  <path d="M 1305 691 c 4 26 24 40 47 39 c 28 0 44 -10 55 -27" stroke="#527DA6" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g134" />
+  <path d="M 1325 705 q 11 -8 20 6 q 15 20 37 -11" stroke="#BE6F60" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 4" id="g135" />
+  <circle cx="1362" cy="718" r="5" fill="#BE6F60" stroke="#FFFFFF" stroke-width="1.1" id="g136" />
+  <text id="t51" x="1357" y="755" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">DFG-out</text>
+  <text id="t52" x="1357" y="782" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">探索备择候选</text>
+  <text id="t53" x="846" y="855" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">能量相近的备择构象需用独立证据确认。</text>
+  <line x1="48" y1="932" x2="1552" y2="932" stroke="#DFE7EC" stroke-width="1.5" id="g140" />
+  <text id="t54" x="54" y="966" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">A 的两条链各 400 aa；置信度不等于实验验证。左图不含 AF3 附加项；激酶构象仅示意 DFG 环的摆放。</text>
+</svg>

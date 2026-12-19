@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1480" viewBox="0 0 1600 1480" role="img" aria-labelledby="title desc" data-te-lengths="{&quot;body&quot;: 300, &quot;tsd&quot;: 5, &quot;net_without_poly_a&quot;: 305}">
+  <title id="title">非参考 TE 插入：位置、家族与净长度需要不同证据</title>
+  <desc id="desc">非 LTR 反转录转座子的教学例子；TSD、poly(A) 与 5′ 截短并非所有 TE 的通用结构。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1480" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非参考 TE 插入：位置、家族与净长度需要不同证据</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非 LTR 反转录转座子的教学例子；TSD、poly(A) 与 5′ 截短并非所有 TE 的通用结构</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="590" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="590" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">参考只有一份 q；插入后两侧各有一份 q</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结构示意不按比例；q = 5 bp，TE 主体 = 300 bp，poly(A) 额外长度记为 a</text>
+  <text id="t6" x="88" y="318" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">参考等位</text>
+  <rect x="281" y="292" width="170" height="32" rx="6" fill="#DFE8EF" id="g13" />
+  <text id="t7" x="366.0" y="315" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L · 独特侧翼</text>
+  <rect x="468" y="292" width="85" height="32" rx="6" fill="#BE6F60" id="g15" />
+  <text id="t8" x="510.5" y="315" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">q</text>
+  <rect x="570" y="292" width="170" height="32" rx="6" fill="#DFE8EF" id="g17" />
+  <text id="t9" x="655.0" y="315" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R · 独特侧翼</text>
+  <text id="t10" x="510" y="361" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5 bp</text>
+  <text id="t11" x="88" y="442" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">插入等位</text>
+  <rect x="281" y="416" width="170" height="32" rx="6" fill="#DFE8EF" id="g21" />
+  <text id="t12" x="366.0" y="439" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">L · 独特侧翼</text>
+  <rect x="468" y="416" width="85" height="32" rx="6" fill="#BE6F60" id="g23" />
+  <text id="t13" x="510.5" y="439" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">q</text>
+  <rect x="570" y="416" width="485" height="32" rx="6" fill="#287F80" id="g25" />
+  <text id="t14" x="812" y="439" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TE 主体 · 300 bp</text>
+  <rect x="1072" y="416" width="143" height="32" rx="6" fill="#E7E0D2" id="g27" />
+  <text id="t15" x="1143" y="439" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">poly(A)</text>
+  <rect x="1232" y="416" width="85" height="32" rx="6" fill="#BE6F60" id="g29" />
+  <text id="t16" x="1274.5" y="439" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">q</text>
+  <rect x="1334" y="416" width="170" height="32" rx="6" fill="#DFE8EF" id="g31" />
+  <text id="t17" x="1419.0" y="439" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">R</text>
+  <line x1="510.5" y1="462" x2="510.5" y2="496" stroke="#BE6F60" stroke-width="1.6" id="g33" />
+  <line x1="1274.5" y1="462" x2="1274.5" y2="496" stroke="#BE6F60" stroke-width="1.6" id="g34" />
+  <line x1="510.5" y1="496" x2="1274.5" y2="496" stroke="#BE6F60" stroke-width="1.6" id="g35" />
+  <text id="t18" x="893" y="535" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">TSD：两端序列相同；相对参考仅额外增加一份 q</text>
+  <rect x="88" y="578" width="1425" height="134" rx="12" fill="#EDF4F2" id="g37" />
+  <text id="t19" x="111" y="618" fill="#287F80" font-size="28" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不计 poly(A)：ΔL = 300 + (2 − 1) × 5 = 305 bp</text>
+  <text id="t20" x="111" y="665" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计入尾长 a 时：ΔL = 305 + a bp。整合结果前，核对软件报的是主体长还是净插入长。</text>
+  <rect x="48" y="778" width="732" height="589" rx="19" fill="#ECF1F3" id="g40" />
+  <rect x="48" y="774" width="732" height="589" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g41" />
+  <rect x="70" y="796" width="34" height="34" rx="9" fill="#25384B" id="g42" />
+  <text id="t21" x="87" y="821" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t22" x="120" y="821" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">定位与家族：两侧接缝 + 配对锚定</text>
+  <text id="t23" x="72" y="856" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">钢蓝：独特侧翼；青绿：匹配 TE 序列；虚线：配对关系</text>
+  <text id="t24" x="88" y="900" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">① 双侧接缝分裂读段</text>
+  <rect x="105" y="933" width="124" height="32" rx="4" fill="#527DA6" id="g47" />
+  <text id="t25" x="167" y="956" fill="white" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">L</text>
+  <rect x="232" y="933" width="124" height="32" rx="4" fill="#287F80" id="g49" />
+  <text id="t26" x="294" y="956" fill="white" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TE</text>
+  <line x1="230.5" y1="919" x2="230.5" y2="980" stroke="#BE6F60" stroke-width="1.5" stroke-dasharray="3 4" id="g51" />
+  <rect x="435" y="933" width="124" height="32" rx="4" fill="#287F80" id="g52" />
+  <text id="t27" x="497" y="956" fill="white" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TE</text>
+  <rect x="562" y="933" width="124" height="32" rx="4" fill="#527DA6" id="g54" />
+  <text id="t28" x="624" y="956" fill="white" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">R</text>
+  <line x1="560.5" y1="919" x2="560.5" y2="980" stroke="#BE6F60" stroke-width="1.5" stroke-dasharray="3 4" id="g56" />
+  <text id="t29" x="88" y="1018" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">独特侧翼定坐标；TE 片段定家族。</text>
+  <line x1="88" y1="1051" x2="738" y2="1051" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t30" x="88" y="1102" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">② 异常读对</text>
+  <line x1="112" y1="1153" x2="215" y2="1153" stroke="#527DA6" stroke-width="6" marker-end="url(#arrow)" id="g60" />
+  <line x1="228" y1="1153" x2="506" y2="1153" stroke="#596B79" stroke-width="1.5" stroke-dasharray="5 5" id="g61" />
+  <line x1="635" y1="1153" x2="525" y2="1153" stroke="#287F80" stroke-width="6" marker-end="url(#arrow)" id="g62" />
+  <text id="t31" x="164" y="1196" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">L / R 唯一锚</text>
+  <text id="t32" x="579" y="1196" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">TE 共识库</text>
+  <text id="t33" x="88" y="1262" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅有 TE 内部 read：不能定位到具体拷贝。</text>
+  <text id="t34" x="88" y="1314" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两侧接缝是否都被重建，应单独记录支持数。</text>
+  <rect x="806" y="778" width="746" height="589" rx="19" fill="#ECF1F3" id="g67" />
+  <rect x="806" y="774" width="746" height="589" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g68" />
+  <rect x="828" y="796" width="34" height="34" rx="9" fill="#25384B" id="g69" />
+  <text id="t35" x="845" y="821" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t36" x="878" y="821" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构完整性：检查 5′ 截短与 3′ 尾</text>
+  <text id="t37" x="830" y="856" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以 LINE-1 为例；家族归属不能证明全长或自主转座活性</text>
+  <text id="t38" x="848" y="912" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全长共识</text>
+  <text id="t39" x="1058" y="912" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">5′</text>
+  <text id="t40" x="1484" y="912" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">3′</text>
+  <line x1="1059" y1="945" x2="1482" y2="945" stroke="#287F80" stroke-width="8" marker-end="url(#arrow)" id="g76" />
+  <text id="t41" x="848" y="1022" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">截短插入</text>
+  <line x1="1059" y1="1051" x2="1234" y2="1051" stroke="#BE6F60" stroke-width="3" stroke-dasharray="5 5" id="g78" />
+  <line x1="1241" y1="1051" x2="1412" y2="1051" stroke="#287F80" stroke-width="8" marker-end="url(#arrow)" id="g79" />
+  <rect x="1426" y="1035" width="70" height="32" rx="4" fill="#E7E0D2" id="g80" />
+  <text id="t42" x="1461" y="1058" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">A(n)</text>
+  <text id="t43" x="1146" y="1103" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5′ 缺失</text>
+  <text id="t44" x="1360" y="1103" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">保留 3′ 端</text>
+  <rect x="840" y="1148" width="678" height="177" rx="12" fill="#F6ECE7" id="g84" />
+  <text id="t45" x="863" y="1190" fill="#BE6F60" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单侧接缝 ≠ 全长已被证实</text>
+  <text id="t46" x="863" y="1235" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可定家族，仍需完整序列判断另一端与截短。</text>
+  <text id="t47" x="863" y="1280" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">优先用跨越长 read / 局部组装还原完整插入。</text>
+  <line x1="48" y1="1412" x2="1552" y2="1412" stroke="#DFE7EC" stroke-width="1.5" id="g88" />
+  <text id="t48" x="54" y="1446" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">300 bp 为净长度计算的教学值；下方 5′ 截短为独立 LINE-1 概念例。参考 TE 注释本身不代表样本间插入多态性。</text>
+</svg>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;taxa&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;cells&quot;:[1,1],&quot;genome_length_mb&quot;:[6.0,2.0],&quot;genome_size_ratio_a_to_b&quot;:3.0,&quot;assumptions&quot;:[&quot;equal cells&quot;,&quot;unbiased lysis, extraction and library preparation&quot;,&quot;uniform shotgun sampling&quot;,&quot;one genome equivalent per cell&quot;,&quot;both taxa identifiable by reference-specific markers&quot;],&quot;genome_equivalents_per_cell&quot;:1,&quot;sequence_abundance&quot;:{&quot;weighted_totals&quot;:[6.0,2.0],&quot;fractions&quot;:[&quot;0.75&quot;,&quot;0.25&quot;],&quot;percent&quot;:[75.0,25.0]},&quot;cellular_abundance&quot;:{&quot;weighted_totals&quot;:[1,1],&quot;fractions&quot;:[&quot;1/2&quot;,&quot;1/2&quot;],&quot;percent&quot;:[50.0,50.0]},&quot;marker_copies_per_genome&quot;:[1,1],&quot;metaphlan4&quot;:{&quot;profiling_unit&quot;:&quot;species-level genome bin&quot;,&quot;bin_types&quot;:[&quot;kSGB&quot;,&quot;uSGB&quot;],&quot;original_marker_database&quot;:{&quot;reference_doi&quot;:&quot;10.1038/s41587-023-01688-w&quot;,&quot;source_genomes_approx&quot;:1010000,&quot;detectable_sgbs&quot;:26970,&quot;detectable_usgbs&quot;:4992},&quot;marker_type&quot;:&quot;SGB-specific single-copy markers&quot;,&quot;normalization&quot;:[&quot;estimate coverage using effective marker lengths&quot;,&quot;normalize estimated taxon coverages across taxa&quot;],&quot;one_marker_per_species_drawn_for_illustration&quot;:true},&quot;abundance_percentages_are_not_interchangeable&quot;:true}">
+  <title id="title">序列丰度与细胞丰度不是同一个比例</title>
+  <desc id="desc">两个菌株按细胞数 1 : 1 混合；仅改变每个细胞的基因组长度，也会改变鸟枪法 DNA 读数比例。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">序列丰度与细胞丰度不是同一个比例</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两个菌株按细胞数 1 : 1 混合；仅改变每个细胞的基因组长度，也会改变鸟枪法 DNA 读数比例。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="672" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="672" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Kraken2 / Bracken · 序列丰度</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全基因组随机取样：假定裂解、提取与建库无偏</text>
+  <rect x="812" y="162" width="740" height="672" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="672" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MetaPhlAn4 · 分类学相对丰度</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从已知 kSGB 与未表征 uSGB 的特异性单拷贝标记推断</text>
+  <text id="t9" x="87" y="292" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">每个细胞贡献的 DNA 长度</text>
+  <text id="t10" x="87" y="361" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A</text>
+  <rect x="138" y="326" width="450.0" height="53" rx="5" fill="#EBF1F7" stroke="#527DA6" id="g20" />
+  <line x1="213" y1="334" x2="213" y2="371" stroke="#527DA6" stroke-width="1" id="g21" />
+  <line x1="288" y1="334" x2="288" y2="371" stroke="#527DA6" stroke-width="1" id="g22" />
+  <line x1="363" y1="334" x2="363" y2="371" stroke="#527DA6" stroke-width="1" id="g23" />
+  <line x1="438" y1="334" x2="438" y2="371" stroke="#527DA6" stroke-width="1" id="g24" />
+  <line x1="513" y1="334" x2="513" y2="371" stroke="#527DA6" stroke-width="1" id="g25" />
+  <text id="t11" x="608" y="361" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">6.0 Mb</text>
+  <text id="t12" x="87" y="447" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B</text>
+  <rect x="138" y="412" width="150.0" height="53" rx="5" fill="#E8F3F0" stroke="#287F80" id="g28" />
+  <line x1="213" y1="420" x2="213" y2="457" stroke="#287F80" stroke-width="1" id="g29" />
+  <text id="t13" x="608" y="447" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2.0 Mb</text>
+  <line x1="420" y1="482" x2="420" y2="523" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g31" />
+  <text id="t14" x="87" y="562" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按 DNA 读数归一</text>
+  <rect x="87" y="586" width="497.25" height="47" rx="0" fill="#527DA6" id="g33" />
+  <text id="t15" x="335.625" y="617" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A  75.0%</text>
+  <rect x="584.25" y="586" width="165.75" height="47" rx="0" fill="#287F80" id="g35" />
+  <text id="t16" x="667.125" y="617" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B  25.0%</text>
+  <text id="t17" x="88" y="677" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A：6.0 / (6.0 + 2.0) = 75.0%</text>
+  <rect x="87" y="718" width="663" height="83" rx="12" fill="#EBF1F7" id="g38" />
+  <text id="t18" x="107" y="751" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A 的序列读数是 B 的 3 倍</text>
+  <text id="t19" x="847" y="292" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">每个基因组中，同一标记只计一份</text>
+  <text id="t20" x="847" y="361" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A</text>
+  <rect x="898" y="326" width="450.0" height="53" rx="5" fill="#EBF1F7" stroke="#527DA6" id="g42" />
+  <rect x="942" y="336" width="32" height="33" rx="4" fill="#527DA6" id="g43" />
+  <text id="t21" x="1365" y="361" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1 份 / 基因组</text>
+  <text id="t22" x="847" y="447" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">B</text>
+  <rect x="898" y="412" width="150.0" height="53" rx="5" fill="#E8F3F0" stroke="#287F80" id="g46" />
+  <rect x="942" y="422" width="32" height="33" rx="4" fill="#287F80" id="g47" />
+  <text id="t23" x="1365" y="447" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1 份 / 基因组</text>
+  <line x1="1181" y1="482" x2="1181" y2="523" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g49" />
+  <text id="t24" x="847" y="562" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按有效标记长度校正覆盖，再归一</text>
+  <rect x="847" y="586" width="335.0" height="47" rx="0" fill="#527DA6" id="g51" />
+  <text id="t25" x="1014.5" y="617" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A  50.0%</text>
+  <rect x="1182.0" y="586" width="335.0" height="47" rx="0" fill="#287F80" id="g53" />
+  <text id="t26" x="1349.5" y="617" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B  50.0%</text>
+  <text id="t27" x="849" y="677" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">等细胞混合：两种菌的期望标记覆盖相同。</text>
+  <rect x="847" y="718" width="670" height="83" rx="12" fill="#E8F3F0" id="g56" />
+  <text id="t28" x="867" y="751" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MetaPhlAn 4 原始标记库</text>
+  <text id="t29" x="867" y="783" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从约 101 万份基因组建立标记库，覆盖 26,970 个 SGB（含 4,992 个 uSGB）。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t30" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">算例假定每个细胞贡献 1 个基因组当量，且 A、B 均可用参考库中的特异性标记识别。</text>
+</svg>

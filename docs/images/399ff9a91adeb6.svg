@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc" data-model="{&quot;beta_expression&quot;:0.4,&quot;beta_trait&quot;:0.2,&quot;wald&quot;:0.5,&quot;nsnp_heidi&quot;:4}">
+  <title id="title">共享变异与表达介导是两个问题</title>
+  <desc id="desc">用三种因果结构读懂 coloc、SMR + HEIDI 与 TWAS 的证据边界。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1100" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共享变异与表达介导是两个问题</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用三种因果结构读懂 coloc、SMR + HEIDI 与 TWAS 的证据边界</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="409" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="409" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相似的区域关联可由三种路径产生</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">G：遗传变异   ｜   E：表达   ｜   Y：性状</text>
+  <rect x="80" y="272" width="464" height="259" rx="13" fill="#E8F3F0" id="g12" />
+  <text id="t6" x="102" y="310" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">① 垂直多效／表达介导</text>
+  <text id="t7" x="312" y="506" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同一变异经表达影响性状</text>
+  <rect x="568" y="272" width="464" height="259" rx="13" fill="#EBF1F7" id="g15" />
+  <text id="t8" x="590" y="310" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">② 水平多效／独立效应</text>
+  <text id="t9" x="800" y="506" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同一变异通过独立路径影响两者</text>
+  <rect x="1056" y="272" width="464" height="259" rx="13" fill="#F7ECE8" id="g18" />
+  <text id="t10" x="1078" y="310" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">③ LD 连锁／不同变异</text>
+  <text id="t11" x="1288" y="506" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">两个相关变异分别驱动表达和性状</text>
+  <rect x="121.0" y="381" width="70" height="50" rx="10" fill="white" id="g21" />
+  <text id="t12" x="156" y="413" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="277.0" y="381" width="70" height="50" rx="10" fill="white" id="g23" />
+  <text id="t13" x="312" y="413" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">E</text>
+  <rect x="433.0" y="381" width="70" height="50" rx="10" fill="white" id="g25" />
+  <text id="t14" x="468" y="413" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Y</text>
+  <line x1="199" y1="406" x2="267" y2="406" stroke="#596B79" stroke-width="2.1" marker-end="url(#arrow)" id="g27" />
+  <line x1="355" y1="406" x2="423" y2="406" stroke="#596B79" stroke-width="2.1" marker-end="url(#arrow)" id="g28" />
+  <rect x="638.0" y="381" width="70" height="50" rx="10" fill="white" id="g29" />
+  <text id="t15" x="673" y="413" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="891.0" y="337" width="70" height="50" rx="10" fill="white" id="g31" />
+  <text id="t16" x="926" y="369" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">E</text>
+  <line x1="718" y1="406" x2="878" y2="362" stroke="#596B79" stroke-width="2.1" marker-end="url(#arrow)" id="g33" />
+  <rect x="891.0" y="426" width="70" height="50" rx="10" fill="white" id="g34" />
+  <text id="t17" x="926" y="458" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Y</text>
+  <line x1="718" y1="406" x2="878" y2="451" stroke="#596B79" stroke-width="2.1" marker-end="url(#arrow)" id="g36" />
+  <rect x="1131.0" y="331" width="70" height="50" rx="10" fill="white" id="g37" />
+  <text id="t18" x="1166" y="363" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G₁</text>
+  <rect x="1131.0" y="427" width="70" height="50" rx="10" fill="white" id="g39" />
+  <text id="t19" x="1166" y="459" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">E</text>
+  <line x1="1166" y1="387" x2="1166" y2="420" stroke="#596B79" stroke-width="2.1" marker-end="url(#arrow)" id="g41" />
+  <rect x="1375.0" y="331" width="70" height="50" rx="10" fill="white" id="g42" />
+  <text id="t20" x="1410" y="363" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G₂</text>
+  <rect x="1375.0" y="427" width="70" height="50" rx="10" fill="white" id="g44" />
+  <text id="t21" x="1410" y="459" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Y</text>
+  <line x1="1410" y1="387" x2="1410" y2="420" stroke="#596B79" stroke-width="2.1" marker-end="url(#arrow)" id="g46" />
+  <text id="t22" x="1288" y="345" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">LD</text>
+  <path d="M 1214 360 H 1362" stroke="#BE6F60" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-start="url(#arrCoral)" marker-end="url(#arrCoral)" id="g48" />
+  <rect x="48" y="597" width="1504" height="403" rx="19" fill="#ECF1F3" id="g49" />
+  <rect x="48" y="593" width="1504" height="403" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g50" />
+  <rect x="70" y="615" width="34" height="34" rx="9" fill="#25384B" id="g51" />
+  <text id="t23" x="87" y="640" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t24" x="120" y="640" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">方法各自提供哪类证据</text>
+  <rect x="80" y="665" width="464" height="208" rx="12" fill="#E8F3F0" id="g54" />
+  <text id="t25" x="102" y="705" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">coloc</text>
+  <text id="t26" x="102" y="745" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比较区域关联配置的后验概率。</text>
+  <text id="t27" x="102" y="780" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">H3 支持两个变异，H4 支持共享。</text>
+  <text id="t28" x="102" y="815" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依赖区域覆盖、先验与模型假设。</text>
+  <rect x="568" y="665" width="464" height="208" rx="12" fill="#EBF1F7" id="g59" />
+  <text id="t29" x="590" y="705" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SMR + HEIDI</text>
+  <text id="t30" x="590" y="745" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SMR 例：Wald 比值 0.2 / 0.4 = 0.5。</text>
+  <text id="t31" x="590" y="780" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HEIDI 检验邻近相关标记的异质性。</text>
+  <text id="t32" x="590" y="815" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">nsnp_HEIDI = 4 表示纳入 4 个标记。</text>
+  <text id="t33" x="590" y="850" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">低功效时，未拒绝仍可能漏掉连锁。</text>
+  <rect x="1056" y="665" width="464" height="208" rx="12" fill="#F6F0E3" id="g65" />
+  <text id="t34" x="1078" y="705" fill="#AA853D" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TWAS</text>
+  <text id="t35" x="1078" y="745" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检验遗传预测表达与性状的关联。</text>
+  <text id="t36" x="1078" y="780" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">邻近基因共调控或 LD 可产生共显著。</text>
+  <text id="t37" x="1078" y="815" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区分连锁的能力有限，可接多基因解析。</text>
+  <rect x="80" y="895" width="1440" height="65" rx="12" fill="#F7ECE8" id="g70" />
+  <text id="t38" x="800" y="935" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">仅凭上述汇总统计分析，三种方法均无法单独区分 ① 表达介导与 ② 水平多效。</text>
+  <line x1="48" y1="1032" x2="1552" y2="1032" stroke="#DFE7EC" stroke-width="1.5" id="g72" />
+  <text id="t39" x="54" y="1066" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HEIDI 异质性检验使用相关标记；未通过输入条件的基因应标为未评估。</text>
+</svg>

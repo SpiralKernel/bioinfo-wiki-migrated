@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;tokenizers&quot;:[&quot;1-mer&quot;,&quot;non-overlapping_6-mer&quot;,&quot;BPE&quot;],&quot;kmer_6_attn_compute_reduction&quot;:36,&quot;dnabert2_params_m&quot;:117,&quot;indel_6mer_shift_pct&quot;:100}">
+  <title id="title">生物序列分词：1-mer、固定 6-mer 与 BPE 面对单碱基突变的敏感性</title>
+  <desc id="desc">1 bp 缺失即可使无重叠 6-mer 下游网格全数移位崩溃；BPE 在单碱基 SNP 后会拆变对齐长度。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生物序列分词：1-mer、固定 6-mer 与 BPE 面对单碱基突变的敏感性</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1 bp 缺失即可使无重叠 6-mer 下游网格全数移位崩溃；BPE 在单碱基 SNP 后会拆变对齐长度</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三种核酸 Tokenization 设计与缩放比</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如何在“序列压缩倍数”与“单碱基精确坐标定位”间取舍</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单碱基 Indel/SNP 对三种分词网格的真实破坏演示</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">非编码区 1 bp 缺失在固定 6-mer 上制造人造“移码灾变”</text>
+  <rect x="78" y="270" width="678" height="56" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="151.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">分词流派</text>
+  <text id="t10" x="304.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">序列长度缩减</text>
+  <text id="t11" x="481.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">代表生物基础模型</text>
+  <text id="t12" x="667.0" y="303.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心工程弊端</text>
+  <rect x="78" y="328" width="678" height="56" rx="5" fill="#E8F3F0" id="g23" />
+  <text id="t13" x="151.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1-mer 单碱基</text>
+  <text id="t14" x="304.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1×（无压缩）</text>
+  <text id="t15" x="481.0" y="361.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">HyenaDNA / Evo 2</text>
+  <text id="t16" x="667.0" y="360.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">序列超长；依赖 sub-quad 算子</text>
+  <rect x="78" y="386" width="678" height="56" rx="5" fill="#FAFCFC" id="g28" />
+  <text id="t17" x="151.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">6-mer 无重叠</text>
+  <text id="t18" x="304.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6×（阵缩 36×）</text>
+  <text id="t19" x="481.0" y="419.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Nucleotide Transf.</text>
+  <text id="t20" x="667.0" y="418.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">单 bp Indel 令下游全盘错位</text>
+  <rect x="78" y="444" width="678" height="56" rx="5" fill="#F2F6F7" id="g33" />
+  <text id="t21" x="151.0" y="477.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">BPE 动态子词</text>
+  <text id="t22" x="304.0" y="477.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">动态 ~4–6×</text>
+  <text id="t23" x="481.0" y="477.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">DNABERT-2 (117M)</text>
+  <text id="t24" x="667.0" y="476.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">单 SNP 撕裂高频词改变长度</text>
+  <rect x="78" y="514" width="678" height="146" rx="12" fill="#EBF1F7" id="g38" />
+  <text id="t25" x="98" y="546" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Nucleotide Transformer 6-mer 压缩收益与陷阱代价</text>
+  <text id="t26" x="98" y="574" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">词表由 4⁶ = 4,096 个六连体组成，注意力浮点量骤降至原 1/36；</text>
+  <text id="t27" x="98" y="600" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">但六碱基边界纯粹是人为切割网格，在无密码子概念的内含子区同样硬性套框。</text>
+  <rect x="78" y="676" width="678" height="138" rx="12" fill="#E8F3F0" id="g42" />
+  <text id="t28" x="98" y="708" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DNABERT-2 (ICLR 2024) 为何弃用步长 1 重叠 6-mer？</text>
+  <text id="t29" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">早期 DNABERT 重叠切分既无压缩收益又泄露前后碱基信息（MLM 遮住 1 词旁邻</text>
+  <text id="t30" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全暴露），</text>
+  <text id="t31" x="98" y="788" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">故改借 BPE 融合高频跨物种模体压缩长度提升吞吐效率。</text>
+  <rect x="842" y="266" width="678" height="198" rx="12" fill="#F7ECE8" id="g47" />
+  <text id="t32" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">算例：第 2 位缺失 1 bp 对无重叠 6-mer 造成 100% 下游移码</text>
+  <text id="t33" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考分块： [ATGCCC]  [TGACGT]  [GGAATT]</text>
+  <text id="t34" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">删第2位T： [AGCCCT]  [GACGTG]  [GAATT...]</text>
+  <text id="t35" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结果：虽然仅仅删了 1 个碱基，下游所有 6-mer 网格全部重新洗牌为陌生 Token</text>
+  <text id="t36" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="482" width="678" height="168" rx="12" fill="#F6F0E3" id="g53" />
+  <text id="t37" x="862" y="514" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BPE 面对单碱基 SNP 出现的词长漂移问题</text>
+  <text id="t38" x="862" y="542" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考高频 8-mer 词 [CCAGGCTG] 在第 4 位突变为 A 后无法命中大词表，</text>
+  <text id="t39" x="862" y="568" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">被迫拆分成 [CCA] + [G] + [GCTG] 三段，致变异体与参考总 Token 数不齐，跨</text>
+  <text id="t40" x="862" y="594" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位点对比失准！</text>
+  <rect x="842" y="666" width="678" height="148" rx="12" fill="#E8F3F0" id="g58" />
+  <text id="t41" x="862" y="698" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">下游碱基级变异效应评估选型推荐</text>
+  <text id="t42" x="862" y="726" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">做精准饱和诱变 ISM、剪接边界或 eQTL 精细打分，优先选 1-mer 单核苷酸原生</text>
+  <text id="t43" x="862" y="752" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分辨率模型。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t44" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考 Zhou et al., ICLR 2024 (DNABERT-2), Dalla-Torre et al., Nat Methods 2025 (NT), Nguyen et al., 2023 (HyenaDNA)。</text>
+</svg>

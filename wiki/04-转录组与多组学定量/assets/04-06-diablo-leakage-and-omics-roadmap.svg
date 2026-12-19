@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1320" viewBox="0 0 1600 1320" role="img" aria-labelledby="title desc" data-model="{&quot;leakage&quot;:{&quot;donors&quot;:40,&quot;top_deg&quot;:50,&quot;top_proteins&quot;:20,&quot;folds&quot;:5,&quot;auc&quot;:0.99},&quot;nested_cv&quot;:{&quot;grouping&quot;:&quot;donor&quot;,&quot;fit_preprocessing_on_training_only&quot;:true,&quot;outer_test_predictions_per_fold&quot;:1},&quot;qpcr&quot;:{&quot;independent_donors&quot;:true,&quot;efficiency_percent&quot;:[90,110],&quot;validate_reference_stability&quot;:true,&quot;align_transcript_region&quot;:true}}">
+  <title id="title">多组学验证闭环｜从供体分组到独立复核</title>
+  <desc id="desc">DIABLO 同时利用跨组学相关和类别标签；评估必须隔离外层测试供体。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1320" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多组学验证闭环｜从供体分组到独立复核</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">DIABLO 同时利用跨组学相关和类别标签；评估必须隔离外层测试供体</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="1047" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="1047" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">DIABLO｜严格嵌套供体分组 CV</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一供体的多组织、重复时点样本整组进入同一折</text>
+  <rect x="812" y="162" width="740" height="1047" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="1047" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">专题四｜工具选型与独立验证</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先按测量对象选分析路线，再确定独立生物学复核</text>
+  <rect x="86" y="275" width="664" height="123" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="107" y="310" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">泄漏路径｜外层测试标签提前参与筛选</text>
+  <text id="t10" x="107" y="342" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全 40 例 → Top 50 DEG + Top 20 蛋白 → 5 折 CV</text>
+  <text id="t11" x="107" y="373" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">反复挑种子和超参数 → 虚高 AUC = 0.99（正文示例）</text>
+  <text id="t12" x="86" y="463" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">严格流程｜先按供体切分外层折</text>
+  <rect x="86" y="496" width="424" height="466" rx="14" fill="#E8F3F0" stroke="#287F80" id="g23" />
+  <rect x="532" y="496" width="218" height="260" rx="14" fill="#EBF1F7" stroke="#527DA6" id="g24" />
+  <text id="t13" x="108" y="534" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">外层训练供体</text>
+  <text id="t14" x="554" y="534" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">外层测试供体</text>
+  <text id="t15" x="554" y="582" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">整组留出</text>
+  <text id="t16" x="554" y="622" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅应用训练参数</text>
+  <text id="t17" x="554" y="656" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">预测一次</text>
+  <text id="t18" x="554" y="704" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">计算样本外 AUC</text>
+  <rect x="106" y="561" width="384" height="203" rx="10" fill="white" stroke="#DFE7EC" id="g31" />
+  <text id="t19" x="123" y="598" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">内层分组 CV｜每个内层训练折</text>
+  <text id="t20" x="123" y="641" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拟合填补、均值/SD 缩放和潜空间</text>
+  <text id="t21" x="123" y="679" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">筛选特征；验证折只应用训练参数</text>
+  <text id="t22" x="123" y="717" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用内层验证表现选 keepX 等超参数</text>
+  <line x1="297" y1="779" x2="297" y2="801" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g36" />
+  <text id="t23" x="108" y="840" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">完整外层训练折｜按选定设置重拟合</text>
+  <text id="t24" x="108" y="883" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">重估填补/缩放与特征筛选，再训练模型</text>
+  <path d="M 479 913 L 641 913 L 641 777" stroke="#527DA6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g39" />
+  <rect x="86" y="991" width="664" height="92" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t25" x="107" y="1026" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">汇总外层留出预测</text>
+  <text id="t26" x="107" y="1058" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">报告样本外表现，并核查各外层折的特征入选稳定性。</text>
+  <text id="t27" x="850" y="276" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按测量对象选分析分支</text>
+  <rect x="850" y="307" width="664" height="58" rx="9" fill="#EBF1F7" id="g44" />
+  <text id="t28" x="1182" y="345" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">定量矩阵与独立生物学单位</text>
+  <path d="M 1182 371 L 1182 384 L 868 384 L 868 868" stroke="#596B79" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g46" />
+  <rect x="906" y="405" width="555" height="123" rx="12" fill="#EBF1F7" id="g47" />
+  <text id="t29" x="927" y="440" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Bulk RNA</text>
+  <text id="t30" x="927" y="472" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Salmon / tximport → DESeq2（VST / apeglm）</text>
+  <text id="t31" x="927" y="503" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">fgsea 做通路；ORA 使用实测背景。</text>
+  <line x1="868" y1="448" x2="896" y2="448" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g51" />
+  <line x1="1468" y1="448" x2="1498" y2="448" stroke="#596B79" stroke-width="1.8" id="g52" />
+  <rect x="906" y="545" width="555" height="123" rx="12" fill="#EBF1F7" id="g53" />
+  <text id="t32" x="927" y="580" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单细胞｜供体推断</text>
+  <text id="t33" x="927" y="612" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CellBender / 逐通道 Doublet / Leiden</text>
+  <text id="t34" x="927" y="643" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原始 UMI → Pseudobulk；Milo 检验局部差异丰度。</text>
+  <line x1="868" y1="588" x2="896" y2="588" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g57" />
+  <line x1="1468" y1="588" x2="1498" y2="588" stroke="#596B79" stroke-width="1.8" id="g58" />
+  <rect x="906" y="685" width="555" height="123" rx="12" fill="#F6F0E3" id="g59" />
+  <text id="t35" x="927" y="720" fill="#AA853D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非转录组定量</text>
+  <text id="t36" x="927" y="752" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">DiffBind / DSS / MSstats / ANCOM-BC2</text>
+  <text id="t37" x="927" y="783" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核查甲基化覆盖、蛋白分层 FDR 与菌群组成。</text>
+  <line x1="868" y1="728" x2="896" y2="728" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g63" />
+  <line x1="1468" y1="728" x2="1498" y2="728" stroke="#596B79" stroke-width="1.8" id="g64" />
+  <rect x="906" y="825" width="555" height="123" rx="12" fill="#E8F3F0" id="g65" />
+  <text id="t38" x="927" y="860" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨层潜变量整合</text>
+  <text id="t39" x="927" y="892" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MOFA2（均衡特征筛选与权重）或嵌套 DIABLO</text>
+  <text id="t40" x="927" y="923" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核对配对粒度与混杂因素。</text>
+  <line x1="868" y1="868" x2="896" y2="868" stroke="#596B79" stroke-width="1.8" marker-end="url(#arrow)" id="g69" />
+  <line x1="1468" y1="868" x2="1498" y2="868" stroke="#596B79" stroke-width="1.8" id="g70" />
+  <path d="M 1498 448 L 1498 970 L 1182 970 L 1182 991" stroke="#596B79" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g71" />
+  <rect x="850" y="1002" width="664" height="154" rx="12" fill="#E8F3F0" id="g72" />
+  <text id="t41" x="871" y="1037" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">新采独立供体｜RT-qPCR 验证</text>
+  <text id="t42" x="871" y="1069" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">标准曲线核查扩增效率 90–110%。</text>
+  <text id="t43" x="871" y="1100" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GeNorm / NormFinder 核查内参；引物区段匹配目标转录本。</text>
+  <text id="t44" x="871" y="1131" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按分子终点选择 RT-qPCR、Western blot 或靶向 MRM。</text>
+  <line x1="48" y1="1252" x2="1552" y2="1252" stroke="#DFE7EC" stroke-width="1.5" id="g77" />
+  <text id="t45" x="54" y="1286" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">泄漏 AUC 为正文警示示例。独立验证队列用于检验生物学结果能否复现。</text>
+</svg>

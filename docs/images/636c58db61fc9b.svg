@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1015" viewBox="0 0 1600 1015" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;method&quot;:&quot;pySCENIC&quot;,&quot;input&quot;:&quot;scRNA raw or gently filtered counts&quot;,&quot;stages&quot;:[{&quot;method&quot;:&quot;GRNBoost2&quot;,&quot;model&quot;:&quot;gradient boosted trees&quot;,&quot;motif_supported_example&quot;:[[&quot;TF1&quot;,&quot;TF2&quot;],[&quot;TF2&quot;,&quot;Target&quot;]],&quot;indirect_candidate&quot;:[&quot;TF1&quot;,&quot;Target&quot;],&quot;output&quot;:&quot;TF–target importance&quot;},{&quot;method&quot;:&quot;cisTarget&quot;,&quot;database&quot;:&quot;species-matched Feather rankings&quot;,&quot;tss_flank_kb&quot;:10,&quot;promoter_example_bp&quot;:{&quot;upstream&quot;:500,&quot;downstream&quot;:100},&quot;window_matches_database&quot;:true,&quot;NES&quot;:{&quot;operator&quot;:&quot;&gt;&quot;,&quot;threshold&quot;:3.0},&quot;prioritized_targets&quot;:&quot;leading-edge genes for enriched motifs&quot;,&quot;removed_without_motif_support&quot;:[[&quot;TF1&quot;,&quot;Target&quot;]],&quot;output&quot;:&quot;Regulon&quot;},{&quot;method&quot;:&quot;AUCell&quot;,&quot;scoring&quot;:&quot;within-cell rank recovery&quot;,&quot;output&quot;:&quot;cell by regulon activity matrix&quot;,&quot;downstream&quot;:&quot;RSS&quot;}],&quot;validation&quot;:&quot;motif support prioritizes candidate direct targets&quot;}">
+  <title id="title">pySCENIC 从共表达到细胞特异调控子</title>
+  <desc id="desc">先提取候选边，再用物种匹配的顺式基序剪枝，最后按细胞计算调控子活性。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1015" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pySCENIC 从共表达到细胞特异调控子</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先提取候选边，再用物种匹配的顺式基序剪枝，最后按细胞计算调控子活性。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="110" y="152" width="1380" height="58" rx="9" fill="#F4F7F8" id="g6" />
+  <text id="t3" x="800.0" y="188.26" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">输入  ·  scRNA 原始计数或温和过滤后的表达矩阵</text>
+  <path d="M 800.000,215.000 L 800.000,239.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g8" />
+  <path d="M 800.000,429.000 L 800.000,456.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g9" />
+  <path d="M 800.000,655.000 L 800.000,683.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g10" />
+  <rect x="146" y="245" width="1308" height="178" rx="12" fill="#EBF1F7" id="g11" />
+  <text id="t4" x="166" y="278" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">01  GRNBoost2  ·  梯度提升决策树</text>
+  <text id="t5" x="166" y="310" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用候选 TF 表达预测各靶基因的表达量。</text>
+  <text id="t6" x="166" y="340" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">输出 TF → 靶基因的候选边及重要性权重。</text>
+  <text id="t7" x="166" y="370" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">候选边包含级联引起的间接共表达。</text>
+  <path d="M 1063.000,341.000 L 1098.000,341.000" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g16" />
+  <path d="M 1218.000,341.000 L 1253.000,341.000" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g17" />
+  <rect x="949" y="319" width="110" height="44" rx="9" fill="#FFFFFF" stroke="#287F80" id="g18" />
+  <text id="t8" x="1004.0" y="347.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TF1</text>
+  <rect x="1104" y="319" width="110" height="44" rx="9" fill="#FFFFFF" stroke="#287F80" id="g20" />
+  <text id="t9" x="1159.0" y="347.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TF2</text>
+  <rect x="1259" y="319" width="110" height="44" rx="9" fill="#FFFFFF" stroke="#287F80" id="g22" />
+  <text id="t10" x="1314.0" y="347.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Target</text>
+  <path d="M 1005 316 Q 1160 255 1309 315" stroke="#BE6F60" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#arrCoral)" id="g24" />
+  <path d="M 1004.000,367.000 L 1049.000,384.000" stroke="#BE6F60" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#arrCoral)" id="g25" />
+  <circle cx="1056" cy="387" r="4" fill="#BE6F60" stroke-width="1.5" id="g26" />
+  <path d="M 1159.000,367.000 L 1204.000,384.000" stroke="#BE6F60" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#arrCoral)" id="g27" />
+  <circle cx="1211" cy="387" r="4" fill="#BE6F60" stroke-width="1.5" id="g28" />
+  <line x1="1045" y1="405" x2="1072" y2="405" stroke="#BE6F60" stroke-width="3.5" stroke-dasharray="6 5" id="g29" />
+  <text id="t11" x="1083" y="411" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">间接共表达候选边</text>
+  <rect x="192" y="462" width="1216" height="187" rx="12" fill="#F6F0E3" id="g31" />
+  <text id="t12" x="212" y="495" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">02  cisTarget  ·  顺式基序剪枝</text>
+  <text id="t13" x="212" y="527" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用同物种 Feather 排名库，搜索窗口与建库一致。</text>
+  <text id="t14" x="212" y="557" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">窗口示例：TSS ±10 kb，或上游 500 bp / 下游 100 bp。</text>
+  <text id="t15" x="212" y="587" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按 NES &gt; 3.0 筛选富集基序，优先保留 leading-edge 候选基因。</text>
+  <path d="M 1015.000,540.000 L 1050.000,540.000" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g36" />
+  <path d="M 1170.000,540.000 L 1205.000,540.000" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrTeal)" id="g37" />
+  <rect x="901" y="518" width="110" height="44" rx="9" fill="#FFFFFF" stroke="#287F80" id="g38" />
+  <text id="t16" x="956.0" y="546.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TF1</text>
+  <rect x="1056" y="518" width="110" height="44" rx="9" fill="#FFFFFF" stroke="#287F80" id="g40" />
+  <text id="t17" x="1111.0" y="546.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TF2</text>
+  <rect x="1211" y="518" width="110" height="44" rx="9" fill="#FFFFFF" stroke="#287F80" id="g42" />
+  <text id="t18" x="1266.0" y="546.6" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Target</text>
+  <line x1="943" y1="587" x2="970" y2="587" stroke="#287F80" stroke-width="3.5" id="g44" />
+  <text id="t19" x="981" y="593" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">顺式基序支持的候选边</text>
+  <text id="t20" x="1111" y="622" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">产出 Regulon（TF + 基序支持的靶基因）</text>
+  <rect x="239" y="689" width="1122" height="207" rx="12" fill="#E8F3F0" id="g47" />
+  <text id="t21" x="259" y="722" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">03  AUCell  ·  按单细胞计算活性</text>
+  <text id="t22" x="259" y="754" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按每个细胞内的基因表达排序，</text>
+  <text id="t23" x="259" y="784" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用顶部排名恢复曲线对 Regulon 打分。</text>
+  <text id="t24" x="259" y="814" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 RSS 跨细胞类型筛选特异调控子。</text>
+  <rect x="712" y="760" width="155" height="53" rx="9" fill="#FFFFFF" id="g52" />
+  <text id="t25" x="789.5" y="793.1" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Regulon</text>
+  <rect x="908" y="760" width="155" height="53" rx="9" fill="#FFFFFF" id="g54" />
+  <text id="t26" x="985.5" y="793.1" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AUCell</text>
+  <rect x="1104" y="760" width="155" height="53" rx="9" fill="#FFFFFF" id="g56" />
+  <text id="t27" x="1181.5" y="793.1" fill="#86739B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RSS</text>
+  <path d="M 872.000,786.000 L 903.000,786.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g58" />
+  <path d="M 1068.000,786.000 L 1099.000,786.000" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g59" />
+  <text id="t28" x="985" y="855" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">靶基因集 → 细胞活性矩阵 → 亚群特异性</text>
+  <line x1="48" y1="947" x2="1552" y2="947" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t29" x="54" y="981" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基序支持用于优先筛选候选直接靶基因；位点占据和功能效应仍需验证。</text>
+</svg>

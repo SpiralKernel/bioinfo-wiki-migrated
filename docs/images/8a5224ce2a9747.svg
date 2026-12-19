@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1066" viewBox="0 0 1600 1066" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;ordinal site hierarchy and synthetic T-plot&quot;,&quot;seed_positions_nt&quot;:[2,8],&quot;complex&quot;:&quot;mature miRNA + AGO2 = RISC&quot;,&quot;target_region&quot;:&quot;3-prime UTR&quot;,&quot;predictor&quot;:&quot;TargetScan&quot;,&quot;ordinal_rank_high_to_low&quot;:[{&quot;site_class&quot;:&quot;8mer&quot;,&quot;paired_positions&quot;:[2,3,4,5,6,7,8],&quot;target_A1&quot;:true},{&quot;site_class&quot;:&quot;7mer-m8&quot;,&quot;paired_positions&quot;:[2,3,4,5,6,7,8],&quot;target_A1&quot;:false},{&quot;site_class&quot;:&quot;7mer-A1&quot;,&quot;paired_positions&quot;:[2,3,4,5,6,7],&quot;target_A1&quot;:true},{&quot;site_class&quot;:&quot;6mer&quot;,&quot;paired_positions&quot;:[2,3,4,5,6,7],&quot;target_A1&quot;:false}],&quot;toy_pairing&quot;:{&quot;mirna_5prime_to_3prime&quot;:&quot;GGACUGAC&quot;,&quot;target_columns_3prime_to_5prime&quot;:&quot;ACUGACUG&quot;},&quot;evidence_types&quot;:[{&quot;type&quot;:&quot;物理结合证据&quot;,&quot;evidence&quot;:&quot;AGO CLIP 定位结合，CLASH 可捕获 miRNA–靶标嵌合体。&quot;},{&quot;type&quot;:&quot;切割证据&quot;,&quot;evidence&quot;:&quot;降解组 / PARE 定位靶标切割，见下图示例。&quot;},{&quot;type&quot;:&quot;功能证据&quot;,&quot;evidence&quot;:&quot;miRNA 扰动与 3′ UTR 位点突变报告实验检验调控效应。&quot;}],&quot;software_only_intersection&quot;:[&quot;TargetScan&quot;,&quot;miRanda&quot;,&quot;RNAhybrid&quot;],&quot;t_plot&quot;:{&quot;methods&quot;:[&quot;Degradome&quot;,&quot;PARE-seq&quot;],&quot;cut_between_paired_positions&quot;:[10,11],&quot;display_coordinate&quot;:10.5,&quot;interbase_coordinates&quot;:[0.5,1.5,2.5,3.5,4.5,5.5,6.5,7.5,8.5,9.5,10.5,11.5,12.5,13.5,14.5,15.5,16.5,17.5,18.5,19.5,20.5,21.5],&quot;cleavage_reads&quot;:[2,3,1,2,3,5,1,2,4,2,47,3,1,2,5,2,1,3,2,4,2,1],&quot;synthetic&quot;:true}}">
+  <title id="title">miRNA 种子匹配等级与靶位点实验证据</title>
+  <desc id="desc">用种子规则排序候选靶点，再用物理结合、切割或扰动实验检验调控。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1066" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">miRNA 种子匹配等级与靶位点实验证据</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用种子规则排序候选靶点，再用物理结合、切割或扰动实验检验调控。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="796" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="796" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TargetScan 种子匹配的四级阶梯</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">成熟 miRNA 装载 AGO2，形成 RISC 后识别靶 mRNA 的 3′ UTR</text>
+  <rect x="812" y="162" width="740" height="796" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="796" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">靶标验证与 PARE T-plot 示意</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分别检验物理结合、靶标切割和靶位点的调控功能</text>
+  <text id="t9" x="85" y="278" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">miRNA 5′ → 3′</text>
+  <text id="t10" x="86" y="330" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">位置</text>
+  <line x1="279" y1="288" x2="573" y2="288" stroke="#287F80" stroke-width="2" id="g20" />
+  <text id="t11" x="426.0" y="276" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">种子区 2–8 nt</text>
+  <text id="t12" x="250" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <text id="t13" x="250" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <text id="t14" x="294" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <text id="t15" x="294" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <text id="t16" x="338" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <text id="t17" x="338" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t18" x="382" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <text id="t19" x="382" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t20" x="426" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <text id="t21" x="426" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <text id="t22" x="470" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <text id="t23" x="470" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <text id="t24" x="514" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">7</text>
+  <text id="t25" x="514" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t26" x="558" y="329" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <text id="t27" x="558" y="365" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t28" x="85" y="409" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">靶链 3′ → 5′</text>
+  <text id="t29" x="750" y="409" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">相对抑制等级</text>
+  <rect x="83" y="428" width="669" height="73" rx="8" fill="#F4F7F8" id="g40" />
+  <text id="t30" x="96" y="457" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">8mer</text>
+  <text id="t31" x="97" y="481" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2–8 + A1</text>
+  <rect x="233" y="446" width="34" height="33" rx="4" fill="#F6F0E3" id="g43" />
+  <text id="t32" x="250" y="469" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="277" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g45" />
+  <text id="t33" x="294" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="321" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g47" />
+  <text id="t34" x="338" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="365" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g49" />
+  <text id="t35" x="382" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="409" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g51" />
+  <text id="t36" x="426" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="453" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g53" />
+  <text id="t37" x="470" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="497" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g55" />
+  <text id="t38" x="514" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="541" y="446" width="34" height="33" rx="4" fill="#E8F3F0" id="g57" />
+  <text id="t39" x="558" y="469" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="632" y="457" width="104" height="10" rx="3" fill="#287F80" id="g59" />
+  <rect x="83" y="516" width="669" height="73" rx="8" fill="#FFFFFF" id="g60" />
+  <text id="t40" x="96" y="545" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">7mer-m8</text>
+  <text id="t41" x="97" y="569" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2–8</text>
+  <rect x="233" y="534" width="34" height="33" rx="4" fill="#F4F7F8" id="g63" />
+  <text id="t42" x="250" y="557" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">·</text>
+  <rect x="277" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g65" />
+  <text id="t43" x="294" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="321" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g67" />
+  <text id="t44" x="338" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="365" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g69" />
+  <text id="t45" x="382" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="409" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g71" />
+  <text id="t46" x="426" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="453" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g73" />
+  <text id="t47" x="470" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="497" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g75" />
+  <text id="t48" x="514" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="541" y="534" width="34" height="33" rx="4" fill="#E8F3F0" id="g77" />
+  <text id="t49" x="558" y="557" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="632" y="545" width="80" height="10" rx="3" fill="#527DA6" id="g79" />
+  <rect x="83" y="604" width="669" height="73" rx="8" fill="#F4F7F8" id="g80" />
+  <text id="t50" x="96" y="633" fill="#795B25" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">7mer-A1</text>
+  <text id="t51" x="97" y="657" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2–7 + A1</text>
+  <rect x="233" y="622" width="34" height="33" rx="4" fill="#F6F0E3" id="g83" />
+  <text id="t52" x="250" y="645" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="277" y="622" width="34" height="33" rx="4" fill="#E8F3F0" id="g85" />
+  <text id="t53" x="294" y="645" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="321" y="622" width="34" height="33" rx="4" fill="#E8F3F0" id="g87" />
+  <text id="t54" x="338" y="645" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="365" y="622" width="34" height="33" rx="4" fill="#E8F3F0" id="g89" />
+  <text id="t55" x="382" y="645" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="409" y="622" width="34" height="33" rx="4" fill="#E8F3F0" id="g91" />
+  <text id="t56" x="426" y="645" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="453" y="622" width="34" height="33" rx="4" fill="#E8F3F0" id="g93" />
+  <text id="t57" x="470" y="645" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="497" y="622" width="34" height="33" rx="4" fill="#E8F3F0" id="g95" />
+  <text id="t58" x="514" y="645" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="541" y="622" width="34" height="33" rx="4" fill="#F4F7F8" id="g97" />
+  <text id="t59" x="558" y="645" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">·</text>
+  <rect x="632" y="633" width="56" height="10" rx="3" fill="#795B25" id="g99" />
+  <rect x="83" y="692" width="669" height="73" rx="8" fill="#FFFFFF" id="g100" />
+  <text id="t60" x="96" y="721" fill="#596B79" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">6mer</text>
+  <text id="t61" x="97" y="745" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2–7</text>
+  <rect x="233" y="710" width="34" height="33" rx="4" fill="#F4F7F8" id="g103" />
+  <text id="t62" x="250" y="733" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">·</text>
+  <rect x="277" y="710" width="34" height="33" rx="4" fill="#E8F3F0" id="g105" />
+  <text id="t63" x="294" y="733" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="321" y="710" width="34" height="33" rx="4" fill="#E8F3F0" id="g107" />
+  <text id="t64" x="338" y="733" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="365" y="710" width="34" height="33" rx="4" fill="#E8F3F0" id="g109" />
+  <text id="t65" x="382" y="733" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G</text>
+  <rect x="409" y="710" width="34" height="33" rx="4" fill="#E8F3F0" id="g111" />
+  <text id="t66" x="426" y="733" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <rect x="453" y="710" width="34" height="33" rx="4" fill="#E8F3F0" id="g113" />
+  <text id="t67" x="470" y="733" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <rect x="497" y="710" width="34" height="33" rx="4" fill="#E8F3F0" id="g115" />
+  <text id="t68" x="514" y="733" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">U</text>
+  <rect x="541" y="710" width="34" height="33" rx="4" fill="#F4F7F8" id="g117" />
+  <text id="t69" x="558" y="733" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">·</text>
+  <rect x="632" y="721" width="32" height="10" rx="3" fill="#596B79" id="g119" />
+  <text id="t70" x="86" y="817" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A1 示意为靶链在对应 miRNA 第 1 位处的腺苷。</text>
+  <text id="t71" x="86" y="854" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">色块标示配对或 A1。阶梯长度只表示顺序。</text>
+  <rect x="849" y="263" width="666" height="73" rx="7" fill="#E8F3F0" id="g122" />
+  <text id="t72" x="869" y="292" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物理结合证据</text>
+  <text id="t73" x="869" y="318" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AGO CLIP 定位结合，CLASH 可捕获 miRNA–靶标嵌合体。</text>
+  <rect x="849" y="344" width="666" height="73" rx="7" fill="#F7ECE8" id="g125" />
+  <text id="t74" x="869" y="373" fill="#8F493D" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">切割证据</text>
+  <text id="t75" x="869" y="399" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">降解组 / PARE 定位靶标切割，见下图示例。</text>
+  <rect x="849" y="425" width="666" height="73" rx="7" fill="#EBF1F7" id="g128" />
+  <text id="t76" x="869" y="454" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">功能证据</text>
+  <text id="t77" x="869" y="480" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">miRNA 扰动与 3′ UTR 位点突变报告实验检验调控效应。</text>
+  <text id="t78" x="1182" y="537" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">TargetScan ∩ miRanda ∩ RNAhybrid 仅提供预测候选</text>
+  <text id="t79" x="913" y="610" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切割读段数（示意） · Degradome / PARE-seq</text>
+  <line x1="913" y1="798.0" x2="1491" y2="798.0" stroke="#DFE7EC" stroke-width="1.5" id="g133" />
+  <text id="t80" x="898" y="804.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="913" y1="735.6923076923077" x2="1491" y2="735.6923076923077" stroke="#DFE7EC" stroke-width="1.5" id="g135" />
+  <text id="t81" x="898" y="741.6923076923077" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">20</text>
+  <line x1="913" y1="673.3846153846154" x2="1491" y2="673.3846153846154" stroke="#DFE7EC" stroke-width="1.5" id="g137" />
+  <text id="t82" x="898" y="679.3846153846154" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">40</text>
+  <line x1="939.2727272727273" y1="798" x2="939.2727272727273" y2="804" stroke="#596B79" stroke-width="1.5" id="g139" />
+  <text id="t83" x="939.2727272727273" y="828" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1044.3636363636365" y1="798" x2="1044.3636363636365" y2="804" stroke="#596B79" stroke-width="1.5" id="g141" />
+  <text id="t84" x="1044.3636363636365" y="828" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1307.090909090909" y1="798" x2="1307.090909090909" y2="804" stroke="#596B79" stroke-width="1.5" id="g143" />
+  <text id="t85" x="1307.090909090909" y="828" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">15</text>
+  <line x1="1438.4545454545455" y1="798" x2="1438.4545454545455" y2="804" stroke="#596B79" stroke-width="1.5" id="g145" />
+  <text id="t86" x="1438.4545454545455" y="828" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="913" y1="636" x2="913" y2="798" stroke="#596B79" stroke-width="1.5" id="g147" />
+  <line x1="913" y1="798" x2="1491" y2="798" stroke="#596B79" stroke-width="1.5" id="g148" />
+  <text id="t87" x="1202.0" y="863" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">以 miRNA 配对位点为参照的靶标坐标</text>
+  <line x1="926.1363636363636" y1="798.0" x2="926.1363636363636" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g150" />
+  <line x1="952.4090909090909" y1="798.0" x2="952.4090909090909" y2="788.6538461538462" stroke="#527DA6" stroke-width="2.5" id="g151" />
+  <line x1="978.6818181818182" y1="798.0" x2="978.6818181818182" y2="794.8846153846154" stroke="#527DA6" stroke-width="2.5" id="g152" />
+  <line x1="1004.9545454545455" y1="798.0" x2="1004.9545454545455" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g153" />
+  <line x1="1031.2272727272727" y1="798.0" x2="1031.2272727272727" y2="788.6538461538462" stroke="#527DA6" stroke-width="2.5" id="g154" />
+  <line x1="1057.5" y1="798.0" x2="1057.5" y2="782.4230769230769" stroke="#527DA6" stroke-width="2.5" id="g155" />
+  <line x1="1083.7727272727273" y1="798.0" x2="1083.7727272727273" y2="794.8846153846154" stroke="#527DA6" stroke-width="2.5" id="g156" />
+  <line x1="1110.0454545454545" y1="798.0" x2="1110.0454545454545" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g157" />
+  <line x1="1136.3181818181818" y1="798.0" x2="1136.3181818181818" y2="785.5384615384615" stroke="#527DA6" stroke-width="2.5" id="g158" />
+  <line x1="1162.590909090909" y1="798.0" x2="1162.590909090909" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g159" />
+  <line x1="1188.8636363636365" y1="798.0" x2="1188.8636363636365" y2="651.5769230769231" stroke="#BE6F60" stroke-width="5" id="g160" />
+  <line x1="1215.1363636363635" y1="798.0" x2="1215.1363636363635" y2="788.6538461538462" stroke="#527DA6" stroke-width="2.5" id="g161" />
+  <line x1="1241.409090909091" y1="798.0" x2="1241.409090909091" y2="794.8846153846154" stroke="#527DA6" stroke-width="2.5" id="g162" />
+  <line x1="1267.6818181818182" y1="798.0" x2="1267.6818181818182" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g163" />
+  <line x1="1293.9545454545455" y1="798.0" x2="1293.9545454545455" y2="782.4230769230769" stroke="#527DA6" stroke-width="2.5" id="g164" />
+  <line x1="1320.2272727272727" y1="798.0" x2="1320.2272727272727" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g165" />
+  <line x1="1346.5" y1="798.0" x2="1346.5" y2="794.8846153846154" stroke="#527DA6" stroke-width="2.5" id="g166" />
+  <line x1="1372.7727272727273" y1="798.0" x2="1372.7727272727273" y2="788.6538461538462" stroke="#527DA6" stroke-width="2.5" id="g167" />
+  <line x1="1399.0454545454545" y1="798.0" x2="1399.0454545454545" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g168" />
+  <line x1="1425.318181818182" y1="798.0" x2="1425.318181818182" y2="785.5384615384615" stroke="#527DA6" stroke-width="2.5" id="g169" />
+  <line x1="1451.590909090909" y1="798.0" x2="1451.590909090909" y2="791.7692307692307" stroke="#527DA6" stroke-width="2.5" id="g170" />
+  <line x1="1477.8636363636365" y1="798.0" x2="1477.8636363636365" y2="794.8846153846154" stroke="#527DA6" stroke-width="2.5" id="g171" />
+  <circle cx="1188.8636363636365" cy="651.5769230769231" r="5" fill="#BE6F60" stroke-width="1.5" id="g172" />
+  <text id="t88" x="1206.8636363636365" y="659.5769230769231" fill="#8F493D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">切割峰示意</text>
+  <text id="t89" x="1188.8636363636365" y="828" fill="#8F493D" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">10｜11</text>
+  <line x1="48" y1="998" x2="1552" y2="998" stroke="#DFE7EC" stroke-width="1.5" id="g175" />
+  <text id="t90" x="54" y="1032" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">降解组尖峰示意切割发生在与 miRNA 第 10、11 位配对的靶标碱基之间，常用于植物和部分切割靶点。</text>
+</svg>

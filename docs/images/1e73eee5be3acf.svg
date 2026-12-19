@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;lora_example&quot;:{&quot;dim&quot;:4096,&quot;rank&quot;:8,&quot;full_params&quot;:16777216,&quot;lora_params&quot;:65536,&quot;reduction_fold&quot;:256},&quot;positional_methods&quot;:[&quot;Absolute_PE&quot;,&quot;RoPE&quot;,&quot;ALiBi&quot;]}">
+  <title id="title">相对位置外推（RoPE / ALiBi）与低秩微调（LoRA 256× 降参）数学原理</title>
+  <desc id="desc">RoPE 借旋转矩阵使内积只看相对碱基间隔；LoRA 分解 d×d 权重阵将单层微调参数压降 256 倍。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相对位置外推（RoPE / ALiBi）与低秩微调（LoRA 256× 降参）数学原理</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RoPE 借旋转矩阵使内积只看相对碱基间隔；LoRA 分解 d×d 权重阵将单层微调参数压降 256 倍</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">绝对位置表锁死长度 vs RoPE 相对距离不变性与 ALiBi</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">(R_m q)ᵀ (R_n k) = qᵀ R_{n-m} k：只依存于偏移量 (n−m)</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LoRA 低秩适配器微调：ΔW = (α/r) · B A</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4,096 × 4,096 (16.78M) 在 r=8 下缩减至 65,536 参数（256×）</text>
+  <rect x="78" y="266" width="678" height="156" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">没有位置编码 = 碱基袋子（Bag of Bases）</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纯粹自注意力对输入排序置换完全不变！打乱 DNA 碱基与启动子次序算出一样的</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结果；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绝对位置嵌入（pos=0..511）一旦推理超越训练最大下标位置即彻底失效。</text>
+  <rect x="78" y="438" width="678" height="198" rx="12" fill="#EBF1F7" id="g23" />
+  <text id="t13" x="98" y="470" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RoPE 旋转位置编码数学魅力（Su 等, 2021）</text>
+  <text id="t14" x="98" y="498" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">为词向量两两维度施加与位置 m 成正比的二维正交旋转角 R_m：</text>
+  <text id="t15" x="98" y="524" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">点积自然折叠成 (R_m q)ᵀ(R_n k) = qᵀ R_{n−m} k，只编码增强子与启动子</text>
+  <text id="t16" x="98" y="550" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">的相对间隔 (n−m)！</text>
+  <text id="t17" x="98" y="576" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">搭配调整频率基数 θ（NTK/YaRN），可将短训上下文平滑外推数倍以上。</text>
+  <rect x="78" y="652" width="678" height="162" rx="12" fill="#E8F3F0" id="g29" />
+  <text id="t18" x="98" y="684" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ALiBi（DNABERT-2 采用）线性斜率距离衰减</text>
+  <text id="t19" x="98" y="712" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">直接在注意力打分中减去斜率惩罚 m·|i−j|，零额外位置参数即能强效限制远距</text>
+  <text id="t20" x="98" y="738" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">噪声顺滑外推。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g33" />
+  <text id="t21" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LoRA 参数降维：W₀(16.78M) → r=8 仅 65,536 参数 (256×)</text>
+  <text id="t22" x="956" y="342" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单层训练参数 (百万)</text>
+  <line x1="956" y1="488.0" x2="1396" y2="488.0" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
+  <text id="t23" x="941" y="494.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="956" y1="442.2857142857143" x2="1396" y2="442.2857142857143" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t24" x="941" y="448.2857142857143" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8</text>
+  <line x1="956" y1="392.0" x2="1396" y2="392.0" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t25" x="941" y="398.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">16.8</text>
+  <line x1="956" y1="368" x2="956" y2="488" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <line x1="956" y1="488" x2="1396" y2="488" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <text id="t26" x="1176.0" y="553" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="1029.3333333333333" y="392.1142857142857" width="88" height="95.8857142857143" rx="5" fill="#BE6F60" id="g45" />
+  <text id="t27" x="1073.3333333333333" y="382.1142857142857" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">16.78M (全量)</text>
+  <text id="t28" x="1073.3333333333333" y="510.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Full Fine-tune</text>
+  <rect x="1234.6666666666667" y="485.14285714285717" width="88" height="2.857142857142833" rx="4" fill="#287F80" id="g48" />
+  <text id="t29" x="1278.6666666666667" y="475.14285714285717" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.0655M (65,536 · 256×压缩)</text>
+  <text id="t30" x="1278.6666666666667" y="510.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">LoRA (rank = 8)</text>
+  <rect x="842" y="570" width="678" height="118" rx="12" fill="#EBF1F7" id="g51" />
+  <text id="t31" x="862" y="602" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">核心推理无开销优势（Zero Inference Latency）</text>
+  <text id="t32" x="862" y="630" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">部署前把旁路权重直接合并 W_merged = W₀ + (α/r)BA，计算图退回原生单</text>
+  <text id="t33" x="862" y="656" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">一矩阵乘。</text>
+  <rect x="842" y="702" width="678" height="112" rx="12" fill="#F6F0E3" id="g55" />
+  <text id="t34" x="862" y="734" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防微调忘却与过拟合护栏</text>
+  <text id="t35" x="862" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">极高秩（r=128+）在小样本下依然背诵；生物微调常用 r=4..16，只插 Q/V 投影</text>
+  <text id="t36" x="862" y="788" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">层并监控校验损。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定量算例：4,096² = 16,777,216；r=8 下 2×4,096×8 = 65,536，16,777,216 / 65,536 = 256（Hu et al., ICLR 2022）。</text>
+</svg>

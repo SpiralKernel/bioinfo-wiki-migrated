@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="975" viewBox="0 0 1600 975" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;matrix_type&quot;:&quot;qualitative complementarity&quot;,&quot;predictors&quot;:[{&quot;methods&quot;:[&quot;FoldX&quot;,&quot;Rosetta&quot;],&quot;score&quot;:&quot;folding ddG&quot;,&quot;evidence&quot;:[&quot;steric clashes&quot;,&quot;hydrogen bonds&quot;,&quot;hydrophobic packing&quot;],&quot;limitation&quot;:&quot;limited treatment of distal functional and allosteric effects&quot;},{&quot;methods&quot;:[&quot;ESM-2 LLR&quot;],&quot;score&quot;:&quot;relative contextual sequence compatibility&quot;,&quot;evidence&quot;:[&quot;sequence-only masked language model&quot;],&quot;limitation&quot;:&quot;not a folding free energy or functional assay&quot;},{&quot;methods&quot;:[&quot;AlphaMissense&quot;],&quot;score&quot;:&quot;human missense variant pathogenicity&quot;,&quot;model_type&quot;:&quot;AlphaFold-derived pathogenicity predictor, not a sequence-only LLR&quot;,&quot;evidence&quot;:[&quot;structural context&quot;,&quot;evolutionary conservation&quot;,&quot;human and primate population variants&quot;]}],&quot;dms_benchmark&quot;:{&quot;name&quot;:&quot;ProteinGym&quot;,&quot;assay&quot;:&quot;deep mutational scanning&quot;,&quot;metric&quot;:&quot;Spearman rho&quot;,&quot;comparison&quot;:&quot;predicted versus experimental ranks&quot;,&quot;normalize_score_direction&quot;:true},&quot;wet_lab_gates&quot;:[{&quot;gate&quot;:&quot;soluble expression and sample homogeneity&quot;,&quot;soluble_expression&quot;:{&quot;readouts&quot;:[&quot;soluble yield&quot;,&quot;soluble titer&quot;]},&quot;size_exclusion&quot;:{&quot;assay&quot;:&quot;SEC&quot;,&quot;checks&quot;:[&quot;aggregation&quot;,&quot;oligomeric state&quot;]}},{&quot;assay&quot;:&quot;nanoDSF&quot;,&quot;readouts&quot;:[&quot;Tm&quot;]},{&quot;assay&quot;:&quot;SPR / BLI&quot;,&quot;readouts&quot;:[&quot;Kd&quot;,&quot;kon&quot;,&quot;koff&quot;]},{&quot;assay&quot;:&quot;enzyme activity assay&quot;,&quot;readouts&quot;:[&quot;kcat/Km&quot;]}]}">
+  <title id="title">突变效应预测的互补性与湿实验门控</title>
+  <desc id="desc">用 DMS 衡量预测排序，用四类实测指标确认设计蛋白是否达到目标。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="975" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">突变效应预测的互补性与湿实验门控</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 DMS 衡量预测排序，用四类实测指标确认设计蛋白是否达到目标。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="715" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="715" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">突变效应矩阵与 DMS 排序验证</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AlphaMissense 源自 AlphaFold，与纯序列 LLR 是不同预测器</text>
+  <rect x="812" y="162" width="740" height="715" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="715" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从干实验筛选到湿实验</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">样品与目标功能通过四道门控</text>
+  <rect x="84" y="263" width="98" height="82" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="133.0" y="311" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">证据维度</text>
+  <rect x="186" y="263" width="167" height="82" rx="5" fill="#EBF1F7" id="g20" />
+  <text id="t10" x="269.5" y="297" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">FoldX / Rosetta</text>
+  <text id="t11" x="269.5" y="323" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">折叠 ΔΔG</text>
+  <rect x="357" y="263" width="167" height="82" rx="5" fill="#EBF1F7" id="g23" />
+  <text id="t12" x="440.5" y="297" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ESM-2 LLR</text>
+  <text id="t13" x="440.5" y="323" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">序列上下文相容性</text>
+  <rect x="528" y="263" width="220" height="82" rx="5" fill="#EBF1F7" id="g26" />
+  <text id="t14" x="638.0" y="297" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AlphaMissense</text>
+  <text id="t15" x="638.0" y="323" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">人类错义变异致病性</text>
+  <rect x="84" y="351" width="98" height="82" rx="5" fill="#F4F7F8" id="g29" />
+  <text id="t16" x="133.0" y="399" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">模型依据</text>
+  <rect x="186" y="351" width="167" height="82" rx="5" fill="#F4F7F8" id="g31" />
+  <text id="t17" x="269.5" y="385" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">结构能量项</text>
+  <text id="t18" x="269.5" y="411" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">位阻、氢键等</text>
+  <rect x="357" y="351" width="167" height="82" rx="5" fill="#F4F7F8" id="g34" />
+  <text id="t19" x="440.5" y="385" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">掩码语言模型</text>
+  <text id="t20" x="440.5" y="411" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">突变型相对野生型</text>
+  <rect x="528" y="351" width="220" height="82" rx="5" fill="#F4F7F8" id="g37" />
+  <text id="t21" x="638.0" y="385" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">结构与进化上下文</text>
+  <text id="t22" x="638.0" y="411" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">人类及灵长类群体变异数据</text>
+  <rect x="84" y="439" width="98" height="82" rx="5" fill="#F4F7F8" id="g40" />
+  <text id="t23" x="133.0" y="487" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">稳定性</text>
+  <rect x="186" y="439" width="167" height="82" rx="5" fill="#E8F3F0" id="g42" />
+  <text id="t24" x="269.5" y="473" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">估算折叠代价</text>
+  <text id="t25" x="269.5" y="499" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">有能量量纲</text>
+  <rect x="357" y="439" width="167" height="82" rx="5" fill="#F4F7F8" id="g45" />
+  <text id="t26" x="440.5" y="473" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">提供相容性线索</text>
+  <text id="t27" x="440.5" y="499" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">不是折叠 ΔΔG</text>
+  <rect x="528" y="439" width="220" height="82" rx="5" fill="#F4F7F8" id="g48" />
+  <text id="t28" x="638.0" y="473" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">不是稳定性估计</text>
+  <text id="t29" x="638.0" y="499" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">致病性分数不等于 ΔΔG</text>
+  <rect x="84" y="527" width="98" height="82" rx="5" fill="#F4F7F8" id="g51" />
+  <text id="t30" x="133.0" y="575" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">功能</text>
+  <rect x="186" y="527" width="167" height="82" rx="5" fill="#F4F7F8" id="g53" />
+  <text id="t31" x="269.5" y="561" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">局部结构应力</text>
+  <text id="t32" x="269.5" y="587" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">难刻画远端别构</text>
+  <rect x="357" y="527" width="167" height="82" rx="5" fill="#E8F3F0" id="g56" />
+  <text id="t33" x="440.5" y="561" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">提供进化约束线索</text>
+  <text id="t34" x="440.5" y="587" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">不直接预测功能</text>
+  <rect x="528" y="527" width="220" height="82" rx="5" fill="#E8F3F0" id="g59" />
+  <text id="t35" x="638.0" y="561" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">面向人类错义变异</text>
+  <text id="t36" x="638.0" y="587" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">不直接预测酶活或结合</text>
+  <rect x="84" y="638" width="668" height="200" rx="12" fill="#F6F0E3" id="g62" />
+  <text id="t37" x="104" y="677" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ProteinGym  ·  深度突变扫描（DMS）</text>
+  <rect x="106" y="712" width="179" height="53" rx="9" fill="#FFFFFF" id="g64" />
+  <text id="t38" x="195.5" y="744.44" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">模型预测排名</text>
+  <rect x="300" y="712" width="236" height="53" rx="9" fill="#FFFFFF" id="g66" />
+  <text id="t39" x="418.0" y="745.43" fill="#AA853D" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Spearman ρ</text>
+  <rect x="551" y="712" width="179" height="53" rx="9" fill="#FFFFFF" id="g68" />
+  <text id="t40" x="640.5" y="744.44" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">DMS 实测排名</text>
+  <text id="t41" x="104" y="806" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">统一分数方向，再比较单模型与联合评分的排序一致性。</text>
+  <rect x="847" y="263" width="670" height="125" rx="12" fill="#EBF1F7" id="g71" />
+  <rect x="865" y="279" width="39" height="35" rx="7" fill="#FFFFFF" id="g72" />
+  <text id="t42" x="884.5" y="304" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">01</text>
+  <text id="t43" x="921" y="304" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">可溶产量 / 滴度 + SEC</text>
+  <text id="t44" x="867" y="340" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">可溶性表达与样品均一性</text>
+  <text id="t45" x="867" y="371" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用产量或滴度量化可溶性表达；SEC 检查聚集与寡聚状态。</text>
+  <path d="M 1182.000,391.000 L 1182.000,408.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g77" />
+  <rect x="847" y="413" width="670" height="125" rx="12" fill="#F6F0E3" id="g78" />
+  <rect x="865" y="429" width="39" height="35" rx="7" fill="#FFFFFF" id="g79" />
+  <text id="t46" x="884.5" y="454" fill="#AA853D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">02</text>
+  <text id="t47" x="921" y="454" fill="#AA853D" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">nanoDSF</text>
+  <text id="t48" x="867" y="490" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">热稳定性 Tm</text>
+  <text id="t49" x="867" y="521" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">测定热转变温度，核对稳定化效果</text>
+  <path d="M 1182.000,541.000 L 1182.000,558.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g84" />
+  <rect x="847" y="563" width="670" height="125" rx="12" fill="#F2EDF6" id="g85" />
+  <rect x="865" y="579" width="39" height="35" rx="7" fill="#FFFFFF" id="g86" />
+  <text id="t50" x="884.5" y="604" fill="#86739B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">03</text>
+  <text id="t51" x="921" y="604" fill="#86739B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SPR / BLI</text>
+  <text id="t52" x="867" y="640" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结合亲和力与动力学</text>
+  <text id="t53" x="867" y="671" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实测 Kd 及结合速率 kon、解离速率 koff</text>
+  <path d="M 1182.000,691.000 L 1182.000,708.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g91" />
+  <rect x="847" y="713" width="670" height="125" rx="12" fill="#E8F3F0" id="g92" />
+  <rect x="865" y="729" width="39" height="35" rx="7" fill="#FFFFFF" id="g93" />
+  <text id="t54" x="884.5" y="754" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">04</text>
+  <text id="t55" x="921" y="754" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">酶活实验</text>
+  <text id="t56" x="867" y="790" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">催化效率 kcat/Km</text>
+  <text id="t57" x="867" y="821" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">验证保留或提升目标催化功能</text>
+  <line x1="48" y1="907" x2="1552" y2="907" stroke="#DFE7EC" stroke-width="1.5" id="g98" />
+  <text id="t58" x="54" y="941" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">矩阵概括证据来源。Spearman ρ 衡量预测与 DMS 实测排名的一致程度，四维门控提供候选蛋白的实测证据。</text>
+</svg>

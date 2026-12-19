@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="941" viewBox="0 0 1600 941" role="img" aria-labelledby="title desc" data-model="{&quot;example_type&quot;:&quot;teaching&quot;,&quot;busco&quot;:{&quot;genome_complete_percent&quot;:97,&quot;all_isoforms_duplicated_percent&quot;:35,&quot;longest_protein_complete_percent&quot;:82,&quot;complete_drop_pp&quot;:15,&quot;healthy_complete_reference_gte_percent&quot;:95,&quot;reference_scope&quot;:&quot;illustrative reference for commonly studied species&quot;,&quot;healthy_complete_example_percent&quot;:96,&quot;healthy_duplicated_example_percent&quot;:3,&quot;selection&quot;:&quot;longest protein per gene&quot;},&quot;aed&quot;:{&quot;domain&quot;:[0,1],&quot;health_cutoff&quot;:0.5,&quot;healthy_target_percent&quot;:[85,90],&quot;healthy_example_at_cutoff_percent&quot;:92,&quot;polluted_example_at_cutoff_percent&quot;:42,&quot;healthy_cdf_percent&quot;:[[0,4],[0.08,29],[0.17,54],[0.28,73],[0.39,85],[0.5,92],[0.62,95],[0.78,97],[0.9,98],[1,100]],&quot;polluted_cdf_percent&quot;:[[0,0],[0.1,6],[0.21,13],[0.32,23],[0.44,35],[0.5,42],[0.63,49],[0.76,57],[0.91,62],[1,100]],&quot;polluted_mass_at_1_percent&quot;:38},&quot;mono_exonic&quot;:{&quot;comparison&quot;:&quot;&gt;&quot;,&quot;warning_percent&quot;:30,&quot;reference_scope&quot;:&quot;illustrative reference for commonly studied species&quot;}}">
+  <title id="title">注释质控要同时看完整度和证据支撑</title>
+  <desc id="desc">以同一谱系 BUSCO 比较组装与代表蛋白，再用 AED 和单外显子比例定位异常。。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="941" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">注释质控要同时看完整度和证据支撑</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以同一谱系 BUSCO 比较组装与代表蛋白，再用 AED 和单外显子比例定位异常。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BUSCO 完整度与异构体重复</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">C = 完整（单拷贝 + 重复）；D = 完整且重复</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AED 累积分布与 TE 污染告警</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AED = 0 表示预测与证据吻合；AED = 1 表示无证据支持</text>
+  <line x1="283.0" y1="313" x2="283.0" y2="323" stroke="#596B79" stroke-width="1" id="g18" />
+  <text id="t9" x="283.0" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="381.5" y1="313" x2="381.5" y2="323" stroke="#596B79" stroke-width="1" id="g20" />
+  <text id="t10" x="381.5" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="480.0" y1="313" x2="480.0" y2="323" stroke="#596B79" stroke-width="1" id="g22" />
+  <text id="t11" x="480.0" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="578.5" y1="313" x2="578.5" y2="323" stroke="#596B79" stroke-width="1" id="g24" />
+  <text id="t12" x="578.5" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="677.0" y1="313" x2="677.0" y2="323" stroke="#596B79" stroke-width="1" id="g26" />
+  <text id="t13" x="677.0" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="283" y1="323" x2="677" y2="323" stroke="#DFE7EC" stroke-width="1" id="g28" />
+  <line x1="283" y1="323" x2="283" y2="617" stroke="#DFE7EC" stroke-width="1" id="g29" />
+  <text id="t14" x="714" y="302" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">%</text>
+  <text id="t15" x="86" y="357" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因组模式</text>
+  <rect x="283" y="338" width="382.18" height="24" rx="3" fill="#527DA6" id="g32" />
+  <text id="t16" x="675.1800000000001" y="357" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C 97%</text>
+  <text id="t17" x="86" y="420" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全异构体蛋白</text>
+  <rect x="283" y="401" width="137.9" height="24" rx="3" fill="#BE6F60" id="g35" />
+  <text id="t18" x="430.9" y="420" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">D 35%</text>
+  <text id="t19" x="86" y="483" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">每基因最长蛋白</text>
+  <rect x="283" y="464" width="323.08" height="24" rx="3" fill="#527DA6" id="g38" />
+  <text id="t20" x="616.0799999999999" y="483" fill="#527DA6" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C 82%</text>
+  <text id="t21" x="86" y="559" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">健康代表蛋白</text>
+  <rect x="283" y="540" width="378.24" height="24" rx="3" fill="#287F80" id="g41" />
+  <text id="t22" x="671.24" y="559" fill="#287F80" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C 96%</text>
+  <text id="t23" x="86" y="609" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700" />
+  <rect x="283" y="590" width="11.82" height="24" rx="3" fill="#BE6F60" id="g44" />
+  <text id="t24" x="304.82" y="609" fill="#BE6F60" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">D 3%</text>
+  <rect x="84" y="648" width="669" height="151" rx="12" fill="#EBF1F7" id="g46" />
+  <text id="t25" x="104" y="681" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C 由 97% 降至 82%（−15 个百分点）</text>
+  <text id="t26" x="104" y="713" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同谱系、每基因取最长蛋白，排除多异构体造成的虚高 D。</text>
+  <text id="t27" x="104" y="743" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完整度仍偏低时，回查漏注与截短。</text>
+  <text id="t28" x="104" y="773" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">常见物种参考示例：C ≥ 95%，D 低。</text>
+  <line x1="850" y1="269" x2="877" y2="269" stroke="#287F80" stroke-width="3.5" id="g51" />
+  <text id="t29" x="888" y="275" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">健康注释（示意）</text>
+  <line x1="1200" y1="269" x2="1227" y2="269" stroke="#BE6F60" stroke-width="3.5" stroke-dasharray="9 5" id="g53" />
+  <text id="t30" x="1238" y="275" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TE 污染（示意）</text>
+  <text id="t31" x="950" y="321" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">累积基因比例（%）</text>
+  <line x1="950" y1="634.0" x2="1452" y2="634.0" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t32" x="935" y="640.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="950" y1="565.6666666666666" x2="1452" y2="565.6666666666666" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t33" x="935" y="571.6666666666666" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">25</text>
+  <line x1="950" y1="497.33333333333337" x2="1452" y2="497.33333333333337" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t34" x="935" y="503.33333333333337" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="950" y1="429.0" x2="1452" y2="429.0" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t35" x="935" y="435.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">75</text>
+  <line x1="950" y1="360.6666666666667" x2="1452" y2="360.6666666666667" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t36" x="935" y="366.6666666666667" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="950.0" y1="634" x2="950.0" y2="640" stroke="#596B79" stroke-width="1.5" id="g66" />
+  <text id="t37" x="950.0" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1065.1376146788991" y1="634" x2="1065.1376146788991" y2="640" stroke="#596B79" stroke-width="1.5" id="g68" />
+  <text id="t38" x="1065.1376146788991" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.25</text>
+  <line x1="1180.2752293577983" y1="634" x2="1180.2752293577983" y2="640" stroke="#596B79" stroke-width="1.5" id="g70" />
+  <text id="t39" x="1180.2752293577983" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.5</text>
+  <line x1="1295.4128440366972" y1="634" x2="1295.4128440366972" y2="640" stroke="#596B79" stroke-width="1.5" id="g72" />
+  <text id="t40" x="1295.4128440366972" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.75</text>
+  <line x1="1410.5504587155963" y1="634" x2="1410.5504587155963" y2="640" stroke="#596B79" stroke-width="1.5" id="g74" />
+  <text id="t41" x="1410.5504587155963" y="664" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="950" y1="347" x2="950" y2="634" stroke="#596B79" stroke-width="1.5" id="g76" />
+  <line x1="950" y1="634" x2="1452" y2="634" stroke="#596B79" stroke-width="1.5" id="g77" />
+  <text id="t42" x="1201.0" y="699" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">注释编辑距离  AED</text>
+  <line x1="1180.2752293577983" y1="634.0" x2="1180.2752293577983" y2="360.6666666666667" stroke="#596B79" stroke-width="1.5" stroke-dasharray="4 5" id="g79" />
+  <path d="M 950.000,634.000 L 950.000,634.000 L 950.000,623.067 L 986.844,623.067 L 986.844,554.733 L 1028.294,554.733 L 1028.294,486.400 L 1078.954,486.400 L 1078.954,434.467 L 1129.615,434.467 L 1129.615,401.667 L 1180.275,401.667 L 1180.275,382.533 L 1235.541,382.533 L 1235.541,374.333 L 1309.229,374.333 L 1309.229,368.867 L 1364.495,368.867 L 1364.495,366.133 L 1410.550,366.133 L 1410.550,360.667" stroke="#287F80" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g80" />
+  <circle cx="1180.2752293577983" cy="382.5333333333333" r="5.6" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g81" />
+  <text id="t43" x="1195.2752293577983" y="403.5333333333333" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">92%</text>
+  <path d="M 950.000,634.000 L 950.000,634.000 L 950.000,634.000 L 996.055,634.000 L 996.055,617.600 L 1046.716,617.600 L 1046.716,598.467 L 1097.376,598.467 L 1097.376,571.133 L 1152.642,571.133 L 1152.642,538.333 L 1180.275,538.333 L 1180.275,519.200 L 1240.147,519.200 L 1240.147,500.067 L 1300.018,500.067 L 1300.018,478.200 L 1369.101,478.200 L 1369.101,464.533 L 1410.550,464.533 L 1410.550,360.667" stroke="#BE6F60" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 5" id="g83" />
+  <circle cx="1180.2752293577983" cy="519.2" r="5.6" fill="#BE6F60" stroke="#FFFFFF" stroke-width="1.5" id="g84" />
+  <text id="t44" x="1195.2752293577983" y="540.2" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">42%</text>
+  <text id="t45" x="1396.5504587155963" y="426.26666666666665" fill="#8F493D" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">AED = 1 跃升</text>
+  <rect x="845" y="720" width="673" height="91" rx="12" fill="#F7ECE8" id="g87" />
+  <text id="t46" x="865" y="753" fill="#8F493D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">常见物种参考示例 · 单外显子基因 &gt; 30%</text>
+  <text id="t47" x="865" y="785" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">健康注释通常有 85%–90% 以上的基因达到 AED ≤ 0.5。</text>
+  <line x1="48" y1="873" x2="1552" y2="873" stroke="#DFE7EC" stroke-width="1.5" id="g90" />
+  <text id="t48" x="54" y="907" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">BUSCO 与 AED 均为教学情景。单外显子比例受谱系和注释口径影响，应结合转座子和证据轨道核查。</text>
+</svg>

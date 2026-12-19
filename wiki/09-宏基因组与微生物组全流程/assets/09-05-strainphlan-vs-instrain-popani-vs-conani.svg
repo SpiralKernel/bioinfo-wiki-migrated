@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;strainphlan4&quot;:{&quot;input&quot;:&quot;MetaPhlAn4 single-copy core markers&quot;,&quot;consensus&quot;:&quot;major allele&quot;,&quot;tree&quot;:&quot;maximum likelihood&quot;,&quot;marker_coverage_x_approx&quot;:[2,5],&quot;metric&quot;:&quot;nGD&quot;,&quot;marker_coverage_is_illustrative&quot;:true,&quot;requires_shared_high_quality_markers&quot;:true,&quot;ngd_calibration&quot;:&quot;comparable within-species samples with comparable marker coverage and tree workflow&quot;,&quot;example_nGD_lt_range&quot;:[0.03,0.05],&quot;alternative_within_species_percentile&quot;:5},&quot;instrain&quot;:{&quot;reference&quot;:&quot;dRep representative MAGs&quot;,&quot;minimum_shared_depth_x&quot;:5,&quot;example_minimum_comparison_breadth_pct&quot;:50,&quot;compared_bp&quot;:100000,&quot;invariant_matching_sites&quot;:99995,&quot;flipped_biallelic_sites&quot;:5,&quot;allele_frequency_pct_at_each_flipped_site&quot;:{&quot;donor&quot;:{&quot;A&quot;:60,&quot;C&quot;:40},&quot;recipient&quot;:{&quot;A&quot;:45,&quot;C&quot;:55}},&quot;major_allele_at_each_flipped_site&quot;:{&quot;donor&quot;:&quot;A&quot;,&quot;recipient&quot;:&quot;C&quot;},&quot;shared_alleles&quot;:[&quot;A&quot;,&quot;C&quot;],&quot;same_strain_threshold_pct&quot;:99.999,&quot;comparison_operator&quot;:&quot;&gt;&quot;,&quot;threshold_context&quot;:&quot;illustrative study criterion&quot;,&quot;conANI&quot;:{&quot;matching_sites&quot;:99995,&quot;different_sites&quot;:5,&quot;percent&quot;:99.995,&quot;display_percent&quot;:&quot;99.995%&quot;,&quot;exceeds_threshold&quot;:false},&quot;popANI&quot;:{&quot;matching_sites&quot;:100000,&quot;different_sites&quot;:0,&quot;percent&quot;:100.0,&quot;display_percent&quot;:&quot;100.000%&quot;,&quot;exceeds_threshold&quot;:true}},&quot;chapter_species_ani_reference_pct&quot;:95,&quot;microdiversity&quot;:{&quot;π&quot;:&quot;within-sample nucleotide diversity&quot;,&quot;pN/pS&quot;:&quot;within-species nonsynonymous-to-synonymous polymorphism&quot;,&quot;dN/dS&quot;:&quot;between-lineage nonsynonymous-to-synonymous fixed divergence&quot;}}">
+  <title id="title">菌株追踪｜主等位翻转如何改变 ANI 判定</title>
+  <desc id="desc">StrainPhlAn4 比较标记基因共识谱系；inStrain 可在共有覆盖位点保留群体等位信息。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">菌株追踪｜主等位翻转如何改变 ANI 判定</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">StrainPhlAn4 比较标记基因共识谱系；inStrain 可在共有覆盖位点保留群体等位信息。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="663" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="663" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">StrainPhlAn4｜标记基因共识树</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从 MetaPhlAn4 单拷贝核心标记基因得到每个样本的共识序列</text>
+  <rect x="812" y="162" width="740" height="663" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="663" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">inStrain｜全基因组群体等位</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">读段回贴 dRep 代表 MAG；共有深度 ≥ 5×，比较广度示例 ≥ 50%</text>
+  <rect x="84" y="265" width="668" height="79" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="104" y="298" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">提取核心标记</text>
+  <text id="t10" x="104" y="330" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">深度约 2–5× 仅供参考；还需足量的共有高质量标记。</text>
+  <path d="M 418.000,346.000 L 418.000,355.000" stroke="#596B79" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g21" />
+  <rect x="84" y="359" width="668" height="79" rx="12" fill="#EBF1F7" id="g22" />
+  <text id="t11" x="104" y="392" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">每个位点取主等位</text>
+  <text id="t12" x="104" y="424" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拼接共识序列并构建多序列比对（MSA）。</text>
+  <path d="M 418.000,440.000 L 418.000,449.000" stroke="#596B79" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="g25" />
+  <text id="t13" x="105" y="487" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">最大似然树 · 分支长度示意</text>
+  <path d="M 125.000,572.000 L 206.000,572.000 L 206.000,537.000 L 364.000,537.000" stroke="#527DA6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g27" />
+  <path d="M 206.000,572.000 L 206.000,614.000 L 364.000,614.000" stroke="#527DA6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g28" />
+  <path d="M 285.000,537.000 L 285.000,573.000 L 364.000,573.000" stroke="#287F80" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g29" />
+  <circle cx="367" cy="537" r="4" fill="#527DA6" stroke="#FFFFFF" stroke-width="1.5" id="g30" />
+  <text id="t14" x="392" y="544" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">FMT 供体</text>
+  <circle cx="367" cy="573" r="4" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g32" />
+  <text id="t15" x="392" y="580" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">FMT 受体</text>
+  <circle cx="367" cy="614" r="4" fill="#596B79" stroke="#FFFFFF" stroke-width="1.5" id="g34" />
+  <text id="t16" x="392" y="621" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同种参照株</text>
+  <rect x="84" y="656" width="668" height="126" rx="12" fill="#F6F0E3" id="g36" />
+  <text id="t17" x="104" y="689" fill="#AA853D" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按标记树的标准化遗传距离（nGD）判读</text>
+  <text id="t18" x="104" y="721" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按物种、标记覆盖和建树流程，用可比种内样本校准门槛。</text>
+  <text id="t19" x="104" y="751" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">示例参考：nGD &lt; 0.03–0.05，或种内距离的第 5 百分位。</text>
+  <text id="t20" x="848" y="280" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100,000 bp 中 99,995 位点一致，5 个双等位位点翻转</text>
+  <text id="t21" x="848" y="339" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">供体</text>
+  <rect x="928" y="308" width="261.0" height="45" rx="0" fill="#527DA6" id="g42" />
+  <text id="t22" x="1058.5" y="338" fill="#FFFFFF" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">60% A</text>
+  <rect x="1189.0" y="308" width="174.0" height="45" rx="0" fill="#287F80" id="g44" />
+  <text id="t23" x="1276.0" y="338" fill="#FFFFFF" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">40% C</text>
+  <text id="t24" x="1381" y="339" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">主等位 A</text>
+  <text id="t25" x="848" y="405" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">受体</text>
+  <rect x="928" y="374" width="195.74999999999997" height="45" rx="0" fill="#527DA6" id="g48" />
+  <text id="t26" x="1025.875" y="404" fill="#FFFFFF" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">45% A</text>
+  <rect x="1123.75" y="374" width="239.24999999999997" height="45" rx="0" fill="#287F80" id="g50" />
+  <text id="t27" x="1243.375" y="404" fill="#FFFFFF" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">55% C</text>
+  <text id="t28" x="1381" y="405" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">主等位 C</text>
+  <text id="t29" x="848" y="451" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">翻转位点仍共享 A 与 C。研究示例判据：ANI &gt; 99.999%。</text>
+  <rect x="846" y="477" width="672" height="91" rx="12" fill="#F7ECE8" id="g54" />
+  <text id="t30" x="866" y="510" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">conANI  ·  主等位 A 与 C 不同</text>
+  <text id="t31" x="866" y="542" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">99,995 / 100,000  =  99.995%  &lt;  99.999%</text>
+  <text id="t32" x="1498" y="542" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">5 处差异</text>
+  <rect x="846" y="581" width="672" height="91" rx="12" fill="#E8F3F0" id="g58" />
+  <text id="t33" x="866" y="614" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">popANI  ·  有效等位集合有交集</text>
+  <text id="t34" x="866" y="646" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">100,000 / 100,000  =  100.000%  &gt;  99.999%</text>
+  <text id="t35" x="1498" y="646" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">0 处差异</text>
+  <rect x="846" y="684" width="672" height="98" rx="12" fill="#F2EDF6" id="g62" />
+  <text id="t36" x="866" y="717" fill="#86739B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">π 与 pN/pS 看种内，dN/dS 看固定分歧</text>
+  <text id="t37" x="866" y="749" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">π 衡量样本内微多样性；pN/pS 比较种内非同义与同义多态。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g65" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ANI 高于示例阈值支持供受体菌株共享。判断传播方向还需结合受体基线、时间顺序与覆盖质量。</text>
+</svg>

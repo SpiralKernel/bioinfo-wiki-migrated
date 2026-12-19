@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260" role="img" aria-labelledby="title desc" data-model="{&quot;sibling_segments&quot;:[[0,0.125],[1,0.25],[2,0.125],[0,0.125],[2,0.125],[1,0.25]],&quot;age_generations&quot;:[5,25,100],&quot;expected_cm&quot;:[10.0,2.0,0.5],&quot;intervals_mb&quot;:[[1,4],[3,5],[8,9]],&quot;union_mb&quot;:[[1,5],[8,9]],&quot;callable_mb&quot;:10,&quot;raw_length_mb&quot;:6,&quot;union_length_mb&quot;:5,&quot;f_roh&quot;:0.5}">
+  <title id="title">从共享拷贝到近交片段</title>
+  <desc id="desc">IBD 追踪同祖共享；GRM 衡量群体中心化后的关系；ROH 反映个体内同祖纯合。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1260" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从共享拷贝到近交片段</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IBD 追踪同祖共享；GRM 衡量群体中心化后的关系；ROH 反映个体内同祖纯合</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="417" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="417" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两类一级亲属的 IBD 与中心化 GRM</text>
+  <rect x="48" y="601" width="1504" height="558" rx="19" fill="#ECF1F3" id="g11" />
+  <rect x="48" y="597" width="1504" height="558" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g12" />
+  <rect x="70" y="619" width="34" height="34" rx="9" fill="#25384B" id="g13" />
+  <text id="t5" x="87" y="644" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t6" x="120" y="644" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ROH 的遗传长度定年与物理区间并集</text>
+  <line x1="798" y1="237" x2="798" y2="543" stroke="#DFE7EC" stroke-width="1.5" id="g16" />
+  <line x1="798" y1="675" x2="798" y2="1118" stroke="#DFE7EC" stroke-width="1.5" id="g17" />
+  <text id="t7" x="85" y="257" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同祖共享的拷贝数</text>
+  <line x1="88" y1="291" x2="117" y2="291" stroke="#A2AEB9" stroke-width="3.5" id="g19" />
+  <text id="t8" x="127" y="297" fill="#A2AEB9" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IBD0 · 0 条</text>
+  <line x1="290" y1="291" x2="319" y2="291" stroke="#287F80" stroke-width="3.5" id="g21" />
+  <text id="t9" x="329" y="297" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IBD1 · 1 条</text>
+  <line x1="492" y1="291" x2="521" y2="291" stroke="#86739B" stroke-width="3.5" id="g23" />
+  <text id="t10" x="531" y="297" fill="#86739B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IBD2 · 2 条</text>
+  <text id="t11" x="88" y="370" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">亲子</text>
+  <rect x="193" y="343" width="550" height="36" rx="3" fill="#287F80" stroke="#FFFFFF" id="g26" />
+  <text id="t12" x="88" y="464" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全同胞</text>
+  <rect x="193" y="437" width="68.75" height="36" rx="3" fill="#A2AEB9" stroke="#FFFFFF" id="g28" />
+  <rect x="261.75" y="437" width="137.5" height="36" rx="3" fill="#287F80" stroke="#FFFFFF" id="g29" />
+  <rect x="399.25" y="437" width="68.75" height="36" rx="3" fill="#86739B" stroke="#FFFFFF" id="g30" />
+  <rect x="468.0" y="437" width="68.75" height="36" rx="3" fill="#A2AEB9" stroke="#FFFFFF" id="g31" />
+  <rect x="536.75" y="437" width="68.75" height="36" rx="3" fill="#86739B" stroke="#FFFFFF" id="g32" />
+  <rect x="605.5" y="437" width="137.5" height="36" rx="3" fill="#287F80" stroke="#FFFFFF" id="g33" />
+  <text id="t13" x="193" y="406" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IBD1 = 100%</text>
+  <text id="t14" x="193" y="505" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">期望：IBD0 25% / IBD1 50% / IBD2 25%</text>
+  <text id="t15" x="838" y="257" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">VanRaden GRM：按位点减去群体均值</text>
+  <text id="t16" x="838" y="297" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Mᵢⱼ = mᵢⱼ − 2pⱼ；以下示例 p = 0.5</text>
+  <line x1="906" y1="372" x2="1430" y2="372" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <line x1="916" y1="363" x2="916" y2="381" stroke="#527DA6" stroke-width="2" id="g39" />
+  <text id="t17" x="916" y="344" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">m = 0</text>
+  <line x1="1168" y1="363" x2="1168" y2="381" stroke="#596B79" stroke-width="2" id="g41" />
+  <text id="t18" x="1168" y="344" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">2p = 1</text>
+  <line x1="1420" y1="363" x2="1420" y2="381" stroke="#BE6F60" stroke-width="2" id="g43" />
+  <text id="t19" x="1420" y="344" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">m = 2</text>
+  <line x1="1160" y1="405" x2="916" y2="405" stroke="#527DA6" stroke-width="2" marker-end="url(#arrow)" id="g45" />
+  <line x1="1176" y1="405" x2="1420" y2="405" stroke="#BE6F60" stroke-width="2" marker-end="url(#arrow)" id="g46" />
+  <text id="t20" x="1036" y="437" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">−1</text>
+  <text id="t21" x="1298" y="437" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+1</text>
+  <text id="t22" x="838" y="475" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同向偏差 → 正乘积；反向偏差 → 负乘积</text>
+  <text id="t23" x="838" y="509" fill="#25384B" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">G = MMᵀ / Σⱼ 2pⱼ(1 − pⱼ)</text>
+  <text id="t24" x="838" y="541" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨位点累加得到的 Gᵢₖ 可正可负，取决于参考频率。</text>
+  <text id="t25" x="85" y="700" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">E[L] ≈ 100 / (2g) cM</text>
+  <text id="t26" x="147" y="754" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">期望长度（cM）</text>
+  <line x1="147" y1="981.0" x2="715" y2="981.0" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t27" x="132" y="987.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="147" y1="945.4247787610619" x2="715" y2="945.4247787610619" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t28" x="132" y="951.4247787610619" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="147" y1="909.8495575221239" x2="715" y2="909.8495575221239" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t29" x="132" y="915.8495575221239" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">4</text>
+  <line x1="147" y1="874.2743362831859" x2="715" y2="874.2743362831859" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t30" x="132" y="880.2743362831859" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">6</text>
+  <line x1="147" y1="838.6991150442478" x2="715" y2="838.6991150442478" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t31" x="132" y="844.6991150442478" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8</text>
+  <line x1="147" y1="803.1238938053098" x2="715" y2="803.1238938053098" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t32" x="132" y="809.1238938053098" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="147" y1="780" x2="147" y2="981" stroke="#596B79" stroke-width="1.5" id="g66" />
+  <line x1="147" y1="981" x2="715" y2="981" stroke="#596B79" stroke-width="1.5" id="g67" />
+  <text id="t33" x="431.0" y="1046" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">距共同祖先的代数 g（对数刻度）</text>
+  <path d="M 167.186,783.360 L 180.082,797.686 L 192.075,810.075 L 203.283,820.895 L 213.803,830.428 L 223.715,838.889 L 233.085,846.449 L 241.968,853.246 L 250.414,859.389 L 258.463,864.969 L 266.151,870.059 L 273.509,874.721 L 280.564,879.007 L 287.340,882.961 L 293.858,886.619 L 300.138,890.015 L 306.195,893.174 L 312.046,896.122 L 317.703,898.878 L 323.180,901.461 L 328.487,903.886 L 333.635,906.168 L 338.632,908.318 L 343.488,910.349 L 348.210,912.269 L 352.806,914.087 L 357.281,915.812 L 361.643,917.450 L 365.896,919.008 L 370.047,920.491 L 374.099,921.905 L 378.057,923.254 L 381.927,924.543 L 385.710,925.776 L 389.412,926.956 L 393.036,928.087 L 396.585,929.171 L 400.062,930.212 L 403.469,931.212 L 406.810,932.173 L 410.088,933.098 L 413.304,933.988 L 416.460,934.846 L 419.560,935.674 L 422.604,936.472 L 425.595,937.242 L 428.535,937.986 L 431.426,938.706 L 434.268,939.401 L 437.064,940.074 L 439.815,940.726 L 442.523,941.357 L 445.189,941.969 L 447.813,942.562 L 450.399,943.138 L 452.945,943.696 L 455.455,944.239 L 457.928,944.765 L 460.366,945.277 L 462.770,945.775 L 465.141,946.259 L 467.479,946.729 L 469.786,947.188 L 472.062,947.634 L 474.308,948.068 L 476.526,948.491 L 478.714,948.904 L 480.876,949.306 L 483.010,949.698 L 485.118,950.081 L 487.201,950.455 L 489.259,950.819 L 491.292,951.175 L 493.301,951.523 L 495.287,951.862 L 497.250,952.194 L 499.191,952.519 L 501.111,952.836 L 503.009,953.146 L 504.886,953.449 L 506.743,953.746 L 508.580,954.037 L 510.397,954.321 L 512.196,954.600 L 513.976,954.872 L 515.737,955.140 L 517.481,955.401 L 519.207,955.658 L 520.915,955.909 L 522.607,956.156 L 524.283,956.397 L 525.942,956.635 L 527.585,956.867 L 529.213,957.095 L 530.825,957.319 L 532.423,957.539 L 534.005,957.754 L 535.573,957.966 L 537.127,958.174 L 538.667,958.378 L 540.193,958.579 L 541.706,958.776 L 543.205,958.969 L 544.692,959.160 L 546.166,959.347 L 547.627,959.530 L 549.075,959.711 L 550.512,959.889 L 551.937,960.064 L 553.350,960.235 L 554.751,960.405 L 556.141,960.571 L 557.520,960.735 L 558.888,960.896 L 560.245,961.054 L 561.591,961.210 L 562.927,961.364 L 564.253,961.515 L 565.568,961.664 L 566.873,961.811 L 568.169,961.955 L 569.454,962.098 L 570.731,962.238 L 571.997,962.376 L 573.255,962.512 L 574.503,962.646 L 575.742,962.779 L 576.973,962.909 L 578.194,963.038 L 579.407,963.164 L 580.612,963.289 L 581.808,963.412 L 582.995,963.534 L 584.175,963.654 L 585.347,963.772 L 586.510,963.888 L 587.666,964.003 L 588.814,964.117 L 589.954,964.229 L 591.087,964.339 L 592.212,964.448 L 593.330,964.556 L 594.441,964.662 L 595.544,964.767 L 596.641,964.871 L 597.731,964.973 L 598.813,965.074 L 599.889,965.173 L 600.958,965.272 L 602.021,965.369 L 603.077,965.465 L 604.126,965.560 L 605.170,965.654 L 606.206,965.746 L 607.237,965.838 L 608.261,965.928 L 609.280,966.017 L 610.292,966.105 L 611.299,966.193 L 612.299,966.279 L 613.294,966.364 L 614.283,966.448 L 615.266,966.531 L 616.244,966.614 L 617.216,966.695 L 618.183,966.776 L 619.144,966.855 L 620.100,966.934 L 621.050,967.012 L 621.996,967.089 L 622.936,967.165 L 623.871,967.240 L 624.801,967.314 L 625.726,967.388 L 626.646,967.461 L 627.561,967.533 L 628.471,967.604 L 629.376,967.675 L 630.277,967.745 L 631.173,967.814 L 632.064,967.882 L 632.951,967.950 L 633.833,968.017 L 634.710,968.083 L 635.583,968.149 L 636.452,968.214 L 637.316,968.278 L 638.176,968.342 L 639.032,968.405 L 639.883,968.467 L 640.730,968.529 L 641.574,968.590 L 642.412,968.651 L 643.247,968.711 L 644.078,968.770 L 644.905,968.829 L 645.728,968.887 L 646.546,968.945 L 647.361,969.002 L 648.173,969.059 L 648.980,969.115 L 649.783,969.171 L 650.583,969.226 L 651.379,969.280 L 652.171,969.334 L 652.960,969.388 L 653.745,969.441 L 654.527,969.494 L 655.305,969.546 L 656.079,969.597 L 656.850,969.649 L 657.618,969.699 L 658.382,969.750 L 659.143,969.799 L 659.900,969.849 L 660.654,969.898 L 661.405,969.946 L 662.152,969.994 L 662.896,970.042 L 663.637,970.089 L 664.375,970.136 L 665.110,970.183 L 665.841,970.229 L 666.569,970.274 L 667.295,970.320 L 668.017,970.365 L 668.736,970.409 L 669.452,970.453 L 670.166,970.497 L 670.876,970.541 L 671.583,970.584 L 672.288,970.626 L 672.989,970.669 L 673.688,970.711 L 674.384,970.752 L 675.077,970.794 L 675.767,970.835 L 676.455,970.876 L 677.139,970.916 L 677.821,970.956 L 678.501,970.996 L 679.177,971.035 L 679.851,971.074 L 680.522,971.113 L 681.191,971.152 L 681.857,971.190 L 682.521,971.228 L 683.182,971.265 L 683.840,971.303 L 684.496,971.340 L 685.149,971.376 L 685.800,971.413 L 686.449,971.449 L 687.095,971.485 L 687.738,971.521 L 688.380,971.556 L 689.018,971.591 L 689.655,971.626 L 690.289,971.661 L 690.921,971.695 L 691.550,971.729 L 692.177,971.763 L 692.802,971.797 L 693.424,971.830 L 694.045,971.863 L 694.663,971.896 L 695.279,971.929 L 695.892,971.961 L 696.504,971.993 L 697.113,972.025 L 697.720,972.057 L 698.325,972.089 L 698.928,972.120 L 699.529,972.151 L 700.127,972.182 L 700.724,972.212 L 701.318,972.243 L 701.911,972.273 L 702.501,972.303 L 703.089,972.333 L 703.676,972.362 L 704.260,972.392 L 704.842,972.421 L 705.423,972.450 L 706.001,972.479 L 706.578,972.507 L 707.152,972.536 L 707.725,972.564 L 708.296,972.592 L 708.864,972.620 L 709.431,972.648 L 709.996,972.675 L 710.560,972.703 L 711.121,972.730 L 711.681,972.757 L 712.238,972.783 L 712.794,972.810 L 713.348,972.836 L 713.901,972.863 L 714.451,972.889 L 715.000,972.915" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g69" />
+  <circle cx="185.24333847520273" cy="803.1238938053098" r="5" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g70" />
+  <line x1="185.24333847520273" y1="981" x2="185.24333847520273" y2="987" stroke="#596B79" stroke-width="1.5" id="g71" />
+  <text id="t34" x="185.24333847520273" y="1011" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <text id="t35" x="200.24333847520273" y="793.1238938053098" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">10 cM</text>
+  <circle cx="461.075996320518" cy="945.4247787610619" r="5" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g74" />
+  <line x1="461.075996320518" y1="981" x2="461.075996320518" y2="987" stroke="#596B79" stroke-width="1.5" id="g75" />
+  <text id="t36" x="461.075996320518" y="1011" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <text id="t37" x="476.075996320518" y="935.4247787610619" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2 cM</text>
+  <circle cx="698.6653156906305" cy="972.1061946902655" r="5" fill="#287F80" stroke="#FFFFFF" stroke-width="1.5" id="g78" />
+  <line x1="698.6653156906305" y1="981" x2="698.6653156906305" y2="987" stroke="#596B79" stroke-width="1.5" id="g79" />
+  <text id="t38" x="698.6653156906305" y="1011" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <text id="t39" x="684.6653156906305" y="962.1061946902655" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">0.5 cM</text>
+  <text id="t40" x="85" y="1104" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">遗传长度是期望值。物理长度换算依赖局部重组率。</text>
+  <text id="t41" x="838" y="700" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">10 Mb 可评估常染色体</text>
+  <text id="t42" x="838" y="735" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">三条原始记录</text>
+  <text id="t43" x="848" y="766" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">[1, 4)</text>
+  <rect x="1104" y="748" width="132" height="23" rx="4" fill="#527DA6" id="g86" />
+  <text id="t44" x="848" y="805" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">[3, 5)</text>
+  <rect x="1192" y="787" width="88" height="23" rx="4" fill="#527DA6" id="g88" />
+  <text id="t45" x="848" y="844" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">[8, 9)</text>
+  <rect x="1412" y="826" width="44" height="23" rx="4" fill="#527DA6" id="g90" />
+  <text id="t46" x="848" y="894" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">合并后的并集</text>
+  <rect x="1104" y="877" width="176" height="25" rx="4" fill="#287F80" id="g92" />
+  <rect x="1412" y="877" width="44" height="25" rx="4" fill="#287F80" id="g93" />
+  <line x1="1060" y1="923" x2="1500" y2="923" stroke="#596B79" stroke-width="1.5" id="g94" />
+  <line x1="1060" y1="923" x2="1060" y2="931" stroke="#596B79" stroke-width="1.5" id="g95" />
+  <text id="t47" x="1060" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1104" y1="923" x2="1104" y2="931" stroke="#596B79" stroke-width="1.5" id="g97" />
+  <text id="t48" x="1104" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1192" y1="923" x2="1192" y2="931" stroke="#596B79" stroke-width="1.5" id="g99" />
+  <text id="t49" x="1192" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="1236" y1="923" x2="1236" y2="931" stroke="#596B79" stroke-width="1.5" id="g101" />
+  <text id="t50" x="1236" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <line x1="1280" y1="923" x2="1280" y2="931" stroke="#596B79" stroke-width="1.5" id="g103" />
+  <text id="t51" x="1280" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="1412" y1="923" x2="1412" y2="931" stroke="#596B79" stroke-width="1.5" id="g105" />
+  <text id="t52" x="1412" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">8</text>
+  <line x1="1456" y1="923" x2="1456" y2="931" stroke="#596B79" stroke-width="1.5" id="g107" />
+  <text id="t53" x="1456" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">9</text>
+  <line x1="1500" y1="923" x2="1500" y2="931" stroke="#596B79" stroke-width="1.5" id="g109" />
+  <text id="t54" x="1500" y="954" fill="#596B79" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <text id="t55" x="848" y="952" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">物理坐标（Mb）</text>
+  <rect x="838" y="981" width="676" height="126" rx="12" fill="#E7F2F0" id="g112" />
+  <text id="t56" x="860" y="1022" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">并集 5 Mb → F(ROH) = 5 / 10 = 0.50</text>
+  <text id="t57" x="860" y="1075" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">直接累加得 6 Mb，重复计算了重叠的 1 Mb。</text>
+  <line x1="48" y1="1192" x2="1552" y2="1192" stroke="#DFE7EC" stroke-width="1.5" id="g115" />
+  <text id="t58" x="54" y="1226" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IBD 条带为无近交一级亲属的教学示例；全同胞的比例是期望。F(ROH) 的分母只计可评估常染色体。</text>
+</svg>

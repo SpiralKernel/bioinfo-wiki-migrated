@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1480" viewBox="0 0 1600 1480" role="img" aria-labelledby="title desc" data-normalization="{&quot;reference&quot;: &quot;GAAAAC&quot;, &quot;alternate&quot;: &quot;GAAAC&quot;, &quot;representations&quot;: [[4, &quot;AA&quot;, &quot;A&quot;], [2, &quot;AA&quot;, &quot;A&quot;], [1, &quot;GA&quot;, &quot;G&quot;]], &quot;trim&quot;: {&quot;pos&quot;: 1, &quot;ref&quot;: &quot;TAC&quot;, &quot;alt&quot;: &quot;TGC&quot;, &quot;normalized&quot;: [2, &quot;A&quot;, &quot;G&quot;]}, &quot;split&quot;: {&quot;ref&quot;: &quot;C&quot;, &quot;alts&quot;: [&quot;G&quot;, &quot;CA&quot;], &quot;gt&quot;: [1, 2], &quot;split_gt&quot;: [[1, 0], [0, 1]]}, &quot;samples&quot;: [{&quot;id&quot;: &quot;S01&quot;, &quot;DP&quot;: 3, &quot;GQ&quot;: 50}, {&quot;id&quot;: &quot;S02&quot;, &quot;DP&quot;: 30, &quot;GQ&quot;: 8}]}">
+  <title id="title">VCF 后处理：先统一等位表示，再区分位点与样本</title>
+  <desc id="desc">左对齐 / 最简化 / 多等位拆分解决表示歧义；FORMAT 逻辑必须保留同一样本的对应关系。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1480" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">VCF 后处理：先统一等位表示，再区分位点与样本</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">左对齐 / 最简化 / 多等位拆分解决表示歧义；FORMAT 逻辑必须保留同一样本的对应关系</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="535" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="535" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一单倍型，统一为可比较的 VCF 记录</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">最简化并非任意拆散 MNV；拆分后同步重映射等位维度字段，保留原记录追溯信息</text>
+  <line x1="850" y1="267" x2="850" y2="657" stroke="#DFE7EC" stroke-width="1.5" id="g12" />
+  <text id="t6" x="89" y="286" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">重复区：GAAAAC → GAAAC（缺失 1 个 A）</text>
+  <text id="t7" x="89" y="339" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考坐标</text>
+  <text id="t8" x="277" y="336" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <text id="t9" x="342" y="336" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <text id="t10" x="407" y="336" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <text id="t11" x="472" y="336" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">4</text>
+  <text id="t12" x="537" y="336" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <text id="t13" x="602" y="336" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <rect x="247" y="354" width="60" height="39" rx="6" fill="#287F80" id="g21" />
+  <text id="t14" x="277.0" y="382" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="312" y="354" width="60" height="39" rx="6" fill="#287F80" id="g23" />
+  <text id="t15" x="342.0" y="382" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="377" y="354" width="60" height="39" rx="6" fill="#287F80" id="g25" />
+  <text id="t16" x="407.0" y="382" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="442" y="354" width="60" height="39" rx="6" fill="#287F80" id="g27" />
+  <text id="t17" x="472.0" y="382" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="507" y="354" width="60" height="39" rx="6" fill="#BE6F60" id="g29" />
+  <text id="t18" x="537.0" y="382" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="572" y="354" width="60" height="39" rx="6" fill="#287F80" id="g31" />
+  <text id="t19" x="602.0" y="382" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <text id="t20" x="89" y="441" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">POS=4  AA→A</text>
+  <line x1="337" y1="433" x2="450" y2="433" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g34" />
+  <text id="t21" x="474" y="441" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">POS=1  GA→G</text>
+  <text id="t22" x="89" y="480" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">向左滑动后，替换得到的样本序列仍为 GAAAC</text>
+  <rect x="88" y="517" width="717" height="133" rx="12" fill="#EDF4F3" id="g37" />
+  <text id="t23" x="109" y="551" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">修剪共同前后缀</text>
+  <text id="t24" x="109" y="592" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">TAC → TGC</text>
+  <line x1="320" y1="584" x2="413" y2="584" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g40" />
+  <text id="t25" x="439" y="592" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">A → G；POS 右移 1</text>
+  <text id="t26" x="109" y="627" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Indel 保留必需锚点；SNV 可修剪为单个碱基</text>
+  <text id="t27" x="891" y="286" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">多 ALT 拆分：等位编号随行重编码</text>
+  <rect x="891" y="314" width="615" height="77" rx="11" fill="#EAF0F5" id="g44" />
+  <text id="t28" x="913" y="347" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">REF=C   ALT=G,CA   GT=1/2</text>
+  <text id="t29" x="913" y="377" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1=G；2=CA；示例 ID=var1</text>
+  <text id="t30" x="891" y="429" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">bcftools norm -m -any</text>
+  <path d="M 1198 445 L 1198 466 M 1198 466 L 1042 466 L 1042 484 M 1198 466 L 1359 466 L 1359 484" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g48" />
+  <rect x="891" y="490" width="290" height="98" rx="11" fill="#EDF4F3" id="g49" />
+  <text id="t31" x="911" y="525" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C→G   GT=1/0</text>
+  <text id="t32" x="911" y="563" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ID=var1（继承）</text>
+  <rect x="1217" y="490" width="290" height="98" rx="11" fill="#EAF0F5" id="g52" />
+  <text id="t33" x="1237" y="525" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">C→CA   GT=0/1</text>
+  <text id="t34" x="1237" y="563" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ID=var1（继承）</text>
+  <text id="t35" x="891" y="621" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按 --multi-overlaps 0 重编码；0 为拆分占位</text>
+  <text id="t36" x="891" y="652" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不能据此推回原始染色体为 REF；ID 不唯一</text>
+  <rect x="48" y="724" width="1504" height="650" rx="19" fill="#ECF1F3" id="g57" />
+  <rect x="48" y="720" width="1504" height="650" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g58" />
+  <rect x="70" y="742" width="34" height="34" rx="9" fill="#25384B" id="g59" />
+  <text id="t37" x="87" y="767" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t38" x="120" y="767" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">样本内 &amp; 与位点级 &amp;&amp;：同一矩阵，两种答案</text>
+  <text id="t39" x="72" y="802" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对未掩蔽的原始 FORMAT 值求值；目标是至少一只样本同时达到 DP≥8 且 GQ≥20</text>
+  <text id="t40" x="90" y="857" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">样本</text>
+  <text id="t41" x="290" y="857" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">DP≥8</text>
+  <text id="t42" x="492" y="857" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">GQ≥20</text>
+  <line x1="89" y1="886" x2="688" y2="886" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t43" x="90" y="918" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">S01</text>
+  <text id="t44" x="290" y="918" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3  · 不满足</text>
+  <text id="t45" x="492" y="918" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">50  · 满足</text>
+  <line x1="89" y1="954" x2="688" y2="954" stroke="#DFE7EC" stroke-width="1.5" id="g70" />
+  <text id="t46" x="90" y="986" fill="#25384B" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">S02</text>
+  <text id="t47" x="290" y="986" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">30  · 满足</text>
+  <text id="t48" x="492" y="986" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">8  · 不满足</text>
+  <text id="t49" x="90" y="1040" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">不存在同时通过两列的同一样本</text>
+  <rect x="751" y="820" width="757" height="103" rx="11" fill="#EDF4F3" id="g75" />
+  <text id="t50" x="776" y="852" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FMT/DP&gt;=8 &amp; FMT/GQ&gt;=20</text>
+  <text id="t51" x="776" y="889" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一样本：S01 不过 DP；S02 不过 GQ</text>
+  <rect x="751" y="940" width="757" height="103" rx="11" fill="#F7EEEA" id="g78" />
+  <text id="t52" x="776" y="972" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FMT/DP&gt;=8 &amp;&amp; FMT/GQ&gt;=20</text>
+  <text id="t53" x="776" y="1009" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨样本凑数：S02 贡献 DP；S01 贡献 GQ</text>
+  <text id="t54" x="777" y="1090" fill="#287F80" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">&amp;：位点不保留</text>
+  <text id="t55" x="1130" y="1090" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">&amp;&amp;：位点被放行</text>
+  <line x1="89" y1="1131" x2="1508" y2="1131" stroke="#DFE7EC" stroke-width="1.5" id="g83" />
+  <rect x="89" y="1171" width="376" height="103" rx="11" fill="#EDF2F5" id="g84" />
+  <text id="t56" x="277.0" y="1210" fill="#527DA6" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">filter -S .</text>
+  <text id="t57" x="277.0" y="1249" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">低 DP / 低 GQ / 缺失值</text>
+  <rect x="585" y="1171" width="310" height="103" rx="11" fill="#EDF2F5" id="g87" />
+  <text id="t58" x="740.0" y="1210" fill="#BE6F60" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GT → ./.</text>
+  <text id="t59" x="740.0" y="1249" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">按样本掩蔽，保留位点</text>
+  <rect x="1015" y="1171" width="493" height="103" rx="11" fill="#EDF2F5" id="g90" />
+  <text id="t60" x="1261.5" y="1210" fill="#287F80" font-size="26" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+fill-tags</text>
+  <text id="t61" x="1261.5" y="1249" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">按新 GT 重算 AC / AN / AF</text>
+  <line x1="479" y1="1221" x2="570" y2="1221" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g93" />
+  <line x1="909" y1="1221" x2="1000" y2="1221" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g94" />
+  <text id="t62" x="91" y="1321" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">./. ≠ 0/0；掩蔽不自动刷新 INFO 等位统计，随后按队列缺失率再筛位点。</text>
+  <line x1="48" y1="1412" x2="1552" y2="1412" stroke="#DFE7EC" stroke-width="1.5" id="g96" />
+  <text id="t63" x="54" y="1446" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">教学示例；拆分采用其他 ALT 映射为 0 的约定。原子化与多 ALT 拆分是两项操作，蛋白后果需保留单倍型语境。</text>
+</svg>

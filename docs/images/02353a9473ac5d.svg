@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;stages&quot;:[&quot;before intervention&quot;,&quot;after intervention&quot;],&quot;unit&quot;:&quot;cells/g&quot;,&quot;qmp&quot;:{&quot;load_measurement&quot;:&quot;flow cytometry (FCM)&quot;,&quot;total_load_cells_per_g&quot;:[10000000000,2000000000],&quot;fold_drop&quot;:5,&quot;absolute_formula&quot;:&quot;(relative_abundance_pct / 100) * total_load&quot;,&quot;relative_abundance_denominator&quot;:&quot;sum of all included microbial abundances within each sample&quot;,&quot;assumptions&quot;:[&quot;equal lysis and extraction recovery across taxa and timepoints&quot;,&quot;relative measurements represent cell fractions&quot;,&quot;profiling and flow cytometry cover the same microbial population&quot;]},&quot;taxa&quot;:{&quot;Bacteroides&quot;:{&quot;relative_abundance_pct&quot;:[40,60],&quot;relative_change_pct&quot;:50.0,&quot;absolute_cells_per_g&quot;:[4000000000,1200000000],&quot;absolute_change_pct&quot;:-70.0},&quot;Clostridium&quot;:{&quot;relative_abundance_pct&quot;:[40,20],&quot;relative_change_pct&quot;:-50.0,&quot;absolute_cells_per_g&quot;:[4000000000,400000000],&quot;absolute_change_pct&quot;:-90.0},&quot;other&quot;:{&quot;relative_abundance_pct&quot;:[20,20],&quot;relative_change_pct&quot;:0.0,&quot;absolute_cells_per_g&quot;:[2000000000,400000000],&quot;absolute_change_pct&quot;:-80.0}},&quot;spike_in&quot;:{&quot;formula&quot;:&quot;added_spike_cells_per_g * target_reads / spike_reads&quot;,&quot;separate_code_example_cells_per_g&quot;:100000000,&quot;example_reference&quot;:&quot;Salinibacter ruber&quot;,&quot;pre_extraction&quot;:true}}">
+  <title id="title">绝对定量｜拟杆菌占比上升，实际载量下降</title>
+  <desc id="desc">用粪便总菌负荷对测序比例做 QMP 校准，重算同一患者用药前后的菌群数量。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">绝对定量｜拟杆菌占比上升，实际载量下降</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用粪便总菌负荷对测序比例做 QMP 校准，重算同一患者用药前后的菌群数量。</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="663" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="663" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">相对丰度｜每条等长为 100%</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组成分母为该样本内计入比例的全部微生物丰度之和</text>
+  <rect x="812" y="162" width="740" height="663" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="663" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">绝对丰度｜柱长按实际总载量缩放</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绝对丰度 = 相对丰度 × 流式细胞计数（FCM）总菌负荷</text>
+  <rect x="85" y="269" width="22" height="15" rx="3" fill="#527DA6" id="g18" />
+  <text id="t9" x="117" y="284" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">拟杆菌属</text>
+  <rect x="245" y="269" width="22" height="15" rx="3" fill="#287F80" id="g20" />
+  <text id="t10" x="277" y="284" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">梭菌属</text>
+  <rect x="410" y="269" width="22" height="15" rx="3" fill="#BECBD4" id="g22" />
+  <text id="t11" x="442" y="284" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">其余菌</text>
+  <text id="t12" x="84" y="377" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">干预前</text>
+  <text id="t13" x="846" y="377" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">干预前</text>
+  <rect x="179" y="344" width="225.2" height="52" rx="0" fill="#527DA6" id="g26" />
+  <text id="t14" x="291.6" y="378" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">40%</text>
+  <rect x="942" y="344" width="225.2" height="52" rx="0" fill="#527DA6" id="g28" />
+  <rect x="404.2" y="344" width="225.2" height="52" rx="0" fill="#287F80" id="g29" />
+  <text id="t15" x="516.8" y="378" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">40%</text>
+  <rect x="1167.2" y="344" width="225.2" height="52" rx="0" fill="#287F80" id="g31" />
+  <rect x="629.4" y="344" width="112.6" height="52" rx="0" fill="#BECBD4" id="g32" />
+  <text id="t16" x="685.6999999999999" y="378" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20%</text>
+  <rect x="1392.4" y="344" width="112.6" height="52" rx="0" fill="#BECBD4" id="g34" />
+  <text id="t17" x="942" y="328" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1.0 × 10¹⁰ cells/g</text>
+  <text id="t18" x="84" y="516" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">干预后</text>
+  <text id="t19" x="846" y="516" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">干预后</text>
+  <rect x="179" y="483" width="337.8" height="52" rx="0" fill="#527DA6" id="g38" />
+  <text id="t20" x="347.9" y="517" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">60%</text>
+  <rect x="942" y="483" width="67.56" height="52" rx="0" fill="#527DA6" id="g40" />
+  <rect x="516.8" y="483" width="112.6" height="52" rx="0" fill="#287F80" id="g41" />
+  <text id="t21" x="573.0999999999999" y="517" fill="#FFFFFF" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20%</text>
+  <rect x="1009.56" y="483" width="22.52" height="52" rx="0" fill="#287F80" id="g43" />
+  <rect x="629.4" y="483" width="112.6" height="52" rx="0" fill="#BECBD4" id="g44" />
+  <text id="t22" x="685.6999999999999" y="517" fill="#25384B" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20%</text>
+  <rect x="1032.08" y="483" width="22.52" height="52" rx="0" fill="#BECBD4" id="g46" />
+  <text id="t23" x="942" y="467" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2.0 × 10⁹ cells/g</text>
+  <text id="t24" x="942" y="572" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">干预后总菌数为基线的 1/5</text>
+  <text id="t25" x="85" y="572" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">也可按已知量的外源 Spike-in 与目标读段之比估算绝对量。</text>
+  <rect x="84" y="609" width="669" height="83" rx="12" fill="#EBF1F7" id="g50" />
+  <text id="t26" x="104" y="642" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">拟杆菌属 Bacteroides</text>
+  <text id="t27" x="104" y="674" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">40% → 60%    （相对变化 +50%）</text>
+  <rect x="846" y="609" width="669" height="83" rx="12" fill="#EBF1F7" id="g53" />
+  <text id="t28" x="866" y="642" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">拟杆菌属 Bacteroides</text>
+  <text id="t29" x="866" y="674" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4.0 × 10⁹ → 1.2 × 10⁹ cells/g    （−70%）</text>
+  <rect x="84" y="710" width="669" height="83" rx="12" fill="#E8F3F0" id="g56" />
+  <text id="t30" x="104" y="743" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">梭菌属 Clostridium</text>
+  <text id="t31" x="104" y="775" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">40% → 20%    （相对变化 −50%）</text>
+  <rect x="846" y="710" width="669" height="83" rx="12" fill="#E8F3F0" id="g59" />
+  <text id="t32" x="866" y="743" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">梭菌属 Clostridium</text>
+  <text id="t33" x="866" y="775" fill="#25384B" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4.0 × 10⁹ → 4.0 × 10⁸ cells/g    （−90%）</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">算例假定各菌、各时间点裂解与提取回收率相同，测序比例可代表细胞占比，且与流式计数覆盖同一群体。</text>
+</svg>

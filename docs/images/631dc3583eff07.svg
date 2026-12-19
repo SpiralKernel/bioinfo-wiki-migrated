@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1430" viewBox="0 0 1600 1430" role="img" aria-labelledby="title desc" data-annotation="{&quot;ref&quot;: &quot;C&quot;, &quot;alts&quot;: [&quot;T&quot;, &quot;A&quot;], &quot;relations&quot;: [{&quot;alt&quot;: &quot;T&quot;, &quot;transcript&quot;: &quot;tx1&quot;, &quot;codon&quot;: &quot;TAA&quot;, &quot;consequence&quot;: &quot;stop_gained&quot;, &quot;impact&quot;: &quot;HIGH&quot;}, {&quot;alt&quot;: &quot;T&quot;, &quot;transcript&quot;: &quot;tx2&quot;, &quot;codon&quot;: null, &quot;consequence&quot;: &quot;intron_variant&quot;, &quot;impact&quot;: &quot;MODIFIER&quot;}, {&quot;alt&quot;: &quot;A&quot;, &quot;transcript&quot;: &quot;tx1&quot;, &quot;codon&quot;: &quot;AAA&quot;, &quot;consequence&quot;: &quot;missense_variant&quot;, &quot;impact&quot;: &quot;MODERATE&quot;}, {&quot;alt&quot;: &quot;A&quot;, &quot;transcript&quot;: &quot;tx2&quot;, &quot;codon&quot;: null, &quot;consequence&quot;: &quot;intron_variant&quot;, &quot;impact&quot;: &quot;MODIFIER&quot;}], &quot;reference_codon&quot;: &quot;CAA&quot;, &quot;haplotype_codons&quot;: [&quot;TCT&quot;, &quot;ACT&quot;, &quot;TGT&quot;, &quot;AGT&quot;]}">
+  <title id="title">功能注释：ALT × 转录本是一条关系，不是一个新变异</title>
+  <desc id="desc">先把 ANN / CSQ 的 Allele 映射回具体 ALT，再结合单倍型、组织表达和独立证据解释后果。教学示意；曲线按图中公式计算，非实测数据；分子结构不按比例。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1430" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">功能注释：ALT × 转录本是一条关系，不是一个新变异</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先把 ANN / CSQ 的 Allele 映射回具体 ALT，再结合单倍型、组织表达和独立证据解释后果</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="1504" height="592" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="1504" height="592" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">一条多 ALT 记录 → 两个 ALT × 两条转录本 = 四条注释关系</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">chrA:330   REF=C   ALT=T,A；tx1 为外显子密码子 CAA（Gln），tx2 在此处为内含子</text>
+  <rect x="89" y="286" width="245" height="237" rx="12" fill="#EAF0F5" id="g12" />
+  <text id="t6" x="211" y="328" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">同一 VCF 行</text>
+  <text id="t7" x="211" y="375" fill="#25384B" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">chrA:330</text>
+  <text id="t8" x="211" y="422" fill="#527DA6" font-size="27" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C → T, A</text>
+  <text id="t9" x="211" y="481" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">按 Allele 分流</text>
+  <path d="M 334 405 L 369 405 L 369 363 L 397 363" stroke="#BE6F60" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g17" />
+  <rect x="399" y="343" width="132" height="47" rx="8" fill="#BE6F60" id="g18" />
+  <text id="t10" x="465" y="376" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ALT=T</text>
+  <path d="M 531 366 L 563 366 L 563 323 L 592 323" stroke="#BE6F60" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g20" />
+  <path d="M 531 366 L 563 366 L 563 411 L 592 411" stroke="#BE6F60" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g21" />
+  <path d="M 334 405 L 369 405 L 369 539 L 397 539" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g22" />
+  <rect x="399" y="519" width="132" height="47" rx="8" fill="#287F80" id="g23" />
+  <text id="t11" x="465" y="552" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ALT=A</text>
+  <path d="M 531 542 L 563 542 L 563 499 L 592 499" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g25" />
+  <path d="M 531 542 L 563 542 L 563 587 L 592 587" stroke="#287F80" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g26" />
+  <rect x="595" y="285" width="913" height="75" rx="10" fill="#F7EEEA" id="g27" />
+  <text id="t12" x="616" y="317" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">T | tx1</text>
+  <text id="t13" x="616" y="345" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CAA→TAA</text>
+  <text id="t14" x="886" y="330" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">stop_gained</text>
+  <text id="t15" x="1480" y="330" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">HIGH</text>
+  <rect x="595" y="373" width="913" height="75" rx="10" fill="#EDF3F4" id="g32" />
+  <text id="t16" x="616" y="405" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">T | tx2</text>
+  <text id="t17" x="616" y="433" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">内含子，无此密码子</text>
+  <text id="t18" x="886" y="418" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">intron_variant</text>
+  <text id="t19" x="1480" y="418" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">MODIFIER</text>
+  <rect x="595" y="461" width="913" height="75" rx="10" fill="#EDF3F4" id="g37" />
+  <text id="t20" x="616" y="493" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A | tx1</text>
+  <text id="t21" x="616" y="521" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CAA→AAA</text>
+  <text id="t22" x="886" y="506" fill="#287F80" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">missense_variant</text>
+  <text id="t23" x="1480" y="506" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">MODERATE</text>
+  <rect x="595" y="549" width="913" height="75" rx="10" fill="#EDF3F4" id="g42" />
+  <text id="t24" x="616" y="581" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">A | tx2</text>
+  <text id="t25" x="616" y="609" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">内含子，无此密码子</text>
+  <text id="t26" x="886" y="594" fill="#527DA6" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">intron_variant</text>
+  <text id="t27" x="1480" y="594" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="700">MODIFIER</text>
+  <text id="t28" x="89" y="670" fill="#BE6F60" font-size="24" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">禁止整行 grep HIGH：HIGH 只属于 T|tx1，不能顺带错标 ALT=A。</text>
+  <text id="t29" x="89" y="711" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">四条注释关系 ≠ 四个独立变异；IMPACT 描述后果类别，MODIFIER 不等于生物效应更小。</text>
+  <rect x="48" y="782" width="906" height="534" rx="19" fill="#ECF1F3" id="g49" />
+  <rect x="48" y="778" width="906" height="534" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g50" />
+  <rect x="70" y="800" width="34" height="34" rx="9" fill="#25384B" id="g51" />
+  <text id="t30" x="87" y="825" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t31" x="120" y="825" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一单倍型：两个错义组合后可为同义</text>
+  <text id="t32" x="72" y="860" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">密码子局部位置 1、2；两处替换须已证实处于 cis</text>
+  <text id="t33" x="88" y="949" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">参考</text>
+  <rect x="377" y="921" width="54" height="39" rx="6" fill="#287F80" id="g56" />
+  <text id="t34" x="404.0" y="949" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="436" y="921" width="54" height="39" rx="6" fill="#287F80" id="g58" />
+  <text id="t35" x="463.0" y="949" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <rect x="495" y="921" width="54" height="39" rx="6" fill="#287F80" id="g60" />
+  <text id="t36" x="522.0" y="949" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <line x1="577" y1="940" x2="626" y2="940" stroke="#25384B" stroke-width="2" marker-end="url(#arrow)" id="g62" />
+  <text id="t37" x="654" y="949" fill="#25384B" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Ser · 丝氨酸</text>
+  <text id="t38" x="88" y="1030" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">仅第 1 位 T→A</text>
+  <rect x="377" y="1002" width="54" height="39" rx="6" fill="#BE6F60" id="g65" />
+  <text id="t39" x="404.0" y="1030" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="436" y="1002" width="54" height="39" rx="6" fill="#287F80" id="g67" />
+  <text id="t40" x="463.0" y="1030" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">C</text>
+  <rect x="495" y="1002" width="54" height="39" rx="6" fill="#287F80" id="g69" />
+  <text id="t41" x="522.0" y="1030" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <line x1="577" y1="1021" x2="626" y2="1021" stroke="#527DA6" stroke-width="2" marker-end="url(#arrow)" id="g71" />
+  <text id="t42" x="654" y="1030" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Thr · 错义</text>
+  <text id="t43" x="88" y="1111" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">仅第 2 位 C→G</text>
+  <rect x="377" y="1083" width="54" height="39" rx="6" fill="#287F80" id="g74" />
+  <text id="t44" x="404.0" y="1111" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <rect x="436" y="1083" width="54" height="39" rx="6" fill="#BE6F60" id="g76" />
+  <text id="t45" x="463.0" y="1111" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="495" y="1083" width="54" height="39" rx="6" fill="#287F80" id="g78" />
+  <text id="t46" x="522.0" y="1111" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <line x1="577" y1="1102" x2="626" y2="1102" stroke="#527DA6" stroke-width="2" marker-end="url(#arrow)" id="g80" />
+  <text id="t47" x="654" y="1111" fill="#527DA6" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Cys · 错义</text>
+  <text id="t48" x="88" y="1192" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">两处顺式合并</text>
+  <rect x="377" y="1164" width="54" height="39" rx="6" fill="#BE6F60" id="g83" />
+  <text id="t49" x="404.0" y="1192" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">A</text>
+  <rect x="436" y="1164" width="54" height="39" rx="6" fill="#BE6F60" id="g85" />
+  <text id="t50" x="463.0" y="1192" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">G</text>
+  <rect x="495" y="1164" width="54" height="39" rx="6" fill="#287F80" id="g87" />
+  <text id="t51" x="522.0" y="1192" fill="white" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="600">T</text>
+  <line x1="577" y1="1183" x2="626" y2="1183" stroke="#287F80" stroke-width="2" marker-end="url(#arrow)" id="g89" />
+  <text id="t52" x="654" y="1192" fill="#287F80" font-size="25" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Ser · 同义</text>
+  <text id="t53" x="89" y="1270" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="600">先保留相位与组合序列，再判断蛋白后果。</text>
+  <rect x="980" y="782" width="572" height="534" rx="19" fill="#ECF1F3" id="g92" />
+  <rect x="980" y="778" width="572" height="534" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g93" />
+  <rect x="1002" y="800" width="34" height="34" rx="9" fill="#25384B" id="g94" />
+  <text id="t54" x="1019" y="825" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t55" x="1052" y="825" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">候选优先级：逐层补足证据</text>
+  <text id="t56" x="1004" y="860" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">筛选层级示意；宽度不表示真实候选数量</text>
+  <rect x="1022.0" y="895" width="488" height="71" rx="9" fill="#EDF3F4" id="g98" />
+  <text id="t57" x="1266" y="924" fill="#527DA6" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">注释后果</text>
+  <text id="t58" x="1266" y="951" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">ALT / 转录本 / HGVSc / HGVSp</text>
+  <line x1="1266" y1="969" x2="1266" y2="982" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g101" />
+  <rect x="1044.0" y="986" width="444" height="71" rx="9" fill="#EDF3F4" id="g102" />
+  <text id="t59" x="1266" y="1015" fill="#287F80" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">表达 / 代表转录本</text>
+  <text id="t60" x="1266" y="1042" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">组织相关性与转录本选择依据</text>
+  <line x1="1266" y1="1060" x2="1266" y2="1073" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g105" />
+  <rect x="1066.0" y="1077" width="400" height="71" rx="9" fill="#EDF3F4" id="g106" />
+  <text id="t61" x="1266" y="1106" fill="#25384B" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">IGV 人工复核</text>
+  <text id="t62" x="1266" y="1133" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">支持度、链偏倚与邻近 MNV</text>
+  <line x1="1266" y1="1151" x2="1266" y2="1164" stroke="#596B79" stroke-width="1.7" marker-end="url(#arrow)" id="g109" />
+  <rect x="1088.0" y="1168" width="356" height="71" rx="9" fill="#F7EEEA" id="g110" />
+  <text id="t63" x="1266" y="1197" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">实验验证</text>
+  <text id="t64" x="1266" y="1224" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">功能、共分离或独立重复</text>
+  <text id="t65" x="54" y="1352" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">交付候选表：组装版本与等位主键 + GT / DP / GQ / AD + 注释库版本与转录本规则 + 人工复核和验证证据。</text>
+  <line x1="48" y1="1362" x2="1552" y2="1362" stroke="#DFE7EC" stroke-width="1.5" id="g114" />
+  <text id="t66" x="54" y="1396" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HIGH / MODERATE / LOW / MODIFIER 不是因果性排行榜；本图密码子按标准遗传密码表解释，不代表已验证表型效应。</text>
+</svg>

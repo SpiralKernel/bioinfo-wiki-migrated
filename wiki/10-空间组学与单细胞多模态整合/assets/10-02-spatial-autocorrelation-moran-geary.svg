@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;chain_nodes&quot;:4,&quot;edges&quot;:[[0,1],[1,2],[2,3]],&quot;S0&quot;:6,&quot;row_normalized&quot;:false,&quot;x&quot;:[0,0,1,1],&quot;z&quot;:[-0.5,-0.5,0.5,0.5],&quot;sum_z_sq&quot;:1.0,&quot;moran_i&quot;:{&quot;exact&quot;:&quot;1/3&quot;,&quot;value&quot;:0.3333,&quot;expected&quot;:-0.3333},&quot;geary_c&quot;:{&quot;exact&quot;:&quot;1/2&quot;,&quot;value&quot;:0.5,&quot;expected&quot;:1.0},&quot;exact_permutations&quot;:{&quot;total&quot;:6,&quot;counts_by_I&quot;:{&quot;-1&quot;:2,&quot;-1/3&quot;:2,&quot;1/3&quot;:2}},&quot;squidpy_caveats&quot;:{&quot;no_library_key_in_spatial_autocorr&quot;:true,&quot;min_p_999_plus1&quot;:0.001}}">
+  <title id="title">空间自相关 hand-check：Moran's I = 1/3 与 Geary's C = 1/2 精确算例</title>
+  <desc id="desc">4 节点无权链 (0,0,1,1) 看似极强空间聚集，在全部 6 种均衡置换中却占有整整 1/3 概率。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">空间自相关 hand-check：Moran's I = 1/3 与 Geary's C = 1/2 精确算例</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4 节点无权链 (0,0,1,1) 看似极强空间聚集，在全部 6 种均衡置换中却占有整整 1/3 概率</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">4 节点链算例精确解析推导</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">双向无权边 0-1-2-3（S₀ = 6，非行归一化），x = (0, 0, 1, 1)</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全部 C(4,2) = 6 种重排零分布 vs Multi-slide 切分</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">小切片仅靠表观高 I 值即判显著极易引发 I 类错误膨胀</text>
+  <rect x="78" y="266" width="678" height="188" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">图拓扑与节点中心化离差（均值 x̄ = 0.5, Σ z_i² = 1.0）</text>
+  <line x1="210" y1="354" x2="302" y2="354" stroke="#596B79" stroke-width="3.0" id="g20" />
+  <line x1="370" y1="354" x2="462" y2="354" stroke="#596B79" stroke-width="3.0" id="g21" />
+  <line x1="530" y1="354" x2="622" y2="354" stroke="#596B79" stroke-width="3.0" id="g22" />
+  <rect x="144.0" y="337.0" width="64" height="34" rx="8" fill="#527DA6" id="g23" />
+  <text id="t10" x="176" y="359.95" fill="#FFFFFF" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">x=0</text>
+  <text id="t11" x="176" y="412" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">点0 (z=-0.5)</text>
+  <rect x="304.0" y="337.0" width="64" height="34" rx="8" fill="#527DA6" id="g26" />
+  <text id="t12" x="336" y="359.95" fill="#FFFFFF" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">x=0</text>
+  <text id="t13" x="336" y="412" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">点1 (z=-0.5)</text>
+  <rect x="464.0" y="337.0" width="64" height="34" rx="8" fill="#BE6F60" id="g29" />
+  <text id="t14" x="496" y="359.95" fill="#FFFFFF" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">x=1</text>
+  <text id="t15" x="496" y="412" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">点2 (z=+0.5)</text>
+  <rect x="624.0" y="337.0" width="64" height="34" rx="8" fill="#BE6F60" id="g32" />
+  <text id="t16" x="656" y="359.95" fill="#FFFFFF" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">x=1</text>
+  <text id="t17" x="656" y="412" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">点3 (z=+0.5)</text>
+  <rect x="78" y="472" width="678" height="178" rx="12" fill="#E8F3F0" id="g35" />
+  <text id="t18" x="98" y="504" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Moran's I 与 Geary's C 逐边拆解验证</text>
+  <text id="t19" x="98" y="532" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Σ w_ij z_i z_j = 2×(+0.25) + 2×(−0.25) + 2×(+0.25) = +0.50</text>
+  <text id="t20" x="98" y="558" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Moran's I = (4/6) × (0.50/1.0) = 1/3 ≈ 0.3333  (期望 E[I]=−1/3)</text>
+  <text id="t21" x="98" y="584" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨跳(1,2): 2×(0−1)²=2 ⇒ Geary's C = (3/12)×(2/1.0) = 1/2 = 0.5000  (</text>
+  <text id="t22" x="98" y="610" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">E[C]=1)</text>
+  <rect x="78" y="668" width="678" height="146" rx="12" fill="#F4F7F8" id="g41" />
+  <text id="t23" x="98" y="700" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">统计语义侧重区分</text>
+  <text id="t24" x="98" y="728" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Moran's I ∈ [−1, 1]：全局协方差乘积主导，适合宽尺度梯度评估；</text>
+  <text id="t25" x="98" y="754" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Geary's C ≥ 0：惩罚邻近差平方 (x_i−x_j)²，小于 1 表正相关且对局部阶</text>
+  <text id="t26" x="98" y="780" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跃更敏。</text>
+  <rect x="842" y="266" width="678" height="290" rx="12" fill="#F6F0E3" id="g46" />
+  <text id="t27" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全部 6 种平衡重排（2 个 0，2 个 1）I 精确分布</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">I ∈ {−1, −1/3, +1/3} 各占 2 次！+1/3 的单尾经验比例达 2/6 = 33.3%。</text>
+  <text id="t29" x="938" y="344" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计数</text>
+  <line x1="938" y1="478.0" x2="1438" y2="478.0" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t30" x="923" y="484.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="938" y1="433.0" x2="1438" y2="433.0" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t31" x="923" y="439.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="938" y1="388.0" x2="1438" y2="388.0" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t32" x="923" y="394.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="938" y1="370" x2="938" y2="478" stroke="#596B79" stroke-width="1.5" id="g56" />
+  <line x1="938" y1="478" x2="1438" y2="478" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <text id="t33" x="1188.0" y="543" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <text id="t34" x="1188" y="532" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">I 取值区间</text>
+  <rect x="1023.0" y="388.0" width="80" height="90.0" rx="5" fill="#BE6F60" id="g60" />
+  <text id="t35" x="1063.0" y="380.0" fill="#BE6F60" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2 / 6</text>
+  <text id="t36" x="1063.0" y="502.0" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">I = −1</text>
+  <rect x="1148.0" y="388.0" width="80" height="90.0" rx="5" fill="#527DA6" id="g63" />
+  <text id="t37" x="1188.0" y="380.0" fill="#527DA6" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2 / 6</text>
+  <text id="t38" x="1188.0" y="502.0" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">I = −1/3</text>
+  <rect x="1273.0" y="388.0" width="80" height="90.0" rx="5" fill="#287F80" id="g66" />
+  <text id="t39" x="1313.0" y="380.0" fill="#287F80" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2 / 6</text>
+  <text id="t40" x="1313.0" y="502.0" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">I = +1/3</text>
+  <rect x="842" y="570" width="678" height="128" rx="12" fill="#F7ECE8" id="g69" />
+  <text id="t41" x="862" y="602" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Squidpy 源码陷阱：spatial_autocorr() 无 library_key</text>
+  <text id="t42" x="862" y="630" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">多片混置跑置换会跨玻片盲区交叉重洗干扰零分布；</text>
+  <text id="t43" x="862" y="656" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">务必逐片（Per-slide）独立计算或建区组限定置换！</text>
+  <rect x="842" y="712" width="678" height="102" rx="12" fill="#EBF1F7" id="g73" />
+  <text id="t44" x="862" y="744" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">n_perms = 999 加 1 经验显著性下限</text>
+  <text id="t45" x="862" y="772" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单尾加 1 经验 p = (k + 1) / (n_perms + 1)，因此 999 次置换最小 P_min =</text>
+  <text id="t46" x="862" y="798" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.001。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g77" />
+  <text id="t47" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">定量算例经 Python 精确复算验证；高自相关仅说明空间聚集或细胞谱系分布，未必代表空间微环境特异诱导。</text>
+</svg>

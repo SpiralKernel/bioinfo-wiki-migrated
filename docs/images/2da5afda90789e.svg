@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;model&quot;:&quot;NicheCompass&quot;,&quot;reference&quot;:&quot;Birk et al., Nat Genet 2025 (10.1038/s41588-025-02120-6)&quot;,&quot;programs&quot;:[&quot;prior_gene_programs&quot;,&quot;de_novo_gene_programs&quot;],&quot;representative_niches&quot;:[&quot;TLS&quot;,&quot;Immune-excluded barrier&quot;,&quot;Inflamed core&quot;],&quot;validation_pillars&quot;:[&quot;cross-patient holdout reproducibility&quot;,&quot;multi-scale k robustness&quot;,&quot;within-cell-type transcriptional reprogramming&quot;]}">
+  <title id="title">细胞微生态（Tissue Niche）界定：NicheCompass 基因程序图模型</title>
+  <desc id="desc">结合已知配受体先验字典与空间图自编码重构，把多切片映射至跨患者一致可解释微生态空间。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">细胞微生态（Tissue Niche）界定：NicheCompass 基因程序图模型</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">结合已知配受体先验字典与空间图自编码重构，把多切片映射至跨患者一致可解释微生态空间</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">NicheCompass（Birk 等, Nat Genet 2025）基因程序编码</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先验掩码引导可解释程序（GP）+ 自由 de novo 维度</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">微生态识别应用（TLS / 排斥边界）与独立验证防线</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨独立患者留出集泛化性与多邻域尺度灵敏度必检</text>
+  <rect x="78" y="266" width="678" height="154" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 空间图构建与先验基因程序挂载</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">add_gps_from_gp_dict_to_adata() 绑定先验发送源/接收靶基因程序，</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">为黑盒图神经网络隐空间维度植入明确可解释通路命名。</text>
+  <line x1="417" y1="424" x2="417" y2="456" stroke="#596B79" stroke-width="2.0" marker-end="url(#arrow)" id="g22" />
+  <rect x="78" y="462" width="678" height="168" rx="12" fill="#E8F3F0" id="g23" />
+  <text id="t12" x="98" y="494" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 图注意力汇聚与边特征协同解码重建</text>
+  <text id="t13" x="98" y="522" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 编码器沿 spatial_connectivities 吸收中心细胞与生态邻居特征；</text>
+  <text id="t14" x="98" y="548" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 双解码器同步重建表达及邻接边上的配受体交互，自然穿透切片批次。</text>
+  <rect x="78" y="648" width="678" height="166" rx="12" fill="#F6F0E3" id="g27" />
+  <text id="t15" x="98" y="680" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">区别于传统“邻域聚类”核心价值</text>
+  <text id="t16" x="98" y="708" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不仅识别“生态域聚簇”，而且定量拆解是 CXCL13 还是 TGFB 程序主导。</text>
+  <rect x="842" y="268" width="678" height="114" rx="12" fill="#E8F3F0" id="g30" />
+  <text id="t17" x="862" y="300" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">成熟三级淋巴结构（TLS Niche）</text>
+  <text id="t18" x="862" y="328" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CXCL13+ Tfh + 滤泡树突 + 生发中心 B 细胞程序富集，关联免疫治疗应答。</text>
+  <rect x="842" y="398" width="678" height="114" rx="12" fill="#F7ECE8" id="g33" />
+  <text id="t19" x="862" y="430" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">免疫排斥纤维壁垒边界（Immune-Excluded Margin）</text>
+  <text id="t20" x="862" y="458" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">POSTN / FAP 基质肌成纤维与 TGFβ 程序包围瘤巢外缘，将 CD8+ T 挡在外侧。</text>
+  <rect x="842" y="528" width="678" height="114" rx="12" fill="#EBF1F7" id="g36" />
+  <text id="t21" x="862" y="560" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">免疫原性浸润核心（Inflamed Tumor Core）</text>
+  <text id="t22" x="862" y="588" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">干扰素刺激基因 ISG 与 CXCR3+ 效应 T 细胞程序广泛渗入瘤床与癌细胞贴合。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g39" />
+  <text id="t23" x="862" y="692" fill="#25384B" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">微生态真实性三维审核底线（防伪造生态名称）</text>
+  <text id="t24" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">① 跨患者留出验证：未见过独立病人须可投射复现； ② 多尺度 k=10–30 稳定</text>
+  <text id="t25" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">性；</text>
+  <text id="t26" x="862" y="772" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">③ 状态重编程验证：证明 Niche 内目标细胞比外部同类发生特异转录重编程。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g44" />
+  <text id="t27" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">NicheCompass 模型见 Birk et al., Nat Genet 2025；任何新生“生态型”均须报告在独立验证患者的重现率。</text>
+</svg>

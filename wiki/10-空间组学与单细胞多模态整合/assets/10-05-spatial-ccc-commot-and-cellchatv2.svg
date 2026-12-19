@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;commot&quot;:{&quot;dis_thr_um&quot;:50,&quot;example_edges&quot;:[{&quot;dist_um&quot;:20,&quot;kept&quot;:true},{&quot;dist_um&quot;:120,&quot;blocked&quot;:true}],&quot;heteromeric_rule&quot;:&quot;min&quot;,&quot;formulation&quot;:&quot;collective unbalanced optimal transport&quot;},&quot;cellchat_v2&quot;:{&quot;interaction_range_um&quot;:250,&quot;scale_distance&quot;:0.01,&quot;k_min&quot;:10,&quot;contact_range_single_cell_um&quot;:10,&quot;contact_range_visium_um&quot;:100}}">
+  <title id="title">空间细胞通讯推断：COMMOT 最优传输竞争与 CellChat v2 距离截断</title>
+  <desc id="desc">脱离空间坐标会产生隔空伪连线；旁分泌需显式距离截断（dis_thr），膜接触须调小 contact.range。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">空间细胞通讯推断：COMMOT 最优传输竞争与 CellChat v2 距离截断</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">脱离空间坐标会产生隔空伪连线；旁分泌需显式距离截断（dis_thr），膜接触须调小 contact.range</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">非空间假阳性 vs COMMOT 非平衡最优传输</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">dis_thr = 50 µm：保留 20 µm 真实邻居，彻底切断 120 µm 远隔配对</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CellChat v2 距离参数体系与物理接触切换陷阱</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">interaction.range=250 µm vs contact.range (10 vs 100 µm)</text>
+  <rect x="78" y="266" width="678" height="232" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物理截断算例：dis_thr = 50 µm（核对 spatial 微米单位）</text>
+  <rect x="139.0" y="387.0" width="72" height="34" rx="8" fill="#527DA6" id="g20" />
+  <text id="t10" x="175" y="409.25" fill="#FFFFFF" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">发送 L</text>
+  <rect x="317.0" y="387.0" width="76" height="34" rx="8" fill="#287F80" id="g22" />
+  <text id="t11" x="355" y="409.25" fill="#FFFFFF" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">接收 R1</text>
+  <line x1="215" y1="404" x2="311" y2="404" stroke="#287F80" stroke-width="3.0" marker-end="url(#arrow)" id="g24" />
+  <text id="t12" x="263" y="374" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">20 µm ≤ 50 (保留)</text>
+  <rect x="614.0" y="387.0" width="62" height="34" rx="8" fill="#BE6F60" id="g26" />
+  <text id="t13" x="645" y="408.9" fill="#FFFFFF" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">接收 R2</text>
+  <line x1="397" y1="404" x2="608" y2="404" stroke="#BE6F60" stroke-width="2.5" stroke-dasharray="6 5" id="g28" />
+  <text id="t14" x="502" y="374" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">120 µm &gt; 50 (∞截断清零)</text>
+  <text id="t15" x="102" y="474" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">注：若跑非空间 CellChat/CellPhoneDB，相隔数毫米的细胞簇仍会连线！</text>
+  <rect x="78" y="518" width="678" height="146" rx="12" fill="#E8F3F0" id="g31" />
+  <text id="t16" x="98" y="550" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">COMMOT（Cang 等, Nat Methods 2023）集体制约竞争</text>
+  <text id="t17" x="98" y="578" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 单个细胞分泌配体总量有上限，多通路/多受体共同争夺有限通量；</text>
+  <text id="t18" x="98" y="604" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 异源多聚体受体采用 heteromeric_rule = "min"，由最稀缺亚基限流。</text>
+  <rect x="78" y="682" width="678" height="132" rx="12" fill="#F7ECE8" id="g35" />
+  <text id="t19" x="98" y="714" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">与细胞分割溢漏联动复核</text>
+  <text id="t20" x="98" y="742" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">紧邻肿瘤与 T 细胞报出高膜接触互作时，必先核实是否扩核分割渗漏了彼此</text>
+  <text id="t21" x="98" y="768" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">mRNA。</text>
+  <rect x="842" y="270" width="678" height="54" rx="5" fill="#EBF1F7" id="g39" />
+  <text id="t22" x="964.0" y="302.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CellChat v2 源码参数</text>
+  <text id="t23" x="1170.0" y="302.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">默认 / 常见设置</text>
+  <text id="t24" x="1387.0" y="302.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">生物学物理意义</text>
+  <rect x="842" y="326" width="678" height="54" rx="5" fill="#F2F6F7" id="g43" />
+  <text id="t25" x="964.0" y="358.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">interaction.range</text>
+  <text id="t26" x="1170.0" y="358.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">250 µm</text>
+  <text id="t27" x="1387.0" y="358.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">分泌型配体扩散上限半径</text>
+  <rect x="842" y="382" width="678" height="54" rx="5" fill="#FAFCFC" id="g47" />
+  <text id="t28" x="964.0" y="414.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">scale.distance</text>
+  <text id="t29" x="1170.0" y="414.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0.01</text>
+  <text id="t30" x="1387.0" y="414.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">距离核平滑缩放因子</text>
+  <rect x="842" y="438" width="678" height="54" rx="5" fill="#F2F6F7" id="g51" />
+  <text id="t31" x="964.0" y="470.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">k.min</text>
+  <text id="t32" x="1170.0" y="470.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <text id="t33" x="1387.0" y="470.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">允许评估通讯的最少点对数</text>
+  <rect x="842" y="494" width="678" height="54" rx="5" fill="#E8F3F0" id="g55" />
+  <text id="t34" x="964.0" y="526.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">contact.dependent = T</text>
+  <text id="t35" x="1170.0" y="526.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10 vs 100 µm</text>
+  <text id="t36" x="1387.0" y="526.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">原位单细胞~10µm；Visium~100µm</text>
+  <rect x="842" y="564" width="678" height="126" rx="12" fill="#F6F0E3" id="g59" />
+  <text id="t37" x="862" y="596" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">接触依赖（Juxtacrine / Notch）的分辨率歧义</text>
+  <text id="t38" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 100 µm 点距 Visium 上设 contact.range=100 仅反映相邻多细胞孔共现，</text>
+  <text id="t39" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切勿标榜为单细胞物理膜接触！</text>
+  <rect x="842" y="706" width="678" height="108" rx="12" fill="#F4F7F8" id="g63" />
+  <text id="t40" x="862" y="738" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">即使跑非空间 CellPhoneDB</text>
+  <text id="t41" x="862" y="766" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">也必须传 microenvs_file_path 锁死解剖隔室，阻断跨隔室空想连线。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t42" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">参考 COMMOT (Nat Methods 2023) 与 CellChat v2 (Jin et al., Nat Protoc 2025)。</text>
+</svg>

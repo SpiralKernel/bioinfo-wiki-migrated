@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;schematic&quot;:true,&quot;reference_r&quot;:0.95,&quot;observed_z&quot;:[6,-6],&quot;algebra_theta&quot;:[120.0,-120.0],&quot;matched&quot;:[[-5.51,-5.5922875702976125],[-5.22,-4.961642601228123],[-4.93,-5.203389970843434],[-4.64,-4.521984695437477],[-4.35,-4.23908028757898],[-4.06,-4.330717146141346],[-3.7699999999999996,-3.508226654889134],[-3.4799999999999995,-3.569663087472594],[-3.19,-3.328335244886277],[-2.9,-2.6198924352715394],[-2.61,-2.85728548961258],[-2.32,-2.2596725885158255],[-2.03,-1.8657665363100109],[-1.7399999999999998,-2.026425656845092],[-1.45,-1.2199146873335016],[-1.16,-1.190330041466254],[-0.8699999999999999,-1.0583303073029842],[-0.58,-0.2903978767498253],[-0.29,-0.5003614723653776],[0.0,0.0],[0.29,0.5003614723653776],[0.58,0.2903978767498253],[0.8699999999999999,1.0583303073029842],[1.16,1.190330041466254],[1.45,1.2199146873335016],[1.7399999999999998,2.026425656845092],[2.03,1.8657665363100109],[2.32,2.2596725885158255],[2.61,2.85728548961258],[2.9,2.6198924352715394],[3.19,3.328335244886277],[3.4799999999999995,3.569663087472594],[3.7699999999999996,3.508226654889134],[4.06,4.330717146141346],[4.35,4.23908028757898],[4.64,4.521984695437477],[4.93,5.203389970843434],[5.22,4.961642601228123],[5.51,5.5922875702976125]],&quot;outliers&quot;:[[-5.2,4.9],[-3.1,2.8],[3.7,-3.4],[5.4,-5.0]],&quot;example_s_flag&quot;:0.1,&quot;illustrative_pip_lower_bound&quot;:0.99}">
+  <title id="title">SuSiE-RSS｜LD 失配如何产生虚假高 PIP</title>
+  <desc id="desc">先检验观测 Z 与参考 LD 的一致性；在失配输入上，高后验概率也可能来自错误模型。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SuSiE-RSS｜LD 失配如何产生虚假高 PIP</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先检验观测 Z 与参考 LD 的一致性；在失配输入上，高后验概率也可能来自错误模型</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="668" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="668" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">kriging_rss｜条件预测与观察对比</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">由其他位点的 Z 与参考 LD 预测当前位点；散点为示意</text>
+  <rect x="812" y="162" width="740" height="668" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="668" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">强正 LD 与相反 Z｜反向效应可相互抵消</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">假设两位点都是代理，参考相关 r = +0.95</text>
+  <text id="t9" x="160" y="319" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">观测 Z</text>
+  <line x1="160" y1="654.6153846153846" x2="687" y2="654.6153846153846" stroke="#DFE7EC" stroke-width="1.5" id="g19" />
+  <text id="t10" x="145" y="660.6153846153846" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-6</text>
+  <line x1="160" y1="580.3076923076923" x2="687" y2="580.3076923076923" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="145" y="586.3076923076923" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-3</text>
+  <line x1="160" y1="506.0" x2="687" y2="506.0" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="145" y="512.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="160" y1="431.6923076923077" x2="687" y2="431.6923076923077" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="145" y="437.6923076923077" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">3</text>
+  <line x1="160" y1="357.38461538461536" x2="687" y2="357.38461538461536" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="145" y="363.38461538461536" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">6</text>
+  <line x1="180.26923076923077" y1="667" x2="180.26923076923077" y2="673" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="180.26923076923077" y="697" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-6</text>
+  <line x1="301.88461538461536" y1="667" x2="301.88461538461536" y2="673" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="301.88461538461536" y="697" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-3</text>
+  <line x1="423.5" y1="667" x2="423.5" y2="673" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="423.5" y="697" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="545.1153846153846" y1="667" x2="545.1153846153846" y2="673" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="545.1153846153846" y="697" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="666.7307692307693" y1="667" x2="666.7307692307693" y2="673" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <text id="t19" x="666.7307692307693" y="697" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="160" y1="345" x2="160" y2="667" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <line x1="160" y1="667" x2="687" y2="667" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t20" x="423.5" y="732" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">期望条件 Z</text>
+  <circle cx="150" cy="274" r="6" fill="#287F80" stroke-width="1.5" id="g42" />
+  <text id="t21" x="166" y="281" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">接近对角线</text>
+  <circle cx="432" cy="274" r="6" fill="#BE6F60" stroke-width="1.5" id="g44" />
+  <text id="t22" x="448" y="281" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">条件残差较大</text>
+  <path d="M 160.000,667.000 L 687.000,345.000" stroke="#596B79" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" id="g46" />
+  <circle cx="200.13307692307694" cy="644.5166613566024" r="4.6" fill="#527DA6" stroke-width="1.5" id="g47" />
+  <circle cx="211.88923076923078" cy="628.8960705842658" r="4.6" fill="#287F80" stroke-width="1.5" id="g48" />
+  <circle cx="223.64538461538461" cy="634.883966970122" r="4.6" fill="#527DA6" stroke-width="1.5" id="g49" />
+  <circle cx="235.40153846153848" cy="618.0060824562206" r="4.6" fill="#287F80" stroke-width="1.5" id="g50" />
+  <circle cx="247.15769230769232" cy="610.9987578923409" r="4.6" fill="#527DA6" stroke-width="1.5" id="g51" />
+  <circle cx="258.9138461538462" cy="613.2685323890395" r="4.6" fill="#287F80" stroke-width="1.5" id="g52" />
+  <circle cx="270.67" cy="592.8960756057155" r="4.6" fill="#527DA6" stroke-width="1.5" id="g53" />
+  <circle cx="282.42615384615385" cy="594.4178087820135" r="4.6" fill="#287F80" stroke-width="1.5" id="g54" />
+  <circle cx="294.1823076923077" cy="588.4403037579524" r="4.6" fill="#527DA6" stroke-width="1.5" id="g55" />
+  <circle cx="305.9384615384615" cy="570.8927203198027" r="4.6" fill="#287F80" stroke-width="1.5" id="g56" />
+  <circle cx="317.6946153846154" cy="576.7727636657885" r="4.6" fill="#527DA6" stroke-width="1.5" id="g57" />
+  <circle cx="329.4507692307692" cy="561.9703518078535" r="4.6" fill="#287F80" stroke-width="1.5" id="g58" />
+  <circle cx="341.2069230769231" cy="552.213601899371" r="4.6" fill="#527DA6" stroke-width="1.5" id="g59" />
+  <circle cx="352.9630769230769" cy="556.1930047310861" r="4.6" fill="#287F80" stroke-width="1.5" id="g60" />
+  <circle cx="364.71923076923076" cy="536.2163484093376" r="4.6" fill="#527DA6" stroke-width="1.5" id="g61" />
+  <circle cx="376.4753846153846" cy="535.4835594886257" r="4.6" fill="#287F80" stroke-width="1.5" id="g62" />
+  <circle cx="388.23153846153843" cy="532.2140276116586" r="4.6" fill="#527DA6" stroke-width="1.5" id="g63" />
+  <circle cx="399.9876923076923" cy="513.1929320241111" r="4.6" fill="#287F80" stroke-width="1.5" id="g64" />
+  <circle cx="411.74384615384616" cy="518.3935687770502" r="4.6" fill="#527DA6" stroke-width="1.5" id="g65" />
+  <circle cx="423.5" cy="506.0" r="4.6" fill="#287F80" stroke-width="1.5" id="g66" />
+  <circle cx="435.25615384615384" cy="493.6064312229499" r="4.6" fill="#527DA6" stroke-width="1.5" id="g67" />
+  <circle cx="447.0123076923077" cy="498.8070679758889" r="4.6" fill="#287F80" stroke-width="1.5" id="g68" />
+  <circle cx="458.76846153846157" cy="479.78597238834146" r="4.6" fill="#527DA6" stroke-width="1.5" id="g69" />
+  <circle cx="470.5246153846154" cy="476.5164405113743" r="4.6" fill="#287F80" stroke-width="1.5" id="g70" />
+  <circle cx="482.2807692307693" cy="475.7836515906625" r="4.6" fill="#527DA6" stroke-width="1.5" id="g71" />
+  <circle cx="494.03692307692313" cy="455.80699526891385" r="4.6" fill="#287F80" stroke-width="1.5" id="g72" />
+  <circle cx="505.7930769230769" cy="459.78639810062896" r="4.6" fill="#527DA6" stroke-width="1.5" id="g73" />
+  <circle cx="517.5492307692308" cy="450.02964819214645" r="4.6" fill="#287F80" stroke-width="1.5" id="g74" />
+  <circle cx="529.3053846153846" cy="435.2272363342115" r="4.6" fill="#527DA6" stroke-width="1.5" id="g75" />
+  <circle cx="541.0615384615385" cy="441.1072796801973" r="4.6" fill="#287F80" stroke-width="1.5" id="g76" />
+  <circle cx="552.8176923076924" cy="423.5596962420476" r="4.6" fill="#527DA6" stroke-width="1.5" id="g77" />
+  <circle cx="564.5738461538461" cy="417.5821912179865" r="4.6" fill="#287F80" stroke-width="1.5" id="g78" />
+  <circle cx="576.3299999999999" cy="419.10392439428455" r="4.6" fill="#527DA6" stroke-width="1.5" id="g79" />
+  <circle cx="588.0861538461538" cy="398.7314676109605" r="4.6" fill="#287F80" stroke-width="1.5" id="g80" />
+  <circle cx="599.8423076923077" cy="401.00124210765915" r="4.6" fill="#527DA6" stroke-width="1.5" id="g81" />
+  <circle cx="611.5984615384616" cy="393.9939175437794" r="4.6" fill="#287F80" stroke-width="1.5" id="g82" />
+  <circle cx="623.3546153846154" cy="377.116033029878" r="4.6" fill="#527DA6" stroke-width="1.5" id="g83" />
+  <circle cx="635.1107692307692" cy="383.10392941573417" r="4.6" fill="#287F80" stroke-width="1.5" id="g84" />
+  <circle cx="646.8669230769231" cy="367.4833386433976" r="4.6" fill="#527DA6" stroke-width="1.5" id="g85" />
+  <circle cx="212.7" cy="384.6307692307692" r="7.5" fill="#BE6F60" stroke="white" stroke-width="1.7" id="g86" />
+  <circle cx="297.8307692307692" cy="436.6461538461538" r="7.5" fill="#BE6F60" stroke="white" stroke-width="1.7" id="g87" />
+  <circle cx="573.4923076923077" cy="590.2153846153847" r="7.5" fill="#BE6F60" stroke="white" stroke-width="1.7" id="g88" />
+  <circle cx="642.4076923076923" cy="629.8461538461538" r="7.5" fill="#BE6F60" stroke="white" stroke-width="1.7" id="g89" />
+  <text id="t23" x="86" y="776" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">estimate_s_rss：s ≈ 0 与整体一致相容</text>
+  <text id="t24" x="86" y="805" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">例如 s &gt; 0.1 时排查整体失配；离群点也须单独核查</text>
+  <rect x="850" y="268" width="664" height="94" rx="13" fill="#EAF0F6" id="g92" />
+  <text id="t25" x="872" y="304" fill="#527DA6" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">观测 Z = (+6, −6)ᵀ</text>
+  <text id="t26" x="872" y="336" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">强正 LD 下，仅一个效应通常会让两个边际 Z 同向</text>
+  <line x1="1182" y1="373" x2="1182" y2="400" stroke="#596B79" stroke-width="2" marker-end="url(#arrow)" id="g95" />
+  <rect x="850" y="416" width="664" height="96" rx="13" fill="#F8EDE9" id="g96" />
+  <text id="t27" x="872" y="452" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按参考 R 拆解：R θ = Z</text>
+  <text id="t28" x="872" y="484" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">θ = R⁻¹ Z = (+120, −120)ᵀ，两分量在边际上抵消</text>
+  <line x1="902" y1="589" x2="1462" y2="589" stroke="#DFE7EC" stroke-width="1.5" id="g99" />
+  <line x1="1182" y1="589" x2="948.0" y2="589" stroke="#527DA6" stroke-width="14" id="g100" />
+  <text id="t29" x="1065.0" y="569" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">位点 2 · 负向</text>
+  <text id="t30" x="1065.0" y="632" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PIP &gt; 0.99</text>
+  <line x1="1182" y1="589" x2="1416.0" y2="589" stroke="#BE6F60" stroke-width="14" id="g103" />
+  <text id="t31" x="1299.0" y="569" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">位点 1 · 正向</text>
+  <text id="t32" x="1299.0" y="632" fill="#BE6F60" font-size="22" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PIP &gt; 0.99</text>
+  <circle cx="1182" cy="589" r="5.5" fill="white" stroke="#596B79" stroke-width="2" id="g106" />
+  <rect x="850" y="675" width="664" height="126" rx="13" fill="#F8EDE9" id="g107" />
+  <text id="t33" x="872" y="711" fill="#BE6F60" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">虚假高 PIP 对｜可能出现的失配结果</text>
+  <text id="t34" x="872" y="743" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">上方 PIP 为情景示意；θ 是代数解，使用 Z 的尺度</text>
+  <text id="t35" x="872" y="775" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核对效应等位与有符号 LD，优先使用样本内 LD 重拟合</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g111" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">离群点可能来自等位方向错配或跨祖源 LD 差异；全局 s 与逐位点诊断应结合解读。</text>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;paste&quot;:{&quot;method&quot;:&quot;Fused Gromov-Wasserstein OT&quot;,&quot;default_alpha&quot;:0.1,&quot;balanced_assumption_flaw&quot;:true},&quot;paste2&quot;:{&quot;method&quot;:&quot;Partial FGW OT&quot;,&quot;handles_missing_tissue_regions&quot;:true},&quot;stitch3d&quot;:{&quot;requires_slice_dist_micron&quot;:true,&quot;inter_slice_gap_interpolated&quot;:true}}">
+  <title id="title">连续组织切片二维配准与三维重建：PASTE、PASTE2 与 STitch3D</title>
+  <desc id="desc">全量平衡最优传输面对缺损切片会被迫硬拉错配；部分传输 PASTE2 与按实距三维连图突破局限。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">连续组织切片二维配准与三维重建：PASTE、PASTE2 与 STitch3D</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全量平衡最优传输面对缺损切片会被迫硬拉错配；部分传输 PASTE2 与按实距三维连图突破局限</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PASTE（α 权重 FGW）vs PASTE2 部分匹配对比</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">目标函数：(1−α) · 表达 KL 散度 + α · 内部几何结构保距</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">连续串联与 STitch3D 三维物理间隔还原</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">显式传入真实 slice_dist_micron 跨层构建邻域与参考映射</text>
+  <rect x="78" y="266" width="678" height="146" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PASTE（Zeira 等, 2022）：FGW 最优传输耦合阵 π</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">以默认 α = 0.1 等权重兼顾“分子转录相似性 (1−α)”与“片内几何距离保距 (</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">α)”；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">支持 pairwise_align 刚性叠置与 center_align 多复本降噪融合中心片。</text>
+  <rect x="78" y="432" width="678" height="182" rx="12" fill="#F7ECE8" id="g23" />
+  <text id="t13" x="98" y="464" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">初代 PASTE 最大陷阱：全量平衡运输强制满配</text>
+  <text id="t14" x="98" y="492" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若第 2 张连续切片因制片撕裂缺损了右下角 20% 区域或略微缩放，</text>
+  <text id="t15" x="98" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Balanced OT 的边缘边际和约束会强迫第 1 片的边缘硬贴错配到残片上！</text>
+  <rect x="78" y="634" width="678" height="180" rx="12" fill="#E8F3F0" id="g27" />
+  <text id="t16" x="98" y="666" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PASTE2 升级（Liu 等, 2023）：Partial FGW 部分对齐</text>
+  <text id="t17" x="98" y="694" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">引入可覆盖比例 s ∈ (0, 1]，主动把未在另一切片出现的缺损区域留空不配，</text>
+  <text id="t18" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅对真实共享组织结构块计算旋转平移对齐与点耦合转移。</text>
+  <rect x="842" y="266" width="678" height="190" rx="12" fill="#E8F3F0" id="g31" />
+  <text id="t19" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">STitch3D（Wang 等, 2023）：三维空间图联合参考解析</text>
+  <text id="t20" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Step 1：对齐全部连续切片二维平面坐标 (align_spots)；</text>
+  <text id="t21" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Step 2：依照真实物理间距 slice_dist_micron 建跨切面三维图邻接阵；</text>
+  <text id="t22" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Step 3：协同单细胞参考表达联合推算全器官三维连续结构域。</text>
+  <rect x="842" y="474" width="678" height="166" rx="12" fill="#F6F0E3" id="g36" />
+  <text id="t23" x="862" y="506" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">连续堆叠漂移、镜像翻转与跳片间距失真</text>
+  <text id="t24" x="862" y="534" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 超过 5 片连续 pairwise_align 易累积角漂移，对称器官可能镜像翻转 180°；</text>
+  <text id="t25" x="862" y="560" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 若丢片跳切而未倍增 slice_dist_micron，三维 z 轴耦合比例将严重畸变。</text>
+  <rect x="842" y="658" width="678" height="156" rx="12" fill="#F4F7F8" id="g40" />
+  <text id="t26" x="862" y="690" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">切片空隙与大形变边界声明</text>
+  <text id="t27" x="862" y="718" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">切片间隙未物理测序层仅能作插值参考；明显非刚性皱折撕裂须先用地标弹性配</text>
+  <text id="t28" x="862" y="744" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">准。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g44" />
+  <text id="t29" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PASTE (Nat Methods 2022)、PASTE2 (2023) 与 STitch3D (Nat Biotechnol 2023) 均适用连续物理组织块而非跨患者对齐。</text>
+</svg>

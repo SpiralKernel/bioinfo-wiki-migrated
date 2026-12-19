@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;models&quot;:[{&quot;name&quot;:&quot;totalVI&quot;,&quot;paired_required&quot;:true,&quot;rna_dist&quot;:&quot;NB&quot;,&quot;adt_dist&quot;:&quot;two-component NB mixture (foreground + ambient background)&quot;},{&quot;name&quot;:&quot;MultiVI&quot;,&quot;paired_and_unpaired_mixed&quot;:true,&quot;rna_dist&quot;:&quot;NB&quot;,&quot;atac_dist&quot;:&quot;Bernoulli&quot;},{&quot;name&quot;:&quot;GLUE&quot;,&quot;unpaired_only_capable&quot;:true,&quot;alignment_mechanism&quot;:&quot;feature guidance graph autoencoder&quot;}]}">
+  <title id="title">单细胞多组学联合潜变量体系：totalVI、MultiVI 与 GLUE</title>
+  <desc id="desc">按是否同时测到配对双模态及是否存在游离抗体背景，选择匹配的生成式概率潜空间模型。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单细胞多组学联合潜变量体系：totalVI、MultiVI 与 GLUE</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按是否同时测到配对双模态及是否存在游离抗体背景，选择匹配的生成式概率潜空间模型</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="484" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="484" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">totalVI（CITE-seq 去噪融合）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Gayoso 等, Nat Methods 2021</text>
+  <rect x="70" y="266" width="440" height="126" rx="12" fill="#EBF1F7" id="g12" />
+  <text id="t6" x="90" y="298" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">适用对象</text>
+  <text id="t7" x="90" y="326" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同细胞双测 RNA + ADT 表面蛋白</text>
+  <rect x="70" y="406" width="440" height="126" rx="12" fill="#EBF1F7" id="g15" />
+  <text id="t8" x="90" y="438" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RNA 生成分支</text>
+  <text id="t9" x="90" y="466" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">标准负二项（NB）分布</text>
+  <rect x="70" y="546" width="440" height="126" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t10" x="90" y="578" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ADT 双组分混合</text>
+  <text id="t11" x="90" y="606" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分离“环境游离抗体背景”与“表面真实结合前景”</text>
+  <rect x="70" y="686" width="440" height="126" rx="12" fill="#F7ECE8" id="g21" />
+  <text id="t12" x="90" y="718" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">工程关键</text>
+  <text id="t13" x="90" y="746" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">传未做 CLR 的原生 protein_counts 与 batch_key</text>
+  <rect x="558" y="162" width="484" height="678" rx="19" fill="#ECF1F3" id="g24" />
+  <rect x="558" y="158" width="484" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g25" />
+  <rect x="580" y="180" width="34" height="34" rx="9" fill="#25384B" id="g26" />
+  <text id="t14" x="597" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t15" x="630" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MultiVI（混合配对+单模态）</text>
+  <text id="t16" x="582" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Ashuach 等, Nat Methods 2023</text>
+  <rect x="580" y="266" width="440" height="126" rx="12" fill="#E8F3F0" id="g30" />
+  <text id="t17" x="600" y="298" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">适用对象</text>
+  <text id="t18" x="600" y="326" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10x Multiome + 独立 scRNA/scATAC 混合</text>
+  <rect x="580" y="406" width="440" height="126" rx="12" fill="#E8F3F0" id="g33" />
+  <text id="t19" x="600" y="438" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">双独立编码器</text>
+  <text id="t20" x="600" y="466" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RNA (NB) 编码 + ATAC 峰 (Bernoulli) 编码</text>
+  <rect x="580" y="546" width="440" height="126" rx="12" fill="#E8F3F0" id="g36" />
+  <text id="t21" x="600" y="578" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨模态桥接约束</text>
+  <text id="t22" x="600" y="606" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">双模态细胞惩罚两分支潜后验对称 KL 距离对齐</text>
+  <rect x="580" y="686" width="440" height="126" rx="12" fill="#F7ECE8" id="g39" />
+  <text id="t23" x="600" y="718" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">工程关键</text>
+  <text id="t24" x="600" y="746" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单模态借配对桥接平滑投影入联合隐空间</text>
+  <rect x="1068" y="162" width="484" height="678" rx="19" fill="#ECF1F3" id="g42" />
+  <rect x="1068" y="158" width="484" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g43" />
+  <rect x="1090" y="180" width="34" height="34" rx="9" fill="#25384B" id="g44" />
+  <text id="t25" x="1107" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">C</text>
+  <text id="t26" x="1140" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GLUE（完全无配对跨组学）</text>
+  <text id="t27" x="1092" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Cao &amp; Gao, Nat Biotechnol 2022</text>
+  <rect x="1090" y="266" width="440" height="126" rx="12" fill="#F6F0E3" id="g48" />
+  <text id="t28" x="1110" y="298" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">适用对象</text>
+  <text id="t29" x="1110" y="326" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">完全各自独立采集的 scRNA-seq + scATAC-seq</text>
+  <rect x="1090" y="406" width="440" height="126" rx="12" fill="#F6F0E3" id="g51" />
+  <text id="t30" x="1110" y="438" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">特征先验引导图</text>
+  <text id="t31" x="1110" y="466" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依基因坐标重叠与调控窗口构建双部 Guidance 图</text>
+  <rect x="1090" y="546" width="440" height="126" rx="12" fill="#F6F0E3" id="g54" />
+  <text id="t32" x="1110" y="578" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">双自编码解码重构</text>
+  <text id="t33" x="1110" y="606" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">细胞嵌入 U × 图关联特征嵌入 V 内积还原矩阵</text>
+  <rect x="1090" y="686" width="440" height="126" rx="12" fill="#F7ECE8" id="g57" />
+  <text id="t34" x="1110" y="718" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">工程关键</text>
+  <text id="t35" x="1110" y="746" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必先跑 check_graph 核对基因组版本与连通度</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">totalVI 输出 get_protein_foreground_probability() 剥离非特异吸附；GLUE 支持无配对同时推算 Peak-Gene 调控余弦分。</text>
+</svg>
