@@ -23,6 +23,9 @@ const persist=(key,value)=>{try{localStorage.setItem('bio.coast.'+key,JSON.strin
 const stored=(key,def)=>{try{return JSON.parse(localStorage.getItem('bio.coast.'+key))??def}catch{return def}};
 const memory={saved:stored('saved',[]),recent:stored('recent',[]),sizes:stored('sizes',17),view:stored('view','grid'),position:stored('position',{})};
 const pages={},pending={},assets={};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const settle='cubic-bezier(.2,.8,.2,1)';
+const canMove=()=>!reduced.matches && !!Element.prototype.animate;
 let current=null,route='',section='',serial=0,index=null,toastTimer,scrollTimer,zoom=1,activeSlide=0,slides=[],selectedSearch=0;
 function toast(text){
   const t=$('#toast');t.textContent=text;t.classList.add('show');clearTimeout(toastTimer);
@@ -38,8 +41,9 @@ function getPage(id){
   return pending[id]??=loadScript('pages/'+id+'.js').then(()=>pages[id])
 }
 function nav(){
+  const from=$('nav .nav-mark')?.getBoundingClientRect();
   const onTerms=route==='terms'||current?.group==='terms', onImages=route==='images';
-  const navlink=(url,title,active)=>`<a href="#${url}" ${active?'aria-current="page"':''}>${title}</a>`;
+  const navlink=(url,title,active)=>`<a href="#${url}" ${active?'aria-current="page"':''}>${active?'<span aria-hidden="true" class="nav-mark"></span>':''}${title}</a>`;
   header.innerHTML=`<div class="frame top">
   <a href="#home" class="brand"><img width="40" height="40" src="mark.svg" alt="">BioWiki<span>.</span></a>
   <nav>${navlink('home','专题',!onTerms&&!onImages&&!['saved','recent'].includes(route))}${navlink('terms','关键词库',onTerms)}${navlink('images','插图库',onImages)}</nav>
@@ -47,6 +51,14 @@ function nav(){
   <a href="#recent" aria-label="阅读记录" title="阅读记录" class="${route==='recent'?'selected':''}">${ic('clock-3')}<span>阅读记录</span></a>
   <a href="#saved" aria-label="我的收藏" title="我的收藏" class="${route==='saved'?'selected':''}">${ic('bookmark')}<span>我的收藏</span></a></div>
   </div><div id="progress"></div>`;
+  const mark=$('nav .nav-mark');
+  if(from && mark && canMove()){
+    const to=mark.getBoundingClientRect();
+    if(to.width && from.x!==to.x)mark.animate([
+      {transform:`translateX(${from.x-to.x}px) scaleX(${from.width/to.width})`},
+      {transform:'none'}
+    ],{duration:300,easing:settle})
+  }
 }
 const captions=[
  '数据格式 · 实验设计 · 统计基础','测序原理 · FASTQ · 变异检测','群体结构 · LD · 选择扫描',
@@ -76,16 +88,34 @@ function home(){
     <button class="search-trigger" data-act="search">${ic('search')}<span>搜索文章、关键词或插图</span><kbd>${/Mac/.test(navigator.platform)?'⌘':'Ctrl'} K</kbd></button>
     </div></section>
     <section id="topics"><div class="sectionbar"><h2>专题目录</h2>
-    <div class="switch">${button('grid','grid-2x2','网格视图')}${button('list','list','列表视图')}</div></div>
+    <div class="switch" role="group" aria-label="专题视图">${button('grid','grid-2x2','网格视图')}${button('list','list','列表视图')}</div></div>
     <div class="cards">${cards()}</div></section></div>`;
-  view(memory.view);Prints.draw(main)
+  view(memory.view,false);Prints.draw(main)
 }
-function view(v){
+// Keep the switch responsive even if the previous layout is still leaving.
+let leaving;
+async function view(v,animate=true){
+  if(animate && memory.view===v)return;
+  const cards=$('.cards'),list=v==='list',control=$('.switch');
   memory.view=v;persist('view',v);
-  $('.cards').classList.toggle('rows',v==='list');
-  $$('.switch button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.act===v)))
+  control.dataset.view=v;
+  $$('button',control).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.act===v)));
+  leaving?.cancel();
+  if(!animate || !canMove()){cards.classList.toggle('rows',list);return}
+  if(cards.classList.contains('rows')===list)return;
+  const exit=leaving=cards.animate([{opacity:1},{opacity:0,translate:'0 4px'}],
+    {duration:85,easing:'ease-in',fill:'forwards'});
+  try{await exit.finished}catch{return}
+  exit.cancel();leaving=null;
+  if(!cards.isConnected)return;
+  cards.classList.toggle('rows',list);
+  const visible=$$('.topic-card',cards).filter(card=>card.getBoundingClientRect().top<innerHeight+60);
+  visible.forEach((card,i)=>card.animate([
+    {opacity:0,translate:list?'14px 0':'0 14px'},
+    {opacity:1,translate:'0 0'}
+  ],{duration:260,delay:Math.min(i,6)*16,easing:settle,fill:'backwards'}))
 }
-function crumb(title,url='#home'){return `<a href="${url}" class="back">${ic('arrow-left')}${safe(title)}</a>`}
+function crumb(title,url='#home'){return `<a href="${url}" class="back">${ic('arrow-left')}<span>${safe(title)}</span></a>`}
 function saveBtn(i){
  const active=memory.saved.includes(i.id);
  return button('save','bookmark',active?'取消收藏':'收藏',`data-id="${i.id}" aria-pressed="${active}" class="save"`)
@@ -294,7 +324,11 @@ function quick(id){
 function switchSave(id){
  const active=memory.saved.includes(id);
  memory.saved=active?memory.saved.filter(v=>v!==id):[id,...memory.saved];persist('saved',memory.saved);
- $$('.save').filter(b=>b.dataset.id===id).forEach(b=>b.outerHTML=saveBtn(byId.get(id)));
+ for(const b of $$('.save').filter(b=>b.dataset.id===id)){
+   b.setAttribute('aria-pressed',String(!active));
+   b.setAttribute('aria-label',b.title=active?'收藏':'取消收藏');
+   if(canMove())$('svg',b).animate([{scale:'.82'},{scale:'1.19',offset:.45},{scale:'1'}],{duration:260,easing:settle})
+ }
  if(route==='saved')historyPage('saved');
  toast(active?'已取消收藏':'已加入收藏')
 }
@@ -318,6 +352,22 @@ const actions={
  },
  size:b=>{memory.sizes=Number(b.textContent);persist('sizes',memory.sizes);$('.prose').style.fontSize=memory.sizes+'px';close()}
 };
+// Use a clipped layer so touch feedback never alters the button label or icon.
+document.addEventListener('pointerdown',e=>{
+ if(e.button!==0 || !e.isPrimary || !canMove())return;
+ const host=e.target.closest('.back,.switch button,.search-trigger,.topic-card,.save,.readtools button,.suggest button');
+ if(!host)return;
+ const box=host.getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top;
+ const r=Math.hypot(Math.max(x,box.width-x),Math.max(y,box.height-y));
+ const wave=document.createElement('span');
+ wave.className='wave';wave.setAttribute('aria-hidden','true');
+ wave.style.cssText=`left:${x-r}px;top:${y-r}px;width:${r*2}px;height:${r*2}px`;
+ host.append(wave);
+ const effect=wave.animate([{transform:'scale(.06)',opacity:.14},{opacity:.08,offset:.5},{transform:'scale(1)',opacity:0}],
+   {duration:420,easing:'cubic-bezier(.25,.55,.35,1)'});
+ effect.onfinish=effect.oncancel=()=>wave.remove()
+},{passive:true});
+let returningTo='';
 document.addEventListener('click',async e=>{
  const el=e.target.closest('button,a');
  if(!el)return;
@@ -330,6 +380,7 @@ document.addEventListener('click',async e=>{
    e.preventDefault();quick(el.dataset.term);return
  }
  if(el.tagName==='A'&&el.hash&&el.getAttribute('href').startsWith('#')){
+   if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey) returningTo=el.matches('.back')?el.hash:'';
    if(popup.open)close();
    if(el.hash===location.hash){e.preventDefault();jump()}
  }
@@ -358,13 +409,16 @@ let lastHash='';
 async function render(e){
  const run=++serial;
  if(popup.open)close();
- const old=current,hash=location.hash;
+ const old=current,hash=location.hash,previous=lastHash;
+ const returning=returningTo===hash && !!hash;returningTo='';
  let [kind,key,sec]=hash.slice(1).split('/');
  if(!kind||kind==='topics')kind='home';
  if(kind!==route&&(!positions.has(hash)||!e?.state?.bioEntry))filtersByRoute.delete(kind);
  const revisiting=Boolean(e?.state?.bioEntry);
  if(!revisiting)history.replaceState({bioEntry:true},'');
- if(lastHash)positions.set(lastHash,scrollY);lastHash=hash||'#home';
+ if(lastHash)positions.set(lastHash,scrollY);
+ if(lastHash==='#topics')positions.set('#home',scrollY);
+ lastHash=hash||'#home';
  current=kind==='read'?byId.get(key):null;section=sec||'';
  if(old&&old===current&&$('.prose')){
    if(revisiting&&positions.has(hash))scrollTo(0,positions.get(hash));else jump();
@@ -382,7 +436,20 @@ async function render(e){
    else throw Error('页面不存在');
    if(run!==serial)return;
    document.title=(title||'生物信息学')+' · BioWiki';
-   if(revisiting&&positions.has(hash||'#home')&&!section)scrollTo(0,positions.get(hash||'#home'))
+   if((revisiting||returning)&&positions.has(lastHash)&&!section)scrollTo(0,positions.get(lastHash));
+   if(previous && !section && canMove()){
+     const back=returning||revisiting;
+     const panel=$('.frame',main);
+     panel?.animate([{opacity:.55,translate:back?'-8px 0':'0 10px'},{opacity:1,translate:'0 0'}],
+       {duration:230,easing:settle});
+     if(back){
+       const origin=$$('.topic-card,.row>a').find(a=>a.hash===previous);
+       if(origin){
+         const bg=getComputedStyle(origin).backgroundColor;
+         origin.animate([{backgroundColor:'#e5e9ec'},{backgroundColor:bg}],{duration:650,easing:'ease-out'})
+       }
+     }
+   }
  }catch(err){
    console.error(err);main.innerHTML='<div class="empty">页面加载失败。<a href="#home">返回专题目录</a></div>'
  }
