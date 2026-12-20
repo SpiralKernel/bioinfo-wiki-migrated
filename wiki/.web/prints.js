@@ -270,9 +270,15 @@ function plate(el,id){
     }
   }
 }
+// The coast is deterministic and expensive to redraw on every return to the grid.
+let cover;
 function draw(root){
   const hero=root.querySelector('[data-coast]');
-  if(hero)coast(hero);
+  if(hero){
+    if(!cover){cover=document.createElement('canvas');coast(cover)}
+    hero.width=cover.width;hero.height=cover.height;
+    hero.getContext('2d').drawImage(cover,0,0)
+  }
   root.querySelectorAll('canvas[data-plate]').forEach(el=>plate(el,el.dataset.plate));
 }
 return {draw}
