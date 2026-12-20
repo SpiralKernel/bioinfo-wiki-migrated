@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;ivar_ref&quot;:&quot;Grubaugh et al., Genome Biol 2019&quot;,&quot;ivar_min_frequency&quot;:0.03,&quot;noise_floor_pct&quot;:[1,2],&quot;recommended_min_depth_x&quot;:[100,400]}">
+  <title id="title">病毒准种连续频率谱与 iVar（Grubaugh 2019）3% iSNV 检验安全防线</title>
+  <desc id="desc">RNA 病毒因 RdRp 缺校对在单宿主体内以 0.5%–99% 连续亚群体共舞；Grubaugh 等通过控制实验定标 iVar 最小频率 3% (0.03) 隔绝 &lt;1–2% 测序假象。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">病毒准种连续频率谱与 iVar（Grubaugh 2019）3% iSNV 检验安全防线</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RNA 病毒因 RdRp 缺校对在单宿主体内以 0.5%–99% 连续亚群体共舞；Grubaugh 等通过控制实验定标 iVar 最小频率 3% (0.03) 隔绝 &lt;1–2% 测序假象</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何二倍体人类软件（0/50/100%）看准种彻底失灵？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单病人咽拭子内包含高频、亚频乃至 1% 以下微突变云团</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">iVar（Grubaugh 2019）iSNV 3% (0.03) 分水岭</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">配合高深度与 Phred ≥ 20，斩断 RT-PCR 与测序系统错读底噪</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">宿主体内等位频率分布（AF）：背景噪底 vs 真准种与共感染</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对位点数</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="415.5652173913044" x2="628" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">60</text>
+  <line x1="188" y1="365.1304347826087" x2="628" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">120</text>
+  <line x1="188.0" y1="466" x2="188.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="188.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="292.76190476190476" y1="466" x2="292.76190476190476" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="292.76190476190476" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="397.5238095238095" y1="466" x2="397.5238095238095" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="397.5238095238095" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="502.2857142857143" y1="466" x2="502.2857142857143" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="502.2857142857143" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="607.047619047619" y1="466" x2="607.047619047619" y2="472" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="607.047619047619" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">宿主体内突变等位频率 (%)</text>
+  <rect x="214.9047619047619" y="388.6666666666667" width="30" height="77.33333333333331" rx="4" fill="#BE6F60" opacity="0.88" id="g40" />
+  <text id="t20" x="243.9047619047619" y="380.6666666666667" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RT/测序错(&lt;1–2%)</text>
+  <rect x="311.2857142857143" y="435.7391304347826" width="30" height="30.260869565217376" rx="4" fill="#287F80" opacity="0.88" id="g42" />
+  <text id="t21" x="326.2857142857143" y="427.7391304347826" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真 iSNV (3%+)</text>
+  <rect x="424.42857142857144" y="442.463768115942" width="30" height="23.536231884057997" rx="4" fill="#795B25" opacity="0.88" id="g44" />
+  <text id="t22" x="439.42857142857144" y="434.463768115942" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">共感染/亚频</text>
+  <rect x="558.5238095238095" y="397.07246376811594" width="30" height="68.92753623188406" rx="4" fill="#527DA6" opacity="0.88" id="g46" />
+  <text id="t23" x="573.5238095238095" y="389.07246376811594" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">共识主型 (&gt;90%)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g48" />
+  <text id="t24" x="98" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么 &lt; 1%–2% 极其危险？三层实验化学噪音叠加</text>
+  <text id="t25" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 逆转录酶（RT）把 RNA 变成 cDNA 时天然引入约 10⁻⁴–10⁻⁵ 碱基错配；</text>
+  <text id="t26" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 随后经历 35–40 轮多重 PCR 扩增进一步产生酶错位滑脱；</text>
+  <text id="t27" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 再叠加二代测序约 0.1%–0.5% 碱基错读率，使 &lt;2% 频段充斥海量伪突变！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g53" />
+  <text id="t28" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Grubaugh 等（Genome Biology 2019）iVar 定标基准</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 利用人工已知比例病毒 RNA 混合对照测试表明：在保证充分模板输入量与</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  高测序深度（常见要求 ≥ 100×–400×）及碱基 Phred Q ≥ 20 时；</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 将 iVar variants 默认 min-frequency 设为 0.03（3%）可实现极低</text>
+  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  假阳性率同时稳健捕获早期宿主体内自适应微变异！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g59" />
+  <text id="t33" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">小心低拷贝数样本的“分母陷阱”</text>
+  <text id="t34" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若入库拭子本身 Ct &gt; 30（实际上管子里面总共只有 20 根真实病毒 RNA 分子</text>
+  <text id="t35" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！），</text>
+  <text id="t36" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  哪怕只错 1 根在测序仪面前也会变成看似“高达 5%–10%”的荒诞伪频率；</text>
+  <text id="t37" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 严守原则：报告定量 iSNV 频率建议限入 Ct ≤ 25（或 ≥ 1,000 copies/μL）</text>
+  <text id="t38" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高载样！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Grubaugh et al., Genome Biol 2019 (iVar min-frequency 0.03 threshold vs &lt;1-2% RT-PCR noise floor).</text>
+</svg>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;mageck_ref&quot;:&quot;Li et al., Genome Biology 2014&quot;,&quot;norm_methods&quot;:[&quot;median&quot;,&quot;control&quot;],&quot;rra_alpha_cutoff&quot;:0.25}">
+  <title id="title">MAGeCK（Li et al., Genome Biol 2014）：中位数归一、NB平滑方差与 α-RRA 排序</title>
+  <desc id="desc">正向药物筛选少见耐药超级峰会扯垮总RPM归一；MAGeCK借中位数比例缩放、负二项均值方差平滑与α-RRA(p&lt;=0.25截断)防止单条脱靶假高排名。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAGeCK（Li et al., Genome Biol 2014）：中位数归一、NB平滑方差与 α-RRA 排序</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">正向药物筛选少见耐药超级峰会扯垮总RPM归一；MAGeCK借中位数比例缩放、负二项均值方差平滑与α-RRA(p&lt;=0.25截断)防止单条脱靶假高排名</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何不能用简单 Total-sum RPM 标准化阳性药筛文库？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">极少 3 个耐药克隆占领 70% 总深度，会把所有中性基因人为拉塌成假枯竭！</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAGeCK α-RRA（Li 2014）：平滑负二项检验 + 一致性截断投票</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅前 α (p≤0.25) 显著向导参与投票，单个奇葩脱靶向导独飞绝不放过！</text>
+  <rect x="78" y="266" width="678" height="252" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAGeCK 标准流水线三大核心算法步骤（Genome Biol 2014）</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 中位数比例缩放（Median Ratio Normalization，与 DESeq 同源，抗少数超高富集峰扭</text>
+  <text id="t11" x="98" y="355" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">曲）；</text>
+  <text id="t12" x="98" y="384" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 负二项均值–方差平滑回归：全库共借信息 $\log(\sigma^2)$ vs $\log(\mu)$ 估算各</text>
+  <text id="t13" x="98" y="413" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">向导离散度与 $p$ 值；</text>
+  <text id="t14" x="98" y="442" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. $\alpha$-RRA（Modified Robust Rank Aggregation）：对全库各向导按 $p$ 值排名</text>
+  <text id="t15" x="98" y="471" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">并设阈值 $\alpha$（仅</text>
+  <text id="t16" x="98" y="500" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   保留显著 $p \le 0.25$ 截断内向导计算位置富集分 $\rho$）置换定基因级 FDR。</text>
+  <rect x="78" y="538" width="678" height="258" rx="12" fill="#F7ECE8" id="g27" />
+  <text id="t17" x="98" y="570" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">α-RRA 是如何封杀“单条超级离群假阳性 sgRNA”的？</text>
+  <text id="t18" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 设想某废基因 `Gene_Fake` 的 4 条 sgRNA 分别排在第 `1`、`35,000`、`42,</text>
+  <text id="t19" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">000`、`60,000` 名；</text>
+  <text id="t20" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若只凭均值 log2FC 会被第 1 名脱靶爆款拖入前排；而 α-RRA 计算全部合格位</text>
+  <text id="t21" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">点聚集概率</text>
+  <text id="t22" x="98" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  时发现只有孤孤单单 1 条过了截断线，剩余 3 条沉底，其置换汇总 `FDR` 立刻</text>
+  <text id="t23" x="98" y="728" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跌出显著区！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g35" />
+  <text id="t24" x="862" y="298" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两类真伪靶点的 4 条独立 sgRNA 排名分布对比（总库 80,000 条）</text>
+  <text id="t25" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">进前 10% 显著窗 sgRNA 比例 %</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t26" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="417.6666666666667" x2="1382" y2="417.6666666666667" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t27" x="947" y="423.6666666666667" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">45</text>
+  <line x1="962" y1="363.96296296296293" x2="1382" y2="363.96296296296293" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
+  <text id="t28" x="947" y="369.96296296296293" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">95</text>
+  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t29" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t30" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t31" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <text id="t32" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">基因内部多向导一致性测试</text>
+  <rect x="1045.6" y="385.44444444444446" width="68" height="80.55555555555554" rx="4" fill="#287F80" opacity="0.88" id="g53" />
+  <text id="t33" x="1079.6" y="377.44444444444446" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真靶点 Gene_True (3/4 一致!)</text>
+  <rect x="1213.6" y="439.14814814814815" width="68" height="26.851851851851848" rx="4" fill="#BE6F60" opacity="0.88" id="g55" />
+  <text id="t34" x="1247.6" y="431.14814814814815" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">脱靶伪阳 Gene_Fake (仅1/4孤线)</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g57" />
+  <text id="t35" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操调参经验提醒</text>
+  <text id="t36" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当阳性筛选存活极严苛导致全库大半向导消失（Zero-inflated）时，使用</text>
+  <text id="t37" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">`--norm-method control`</text>
+  <text id="t38" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  强制专拿内置 1,000 条 NTC 阴性对照计算缩放因子，精准锁定稳健零尺度！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Li et al., Genome Biology 2014 (MAGeCK median normalization, NB mean-variance smoothing &amp; alpha-RRA).</text>
+</svg>

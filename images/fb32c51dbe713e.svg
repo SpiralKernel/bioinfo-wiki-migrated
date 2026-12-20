@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;sloppy_ref&quot;:&quot;Gutenkunst et al., PLoS Comput Biol 2007&quot;,&quot;matrix&quot;:&quot;Fisher Information Matrix (FIM)&quot;,&quot;eigenvalue_decades_span&quot;:[6,12]}">
+  <title id="title">Sloppy 参数敏感谱（Gutenkunst 2007）：FIM 特征值均匀横跨 10⁶–10¹²+ 数量级</title>
+  <desc id="desc">几乎全部系统生物学模型具有普适 Sloppy 性：FIM 特征值横跨 6–12+ 个数量级；仅少数 Stiff 刚性组合精准定死即可令对外预测极为精确稳健。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Sloppy 参数敏感谱（Gutenkunst 2007）：FIM 特征值均匀横跨 10⁶–10¹²+ 数量级</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">几乎全部系统生物学模型具有普适 Sloppy 性：FIM 特征值横跨 6–12+ 个数量级；仅少数 Stiff 刚性组合精准定死即可令对外预测极为精确稳健</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何逐一精测全部单速率常数常徒劳无功？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">FIM 特征值跨数十数量级散落，多数单参数处于几乎无限松弛方向</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">少即是多：只要锁死极少数“刚性 Stiff 组合轴”</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即使单个参数误差高达万倍，集体拟合外推系统动态仍无比准确！</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">费雪信息矩阵（FIM）特征值典型对数分布（跨十余数量级！）</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">特征值 log10(λ)</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-12</text>
+  <line x1="188" y1="414.44444444444446" x2="628" y2="414.44444444444446" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="420.44444444444446" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-6</text>
+  <line x1="188" y1="362.8888888888889" x2="628" y2="362.8888888888889" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="368.8888888888889" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="243.0" y1="466" x2="243.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="243.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="353.0" y1="466" x2="353.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="353.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="463.0" y1="466" x2="463.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="463.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">5</text>
+  <line x1="573.0" y1="466" x2="573.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="573.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">7</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">FIM 特征向量编号排序 (由刚到柔)</text>
+  <line x1="225.0" y1="364.6074074074074" x2="261.0" y2="364.6074074074074" stroke="#BE6F60" stroke-width="5" id="g38" />
+  <line x1="280.0" y1="376.63703703703703" x2="316.0" y2="376.63703703703703" stroke="#BE6F60" stroke-width="5" id="g39" />
+  <line x1="335.0" y1="392.10370370370373" x2="371.0" y2="392.10370370370373" stroke="#287F80" stroke-width="5" id="g40" />
+  <line x1="390.0" y1="407.57037037037037" x2="426.0" y2="407.57037037037037" stroke="#287F80" stroke-width="5" id="g41" />
+  <line x1="445.0" y1="423.89629629629627" x2="481.0" y2="423.89629629629627" stroke="#596B79" stroke-width="5" id="g42" />
+  <line x1="500.0" y1="440.22222222222223" x2="536.0" y2="440.22222222222223" stroke="#596B79" stroke-width="5" id="g43" />
+  <line x1="555.0" y1="455.68888888888887" x2="591.0" y2="455.68888888888887" stroke="#596B79" stroke-width="5" id="g44" />
+  <text id="t19" x="287.0" y="358.5925925925926" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">少数 Stiff 刚性方向 (数据锁死!)</text>
+  <text id="t20" x="496.0" y="398.97777777777776" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">大片 Sloppy 松弛方向 (差千倍无关大局)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g47" />
+  <text id="t21" x="98" y="604" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">算术实例直觉：为什么快反应组合 k_on / k_off 往往极度 Sloppy？</text>
+  <text id="t22" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当酶与底物结合快得多于后续催化，观测数据实际真正敏感的只是解离平衡常</text>
+  <text id="t23" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">数</text>
+  <text id="t24" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  K_d = k_off / k_on 这一个刚性比值组合；只要保持比值恒定，哪怕把单独的</text>
+  <text id="t25" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  k_on 与 k_off 同时扩大 10,000 倍，观测浓度轨迹几乎连像素级的波动都没有</text>
+  <text id="t26" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g54" />
+  <text id="t27" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Gutenkunst et al. (PLoS Comput Biol 2007) 核心革命性结论</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 作者对近 20 个涵括细胞周期、昼夜节律及 EGF 信号网的著名动力学模型做全</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">盘审计，</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  发现 100% 全表现出上述“没有清晰分界线的连续均匀对数跨度谱（</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Sloppiness）”；</text>
+  <text id="t32" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 这并非研究者代码写得差，而是复杂高维参数生物网络不可回避的普适几何性</text>
+  <text id="t33" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">质！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F7ECE8" id="g62" />
+  <text id="t34" x="862" y="570" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">科研重点迁移戒律：盯紧“预测收敛”，别钻死牛角尖！</text>
+  <text id="t35" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 错误目标：要求模型所有 30 个动力学常数的单点置信区间都精确卡在 ±5%；</text>
+  <text id="t36" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 正确科学策略：把高维拟合收集的多组 Sloppy 解同时送去跑未知药理模拟预测</text>
+  <text id="t37" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">——</text>
+  <text id="t38" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  关注的是预测出来的表型输出曲线是否聚拢紧凑，而非强求单参数微值完全定死</text>
+  <text id="t39" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t40" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Gutenkunst et al., PLoS Comput Biol 2007 (Universally sloppy parameter sensitivities &amp; FIM eigenvalues).</text>
+</svg>

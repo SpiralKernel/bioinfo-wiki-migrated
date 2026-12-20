@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;sigprofiler_ref&quot;:&quot;Islam et al., Cell Genomics 2022&quot;,&quot;decomposition&quot;:&quot;V = W x H (NMF)&quot;,&quot;min_cosine_refit&quot;:0.85}">
+  <title id="title">SigProfilerExtractor（Islam 2022）：de novo NMF vs 小样本 Refitting 过拟合陷阱</title>
+  <desc id="desc">大队列WGS靠NMF拆解V≈W×H；在仅30-80个突变的单样本盲目对全部60+个COSMIC谱做NNLS Refitting会制造大量紫外线/烟草等虚假暴露。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SigProfilerExtractor（Islam 2022）：de novo NMF vs 小样本 Refitting 过拟合陷阱</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">大队列WGS靠NMF拆解V≈W×H；在仅30-80个突变的单样本盲目对全部60+个COSMIC谱做NNLS Refitting会制造大量紫外线/烟草等虚假暴露</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">大队列无偏发现：SigProfilerExtractor de novo NMF</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">联合 Silhouette 稳定性与 Frobenius 残差挑最优 K，精准抽提本队列机制</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床单样高危陷阱：无正则全库 Refitting 塞进伪病因！</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拿 40 个突变强拟合 60+ 特征库常给室内白血病凑出烟草与晒伤！</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">仅 50 个突变的样本做“无约束全库拟合” vs “癌种白名单稀疏校准”对比</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">误塞进的无关假特征个数</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="417.6666666666667" x2="628" y2="417.6666666666667" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="423.6666666666667" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">7</text>
+  <line x1="188" y1="362.42857142857144" x2="628" y2="362.42857142857144" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="368.42857142857144" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">15</text>
+  <line x1="188.0" y1="466" x2="188.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="188.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="364.0" y1="466" x2="364.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="364.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="540.0" y1="466" x2="540.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="540.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Refitting 正则化策略比较</text>
+  <rect x="277.2" y="390.04761904761904" width="68" height="75.95238095238096" rx="4" fill="#BE6F60" opacity="0.88" id="g36" />
+  <text id="t18" x="311.2" y="382.04761904761904" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">全COSMIC 60+盲拟: ~11个假因!</text>
+  <rect x="453.2" y="452.1904761904762" width="68" height="13.809523809523796" rx="4" fill="#287F80" opacity="0.88" id="g38" />
+  <text id="t19" x="487.2" y="444.1904761904762" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">先验白名单+稀疏剪枝: ~2个真因</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t20" x="98" y="604" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SigProfilerExtractor（Islam et al., Cell Genomics 2022）核心算法</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 将队列样本 96 通道矩阵 $V$ 执行多随机种子泊松重抽样稳定 `NMF` 拆解为</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">$W \times H$；</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 在稳定性（Silhouette ≥ 0.80）与重建余弦相似度之间选择最优因子个数</text>
+  <text id="t24" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">$K$；</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 按器官组织谱匹配拆解已知参考组合（Decomposition），识别新发现机制特</text>
+  <text id="t26" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">征！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g48" />
+  <text id="t27" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单病人/小样本合法开展特征分配（Refitting）四条铁律</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ① 使用 **`SigProfilerAssignment`** 并只喂入当前癌种权威目录曾确认存在的先验子</text>
+  <text id="t29" x="862" y="360" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">集；</text>
+  <text id="t30" x="862" y="394" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ② 对边际解释增量不足 `0.01–0.02` 余弦贡献的微弱杂碎分量做正则稀疏回剪；</text>
+  <text id="t31" x="862" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ③ 严格设置贡献阈值（`Exposure &gt; 5%–10%`）及总突变量入门门槛（至少数十至上百</text>
+  <text id="t32" x="862" y="462" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">突变）；</text>
+  <text id="t33" x="862" y="496" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ④ 始终公开重构余弦相似度（Cosine Similarity），不达 `≥ 0.85` 勿强行贴病因标签！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t34" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Panel 靶向测序（仅 1–2 Mb）通常只够查超突变与基础特征</text>
+  <text id="t35" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 只有十几颗突变的常规 Panel 毫无意义强拆 SBS 比例——除非该病人处于 `&gt;</text>
+  <text id="t36" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">20 mut/Mb` 的错配失灵 `dMMR`、紫外线或 `POLE` 超突变态！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Islam et al., Cell Genomics 2022 (SigProfilerExtractor); SigProfilerAssignment sparse tissue priors.</text>
+</svg>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;true_fold_change&quot;:10.0,&quot;ms2_compressed_fold_change&quot;:2.5,&quot;sps_ms3_restored_range&quot;:[8.0,10.0],&quot;sps_ref&quot;:&quot;McAlister et al., Anal Chem 2014&quot;}">
+  <title id="title">TMT / iTRAQ 共分离干扰引起的比率压缩危机与 SPS-MS3 破局</title>
+  <desc id="desc">TMT MS2 因前体隔离窗共分离 1:1 背景肽使真实 10:1 差异压缩成 ~2.5:1；SPS-MS3 挑多条干净 MS2 碎片再打 MS3 还原真实倍数。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TMT / iTRAQ 共分离干扰引起的比率压缩危机与 SPS-MS3 破局</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TMT MS2 因前体隔离窗共分离 1:1 背景肽使真实 10:1 差异压缩成 ~2.5:1；SPS-MS3 挑多条干净 MS2 碎片再打 MS3 还原真实倍数</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TMT MS2 致命伤：共分离干扰导致比率压缩</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背景无关肽段的 1:1 报告离子直接混稀释靶蛋白差异</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">硬件破局：SPS-MS3（McAlister 等 2014）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同步挑选多条干净 MS2 骨架子离子送进 MS3 干净定量</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">定量幻觉：10 : 1 真实差异如何被 MS2 共分离压扁成 2.5 : 1？</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">差异倍数 FC</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="412.46153846153845" x2="628" y2="412.46153846153845" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="418.46153846153845" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">6</text>
+  <line x1="188" y1="358.9230769230769" x2="628" y2="358.9230769230769" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="364.9230769230769" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">12</text>
+  <line x1="188.0" y1="466" x2="188.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="188.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="321.33333333333337" y1="466" x2="321.33333333333337" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="321.33333333333337" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="454.6666666666667" y1="466" x2="454.6666666666667" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="454.6666666666667" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="588.0" y1="466" x2="588.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="588.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">TMT 采集模式比较</text>
+  <rect x="248.66666666666669" y="378.55384615384617" width="52" height="87.44615384615383" rx="4" fill="#527DA6" opacity="0.88" id="g38" />
+  <text id="t19" x="274.6666666666667" y="370.55384615384617" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真实: 10.0×</text>
+  <rect x="382.0" y="443.6923076923077" width="52" height="22.30769230769232" rx="4" fill="#BE6F60" opacity="0.88" id="g40" />
+  <text id="t20" x="408.0" y="435.6923076923077" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">MS2: 2.5×(压缩)</text>
+  <rect x="515.3333333333334" y="387.4769230769231" width="52" height="78.52307692307693" rx="4" fill="#287F80" opacity="0.88" id="g42" />
+  <text id="t21" x="541.3333333333334" y="379.4769230769231" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SPS-MS3: 8.8×</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g44" />
+  <text id="t22" x="98" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">压缩算数推演：共分离背景峰 50:50 的稀释毒害</text>
+  <text id="t23" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 真实靶肽处理组 100 vs 对照组 10（真实倍比 10 : 1）；</text>
+  <text id="t24" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 因 MS1 窄窗（0.7–1.2 m/z）仍会放进 1:1 共洗脱背景干扰肽（各 50）；</text>
+  <text id="t25" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• MS2 低质荷比报告离子（126–135N）加和混读变成 (100+50) : (10+50) = 2.5</text>
+  <text id="t26" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">: 1！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g50" />
+  <text id="t27" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SPS-MS3（Synchronous Precursor Selection MS3）原理</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. MS1 分选后进离子阱温和 CID 打碎产生 MS2 定性图谱并完成序列鉴定；</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 不拿 MS2 的低端报告离子定量，而是算法在 MS2 上同时并发锁定</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   多条（Top-10）确认只来自目标靶肽骨架的纯净无杂峰 b/y 特征碎片；</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 将这批纯洁子离子共同送进 MS3 高能 HCD 碰撞池炸出报告离子精确定量！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#EBF1F7" id="g56" />
+  <text id="t32" x="862" y="570" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SPS-MS3 与 FAIMS 工程选型权衡</text>
+  <text id="t33" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 真实性增益：几乎完全甩掉 MS1 邻近干扰峰，倍数还原到 8×–10× 水平；</text>
+  <text id="t34" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 吞吐代价：增加三级扫描时间使每次 MS 循环慢约 15%–25%，整体蛋白鉴定</text>
+  <text id="t35" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  深度略低，高通量仪器常联用 FAIMS 离子淌度电压过滤把 MS2 共分离降半，</text>
+  <text id="t36" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  若跑差异倍数精密验证、信号转导磷酸化或精准阈值筛选强烈推荐 SPS-MS3！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g62" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Ting et al., Nat Methods 2011 (Ratio compression); McAlister et al., Anal Chem 2014 (SPS-MS3).</text>
+</svg>

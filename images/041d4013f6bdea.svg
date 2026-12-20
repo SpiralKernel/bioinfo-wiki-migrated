@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;peptide_classes&quot;:[&quot;Unique&quot;,&quot;Razor&quot;,&quot;Shared&quot;],&quot;parsimony_principle&quot;:true,&quot;double_counting_prevented&quot;:true}">
+  <title id="title">蛋白推断简约原则与 Razor 共享肽分配：拒绝同源异构体重复计分</title>
+  <desc id="desc">蛋白推断依据奥卡姆简约覆盖原则区分 Unique 唯一肽与 Shared 共享肽，并通过 Razor 规则将共享肽仅配给证据最充分主蛋白组防定量虚高。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白推断简约原则与 Razor 共享肽分配：拒绝同源异构体重复计分</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋白推断依据奥卡姆简约覆盖原则区分 Unique 唯一肽与 Shared 共享肽，并通过 Razor 规则将共享肽仅配给证据最充分主蛋白组防定量虚高</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白“切碎失忆”难题与奥卡姆简约原则</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">最小蛋白组集合覆盖所有已验证可信肽段，无专属肽即并组</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Unique 唯一肽 vs Shared 共享肽 vs Razor 规则</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">共享信号绝不一人一份拆或双倍计入，单向锁给证据最多主蛋白</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">证据拓扑：蛋白组（Protein Group）折叠与 Razor 归属示意</text>
+  <text id="t10" x="115" y="326" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白组 A（强证据：3 Unique + 1 Shared）</text>
+  <text id="t11" x="115" y="358" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Unique 肽: U1, U2, U3（只属于 A，确立独立实体）</text>
+  <rect x="115" y="382" width="595" height="44" rx="8" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g22" />
+  <text id="t12" x="412" y="410" fill="#795B25" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">共享肽段 S1（同存于 A 与 B） ──▶ Razor 仅计入 A 定量！</text>
+  <text id="t13" x="115" y="466" fill="#596B79" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白组 B（弱证据：仅含 0–1 Unique + 共享 S1）</text>
+  <text id="t14" x="115" y="502" fill="#BE6F60" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若 B 无专属 Unique（为 A 子集），简约原则直接折叠进 Group A！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g26" />
+  <text id="t15" x="98" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何绝不能把共享肽“同时喂给 A 和 B 两边定量”？</text>
+  <text id="t16" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 如果把共享肽 S1 同时计入同源家族 A 与 B，在表达矩阵中就会人为制造</text>
+  <text id="t17" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  完全虚假的相关变化（把主蛋白 A 的上调误嫁接成沉默同源蛋白 B 波动）；</text>
+  <text id="t18" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Razor（剃刀）确保每条可信肽段在全库定量总和只出现 1 次。</text>
+  <rect x="842" y="270" width="678" height="128" rx="5" fill="#EBF1F7" id="g31" />
+  <text id="t19" x="918.5" y="339.48" fill="#795B25" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">肽段类别</text>
+  <text id="t20" x="1125.0" y="339.48" fill="#795B25" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">定义与归属规则</text>
+  <text id="t21" x="1387.5" y="339.48" fill="#795B25" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">科研解读红线</text>
+  <rect x="842" y="400" width="678" height="128" rx="5" fill="#E8F3F0" id="g35" />
+  <text id="t22" x="918.5" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Unique 唯一肽</text>
+  <text id="t23" x="1125.0" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全库仅属于单一蛋白或不可拆蛋白组</text>
+  <text id="t24" x="1387.5" y="469.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">证明该蛋白实体独立在场的最硬排他证据</text>
+  <rect x="842" y="530" width="678" height="128" rx="5" fill="#E8F3F0" id="g39" />
+  <text id="t25" x="918.5" y="599.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Razor 剃刀肽</text>
+  <text id="t26" x="1125.0" y="599.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">多蛋白共享、但排他划给独立肽最多主组</text>
+  <text id="t27" x="1387.5" y="598.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">MaxQuant/FragPipe 默认主力定量贡献来源</text>
+  <rect x="842" y="660" width="678" height="128" rx="5" fill="#F2F6F7" id="g43" />
+  <text id="t28" x="918.5" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Shared 纯共享</text>
+  <text id="t29" x="1125.0" y="729.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">落于多同源体间且不在非主组重复定量</text>
+  <text id="t30" x="1387.5" y="728.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">报“特定剪接异构体变化”必回核 Unique 肽</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t31" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Nesvizhskii &amp; Aebersold, MCP 2005 (Protein Inference); Cox et al. (MaxQuant Razor Peptides).</text>
+</svg>

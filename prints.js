@@ -187,6 +187,82 @@ function plate(el,id){
       }
     }
     break;
+  case 14:
+    // Triangular contact map, with nested domains along the diagonal.
+    for(let i=0;i<39;i++)for(let j=i;j<39;j++){
+      const x=16+(i+j)*2.2,y=121-(j-i)*2.2;
+      const near=(i>>3)===(j>>3),mid=(i>>4)===(j>>4);
+      dot(x,y,1.48,near?red:mid?rust:sea,(near ? .83 : mid ? .5 : .18)+rand()*.16)
+    }
+    break;
+  case 15:
+    for(const dir of [-1,1])for(let i=0;i<63;i++){
+      const x=18+2.64*i,peak=[6,19,21,33,44,53].includes(i);
+      const h=peak?26+rand()*34:3+rand()**3*24;
+      line([[x,80+dir*2],[x,80+dir*h]],dir<0?navy:red,peak?2.4:1.5,peak?1:.67)
+    }
+    line([[13,80],[187,80]],gray);break;
+  case 16: {
+    const branch=(x,start,n)=>{
+      const y=25+(start+(n-1)/2)*10;
+      if(n===1){
+        const end=158+rand()*22,col=start<4?red:sea;
+        line([[x,y],[end,y]],col,1.7);dot(end,y,3.5,col)
+      }else{
+        const split=n===12?4:Math.ceil(n/2);
+        for(const [s,m] of [[start,split],[start+split,n-split]]){
+          const v=25+(s+(m-1)/2)*10,u=x+24+rand()*8;
+          line([[x,y],[x,v],[u,v]],s+m<=4?red:navy,1.7);branch(u,s,m)
+        }
+      }
+    };
+    branch(22,0,12);break;
+  }
+  case 17:
+    for(let j=0;j<5;j++){
+      const y=34+23*j;
+      line([[17,y],[183,y]],sea,1.3);
+      for(const k of [[0,1,2,3,4],[0,2,3,4],[0,1,4],[0,1,2,4],[0,3,4]][j]){
+        c.fillStyle=[navy,sea,red,peach,navy][k];c.fillRect(17+36*k,y-6,22,12)
+      }
+    }
+    break;
+  case 18: {
+    const ring=seq(8,i=>[100+46*cos(i*PI/4),80+46*sin(i*PI/4)]);
+    line([...ring,ring[0]],sea,3);
+    ring.forEach(([x,y],i)=>{
+      const tip=[100+1.53*(x-100),80+1.45*(y-80)];
+      line([[x,y],tip],i%3?sea:red,1.6);
+      dot(...tip,4,i%3?sea:red);dot(x,y,8,i%3?navy:red);dot(x,y,3,'#fff')
+    });break;
+  }
+  case 19:
+    for(let j=0;j<2;j++)for(let i=0;i<19;i++){
+      const x=99+(j?1:-1)*(i<9?8:8+(i-8)*4.3),y=135-i*5.8;
+      dot(x,y,3.4,i>14?red:navy);
+      if(i>=9)dot(x+(j?1:-1)*12,y+8,3.3,i>14?red:sea)
+    }
+    break;
+  case 20:
+    for(let i=0;i<12;i++)for(let j=0;j<8;j++){
+      const intensity=rand(),hot=intensity>.8;
+      dot(23+14*i,31+14*j,5.6,hot?red:sea,hot?intensity:.16+intensity*.86)
+    }
+    break;
+  case 21:
+    for(let i=0;i<82;i++){
+      const t=i*2*PI/82,col=i<13||i>61&&i<69?red:sea;
+      const pos=(a,r)=>[100+r*cos(a),80+r*sin(a)];
+      line([pos(t,55),pos(t,61+rand()*8)],col,3.3);
+      if(i%2===0){
+        const a=pos(t,51),b=pos(t+1.2+rand()*3.6,51);
+        line(seq(41,k=>{
+          const u=k/40;
+          return a.map((v,j)=>v*(1-u)**2+2*(1-u)*u*(j?80:100)+b[j]*u*u)
+        }),col,col===red?1.7:1,col===red ? .75 : .42)
+      }
+    }
+    break;
   default:
     for(let i=0;i<940;i++){
       const k=i%5,x=[55,92,142,117,69][k]+jitter()*35,y=[90,111,65,42,49][k]+jitter()*26;

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;methods&quot;:[&quot;ChIP-seq&quot;,&quot;CUT&amp;RUN (pA-MNase)&quot;,&quot;CUT&amp;Tag (pA-Tn5)&quot;],&quot;cuttag_ref&quot;:&quot;Kaya-Okur et al., Nat Commun 2019&quot;,&quot;chip_cells&quot;:[1000000,10000000]}">
+  <title id="title">蛋白–DNA 捕捉进化：ChIP-seq vs CUT&amp;RUN vs CUT&amp;Tag (pA-Tn5)</title>
+  <desc id="desc">Kaya-Okur (Nat Commun 2019) 构建抗体引导 pA-Tn5 原位切标，告别交联超声，将细胞起始量压至单细胞且背景骤降。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">蛋白–DNA 捕捉进化：ChIP-seq vs CUT&amp;RUN vs CUT&amp;Tag (pA-Tn5)</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Kaya-Okur (Nat Commun 2019) 构建抗体引导 pA-Tn5 原位切标，告别交联超声，将细胞起始量压至单细胞且背景骤降</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三代蛋白结合图谱捕获原理演进</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">超声全打断高噪音 → pA-MNase 靶切 → pA-Tn5 一步切标免连库</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实验选型红线与各自固有偏倚边界</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">极低背景适合稀疏组蛋白；TF 高盐冲洗警惕 pA-Tn5 假开放偏好</text>
+  <rect x="78" y="270" width="678" height="64" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="152.0" y="307.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心维度</text>
+  <text id="t10" x="350.0" y="307.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ChIP-seq / CUT&amp;RUN</text>
+  <text id="t11" x="615.0" y="307.8" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CUT&amp;Tag (Kaya-Okur 2019)</text>
+  <rect x="78" y="336" width="678" height="64" rx="5" fill="#F2F6F7" id="g22" />
+  <text id="t12" x="152.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">捕捉机械酶</text>
+  <text id="t13" x="350.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">ChIP 超声 / pA-MNase 切割</text>
+  <text id="t14" x="615.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">pA-Tn5 融合酶原位切割+嵌接头</text>
+  <rect x="78" y="402" width="678" height="64" rx="5" fill="#FAFCFC" id="g26" />
+  <text id="t15" x="152.0" y="439.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">起始细胞量</text>
+  <text id="t16" x="350.0" y="439.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10⁶–10⁷ / 数千–10⁵ 细胞</text>
+  <text id="t17" x="615.0" y="439.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">可低至单细胞至数万，免交联免连库</text>
+  <rect x="78" y="468" width="678" height="64" rx="5" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="152.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">背景噪底特征</text>
+  <text id="t19" x="350.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">极高全局背景 / 极低背景</text>
+  <text id="t20" x="615.0" y="505.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">近乎零空白噪底，3–8M reads 即清晰</text>
+  <rect x="78" y="534" width="678" height="64" rx="5" fill="#FAFCFC" id="g34" />
+  <text id="t21" x="152.0" y="571.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">周期与成本</text>
+  <text id="t22" x="350.0" y="571.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3–5 天 / 2 天</text>
+  <text id="t23" x="615.0" y="571.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1 天单管直出（自带微量大肠杆菌DNA）</text>
+  <rect x="78" y="598" width="678" height="216" rx="12" fill="#E8F3F0" id="g38" />
+  <text id="t24" x="98" y="630" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么 CUT&amp;Tag 能将测序需求压低 5–10 倍？</text>
+  <text id="t25" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">传统 ChIP 超声会把基因组里 99% 无关背景全敲碎悬浊进免疫沉淀管，强迫测</text>
+  <text id="t26" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">30–50M 读段才能压出峰；</text>
+  <text id="t27" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CUT&amp;Tag 仅在完整细胞核内让抗体绑定目标点就近激活 Tn5，未绑定的 99% 染</text>
+  <text id="t28" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">色体压根没切口也带不上测序接头！</text>
+  <rect x="842" y="266" width="678" height="174" rx="12" fill="#F7ECE8" id="g44" />
+  <text id="t29" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CUT&amp;Tag 两大致命注意：高盐漂洗防 pA-Tn5 黏附开放染色质！</text>
+  <text id="t30" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">由于 Tn5 天生对极其裸露的启动子/增强子存在轻微静电亲和倾向：</text>
+  <text id="t31" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如果洗脱盐浓度偏低（如 &lt;300 mM NaCl），组蛋白修饰峰值里会混进一圈伪增强</text>
+  <text id="t32" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">子 ATAC 影！</text>
+  <rect x="842" y="458" width="678" height="174" rx="12" fill="#F6F0E3" id="g49" />
+  <text id="t33" x="862" y="490" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">难交联转录因子与稀少复合物怎么选？</text>
+  <text id="t34" x="862" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">某些亲和力弱或间接结合染色质的转录因子复合物，在轻度交叉交联的 CUT&amp;RUN</text>
+  <text id="t35" x="862" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">或 ChIP-seq 中可能比 CUT&amp;Tag 保留更稳；</text>
+  <text id="t36" x="862" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">而针对 H3K4me3 / H3K27ac / H3K27me3 等丰度修饰，CUT&amp;Tag 是绝对效率王</text>
+  <text id="t37" x="862" y="596" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">者。</text>
+  <rect x="842" y="650" width="678" height="164" rx="12" fill="#EBF1F7" id="g55" />
+  <text id="t38" x="862" y="682" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同系阴性对照不可省</text>
+  <text id="t39" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每批次务必同步跑相同酶量的非特异 IgG 对照管，用于标识和剔除开放区非特异</text>
+  <text id="t40" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">假粘连热点。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Kaya-Okur et al., Nat Commun 2019 (CUT&amp;Tag, pA-Tn5); 测序需求可由 ChIP 30–50M 骤降至 ~3–8M reads。</text>
+</svg>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;loop_size_kb&quot;:[10,300],&quot;motif_rule&quot;:&quot;Convergent CTCF (&gt;--&gt; ... &lt;--&lt;)&quot;,&quot;callers&quot;:[&quot;HiCCUPS&quot;,&quot;Mustache&quot;]}">
+  <title id="title">染色质环 Loop 物理马达：Cohesin 挤出、收敛 CTCF 基序与 Mustache</title>
+  <desc id="desc">Cohesin 挤出碰到左正右负反向收敛 CTCF 基序（&gt;--&gt; &lt;--&lt;）锁死成 10–300 kb Loop；对比 HiCCUPS GPU 与 Mustache CPU 检测。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">染色质环 Loop 物理马达：Cohesin 挤出、收敛 CTCF 基序与 Mustache</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Cohesin 挤出碰到左正右负反向收敛 CTCF 基序（&gt;--&gt; &lt;--&lt;）锁死成 10–300 kb Loop；对比 HiCCUPS GPU 与 Mustache CPU 检测</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">环挤出模型与反向收敛 CTCF 基序（Convergent Rule）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">头对头基序锚定率压倒同向或背向几个量级，构成 Loop 真伪试金石</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两大热点染色质环检测引擎：HiCCUPS vs Mustache</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从高硬件 GPU 局部环形滤波转向 CPU 多尺度斑点空间检索</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#E8F3F0" id="g18" />
+  <text id="t9" x="98" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">环挤出（Loop Extrusion）分子驱动机械</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 环形复合体 Cohesin 套在 DNA 上消耗 ATP 不断把两侧染色质纤维向环内拉入</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">挤出；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 当左右两个臂各自遇到结合在特定方向的边界蛋白 CTCF 时立刻刹车停驻；</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 在 Hi-C 热图三角形顶点呈现高亮度聚焦圆斑（Corner Peak），跨度典型在</text>
+  <text id="t14" x="98" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10–300 kb！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g25" />
+  <text id="t15" x="98" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">绝对生信质控检验铁律：收敛对称基序原则（&gt;--&gt; ...... &lt;--&lt;）</text>
+  <text id="t16" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">检验你调用出的 Loop 清单是否生物学可靠：统计所有左锚点与右锚点 CTCF</text>
+  <text id="t17" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ChIP 峰的基序朝向！</text>
+  <text id="t18" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">真环中左侧正向 (+) 配右侧反向 (−) 反向收敛比例必然远高于同向 (+/+) 或</text>
+  <text id="t19" x="98" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">背向 (−/+) 对。</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g31" />
+  <text id="t20" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Micro-C 分辨率收益</text>
+  <text id="t21" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相比 10 kb Hi-C 容易把太贴近主对角线的 20 kb 短距离环吞没，Micro-C 在 1</text>
+  <text id="t22" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">–5 kb 级看短程启动子环更清。</text>
+  <rect x="842" y="270" width="678" height="72" rx="5" fill="#EBF1F7" id="g35" />
+  <text id="t23" x="924.0" y="311.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">叫环核心引擎</text>
+  <text id="t24" x="1125.0" y="311.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">算法数学本质与硬件依赖</text>
+  <text id="t25" x="1382.0" y="311.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">工程实用定位与优点</text>
+  <rect x="842" y="344" width="678" height="72" rx="5" fill="#F2F6F7" id="g39" />
+  <text id="t26" x="924.0" y="385.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">HiCCUPS</text>
+  <text id="t27" x="1125.0" y="384.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Juicer 局部 4 圈层背景富集模型 (GPU)</text>
+  <text id="t28" x="1382.0" y="385.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">早期基准，对 .hic 及 GPU 支持耦合极强</text>
+  <rect x="842" y="418" width="678" height="72" rx="5" fill="#E8F3F0" id="g43" />
+  <text id="t29" x="924.0" y="459.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Mustache</text>
+  <text id="t30" x="1125.0" y="458.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">计算机视觉多尺度空间斑点检索 (CPU)</text>
+  <text id="t31" x="1382.0" y="459.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">纯 CPU 极速跨分辨率通吃 .cool 与 .hic</text>
+  <rect x="842" y="560" width="678" height="254" rx="12" fill="#F6F0E3" id="g47" />
+  <text id="t32" x="862" y="592" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么同一组数据不同分辨率呼出的 Loop 重叠率只有 ~50%？</text>
+  <text id="t33" x="862" y="620" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不同环本身真实尺度跨越 20 kb 至 1 Mb：在单一 5 kb 分辨率高稀疏矩阵下大尺</text>
+  <text id="t34" x="862" y="646" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">度模糊环容易断裂漏检，</text>
+  <text id="t35" x="862" y="672" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">而仅在 25 kb 粗矩阵又把紧贴对角线的增强子小环全部并成一团！</text>
+  <text id="t36" x="862" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Mustache（Roayaei Ardakany 等, Genome Biol 2020）用多尺度高斯平滑合并</text>
+  <text id="t37" x="862" y="724" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">彻底改善跨分辨率一致率。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Loop 尺度多在 10–300 kb；Roayaei Ardakany et al., Genome Biol 2020 (Mustache); 收敛 CTCF 占比是真环黄金标尺。</text>
+</svg>

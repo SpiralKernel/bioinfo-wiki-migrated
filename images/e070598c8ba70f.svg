@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;example_rate_subs_per_site_year&quot;:[0.0008,0.0011],&quot;clock_outlier_iqr&quot;:[3,4],&quot;insufficient_signal_r2&quot;:0.0}">
+  <title id="title">分子钟定年前必检关卡：Root-to-Tip 线性回归时间信号与离群点清洗</title>
+  <desc id="desc">先做树根至末端遗传距离对采样日期的线性回归验证斜率与 R²；若无时间信号严禁估算 tMRCA，并务必剔除年份错录或超速 Clock Outliers。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分子钟定年前必检关卡：Root-to-Tip 线性回归时间信号与离群点清洗</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先做树根至末端遗传距离对采样日期的线性回归验证斜率与 R²；若无时间信号严禁估算 tMRCA，并务必剔除年份错录或超速 Clock Outliers</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">健康时间信号（Strong Temporal Signal）：清晰正斜率</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">斜率直接估算进化速率（如 ~0.8–1.1×10⁻³ subs/site/year）</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两大致命预警：无时间信号与离群错点（Outliers）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">R² ≈ 0 不可估算 tMRCA；远远飞离直线多因日期写错或重组</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Root-to-Tip 线性回归散点诊断（TempEst / TreeTime clock）</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Root-to-Tip 遗传距离 (10⁻³)</text>
+  <line x1="188" y1="466.0" x2="618" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="431.88235294117646" x2="618" y2="431.88235294117646" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="437.88235294117646" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1</text>
+  <line x1="188" y1="397.7647058823529" x2="618" y2="397.7647058823529" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="403.7647058823529" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">2</text>
+  <line x1="188" y1="363.6470588235294" x2="618" y2="363.6470588235294" stroke="#DFE7EC" stroke-width="1.5" id="g27" />
+  <text id="t14" x="173" y="369.6470588235294" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">3</text>
+  <line x1="211.8888888888934" y1="466" x2="211.8888888888934" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="211.8888888888934" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2020</text>
+  <line x1="331.33333333333337" y1="466" x2="331.33333333333337" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="331.33333333333337" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2021</text>
+  <line x1="450.7777777777732" y1="466" x2="450.7777777777732" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="450.7777777777732" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2022</text>
+  <line x1="570.2222222222132" y1="466" x2="570.2222222222132" y2="472" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="570.2222222222132" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2023</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <line x1="188" y1="466" x2="618" y2="466" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="403.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">采样日期 (Sampling Year)</text>
+  <line x1="211.8888888888934" y1="457.47058823529414" x2="582.1666666666463" y2="368.7647058823529" stroke="#287F80" stroke-width="2.5" id="g40" />
+  <circle cx="235.77777777778684" cy="451.67058823529413" r="5.5" fill="#527DA6" stroke="#25384B" stroke-width="1.2" id="g41" />
+  <circle cx="283.5555555555465" cy="441.43529411764706" r="5.5" fill="#527DA6" stroke="#25384B" stroke-width="1.2" id="g42" />
+  <circle cx="331.33333333333337" cy="430.1764705882353" r="5.5" fill="#527DA6" stroke="#25384B" stroke-width="1.2" id="g43" />
+  <circle cx="391.05555555555327" cy="415.50588235294117" r="5.5" fill="#527DA6" stroke="#25384B" stroke-width="1.2" id="g44" />
+  <circle cx="462.72222222220637" cy="397.08235294117645" r="5.5" fill="#527DA6" stroke="#25384B" stroke-width="1.2" id="g45" />
+  <circle cx="546.3333333333197" cy="377.9764705882353" r="5.5" fill="#527DA6" stroke="#25384B" stroke-width="1.2" id="g46" />
+  <circle cx="259.66666666668027" cy="384.8" r="6.5" fill="#BE6F60" stroke="#25384B" stroke-width="1.5" id="g47" />
+  <text id="t20" x="273.66666666668027" y="382.7529411764706" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Clock Outlier (日期误标/超突!)</text>
+  <text id="t21" x="498.5555555555601" y="447.2352941176471" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">斜率 k ≈ 0.8–1.1×10⁻³ /yr</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g50" />
+  <text id="t22" x="98" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">如果回归平躺甚至负斜率（R² ≈ 0），千万不要强行建钟！</text>
+  <text id="t23" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 典型场景：全部采样集中在短短 2 周爆发期，基因组来不及积累足够时钟突变</text>
+  <text id="t24" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t25" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若视而不见硬交给软件推算，分子钟会依靠先验把原本未知的分化年月随机拉</text>
+  <text id="t26" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">偏</text>
+  <text id="t27" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  数倍甚至胡乱报出比疫情真实早几年的虚假起源 tMRCA！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F7ECE8" id="g57" />
+  <text id="t28" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">远远飞出直线上下界（Clock Outliers）的三大成因</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 元数据日期录入事故：把“2020年采样但2022年测序/上传”的 2022 当成了</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">采样日</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   （特征：距离明明很短却站在最右侧年份上，严重拉平整条回归斜率）；</text>
+  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 免疫抑制长期慢性感染宿主内的超速适应突变（站在回归线高空之上）；</text>
+  <text id="t33" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 序列混入重组嵌合或大段测序未剪除引物假突变。</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g64" />
+  <text id="t34" x="862" y="570" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操自救清单：建钟前先清理后再运行树定年</text>
+  <text id="t35" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 运用 TreeTime --clock-filter 3–4 IQR 自动标出并剔除时钟离群样本；</text>
+  <text id="t36" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 确认核查残留序列 R² 稳健显著后，再放进 TreeTime 或 BEAST 2 跑时间树与</text>
+  <text id="t37" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  tMRCA（最近共同祖先时间）及速率后验区间推断！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Rambaut et al., Virus Evol 2016 (TempEst root-to-tip regression); TreeTime clock filter.</text>
+</svg>

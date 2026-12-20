@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;lofreq_ref&quot;:&quot;Wilm et al., Nucleic Acids Res 2012&quot;,&quot;distribution&quot;:&quot;Poisson-binomial&quot;,&quot;strand_bias_metrics&quot;:[&quot;SB&quot;,&quot;DP4&quot;]}">
+  <title id="title">LoFreq（Wilm 等, NAR 2012）：逐碱基质量泊松–二项分布与链偏倚过滤</title>
+  <desc id="desc">LoFreq 融合每条支持读段各自不同的 Phred 与 MAPQ 错率计算泊松–二项精确 P 值（超越固定频率死卡线），并用 DP4 精确过滤极端正反链偏倚。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LoFreq（Wilm 等, NAR 2012）：逐碱基质量泊松–二项分布与链偏倚过滤</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">LoFreq 融合每条支持读段各自不同的 Phred 与 MAPQ 错率计算泊松–二项精确 P 值（超越固定频率死卡线），并用 DP4 精确过滤极端正反链偏倚</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LoFreq（Wilm 2012）：质量感知泊松–二项检验</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">摒弃恒定 p 简化假定，允许超深高质量点位探测 &lt;1–3% 真亚株</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">铁面链偏倚门禁（Strand Bias, SB / DP4）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">氧化损伤/文库偏好常独聚于正链或负链，单边支持突变直接封杀</text>
+  <rect x="78" y="266" width="678" height="168" rx="12" fill="#F4F7F8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">常规固定频率/均等二项模型为何失准？</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 普通软件假设所有覆盖读段出错率完全相等或直接一刀死卡 3% 频线；</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 结果在 5,000× 超深中心漏掉 1% 真耐药株，反放过末端烂质量 4% 噪声。</text>
+  <rect x="78" y="452" width="678" height="168" rx="12" fill="#EBF1F7" id="g22" />
+  <text id="t12" x="98" y="484" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LoFreq 泊松–二项分布模型（Wilm et al., NAR 2012）</text>
+  <text id="t13" x="98" y="512" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 提取该坐标全部 N 条读段各自真实的 Phred Q 与 MAPQ 精确错误率 pᵢ；</text>
+  <text id="t14" x="98" y="538" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 构建联合泊松–二项概率分布严格计算偶然错读凑出突变数的准确 P 值。</text>
+  <rect x="78" y="638" width="678" height="158" rx="12" fill="#E8F3F0" id="g26" />
+  <text id="t15" x="98" y="670" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">链偏倚精准过滤门禁（DP4 双向计数 &amp; Strand Bias, SB）</text>
+  <text id="t16" x="98" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 对比正负链参考 vs 突变支持数，单侧极端聚堆假伪影经 Fisher 检验封杀！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g29" />
+  <text id="t17" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">真实 iSNV vs 链偏倚伪影（DP4 双向分布实例对照）</text>
+  <text id="t18" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">支持读段数</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g32" />
+  <text id="t19" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="413.94871794871796" x2="1382" y2="413.94871794871796" stroke="#DFE7EC" stroke-width="1.5" id="g34" />
+  <text id="t20" x="947" y="419.94871794871796" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">35</text>
+  <line x1="962" y1="361.8974358974359" x2="1382" y2="361.8974358974359" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
+  <text id="t21" x="947" y="367.8974358974359" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">70</text>
+  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t22" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1123.5384615384614" y1="466" x2="1123.5384615384614" y2="472" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t23" x="1123.5384615384614" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1285.076923076923" y1="466" x2="1285.076923076923" y2="472" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t24" x="1285.076923076923" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t25" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">突变读段链方向分布对比</text>
+  <rect x="1014.6923076923076" y="436.2564102564103" width="40" height="29.743589743589723" rx="3" fill="#287F80" opacity="0.88" id="g47" />
+  <text id="t26" x="1034.6923076923076" y="428.2564102564103" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真正链:20</text>
+  <rect x="1103.5384615384614" y="437.7435897435897" width="40" height="28.256410256410277" rx="3" fill="#527DA6" opacity="0.88" id="g49" />
+  <text id="t27" x="1123.5384615384614" y="429.7435897435897" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真负链:19</text>
+  <rect x="1216.6153846153845" y="400.56410256410254" width="40" height="65.43589743589746" rx="3" fill="#BE6F60" opacity="0.88" id="g51" />
+  <text id="t28" x="1236.6153846153845" y="392.56410256410254" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">假正链:44</text>
+  <rect x="1305.4615384615386" y="466.0" width="40" height="4" rx="3" fill="#596B79" opacity="0.88" id="g53" />
+  <text id="t29" x="1325.4615384615386" y="458.0" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">负链:0 截杀</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g55" />
+  <text id="t30" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操流水线标准：lofreq call → lofreq filter</text>
+  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 如样本采用 ARTIC 扩增子，必须先过 ivar trim 再用 lofreq indelqual 赋</text>
+  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">indel 质；</text>
+  <text id="t33" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 运行 lofreq filter 自动执行多重校正与极端链偏倚过滤；</text>
+  <text id="t34" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 若存在超低频要求（&lt; 3%），务必叠加无扩增偏倚深度 + 技术双重复核验！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Wilm et al., Nucleic Acids Res 2012 (LoFreq Poisson-binomial caller &amp; strand bias filtering).</text>
+</svg>

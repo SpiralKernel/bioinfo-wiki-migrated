@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;steps&quot;:[&quot;HiFi CCS&quot;,&quot;lima&quot;,&quot;isoseq refine&quot;,&quot;FLNC&quot;],&quot;ont_equivalent&quot;:&quot;Pychopper&quot;,&quot;flag&quot;:&quot;--require-polya&quot;}">
+  <title id="title">PacBio Iso-Seq 前处理流水线：lima 剥引物与 isoseq refine 产出纯正 FLNC</title>
+  <desc id="desc">HiFi CCS 读段先经 lima --isoseq 验证并剥除 5′ TSO 与 3′ oligo-dT 接头，再通过 isoseq refine --require-polya 剪尾去双分子嵌合输出 FLNC。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PacBio Iso-Seq 前处理流水线：lima 剥引物与 isoseq refine 产出纯正 FLNC</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">HiFi CCS 读段先经 lima --isoseq 验证并剥除 5′ TSO 与 3′ oligo-dT 接头，再通过 isoseq refine --require-polya 剪尾去双分子嵌合输出 FLNC</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 1: lima 剥离双端接头并检验 FL 全长性</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">须同时匹配 5′ TSO 与 3′ 接头；缺少一侧直接剔除废段</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Step 2: isoseq refine 校验 poly(A) 并切离人工嵌合</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">清除假基因拼接 concatemer，输出严格正义链 FLNC 分子</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PacBio Iso-Seq 从 CCS 到高质量 FLNC 全长流图</text>
+  <rect x="106" y="354" width="128" height="68" rx="8" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g20" />
+  <text id="t10" x="170.0" y="384" fill="#596B79" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">HiFi CCS</text>
+  <text id="t11" x="170.0" y="406" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Q20–Q30+</text>
+  <line x1="236" y1="388" x2="256" y2="388" stroke="#596B79" stroke-width="2.2" marker-end="url(#arrow)" id="g23" />
+  <rect x="258" y="354" width="146" height="68" rx="8" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g24" />
+  <text id="t12" x="331.0" y="384" fill="#527DA6" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">lima --isoseq</text>
+  <text id="t13" x="331.0" y="406" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">切5′TSO+3′dT</text>
+  <line x1="406" y1="388" x2="426" y2="388" stroke="#527DA6" stroke-width="2.2" marker-end="url(#arrow)" id="g27" />
+  <rect x="428" y="354" width="154" height="68" rx="8" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g28" />
+  <text id="t14" x="505.0" y="384" fill="#795B25" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">isoseq refine</text>
+  <text id="t15" x="505.0" y="406" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">验polyA+去嵌合</text>
+  <line x1="584" y1="388" x2="604" y2="388" stroke="#795B25" stroke-width="2.2" marker-end="url(#arrow)" id="g31" />
+  <rect x="606" y="354" width="122" height="68" rx="8" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g32" />
+  <text id="t16" x="667.0" y="384" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">FLNC 池</text>
+  <text id="t17" x="667.0" y="406" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">纯全长单分子</text>
+  <text id="t18" x="106" y="466" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 参数 --require-polya：严格验证真实 3′ 腺苷酸尾巴并锁定正义链方向；</text>
+  <text id="t19" x="106" y="504" fill="#527DA6" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ONT 对应引擎为 Pychopper：依靠接头识别把双链反转录读段整齐翻正。</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g37" />
+  <text id="t20" x="98" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不跑 refine 去嵌合（Concatemer Removal）的致命危害</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 建库偶发将两段原本无关基因的 cDNA 首尾错粘在同一个哑铃环内；</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若直接比对基因组，同一读段两端分别贴到两条不同染色体上，瞬间制造出</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  成百上千条根本不存在的“虚假新型致癌基因融合（False Fusion）”！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g42" />
+  <text id="t24" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全长（FL）与非全长（NFL）的核心判别门禁</text>
+  <text id="t25" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. Full-Length (FL)：同时看到 5′ 与 3′ 引物且方向匹配正确；</text>
+  <text id="t26" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. Non-Full-Length：反转录中断或接头断裂缺一侧，不得用于定义新结构边界</text>
+  <text id="t27" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t28" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. Iso-Seq3 聚类（cluster）只拿高纯 FLNC 聚拢成高可信参考转录本骨架。</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F6F0E3" id="g48" />
+  <text id="t29" x="862" y="570" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">注意短片段读长偏倚与线粒体去噪</text>
+  <text id="t30" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 传统 PCR 扩增阶段短片段（&lt;1 kb）效率远高于 &gt;5 kb 长基因导致比例歪曲；</text>
+  <text id="t31" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 下游分析前建议按参考线粒体高拷贝与核糖体杂音先行核查，再进入</text>
+  <text id="t32" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  IsoQuant / Bambu 与 SQANTI3 定性质量过滤流水线。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g53" />
+  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">PacBio Iso-Seq3 / Kinnex upstream QC: lima + isoseq refine (--require-polya) → FLNC.</text>
+</svg>

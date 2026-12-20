@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;sparsity_pct&quot;:[95,99],&quot;fragments_per_cell&quot;:[3000,15000],&quot;lsi1_depth_corr_example&quot;:0.93}">
+  <title id="title">scATAC-seq 极端二值稀疏性：TF-IDF 降权与 LSI 降维剔除深度成分 LSI_1</title>
+  <desc id="desc">单细胞表观峰值阵 95%–99% 为零且近似 0/1 二值化；TF-IDF 抑制普遍启动子并运行 SVD LSI，聚类前必须踢掉高度关联深度的 LSI_1。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">scATAC-seq 极端二值稀疏性：TF-IDF 降权与 LSI 降维剔除深度成分 LSI_1</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单细胞表观峰值阵 95%–99% 为零且近似 0/1 二值化；TF-IDF 抑制普遍启动子并运行 SVD LSI，聚类前必须踢掉高度关联深度的 LSI_1</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何 scRNA-seq 标准 LogNormalize + PCA 在 scATAC 失效？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每细胞仅有 2 拷贝 DNA，3k–15k 片段洒入 30 万峰导致 &gt;95% 全零</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TF-IDF + SVD LSI 降维规范与 LSI_1 陷阱清洗</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先检验所有 LSI 成分与 log(nFrags) 相关度，|r|&gt;0.5–0.7 必须删除</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">scATAC-seq 矩阵极端特性（95%–99% 以上稀疏二值化）</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 单细胞 RNA 同一个高表达基因有数百个 UMI 计数，方差充沛；</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 单细胞 ATAC 任何物理峰落在一颗二倍体细胞上最多仅有 2 份 DNA！每颗细胞</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅捕获 3,000–15,000 条片段，</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  映射进几十万个开放峰后基本全是 0（关闭）与 1（开启），常规 HVG 高变基因</text>
+  <text id="t14" x="98" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">筛选彻底失明！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g25" />
+  <text id="t15" x="98" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">文本挖掘借力：TF-IDF 重加权突出细胞特异远端增强子</text>
+  <text id="t16" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• TF（词频）：消除各细胞自身捕获总片段数不均；</text>
+  <text id="t17" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• IDF（逆文档频率）：剧烈惩罚“90% 细胞全都开放的普遍看家启动子”，大幅</text>
+  <text id="t18" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">放大“只在特定亚群现身的远端增强子”权重！</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t19" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么是 SVD LSI 而非传统全稠密 PCA？</text>
+  <text id="t20" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">LSI 直接对未减均值的超大稀疏 TF-IDF 矩阵求奇异值分解 SVD，避免减去均值</text>
+  <text id="t21" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">矩阵瞬间变成稠密 100 GB 爆内存！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g34" />
+  <text id="t22" x="862" y="298" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">聚簇前头号死穴检测：LSI 维度 vs 单细胞总测序碎片数相关性 |r|</text>
+  <text id="t23" x="960" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">与测序深度 log(nFrags) 相关性 |r|</text>
+  <line x1="960" y1="466.0" x2="1400" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t24" x="945" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.0</text>
+  <line x1="960" y1="424.24" x2="1400" y2="424.24" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t25" x="945" y="430.24" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.45</text>
+  <line x1="960" y1="359.28000000000003" x2="1400" y2="359.28000000000003" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t26" x="945" y="365.28000000000003" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.15</text>
+  <line x1="960" y1="350" x2="960" y2="466" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <line x1="960" y1="466" x2="1400" y2="466" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t27" x="1180.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400" />
+  <rect x="1014.5882352941176" y="388.048" width="72" height="77.952" rx="4" fill="#BE6F60" id="g46" />
+  <text id="t28" x="1050.5882352941176" y="379.048" fill="#BE6F60" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">r ≈ 0.93 (必踢除!)</text>
+  <text id="t29" x="1050.5882352941176" y="488.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">LSI_1</text>
+  <rect x="1144.0" y="449.296" width="72" height="16.704000000000008" rx="4" fill="#287F80" id="g49" />
+  <text id="t30" x="1180.0" y="440.296" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.18 (保留)</text>
+  <text id="t31" x="1180.0" y="488.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">LSI_2</text>
+  <rect x="1273.4117647058824" y="455.792" width="72" height="10.208000000000027" rx="4" fill="#287F80" id="g52" />
+  <text id="t32" x="1309.4117647058824" y="446.792" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">0.11 (保留)</text>
+  <text id="t33" x="1309.4117647058824" y="488.0" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">LSI_3</text>
+  <rect x="842" y="568" width="678" height="246" rx="12" fill="#F6F0E3" id="g55" />
+  <text id="t34" x="862" y="600" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">绝对工程规则：严禁盲目直接带入 LSI_1 跑 UMAP 和分群！</text>
+  <text id="t35" x="862" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">由于不做中心化，几乎所有 Signac / ArchR 流程跑出的第一潜语义成分 LSI_1</text>
+  <text id="t36" x="862" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">与技术测序深浅相关性常高逾 r = 0.85–0.98！</text>
+  <text id="t37" x="862" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不删 LSI_1 直接聚类，得到的所谓“细胞新亚群分化轨迹”其实纯粹是“高深度</text>
+  <text id="t38" x="862" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">好细胞 vs 低深度残细胞”的技术伪影！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Signac / ArchR 标准流必检 DepthCorrelation：凡 LSI 维度与 nFrags 相关 |r| &gt; 0.5–0.7（常为 LSI_1）立刻移除。</text>
+</svg>

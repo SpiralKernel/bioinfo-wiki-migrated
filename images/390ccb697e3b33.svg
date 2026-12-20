@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;crap_sources&quot;:[&quot;Keratin&quot;,&quot;BSA&quot;,&quot;Trypsin&quot;],&quot;filter_columns&quot;:[&quot;Reverse&quot;,&quot;Potential contaminant&quot;,&quot;Only identified by site&quot;],&quot;min_peptides_recommended&quot;:2}">
+  <title id="title">质谱常见污染库 cRAP（角蛋白/BSA/胰酶）过滤与单肽段蛋白复核红线</title>
+  <desc id="desc">建库阶段必须强行并入 cRAP 污染库防止外源角蛋白与牛血清蛋白错配至样本物种蛋白；下游清表须除污染、诱饵并严审 One-hit wonders。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">质谱常见污染库 cRAP（角蛋白/BSA/胰酶）过滤与单肽段蛋白复核红线</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">建库阶段必须强行并入 cRAP 污染库防止外源角蛋白与牛血清蛋白错配至样本物种蛋白；下游清表须除污染、诱饵并严审 One-hit wonders</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何不并入 cRAP 污染库比“不筛选”更危险？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">缺少人角蛋白与牛血清靶序列时，外源信号会错配成模式物种蛋白！</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">下游读表必杀四道闸门：从除污染到严审单肽段</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">清理 REV_、CONTAM、Only-site，标志物蛋白需 ≥ 2 条独立肽支持</text>
+  <rect x="78" y="270" width="678" height="128" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="159.0" y="339.48" fill="#BE6F60" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">典型污染/伪影</text>
+  <text id="t10" x="367.5" y="339.48" fill="#BE6F60" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">物理真实来源</text>
+  <text id="t11" x="625.5" y="339.48" fill="#BE6F60" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">未并入 cRAP 或未过滤后果</text>
+  <rect x="78" y="400" width="678" height="128" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="159.0" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">人源角蛋白 KRT1/2/9</text>
+  <text id="t13" x="367.5" y="468.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">实验员皮肤皮屑、头发、落尘及静电荷吸附</text>
+  <text id="t14" x="625.5" y="468.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">小鼠或植物样本误报跨种上皮角蛋白虚增假阳</text>
+  <rect x="78" y="530" width="678" height="128" rx="5" fill="#E8F3F0" id="g26" />
+  <text id="t15" x="159.0" y="599.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">牛血清蛋白 BSA</text>
+  <text id="t16" x="367.5" y="598.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">细胞培养残余胎牛血清或纯化封闭缓冲液</text>
+  <text id="t17" x="625.5" y="598.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">占用主峰拉偏归一尺度并误配至宿主白蛋白</text>
+  <rect x="78" y="660" width="678" height="128" rx="5" fill="#F2F6F7" id="g30" />
+  <text id="t18" x="159.0" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">猪胰蛋白酶 Trypsin</text>
+  <text id="t19" x="367.5" y="728.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">酶解实验外加测序级胰酶或磁珠链霉亲和素</text>
+  <text id="t20" x="625.5" y="728.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">强峰霸占 Top-N 窗口并混入差异榜单误导结论</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g34" />
+  <text id="t21" x="862" y="298" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">读取结果矩阵（proteinGroups / pg_matrix）前 4 行硬过滤规则</text>
+  <text id="t22" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 剔除诱饵反向序列：过滤 Reverse == "+" 或 ID 含 REV__；</text>
+  <text id="t23" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 剔除污染序列：过滤 Potential contaminant == "+" 或前缀 contam_；</text>
+  <text id="t24" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 剔除纯修饰位点凑数条目：过滤 Only identified by site == "+"；</text>
+  <text id="t25" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">4. 独立支撑门槛：科研关键标志物应尽量要求 ≥ 2 unique/razor peptides。</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g40" />
+  <text id="t26" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么单肽段鉴定（One-hit wonders）常被审稿人拒之门外？</text>
+  <text id="t27" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 虽然全局 Protein 1% FDR 容许少数真实极短低丰度蛋白只凭 1 条高分肽过线</text>
+  <text id="t28" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t29" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 但单肽段失去了第二条独立序列相互佐证的几何保护，一旦随机噪音或修饰</text>
+  <text id="t30" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  误配踩中孤立门限就毫无回旋余地；若想宣称单一蛋白作为关键生物学发现，</text>
+  <text id="t31" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  必须手检该单条肽段的二级 b/y 连续碎裂匹配完整度或补跑靶向 PRM 验证。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Mellacheruvu et al. / The GPM cRAP database; 下游分析前必须执行污染与单肽段双重清洗审核。</text>
+</svg>
