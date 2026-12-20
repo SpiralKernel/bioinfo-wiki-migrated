@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;amplicon_ref&quot;:&quot;Deshpande et al., Nat Commun 2019&quot;,&quot;ecdna_copy_surge&quot;:[100,500],&quot;graph_type&quot;:&quot;Copy-Number-Aware Breakpoint Graph&quot;}">
+  <title id="title">染色体外环状 ecDNA 与 AmpliconArchitect（Deshpande 2019）拷贝感知断点图</title>
+  <desc id="desc">无着丝粒的ecDNA顺应非孟德尔不均等随机分裂在几代内推高癌基因至&gt;100-500份并劫持增强子；AmpliconArchitect依断点环路识别闭合ecDNA。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">染色体外环状 ecDNA 与 AmpliconArchitect（Deshpande 2019）拷贝感知断点图</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无着丝粒的ecDNA顺应非孟德尔不均等随机分裂在几代内推高癌基因至&gt;100-500份并劫持增强子；AmpliconArchitect依断点环路识别闭合ecDNA</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">染色体着丝粒孟德尔均分 vs ecDNA 偏斜狂飙继承</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">游离无着丝粒微环随细胞质不对称分配，在药压下迅速扩至 100–500 份</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AmpliconArchitect：拷贝图分辨 HSR vs 闭合环</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">构建拷贝数感知断点图搜寻高流闭环路径，并借 HiFi / Hi-C 确证闭环</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g18" />
+  <text id="t9" x="98" y="298" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">有丝分裂偏斜动力学：为何 ecDNA 肿瘤对靶向治疗产生闪电级耐药？</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单癌细胞最高癌基因拷贝数</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="417.4418604651163" x2="628" y2="417.4418604651163" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="423.4418604651163" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">90</text>
+  <line x1="188" y1="360.7906976744186" x2="628" y2="360.7906976744186" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="366.7906976744186" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">195</text>
+  <line x1="188.0" y1="466" x2="188.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="188.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="364.0" y1="466" x2="364.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="364.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="540.0" y1="466" x2="540.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="540.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">肿瘤原癌基因（EGFR / MYC）细胞拷贝分布</text>
+  <rect x="277.2" y="456.28837209302327" width="68" height="9.71162790697673" rx="4" fill="#527DA6" opacity="0.88" id="g36" />
+  <text id="t18" x="311.2" y="448.28837209302327" fill="#527DA6" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">染色体整合 HSR (均一低变)</text>
+  <rect x="453.2" y="385.06976744186045" width="68" height="80.93023255813955" rx="4" fill="#BE6F60" opacity="0.88" id="g38" />
+  <text id="t19" x="487.2" y="377.06976744186045" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">游离 ecDNA (&gt;100-500!极速耐药)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t20" x="98" y="604" fill="#527DA6" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AmpliconArchitect（Deshpande et al., Nat Commun 2019）构图机制</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 抓取拷贝数突然飙升 `CN &gt; 4.5` 的扩增种子区段及全组跨端异常配对读段；</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 构建 **`Copy-Number-Aware Breakpoint Graph`**（同时约束流守恒与</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">绝对深度权值）；</text>
+  <text id="t24" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 若能在高深区间内搜寻出头尾闭合的自循环流路径且跨接高可信 `split</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">reads`，判定为 **Circular (`ecDNA`)**！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g47" />
+  <text id="t26" x="862" y="298" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ecDNA 除高拷贝数之外的第二个杀手锏：开放染色质与增强子劫持</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 游离环形微结构缺乏正常染色体高阶紧缩包装，致使全环高度核小体开放（</text>
+  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">`ATAC` 超高信号）；</text>
+  <text id="t29" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 更常把原本毫不相干的超级增强子与癌基因拼到同一闭环里互相 **顺式劫持（</text>
+  <text id="t30" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Enhancer Hijacking）**，</text>
+  <text id="t31" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  甚至几颗独立 `ecDNA` 抱团形成转录中枢 Hub，使单拷贝基因转录产量同步翻</text>
+  <text id="t32" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">几倍！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g55" />
+  <text id="t33" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单分子长读长（CoRAL）与 Hi-C 如何为短读断点图一锤定音？</text>
+  <text id="t34" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 对重排极其碎杂或含重复散落的短读环，引入 PacBio HiFi 长读长单一分子通</text>
+  <text id="t35" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">读嵌合接缝，并用 Hi-C 查看整个核内广域反式接触分布加以确证！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Deshpande et al., Nat Commun 2019 (AmpliconArchitect); Wu et al., Nature 2019 (ecDNA chromatin &amp; hubs).</text>
+</svg>

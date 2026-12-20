@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;direct_repeat_bp&quot;:[4,10],&quot;canonical_junctions&quot;:[&quot;GT-AG&quot;,&quot;GC-AG&quot;,&quot;AT-AC&quot;],&quot;sqanti_flag&quot;:&quot;RT_switching&quot;}">
+  <title id="title">反转录模板切换假剪接（RT-Switching）机理与非规范剪接红线过滤</title>
+  <desc id="desc">RT 酶遇 RNA 茎环与 4–10 bp 同向直接重复 DR 时跨环抄近路切掉中间序列，伪造出非规范假内含子；SQANTI3 扫描 RTS 并核查 GT-AG 与短读 SJ 拦截。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">反转录模板切换假剪接（RT-Switching）机理与非规范剪接红线过滤</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RT 酶遇 RNA 茎环与 4–10 bp 同向直接重复 DR 时跨环抄近路切掉中间序列，伪造出非规范假内含子；SQANTI3 扫描 RTS 并核查 GT-AG 与短读 SJ 拦截</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">RT-Switching 作案过程：同向直接重复（DR）诱发跳环</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RT 酶把外显子中间那段直接绕过，比对器当成假内含子切割</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">四道拦截锁：DR 扫描 + GT-AG + 短读 SJ + 禁用单读段</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">凡命中 RT_switching = TRUE 且无短读支撑一律剔除</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单链 RNA 发卡环抄近路图解：直接重复序列 DR（4–10 bp）骗过 RT 酶</text>
+  <rect x="112" y="344" width="150" height="40" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g20" />
+  <text id="t10" x="187" y="369" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">外显子左半 (含 DR1)</text>
+  <rect x="282" y="344" width="184" height="40" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="1.5" id="g22" />
+  <text id="t11" x="374" y="369" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">发卡二级结构被跳过!</text>
+  <rect x="486" y="344" width="198" height="40" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g24" />
+  <text id="t12" x="585" y="369" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">外显子右半 (含相同 DR2)</text>
+  <line x1="235" y1="392" x2="520" y2="392" stroke="#BE6F60" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrow)" id="g26" />
+  <text id="t13" x="378" y="424" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RT 酶从 DR1 直接跳槽到 DR2 继续扩增！</text>
+  <text id="t14" x="112" y="470" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 生成的 cDNA 比对回基因组时中间凭空少掉一大块：既不是真内含子，两端也没有</text>
+  <text id="t15" x="112" y="508" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  真核剪接体识别的经典 GT-AG 二核苷酸，完美伪装成一个“奇特新 NNC 剪接位点”！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g30" />
+  <text id="t16" x="98" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SQANTI3 如何抓获这种天衣无缝的“分子剪辑魔术”？</text>
+  <text id="t17" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• RTS_stage 自动化检查：逐一比对每个新假内含子上游末端邻近 vs 下游末端</text>
+  <text id="t18" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  邻近区间，只要找到 ≥ 4–8 bp 100% 完全一样的同向直接重复序列（Direct</text>
+  <text id="t19" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Repeats）</text>
+  <text id="t20" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  立即标注 RT_switching = TRUE 报警清除！</text>
+  <rect x="842" y="266" width="678" height="168" rx="12" fill="#EBF1F7" id="g36" />
+  <text id="t21" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线一：强制筛选规范剪接信号（GT-AG / GC-AG / AT-AC）</text>
+  <text id="t22" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 真核 U2/U12 剪接体 99%+ 严守上述三种二核苷酸边界；非规范新接头几乎</text>
+  <text id="t23" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  全是对齐错误、ONT 移码滑移或 RT 跳环！除非带高深度短读验证否则一票否决</text>
+  <text id="t24" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">。</text>
+  <rect x="842" y="452" width="678" height="168" rx="12" fill="#F6F0E3" id="g41" />
+  <text id="t25" x="862" y="484" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线二：配套同源短读长（Illumina Short-Read SJ）交叉保真</text>
+  <text id="t26" x="862" y="512" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 拿高准确度短读 STAR SJ.out.tab 验证新长读接头是否有 ≥ 2–3 条精确跨剪</text>
+  <text id="t27" x="862" y="538" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">读段</text>
+  <text id="t28" x="862" y="564" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  零错配支持——瞬间清扫长读低覆盖带来的大部分假剪接边缘！</text>
+  <rect x="842" y="638" width="678" height="158" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t29" x="862" y="670" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">防线三：淘汰“孤儿单分子支持”（Singleton Exclusion）</text>
+  <text id="t30" x="862" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 凡跨样本均只有 1 条 FLNC 孤零零支持的新结构一律踢出，通常建议 ≥ 2–3</text>
+  <text id="t31" x="862" y="724" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">条起。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g50" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Houseley &amp; Tollervey 2010 (RT template switching at 4-10 bp direct repeats); SQANTI3 RTS_stage filter.</text>
+</svg>

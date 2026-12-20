@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;duplex_ref&quot;:&quot;Schmitt et al., PNAS 2012&quot;,&quot;error_floor_dcs&quot;:&quot;&lt; 1e-5 to 1e-6&quot;,&quot;ultralow_vaf_target_pct&quot;:0.01}">
+  <title id="title">Duplex UMI（Schmitt 2012）双链一致性纠错：测序背景误差压跌破 10⁻⁵–10⁻⁶</title>
+  <desc id="desc">普通深测底噪~0.1%-0.5%埋掉术后MRD；单链SSCS清洗不了单链C&gt;T或8-oxoG体外创伤；Duplex强制互补α与β正反两条原始模板链交叉验真降误差至&lt;10^-5。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Duplex UMI（Schmitt 2012）双链一致性纠错：测序背景误差压跌破 10⁻⁵–10⁻⁶</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">普通深测底噪~0.1%-0.5%埋掉术后MRD；单链SSCS清洗不了单链C&gt;T或8-oxoG体外创伤；Duplex强制互补α与β正反两条原始模板链交叉验真降误差至&lt;10^-5</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何单链 UMI (SSCS) 在极低频 &lt; 0.1% MRD 仍翻车？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若建库前该条单链已遭 C&gt;T 脱氨，扩出整族家族都对齐假突变！</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Duplex Consensus (DCS) 跨双螺旋两条链交叉锁死</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">唯有原正反互补双链均检出同一改变方予以放行，把伪错压破 &lt; 10⁻⁵–10⁻⁶</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g18" />
+  <text id="t9" x="98" y="298" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三代纠错体系的物理错误率本底阶梯对比（Per-Base Error Rate Log10）</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">抑制伪错数量级 (-log10 错误率)</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="358.09302325581393" x2="628" y2="358.09302325581393" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="364.09302325581393" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8.0</text>
+  <line x1="188.0" y1="466" x2="188.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g25" />
+  <text id="t13" x="188.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="364.0" y1="466" x2="364.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="364.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="540.0" y1="466" x2="540.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="540.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g32" />
+  <text id="t16" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">测序共识去噪纠错层级</text>
+  <rect x="269.6" y="429.5813953488372" width="48" height="36.41860465116281" rx="4" fill="#BE6F60" opacity="0.88" id="g34" />
+  <text id="t17" x="293.6" y="421.5813953488372" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">常规测序: ~10⁻³ (0.2%)</text>
+  <rect x="401.6" y="412.04651162790697" width="48" height="53.953488372093034" rx="4" fill="#795B25" opacity="0.88" id="g36" />
+  <text id="t18" x="425.6" y="404.04651162790697" fill="#795B25" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">单链 SSCS: ~10⁻⁴</text>
+  <rect x="524.8" y="385.06976744186045" width="48" height="80.93023255813955" rx="4" fill="#287F80" opacity="0.88" id="g38" />
+  <text id="t19" x="548.8" y="377.06976744186045" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">双链 Duplex: &lt;10⁻⁵–10⁻⁶!</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t20" x="98" y="604" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Duplex UMI（Schmitt et al., PNAS 2012）精巧非对称 Y 接头原理</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 一枚物理双链 DNA 两侧连结非对称随机标签 $(\alpha, \beta)$：顺正链测读</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">携带头部 $\alpha$ 与尾部 $\beta$，</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  而其互补反链在 PCR 后读出恰好呈反转配对之 $(\beta, \alpha)$ 标记组合</text>
+  <text id="t24" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 要求两组 **独立正反方向链家族同时各自拥有 ≥ 2–3 条子代一致支持该变异</text>
+  <text id="t26" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">**方算通过验证！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g48" />
+  <text id="t27" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">术后微残 MRD 追踪极速策略：Tumor-informed 个性化捕获面板</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 虽然全外显子跑 Duplex Sequencing 极贵（因每个双链家庭需消耗几万倍冗余</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">测序开销），</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 临床常预先拿病人切下来的原发瘤组织定出 **20–50 个主干高 `CCF` 体细胞</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">突变**，</text>
+  <text id="t32" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 量身定制超小面板做极限高深度 Duplex 追踪，得以稳定检测低至 **`0.01% (</text>
+  <text id="t33" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10⁻⁴) VAF`** 的微弱复发先兆！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t34" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">谨防“Duplex Family 坍塌率”过低损耗灵敏度</text>
+  <text id="t35" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若提取血浆游离总量仅 `5 ng` 而测序原始冗余没跟上，大部分分子仅测通了半</text>
+  <text id="t36" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">边（只捡到正链没捡到互补反链，无法组成完整 Duplex），造成极多原始 DNA</text>
+  <text id="t37" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">模板白白弃置浪费！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Schmitt et al., PNAS 2012 (Duplex Sequencing DCS &lt; 1e-5 to 1e-6); Abbosh / Signatera Tumor-informed MRD.</text>
+</svg>

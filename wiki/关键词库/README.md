@@ -430,6 +430,190 @@ updated: "2026-12-17"
 | [蛋鸡脂肪肝出血综合征 FLHS 与脂输出](蛋鸡遗传育种/蛋鸡脂肪肝出血综合征FLHS与脂输出.md) | 日产 `5–6 g` 卵黄脂致肝 `MTTP/APOB` 输出堵车引发 `FLHS`；对比健康鸡须剥离 `VTG/APOVLDLII` 防止标准化假性反转 |
 | [蛋鸡 IBV 假母鸡与 ANP32A 抗流感多靶编辑](蛋鸡遗传育种/蛋鸡IBV假母鸡与ANP32A抗流感多靶编辑.md) | 雏鸡 `1–14` 日龄 `IBV` 闭锁输卵管造“假母鸡”；Idoko-Akoh (2023) `ANP32A (N129I/D130N)` 逃逸证明须多靶协同 `ANP32B/E` |
 
+### 十九、表观基因组学与三维染色质架构
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [ATACseq_Tn5 九碱基错位与正四负五偏移](表观与三维染色质/ATACseq_Tn5九碱基错位与正四负五偏移.md) | `Tn5` 产生 `9 bp` 错位切割，正链坐标 `+4 bp`、负链 `-5 bp` 方可对准单碱基切口中心；宽峰需 `MACS2 --shift -100 --extsize 200` |
+| [核小体周期分布与 ATAC 线粒体污染剔除](表观与三维染色质/核小体周期分布与ATAC线粒体污染剔除.md) | 健康分布见 `<100 bp` NFR、`~180–200 bp` 单核小体与 `~380–400 bp` 周期波峰；比对后必须先斩除 `50–80%` `chrM` 裸线粒体读段 |
+| [ENCODE 表观质控 TSS Enrichment 与 FRiP 标准](表观与三维染色质/ENCODE表观质控TSSEnrichment与FRiP标准.md) | 遵循 `ENCODE` 基准：`TSS Enrichment < 5` 报废、`> 7` 合格、`> 10` 优秀；峰内读段 `FRiP > 0.2` 并扣除黑名单重复区域 |
+| [CUTTag 与 CUTRUN 低背景及 pA-Tn5 机理](表观与三维染色质/CUTTag与CUTRUN低背景及pA_Tn5机理.md) | `pA-MNase` 与 `pA-Tn5`（Kaya-Okur 2019）原位切标摆脱超声百万细胞噪底，门槛压至单细胞级，但 `pA-Tn5` 略偏向极致开放区 |
+| [表观全局丢失与大肠杆菌 SpikeIn 内标校准](表观与三维染色质/表观全局丢失与大肠杆菌SpikeIn内标校准.md) | 全局抑酶清掉修饰时普通 `CPM` 反常拉高残峰；利用酶液残留 `1%–5% E. coli` DNA 内标按倒数定标即可还原全局真降幅 |
+| [稀疏峰调用 SEACR 与 ChIP Input 假峰剔除](表观与三维染色质/稀疏峰调用SEACR与ChIP_Input假峰剔除.md) | 低背景稀疏图谱弃用高底 `MACS2` 假设而选用 **`SEACR`** 连续非零块面积阈值，并配阴性 `IgG` 与 Blacklist 屏蔽假高尖峰 |
+| [WGBS 亚硫酸盐降解偏倚与 EM-seq 酶法转化](表观与三维染色质/WGBS亚硫酸盐降解偏倚与EMseq酶法转化.md) | `WGBS` 强酸热严重断链并失真高 GC 且需 `100 ng–1 µg`；`EM-seq` 用 `TET2 + APOBEC3A` 护骨架，支持 `10 pg–10 ng` 乃至 `cfDNA/FFPE` |
+| [甲基化比对 Bismark 与不完全转化率审计](表观与三维染色质/甲基化比对Bismark与不完全转化率审计.md) | `Bismark` 三字母索引比对；用 `λ-DNA` 或 `CHH` 审计转化率 **`≥ 99%`**；注意常规法皆混同 `5mC` 与活性中间态 `5hmC` |
+| [差异甲基化区域 DMR 检验 DSS 与 β 二项模型](表观与三维染色质/差异甲基化区域DMR检验DSS与β二项模型.md) | 禁止单点 `t` 检验或混池 `χ²` 忽略方差；用 **`DSS / bsseq`** 覆盖深度加权加局部平滑层次 β-二项离散检验聚出稳健 `DMR` |
+| [Hi-C 接触矩阵格式 Cooler 与 Juicer 平衡](表观与三维染色质/HiC接触矩阵格式Cooler与Juicer平衡.md) | `Hi-C / Micro-C` 必控 `cis > 60%–75%` 并除自连碎片；双生态 `Juicer (.hic)` 与 HDF5 金字塔 **`Cooler (.cool/.mcool)`** 互转 |
+| [矩阵均衡 ICE 与 KR 及接触距离衰减 P(s)](表观与三维染色质/矩阵均衡ICE与KR及接触距离衰减Ps.md) | 原始矩阵受酶切与 GC 严重偏移，经 **`ICE / KR`** 使行列和恒等后再除距离幂律曲线 $P(s) \sim s^{-1}$ 构造 `Observed/Expected` 阵 |
+| [三维 A/B 区室 PC1 基因密度定号校准](表观与三维染色质/三维AB区室PC1基因密度定号校准.md) | `O/E` 相关矩阵第一特征向量 `PC1` 符号完全随机：每条染色体必须绑定基因密度/`H3K27ac` 校准方向防假“区室大切换” |
+| [TAD 拓扑域与绝缘分数 Insulation Score 边界](表观与三维染色质/TAD拓扑域与绝缘分数InsulationScore边界.md) | `100 kb–2 Mb` 自互作三角形 `TAD` 依靠滑窗 **`Insulation Score`** 局部极小值深谷划界，边界消融触发增强子劫持 |
+| [染色质环 Loop 与收敛 CTCF 环挤出及 Mustache](表观与三维染色质/染色质环Loop与收敛CTCF环挤出及Mustache.md) | `Cohesin` 挤压遇到反向收敛 `CTCF`（`>--> <--<`）停驻拉出 `10–300 kb Loop`；对比 GPU `HiCCUPS` 与 CPU 尺度 **`Mustache`** |
+| [增强子靶基因 ABC 模型活性与接触乘积](表观与三维染色质/增强子靶基因ABC模型活性与接触乘积.md) | **`ABC`** 将方圆 `5 Mb` 内 `√(ATAC × H3K27ac)` 与 `Hi-C` 接触乘积归一化，`≥ 0.02` 精准把非编码 GWAS 锚至远端靶启动子 |
+| [scATAC-seq 极度稀疏 TF-IDF 与 LSI 降维陷阱](表观与三维染色质/scATACseq极度稀疏TF_IDF与LSI降维陷阱.md) | `scATAC` 95–99% 全零，经 `TF-IDF` 降权普遍峰后运行 **`LSI`** 时必核并踢除与测序深度 $|r|>0.85$ 共线的 **`LSI_1`** 成分 |
+| [单细胞表观引擎 ArchR 与 SnapATAC2 谱嵌入](表观与三维染色质/单细胞表观引擎ArchR与SnapATAC2谱嵌入.md) | `ArchR` 外存 `.arrow` + Iterative LSI 分群建峰；**`SnapATAC2`** 基于 Jaccard 谱嵌入与 Rust 原生 `.h5ad` 扩展至百万细胞级 |
+| [scATAC 双胞体 AMULET 同位超二片段与基因活性](表观与三维染色质/scATAC双胞体AMULET同位超二片段与基因活性.md) | 利用二倍体同位点最多 `2` 拷贝物理限制，**`AMULET`** 按同坐标 `> 2` 片段抓同型双胞；结合 `Gene Activity Score` 桥接 RNA 注释 |
+
+### 二十、质谱蛋白组与非靶向代谢组全流程
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [质谱采集 DDA 随机缺失与 DIA 嵌合解卷积](质谱蛋白与代谢组/质谱采集DDA随机缺失与DIA嵌合解卷积.md) | `DDA Top-N` 抽签致中低丰度随机丢 `NA`；`DIA` 宽循环窗通吃全碎裂，靠 `b/y` 同步共洗脱 `XIC` 解卷积降缺失 |
+| [深度学习 DIA-NN 与 MSFragger 开放检索](质谱蛋白与代谢组/深度学习DIANN与MSFragger开放检索.md) | `MSFragger` 倒排碎片索引支持 `±500 Da` 开放检索；`DIA-NN` 深度学习 `DNN` 剥离共窗口干扰精准定量 |
+| [混合谱图库与 DIA-NN 无库预测边界](质谱蛋白与代谢组/混合谱图库与DIANN无库预测边界.md) | `DIA-NN` 两步无库法对标准胰酶样本媲美 `DDA` 实测库，但乱开过多可变修饰或宏蛋白库会膨胀搜索空间挤压真阳性 |
+| [目标诱饵库 FDR 与 PSM 到蛋白级膨胀](质谱蛋白与代谢组/目标诱饵库FDR与PSM到蛋白级膨胀.md) | 真 `PSM` 聚拢在少数真实蛋白而假 `PSM` 各自孤立单飞，`PSM 1% FDR` 会把蛋白级真实假阳性一路膨胀至 `10%–30%+` |
+| [蛋白推断简约原则与 Razor 共享肽分配](质谱蛋白与代谢组/蛋白推断简约原则与Razor共享肽分配.md) | 奥卡姆简约覆盖原则合并无唯一肽子集为 `Protein Group`，`Razor` 规则将共享肽排他配给证据最充分主蛋白防重算 |
+| [质谱常见污染库 cRAP 与胰酶角蛋白过滤](质谱蛋白与代谢组/质谱常见污染库cRAP与胰酶角蛋白过滤.md) | 搜库必并人角蛋白/`BSA`/`Trypsin` 常见污染 `cRAP` 库；下游剔除污染及诱饵并对 `One-hit wonders` 单肽严审 |
+| [无标记定量 MaxLFQ 与延迟归一化原理](质谱蛋白与代谢组/无标记定量MaxLFQ与延迟归一化原理.md) | `MaxLFQ` 仅靠两两共检精准肽算中位数比再最小二乘重构轮廓，末尾执行延迟归一化耐受剧烈丰度偏移 |
+| [TMT 共分离干扰比率压缩与 SPS-MS3](质谱蛋白与代谢组/TMT共分离干扰比率压缩与SPS_MS3.md) | `TMT MS2` 共分离背景肽稀释报告离子令 `10:1` 压成 `2.5:1`；`SPS-MS3` 挑纯净 `MS2` 碎片再碎裂还原真实倍数 |
+| [运行间匹配 MBR 转移 FDR 与 TMT 桥接通道](质谱蛋白与代谢组/运行间匹配MBR转移FDR与TMT桥接通道.md) | `MBR` 需严控转移 `FDR` 防把噪音填进缺失组；多套超 `16/18` 标 `TMT` 队列须在各套强制设相同混合 `Bridge` 锚点 |
+| [磷酸化定位概率 0.75 与 Ascore/ptmRS](质谱蛋白与代谢组/磷酸化定位概率0_75与Ascore_ptmRS.md) | 整肽 `1% FDR` 不保证位点定位准；`P ≥ 0.75`（`Class I`）依靠排他性位点碎片划定，低于该值忌草率定单残基 |
+| [全局假定位率 FLR 与诱饵氨基酸校准](质谱蛋白与代谢组/全局假定位率FLR与诱饵氨基酸校准.md) | 经验 `0.75` 在超大队列仍会藏 `5%–15%` 错位；引入丙氨酸/亮氨酸诱饵定标计算 `1% FLR`（`DeepFLR / PTMProphet`） |
+| [PTM 修饰水平除以母蛋白丰度定量校正](质谱蛋白与代谢组/PTM修饰水平除以母蛋白丰度定量校正.md) | 长期处理需用富集磷酸化信号减去全蛋白背景变化还原化学计量占有率，防止母蛋白上调伪装成激酶活化假象 |
+| [代谢组 XCMS centWave 与 MZmine 峰提取](质谱蛋白与代谢组/代谢组XCMS_centWave与MZmine峰提取.md) | `msconvert` 质心转 `.mzML`，`XCMS centWave` 小波提取 `ROI`（对标 `MZmine`），`Obiwarp` 纠时间漂移并用 `fillChromPeaks` 回填 |
+| [电喷雾 ESI 加合物、同位素与 CAMERA 去冗余](质谱蛋白与代谢组/电喷雾ESI加合物同位素与CAMERA去冗余.md) | 同源 `[M+H/Na/K]+`、`¹³C` 与源内裂解把真分子扩增 `10×` 假特征；`CAMERA` 依同步 `RT` 与强相关归组避多重假阳性 |
+| [代谢组 Pooled QC 漂移校正与 RSD 过滤](质谱蛋白与代谢组/代谢组PooledQC漂移校正与RSD过滤.md) | 样本随机进样每 `6–10` 针穿插混标 `Pooled QC` 与 `Blank`，靠 `LOESS / SERRF` 除漂移并硬踢 `QC RSD > 20–30%` 噪峰 |
+| [代谢组 MSI 四级鉴定置信标准与 MS1 陷阱](质谱蛋白与代谢组/代谢组MSI四级鉴定置信标准与MS1陷阱.md) | `MSI Level 1` 强制同机标准品 `RT+MS2` 双验证，`Level 2` 为 `MS2` 谱库匹配；严禁拿单 `MS1` 撞库冒充 `Level 1` 结论 |
+| [GNPS 特征分子网络 FBMN 与异构体保留](质谱蛋白与代谢组/GNPS特征分子网络FBMN与异构体保留.md) | `FBMN` 保留色谱 `RT` 拆开同质量异构体并注入定量饼图，用改进余弦连接已知节点与同系修饰“暗物质”邻居成簇 |
+| [SIRIUS 裂解树与 CSI:FingerID 及 CANOPUS](质谱蛋白与代谢组/SIRIUS裂解树与CSI_FingerID及CANOPUS.md) | `SIRIUS` 算精密分子式裂解树，`CSI:FingerID` 预测结构指纹扫百万分子库，`CANOPUS` 无库直出精确化合物系统分类 |
+
+### 二十一、病毒基因组与流行病学实时追踪
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [病毒组装 rnaviralSPAdes 与参考引导偏差](病毒基因组与流行病/病毒组装rnaviralSPAdes与参考引导偏差.md) | 分歧低于 `75%–80%` 时参考比对掉包；`coronaSPAdes / rnaviralSPAdes` 靠蛋白质 `HMM` 图拓扑跨越断裂拼完整新病毒 |
+| [病毒基因组大型缺失 ORF8 与宿主核酸剥离](病毒基因组与流行病/病毒基因组大型缺失ORF8与宿主核酸剥离.md) | 参考偏倚常掩盖像 `ORF8 Δ382` 等大型连续缺失；前处理须联用 `SortMeRNA` 与宿主比对（`-f 12`）清掉 95%+ 背景 |
+| [宏病毒组准种覆盖度与 Kraken2 去污](病毒基因组与流行病/宏病毒组准种覆盖度与Kraken2去污.md) | 临床拭子病毒仅占 `0.01%–5%` 且覆盖度跨越 `10×–100,000×`；先用 `Kraken2` 监视细菌/宿主污染防拼进伪组装 |
+| [平铺扩增子 ARTIC 引物脱落与结合位点突变](病毒基因组与流行病/平铺扩增子ARTIC引物脱落与结合位点突变.md) | 变异株一旦撞中 `3'` 退火端（`1–5 nt`）即引发 `~400 bp` 扩增子骤跌脱落；须迭代引物池并用 `ivar getmasked` 核查 |
+| [病毒共识序列 ivar 最小深度 10x 与 N 掩蔽](病毒基因组与流行病/病毒共识序列ivar最小深度10x与N掩蔽.md) | 严格执行 `ivar consensus -m 10 -t 0.75 -n N`：低于 `10×` 脱落区一律填 `N` 禁止拿参考补缺，全长非 `N` 需 `≥ 90%–95%` |
+| [扩增子引物软裁剪 ivar trim 与混池平衡](病毒基因组与流行病/扩增子引物软裁剪ivar_trim与混池平衡.md) | 人工合成引物不靠 `ivar trim` 软裁会把邻近真逃逸突变“洗白回参考碱基”；每批必配水对照 `NTC` 揪气溶胶污染 |
+| [病毒准种与 iVar 低频 iSNV 3% 阈值](病毒基因组与流行病/病毒准种与iVar低频iSNV百分之三阈值.md) | 单个宿主体内呈连续准种云；`iVar`（Grubaugh 2019）定标 **`3% (0.03)`** 过滤 `<1%–2%` RT-PCR 与测序系统噪底 |
+| [高敏变异检测 LoFreq 泊松二项与链偏倚](病毒基因组与流行病/高敏变异检测LoFreq泊松二项与链偏倚.md) | `LoFreq`（Wilm 2012）基于读段逐一质量计算 **泊松–二项分布** 检验 $P$ 值，并据 `DP4` 双向计数过滤单链偏倚假象 |
+| [iSNV 双技术重复交叉验证与共感染辨别](病毒基因组与流行病/iSNV双技术重复交叉验证与共感染辨别.md) | 必须用双独立逆转录+PCR 重复交集灭绝早期放大爆发（PCR Jackpot），限 `Ct ≤ 25`；同读段连锁共现标示共感染 |
+| [病毒动态命名 Pangolin 与 UShER 最大简约置树](病毒基因组与流行病/病毒动态命名Pangolin与UShER最大简约置树.md) | `Pangolin`（O'Toole 2021）将默认引擎迁至 `UShER`：在千万级全局突变树靠 **最大简约置树** 毫秒级免疫缺口精准定位 |
+| [Nextclade 突变质控：私有突变与移码罚分](病毒基因组与流行病/Nextclade突变质控私有突变与移码罚分.md) | `Nextclade`（Aksamentov 2021）凭缺失 `N`（基线 300）、私有突变、移码及止码综合裁定 `good/mediocre/bad` 拦污染 |
+| [病毒重组嵌合体断点检测与 XBB 识别](病毒基因组与流行病/病毒重组嵌合体断点检测与XBB识别.md) | 真重组株如 `XBB` 在前后半段均为高纯合 `AF ~ 95%–100%` 切换；按 ~400 bp 扩增子边界锯齿跳跃多峰系混样伪影 |
+| [实时演化 Nextstrain Augur 与 TreeTime 时间树](病毒基因组与流行病/实时演化Nextstrain_Augur与TreeTime时间树.md) | `Nextstrain`（Hadfield 2018）借 `Augur` 亚采样建树、**`TreeTime`** 标日历时钟与 `tMRCA` 及 `Auspice` 全球实时交互可视化 |
+| [分子钟时间信号 Root-to-Tip 线性回归检验](病毒基因组与流行病/分子钟时间信号RootToTip线性回归检验.md) | 上时钟前必测 `Root-to-Tip` 回归：若 $R^2 \approx 0$ 或斜率为负则禁算 `tMRCA`；飞离直线过远系采样日期错误或超速点 |
+| [BEAST 2 贝叶斯天际线有效种群 Ne 与再生数 Re](病毒基因组与流行病/BEAST2贝叶斯天际线有效种群Ne与再生数Re.md) | `BEAST 2`（Bouckaert 2014）：溯祖 `Skyline` 反演相对 $N_e(t)$；生死 `BDSKY` 算 $R_e(t)$ 但须按阶段建模采样率变化防偏高 |
+| [分节段病毒：流感 8 节段重配与系统发育冲突](病毒基因组与流行病/分节段病毒流感八节段重配与系统发育冲突.md) | 甲型流感 `8` 节段（`PB2/PB1/PA/HA/NP/NA/MP/NS`）独立重配制造 `Tanglegram` 拓扑冲突，揭示表面抗原 `HA/NA` 转换 |
+| [基因组串联偏倚（Concatenation Bias）陷阱](病毒基因组与流行病/基因组串联偏倚ConcatenationBias陷阱.md) | 测出拓扑一致性前死禁首尾串联 `8` 段构树：既抹杀跨节段重配真实史，又因演速差异极易诱发假系统分支与长枝吸引 |
+| [污水基因组监测：Freyja 突变条码谱系解卷积](病毒基因组与流行病/污水基因组监测Freyja突变条码谱系解卷积.md) | `Freyja`（Karthikeyan, *Nat* 2022）以特征条码矩阵对混样等位频率做约束凸优化拆算变种占比，提前临床 `1–2+` 周预警 |
+
+### 二十二、全长异构体与表观转录组
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [全长转录组 Iso-Seq 流程：lima 与 refine 去嵌合](全长异构体与表观转录/全长转录组IsoSeq流程lima与refine去嵌合.md) | `lima` 剥除 `5' TSO / 3' dT` 接头校验全长，`isoseq refine --require-polya` 切掉多分子粘连嵌合体产出纯正 `FLNC` |
+| [寡聚 dT 内引发假截断（Intrapriming）陷阱](全长异构体与表观转录/寡聚dT内引发假截断Intrapriming陷阱.md) | `oligo-dT` 误结合基因内富 `A` 序列生出假短转录本；审计下游 `20 bp` 基因组 `%A ≥ 60%–75%` 即标伪排除 |
+| [PacBio Iso-Seq 与 ONT 直接 RNA（DRS）对比](全长异构体与表观转录/PacBio_IsoSeq与ONT直接RNA_DRS对比.md) | `Iso-Seq` `Q20–Q30+` 精准定剪接但有 `RT` 伪影；`ONT DRS (RNA004)` 零扩增零反转录直测物理 `poly(A)` 尾长与原生 `m6A/ψ` |
+| [SQANTI3 四类剪接分类：FSM / ISM / NIC / NNC](全长异构体与表观转录/SQANTI3四类剪接分类FSM_ISM_NIC_NNC.md) | `FSM` 全同参考；`ISM` 多为截断残片；`NIC` 已知接头新排列组合富矿；`NNC` 含全新剪接位点但藏高伪影风险 |
+| [反转录模板切换假剪接（RT-Switching）](全长异构体与表观转录/反转录模板切换假剪接RT_Switching.md) | RT 酶遇 `4–10 bp` 同向重复序列跨环抄近路切掉真外显子块制造非规范假内含子，`SQANTI3 RTS` 配 `GT-AG` 拦截 |
+| [长读长转录本定量：IsoQuant 内含子图与 Bambu](全长异构体与表观转录/长读长转录本定量IsoQuant内含子图与Bambu.md) | `IsoQuant`（Prjibelski 2023）基于内含子图严控假阳性；`Bambu` 用 `NDR` 调参发现；`FLAIR` 借短读接头修正边缘 |
+| [串联单细胞长读长：MAS-ISO-seq 与 Kinnex 扩增](全长异构体与表观转录/串联单细胞长读长MAS_IsoSeq与Kinnex扩增.md) | `MAS-ISO-seq / Kinnex`（Al’Khafaji 2023）串联 `8–16` 条 cDNA 后用 `skera` 拆解，把单细胞长读通量推高 `12–32×` |
+| [单细胞长读长 Barcode 与 UMI 编辑距离找回](全长异构体与表观转录/单细胞长读长Barcode与UMI编辑距离找回.md) | 零容错匹配会丢尽条码；须借同伴短读高可信白名单按 `Edit Distance ≤ 1–2` 召回并做定向 `UMI` 合并定量 |
+| [异构体切换（Isoform Switching）掩盖基因均值](全长异构体与表观转录/异构体切换IsoformSwitching掩盖基因均值.md) | `Bcl-xL` 与 `Bcl-xS` 此消彼长令总基因 `log2FC = 0`；必用 `DTU` 模型（`IsoformSwitchAnalyzeR / satuRn`）捕获切换 |
+| [可变多聚腺苷酸化（APA）近端短 UTR 逃逸机制](全长异构体与表观转录/可变多聚腺苷酸化APA近端短UTR逃逸机制.md) | 肿瘤切换到近端 `PAS` 砍短 `3' UTR`，甩掉远端抑癌 `miRNA`（如 `let-7`）与 `RBP` 靶点致使原癌蛋白产量飙升 |
+| [短读长 APA 推算：DaPars、QAPA 与 APAlyzer 比较](全长异构体与表观转录/短读长APA推算DaPars_QAPA与APAlyzer比较.md) | `DaPars` 无库找覆盖台阶易误判斜面；`QAPA` 借 `PolyASite + Salmon` 稳健算 `PAU`；`APAlyzer` 兼顾内含子 `IPA` |
+| [长读长直测 Poly(A) 加尾信号 AAUAAA 精准定标](全长异构体与表观转录/长读长直测PolyA加尾信号AAUAAA精准定标.md) | 在 `20–30 nt` 窗口聚类 `poly(A)` 真实终点并检验上游 `-10~-30 nt` 是否含保守 **`AAUAAA / AUUAAA`** 六聚体基序 |
+| [表观转录组 MeRIP-seq 抗体富集与输入偏倚](全长异构体与表观转录/表观转录组MeRIPseq抗体富集与输入偏倚.md) | 抗体免疫沉淀仅得 `100–200 nt` 模糊宽峰且易粘连 `m6Am`，无法得出单分子绝对化学计量修饰百分比 |
+| [纳米孔直接 RNA m6Anet 多实例化学计量比](全长异构体与表观转录/纳米孔直接RNA_m6Anet多实例化学计量比.md) | `m6Anet`（Hendra 2022）借多实例学习 `MIL` 由位点级标签反演单分子读段概率，直接输出 `DRACH` 真实 **`Stoichiometry`** |
+| [Dorado 原生 RNA 修饰：基序 DRACH 与假尿嘧啶](全长异构体与表观转录/Dorado原生RNA修饰基序DRACH与假尿嘧啶.md) | `Dorado RNA004` 输出标准 `BAM MM/ML` 同步解析 `m6A` 与假尿嘧啶 `pseU`；必扣 `SNP / A-to-I` 邻近电流杂波 |
+| [核糖体足迹 Ribo-seq 三核苷酸周期性与 P 位点偏移](全长异构体与表观转录/核糖体足迹RiboSeq三核苷酸周期性与P位点偏移.md) | `RPF ~28–30 nt` 依长度分群标定 `~12–13 nt` `P-site` 偏移，真延伸核糖体显强 `Frame 0` `3-nt` 周期律（非乱降解碎片） |
+| [翻译效率 TE 交互模型：anota2seq 与缓冲陷阱](全长异构体与表观转录/翻译效率TE交互模型anota2seq与缓冲陷阱.md) | 忌裸算 `RPF/RNA` 引发低计数假阳与混淆缓冲；用 `~ Condition + Assay + Condition:Assay` 或 `anota2seq` |
+| [上游开放阅读框 uORF 与微肽 smORF 核糖体停滞](全长异构体与表观转录/上游开放阅读框uORF与微肽smORF核糖体停滞.md) | `uORF` 控制主框开关；挖 `lncRNA smORF` 必靠 `RiboCode / ORFquant` 严格检验微框内 `3-nt` 周期性显著胜出背景 |
+
+### 二十三、系统生物学与代谢通量建模
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [基因组尺度代谢网络 GEM 与 CarveMe 构建](系统生物学与代谢建模/基因组尺度代谢网络GEM与CarveMe构建.md) | 自下而上常留满屏死胡同；`CarveMe`（Machado 2018）凭 `DIAMOND/HMMER` 从守恒通用全库自上而下裁出即用 `BiGG` 模型 |
+| [基因–蛋白–反应 GPR 布尔逻辑 AND / OR 映射](系统生物学与代谢建模/基因蛋白反应GPR布尔逻辑AND_OR映射.md) | `AND` 映射多亚基复合物（木桶效应取 `min`）；`OR` 映射可替代同工酶；嵌套布尔逻辑支撑合成致死预测 |
+| [代谢模型质控 MEMOTE 质量电荷守恒与无效循环](系统生物学与代谢建模/代谢模型质控MEMOTE质量电荷守恒与无效循环.md) | `MEMOTE`（Lieven 2020）严审 `SBML fbc` 模型质量电荷守恒并揪出断碳源仍空产 ATP 的无效能量闭环 `EGC` |
+| [化学计量稳态矩阵 Sv=0 与生物质目标函数 BOF](系统生物学与代谢建模/化学计量稳态矩阵Sv0与生物质目标函数BOF.md) | 凭拟稳态 $Sv=0$、方向边界与组装大分子 `BOF`（`COBRApy` Ebrahim 2013），无需几千动力参数即可高效求解生长流 |
+| [通量平衡 FBA 多解性与简约通量 pFBA 筛选](系统生物学与代谢建模/通量平衡FBA多解性与简约通量pFBA筛选.md) | `FBA` 最优往往是庞大简并多解平台易造虚构绕路；`pFBA` 极小化总通量和 $\min \sum|v_i|$ 选出符合酶经济性的单流解 |
+| [通量变异性 FVA 最小最大区间与代谢瓶颈](系统生物学与代谢建模/通量变异性FVA最小最大区间与代谢瓶颈.md) | `FVA` 扫描近最优区内每反应 `[min, max]`：窄非零区锁定刚性必杀瓶颈，正负 `±1000` 发散警告存在闭环必跑 `loopless` |
+| [合成致死双基因敲除与缺口填补 Gap-Filling](系统生物学与代谢建模/合成致死双基因敲除与缺口填补GapFilling.md) | 单敲存活而双敲归零锁定合成致死；必须注意培养基依从性，且 `Gap-filling` 补反应后须用 `BLASTP/Pfam` 验证真同源 |
+| [生物制造双层优化 OptKnock 生长偶联产率](系统生物学与代谢建模/生物制造双层优化OptKnock生长偶联产率.md) | 单纯 `max v_prod` 算出细菌零生长废案；`OptKnock`（Burgard 2003）外层敲基因堵副流，迫使生长最大化偶联高产分泌 |
+| [无目标通量采样：ACHR 与 OptGpSampler 空间探索](系统生物学与代谢建模/无目标通量采样ACHR与OptGpSampler空间探索.md) | 成熟分化组织不追求最快分裂；`ACHR / OptGpSampler` 在可行多面体均抽 `5,000–10,000` 解导出分布直接做组间检验 |
+| [同位素示踪 13C-MFA 解析平行途径与可逆通量](系统生物学与代谢建模/同位素示踪13CMFA解析平行途径与可逆通量.md) | `[1,2-13C2]` 葡萄糖经 `EMP` 得 `M+2` 丙酮酸、经 `oxPPP` 脱 C1 得 `M+1`；`MID` 精确切开 `FBA` 分不清的平行与可逆流 |
+| [基本代谢单元 EMU 分解降维算法（Antoniewicz）](系统生物学与代谢建模/基本代谢单元EMU分解降维算法Antoniewicz.md) | Antoniewicz（2007）`EMU` 从质谱实测片段原子子集反向图分解并按大小分级解耦，将百万级方程砍至百级底座 |
+| [动态非稳态 INST-MFA 与同位素库池稀释效应](系统生物学与代谢建模/动态非稳态INST_MFA与同位素库池稀释效应.md) | 自养 `13CO2` 稳态会全标盲瞎，须用秒/分钟级 `INST-MFA` 拟合爬坡曲线；谨记做自然丰度校正并计入非标记稀释项 |
+| [动力建模生态：Tellurium 与 Antimony / libRoadRunner](系统生物学与代谢建模/动力建模生态Tellurium与Antimony_libRoadRunner.md) | `Tellurium`（Choi 2018）借人类语言 `Antimony` 直转 `SBML`，经 `libRoadRunner` LLVM JIT 编译极速跑 `CVODE` 与 `SSA` |
+| [确定性常微分 ODE 与随机 SSA 模拟边界](系统生物学与代谢建模/确定性常微分ODE与随机SSA模拟边界.md) | 低至 `1–2` 基因拷贝与 `5–20` mRNA 分子时，平滑连续 `ODE` 抹掉双峰自发跳变，必用整数离散 `Gillespie SSA` |
+| [系统生物可复现标准：SBML、SED-ML 与 COMBINE 归档](系统生物学与代谢建模/系统生物可复现标准SBML_SEDML与COMBINE归档.md) | 仅给模型不够：`SBML`（方程实体）+ `SED-ML`（KiSAO 算法/步长/绘图流）+ 校准表封装成 `.omex COMBINE` 一键完美重现 |
+| [系统模型 Sloppy 参数敏感度：FIM 跨数量级特征值谱](系统生物学与代谢建模/系统模型Sloppy参数敏感度FIM跨数量级特征值谱.md) | Gutenkunst（2007）揭露模型 `FIM` 特征值常跨 `10^6–10^12`：`Sloppy` 方向单常数难测准，靠少数刚性方向即可稳建外推预测 |
+| [结构不可辨识性与实际数据剖面似然定界](系统生物学与代谢建模/结构不可辨识性与实际数据剖面似然定界.md) | 剖面似然区分结构冗余（平线，测百万点也无解，须重参数化）vs 实际稀疏数据不足导致的单侧置信发散 |
+| [集成系综预测（Ensemble Modeling）与最优实验设计](系统生物学与代谢建模/集成系综预测EnsembleModeling与最优实验设计.md) | 弃单点拟合幻觉：用全套落入 `95%` 置信界参数样本集合仿真传导带状预测，按发散方向设计 `FIM` 最优加密采样实验 |
+
+### 二十四、免疫信息学与适应性免疫组库
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [HLA 高多态与 OptiType 四位点 ILP 分型](免疫信息学与免疫组库/HLA高多态与OptiType四位点ILP分型.md) | `6p21.3` 超三万等位单参考必漏映射；必达 `4-digit` 蛋白分辨率，`OptiType` 用 `ILP` 解 `Class I` 最优解 |
+| [RNA-seq HLA 分型：arcasHLA 与 HLA-HD](免疫信息学与免疫组库/RNAseq_HLA分型arcasHLA与HLA_HD.md) | `arcasHLA` EM 极速解转录本 `Class I+II`；`HLA-HD` 抗假基因串扰稳健；种系基准仍须依赖正常 `DNA` |
+| [肿瘤免疫逃逸：LOHHLA 等位拷贝缺失](免疫信息学与免疫组库/肿瘤免疫逃逸LOHHLA等位拷贝缺失.md) | 常规 `CNV` 易漏看 `cnLOH`；`LOHHLA`（McGranahan 2017）揭示约 `40%` 非小细胞肺癌丢弃单侧 `HLA` 逃逸杀伤 |
+| [免疫组库 MiXCR UMI 纠错与 CDR3 组装](免疫信息学与免疫组库/免疫组库MiXCR_UMI纠错与CDR3组装.md) | `MiXCR`（Bolotin 2015）对齐 `104 Cys–118 Phe/Trp` 边界并联合 `UMI` 去重纠错组装真 `CDR3` 克隆 |
+| [肿瘤微环境 RNA-seq 反推：TRUST4 重构](免疫信息学与免疫组库/肿瘤微环境RNAseq反推TRUST4重构.md) | `TRUST4`（Song 2021）由常规 `Bulk RNA-seq` 与未映射读段 `de novo` 拼主克隆，但稀有微克隆不如靶向深度 |
+| [AIRR 标准规范与克隆扩增 Gini / Shannon 指标](免疫信息学与免疫组库/AIRR标准规范与克隆扩增Gini_Shannon指标.md) | 统一 `rearrangement.tsv` 须剔除 `productive==FALSE` 废重排，算丰富度前须按等深 `Rarefaction` 拉平 |
+| [B 细胞 SHM 体细胞超突变与 Change-O 克隆树](免疫信息学与免疫组库/B细胞SHM体细胞超突变与ChangeO克隆树.md) | `TIgGER` 先标个体 SNP 再由 `Change-O`（Gupta 2015）依等长接合汉明距离双峰谷底划分 `SHM` 家系树 |
+| [单细胞 VDJ 整合：Dandelion 特征空间与双链去噪](免疫信息学与免疫组库/单细胞VDJ整合Dandelion特征空间与双链去噪.md) | `Dandelion`（Suo 2024）严滤液滴双胞 `2 IGH` 假配对并构建 `V(D)J Feature Space` 追踪免疫发育轨迹 |
+| [单细胞组库可视化：scRepertoire 克隆追踪](免疫信息学与免疫组库/单细胞组库可视化scRepertoire克隆追踪.md) | `scRepertoire` 对齐 `Seurat` 转录群评估克隆扩张与 `STARTRAC` 器官间迁移重叠指数 |
+| [抗原递呈 NetMHCpan 洗脱配体 EL 与亲和力 BA](免疫信息学与免疫组库/抗原递呈NetMHCpan洗脱配体EL与亲和力BA.md) | `NetMHCpan-4.1`（Reynisson 2020）联合质谱天然洗脱 `EL` 配体隐含蛋白酶体切割与转运信息完胜老纯 `BA` |
+| [MHC 结合百分位秩 Percentile Rank 强弱阈值](免疫信息学与免疫组库/MHC结合百分位秩PercentileRank强弱阈值.md) | 淘汰偏向广粘等位的绝对 `500 nM` 门槛，改用 `HLA` 自有背景定标的 `EL %Rank ≤ 0.5%` 强/`≤ 2.0%` 弱线 |
+| [新抗原差亲和指数 DAI 与 MHC 蛋白酶体加工](免疫信息学与免疫组库/新抗原差亲和指数DAI与MHC蛋白酶体加工.md) | `DAI` 优先突变前 `WT` 根本未呈现过从而逃开胸腺阴性选择中枢耐受、且面向 `TCR` 的非锚定核心新抗原 |
+| [TCR 特异性聚簇：GLIPH2 局部模体与百万级扩展](免疫信息学与免疫组库/TCR特异性聚簇GLIPH2局部模体与百万级扩展.md) | `GLIPH2`（Huang 2020）挖掘远超幼稚库期望的 `3–4 aa` 局部收敛模体，在百万级扩增中反推受控 `HLA` |
+| [TCR 结构距离 TCRdist 与 CDR1/2/3 元克隆型](免疫信息学与免疫组库/TCR结构距离TCRdist与CDR123元克隆型.md) | `TCRdist / tcrdist3` 对 `CDR3` 加 `3×` 权重联合 `CDR1/2` 计算结构距生成低假阳跨病人 `Meta-clonotypes` |
+| [TCR-pMHC 深度学习：未见新表位泛化陷阱](免疫信息学与免疫组库/TCR_pMHC深度学习未见新表位泛化陷阱.md) | 数据库过度集中少数病毒熟脸，一旦切分严格 `Unseen-Epitope Split` 纯序列 AI 模型便塌缩至 `AUC ~0.50–0.62` |
+| [新抗原 RNA-seq 突变链确认与未表达假阳排除](免疫信息学与免疫组库/新抗原RNAseq突变链确认与未表达假阳排除.md) | 必用同病人 `RNA-seq` 核实 `TPM ≥ 1–5` 且携带突变等位链真有读段（`≥ 2–3` 条），严杀沉睡 DNA 假抗原 |
+| [新抗原主克隆 CCF 与 HLA 缺失双重锚定](免疫信息学与免疫组库/新抗原主克隆CCF与HLA缺失双重锚定.md) | 优先 `CCF ≥ 0.8–1.0` 主干克隆防亚克隆逃逸，做 `CIS-phasing` 邻接定相并确保对应 `HLA` 未被 `LOH` 删空 |
+| [新抗原自体交叉耐受过滤与个性化疫苗设计](免疫信息学与免疫组库/新抗原自体交叉耐受过滤与个性化疫苗设计.md) | 核对正常蛋白库 `BLASTP` 排除心肌脑高同源交叉毒素，串联 `Class I + II` `25–30 aa` 长肽构造个体疫苗 |
+
+### 二十五、CRISPR 功能筛选与扰动
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [基因编辑筛选 CRISPR-KO、CRISPRi 与 CRISPRa 机制差异](CRISPR功能筛选与扰动/基因编辑筛选CRISPR_KO_CRISPRi与CRISPRa机制差异.md) | `KO` 切出 `DSB` 移码却忌高拷贝区与非编码；`CRISPRi` 闭锁 `TSS` 启动子无断链伪影；`CRISPRa` 解锁沉默冗余基因 |
+| [混合文库覆盖度 500× 与 Gini 均匀度基线质控](CRISPR功能筛选与扰动/混合文库覆盖度500x与Gini均匀度基线质控.md) | `MOI ≤ 0.3` 压低双感染至 `~3.7%`；全链路 `300–500×` 覆盖保不丢包；质粒基线 **`Gini < 0.1–0.2`** |
+| [sgRNA 设计打分：Azimuth 靶向效率与 CFD 脱靶惩罚](CRISPR功能筛选与扰动/sgRNA设计打分Azimuth靶向效率与CFD脱靶惩罚.md) | `Azimuth` 禁连四 **`TTTT`** 终止符并保 `GC`；`CFD` 严惩 `Seed (8–12 nt)` 错配，配 **`4–6`** 条独立 `sgRNA` |
+| [筛选统计检验：MAGeCK 负二项方差与 RRA 排序聚合](CRISPR功能筛选与扰动/筛选统计检验MAGeCK负二项方差与RRA排序聚合.md) | 中位数比例归一防极端富集峰拖偏基准，`NB` 均值方差建模加 $\alpha$-`RRA` 封杀单向导飞升假阳 |
+| [多条件建模：MAGeCK MLE 广义线性与 Beta 分数](CRISPR功能筛选与扰动/多条件建模MAGeCK_MLE广义线性与Beta分数.md) | 负二项广义线性设计矩阵联解多时间点与耐药交互 **`Beta (β)`**，`EM` 同步降权低效钝刀 `sgRNA` |
+| [必备基因分类：BAGEL2 贝叶斯因子与正负对照 QC](CRISPR功能筛选与扰动/必备基因分类BAGEL2贝叶斯因子与正负对照QC.md) | 基于 `684` 核心必备 **`CEG2`** vs `927` 非必备 **`NEG1`** 计算 `Bayes Factor`；`ROC-AUC ≥ 0.90` 验实验成败 |
+| [拷贝数扩增 DSB 毒性与基因独立假阳性偏倚](CRISPR功能筛选与扰动/拷贝数扩增DSB毒性与基因独立假阳性偏倚.md) | `Cas9` 在 `10–30×` 扩增区同步引爆多发 `DSB` 迫发 `G2/M` 阻滞；染色体槽沟连带不表达基因一起枯竭假杀 |
+| [局域滑动窗校正：CRISPRcleanR 无监督除噪边界](CRISPR功能筛选与扰动/局域滑动窗校正CRISPRcleanR无监督除噪边界.md) | 无需配套 `CNV` 测序，沿染色体物理顺序用 `CBS` 分段回调拉平连续虚塌区间并可逆算还原计数 |
+| [增殖动力学模型：Chronos 纠偏与 DepMap 基因效应度](CRISPR功能筛选与扰动/增殖动力学模型Chronos纠偏与DepMap基因效应度.md) | 显式刻画滞后期、倍增率与非线性 `CN` 毒性取代 `CERES`；`-1.0` 对齐共同必备基线，慎选选择性依赖 |
+| [单细胞扰动读取：CROP-seq 与 Feature Barcoding 双机制](CRISPR功能筛选与扰动/单细胞扰动读取CROPseq与Feature_Barcoding双机制.md) | `CROP-seq` 把框藏进 `3' LTR` 借 `Pol II` 挂上 `poly(A)`；`Direct Capture` 直抓环端免 `10–50%` 模板切换错配 |
+| [单细胞逃逸剔除：Mixscape 混合高斯未扰动识别](CRISPR功能筛选与扰动/单细胞逃逸剔除Mixscape混合高斯未扰动识别.md) | `GMM` 基于局部对照签名剔除占比 **`30%–70%`** 未真正生效的逃逸细胞（Escapers），倍数放大下游差异信号 |
+| [低 MOI 单细胞检验：SCEPTRE 条件置换与零校准](CRISPR功能筛选与扰动/低MOI单细胞检验SCEPTRE条件置换与零校准.md) | 常规 `Wilcoxon/NB` 受液滴捕获深度耦合影响连 `NTC` 也爆假阳；`SCEPTRE` 条件倾向重抽样贴合零对角线 |
+| [深层突变扫描：DMS 与 MAVE 变异效应图谱设计](CRISPR功能筛选与扰动/深层突变扫描DMS与MAVE变异效应图谱设计.md) | `NNK/NNS` 外源条形码配对 vs 内源 **`SGE`** 原位捕捉剪接变异；内置同义中性与无义早停双锚定金标 |
+| [多时间点随机效应回归：Enrich2 功能得分统计](CRISPR功能筛选与扰动/多时间点随机效应回归Enrich2功能得分统计.md) | 用泊松方差倒数加权拟合多时间点 **`WLS`** 斜率斜线并依随机效应汇总跨重复异质性，杜绝终点除零噪声 |
+| [临床功能证据：ACMG PS3 / BS3 与 OddsPath 贝叶斯校准](CRISPR功能筛选与扰动/临床功能证据ACMG_PS3_BS3与OddsPath贝叶斯校准.md) | **Brnich (2019)** 严规：用 `ClinVar` 正负对照实测换算 **`OddsPath`**（`> 18.7` 方授 `PS3_Strong`），严禁裸打分定诊 |
+| [单碱基编辑筛选：CBE / ABE 编辑窗与旁观者突变解析](CRISPR功能筛选与扰动/单碱基编辑筛选CBE_ABE编辑窗与旁观者突变解析.md) | `nCas9 (D10A)` 无断链 `C→T / A→G`；活性窗 **`4–8 nt`** 极易顺改相邻同碱基生 **旁观者假信号**，须列组合注释 |
+| [先导编辑 pegRNA 设计：PBS / RTT 与高效筛查策略](CRISPR功能筛选与扰动/先导编辑pegRNA设计PBS_RTT与高效筛查策略.md) | 含 **`PBS` + 携带突变 `RTT`** 双臂打通全部 `12` 类置换及插删；嵌沉默 `PAM` 阻断二切并配 `epegRNA` 假结防降解 |
+| [顺式靶向传感器 Sensor 文库与实测编辑效率矫正](CRISPR功能筛选与扰动/顺式靶向传感器Sensor文库与实测编辑效率矫正.md) | 同质粒顺式随行复制 `40–60 bp` 真实靶拷贝并双读直测 `%Editing`，踢出 `< 5–10%` 哑弹堵截假阴性漏网 |
+
+### 二十六、肿瘤体细胞与精准肿瘤
+
+| 关键词卡 | 核心机制与实战避坑 |
+|---|---|
+| [体细胞 SNV 检测：Mutect2 对数似然与配对正常对照](肿瘤体细胞与精准肿瘤/体细胞SNV检测Mutect2对数似然与配对正常对照.md) | 弃 `HaplotypeCaller` 离散二倍体预设，`Mutect2` 凭 `TLOD vs NLOD` 安全捕获 `VAF 1%–5%` 低频真亚克隆 |
+| [样本污染估算：CalculateContamination 与 CrossCheck](肿瘤体细胞与精准肿瘤/样本污染估算CalculateContamination与CrossCheck.md) | 哪怕 **`1%–2%`** 交叉样本污染即造千例假突变；必跑 `CalculateContamination` 与指纹对齐校验 |
+| [FFPE 脱氨与 8-oxoG 方向偏倚：LearnReadOrientationModel](肿瘤体细胞与精准肿瘤/FFPE脱氨与8oxoG方向偏倚LearnReadOrientationModel.md) | 石蜡脱氨 **`C>T`** 与超声 **`8-oxoG`** 仅伤单链使 `F1R2 / F2R1` 单边偏斜；叠加 `40+ PoN` 洗净黑斑 |
+| [肿瘤纯度与倍性：ASCAT / PURPLE 等位基因特异性拷贝数](肿瘤体细胞与精准肿瘤/肿瘤纯度与倍性ASCAT_PURPLE等位基因特异性拷贝数.md) | 单看 `LogR` 盲于 `WGD` 四倍体与 `cnLOH`；联合杂合 **`BAF`** 偏离度与 `GRIDSS` 断点解耦唯一纯度倍性 |
+| [癌症细胞分数 CCF：由原始 VAF 还原克隆主次](肿瘤体细胞与精准肿瘤/癌症细胞分数CCF由原始VAF还原克隆主次.md) | `40%` 低纯度下主干全克隆裸 `VAF` 仅 `0.20`；须经纯度及局部绝对拷贝多重数反推 **`CCF ≥ 0.8–1.0`** |
+| [肿瘤亚克隆演化聚类：PyClone-VI 变分推断模型](肿瘤体细胞与精准肿瘤/肿瘤亚克隆演化聚类PyClone_VI变分推断模型.md) | 平均场变分推断替代慢速 `MCMC` 分钟级聚上万 `WGS` 突变；谨防单域活检造出的假主克隆错觉 |
+| [突变特征矩阵：COSMIC 96 三联体 SBS、DBS 与 ID 分类](肿瘤体细胞与精准肿瘤/突变特征矩阵COSMIC_96三联体SBS_DBS与ID分类.md) | 按侧翼上下文归并 `96` 通道 `SBS`、`78` 连续双碱基 `DBS`（如 `UV CC>TT`）与 `83` 微插删 `ID` 特征 |
+| [特征提取与拟合：SigProfilerExtractor 非负矩阵分解](肿瘤体细胞与精准肿瘤/特征提取与拟合SigProfilerExtractor非负矩阵分解.md) | 大队用 `de novo NMF` 提取病因谱；小样本严禁对着全 `60+ COSMIC` 谱盲目 `Refitting` 塞满虚假曝光 |
+| [内源与外源突变特征：APOBEC、dMMR 与 UV 环境印迹](肿瘤体细胞与精准肿瘤/内源外源突变特征APOBEC_dMMR与UV环境印迹.md) | 识别老化时钟 `SBS1/5`、`APOBEC TpCpW (SBS2/13)`、`dMMR (ID1/2)` 及指导 `PARP` 靶向的 `SBS3+ID6` |
+| [染色体碎裂 Chromothripsis 与 ShatterSeek 拷贝振荡判别](肿瘤体细胞与精准肿瘤/染色体碎裂Chromothripsis与ShatterSeek拷贝振荡判别.md) | **`ShatterSeek`** 验仅两离散拷态间跳跃振荡、`SV` 聚簇及四连边方向 **`25%`** 均分随机粘连单次灾变 |
+| [染色体外环状 ecDNA 与 AmpliconArchitect 断点重构](肿瘤体细胞与精准肿瘤/染色体外环状ecDNA与AmpliconArchitect断点重构.md) | 无着丝粒 `ecDNA` 非孟德尔偏斜扩至 `>100–500` 份；`AmpliconArchitect` 拷贝感知断点图构闭合环路 |
+| [断裂–融合–桥循环 BFB 与复杂结构变异拓扑拆解](肿瘤体细胞与精准肿瘤/断裂融合桥循环BFB与复杂结构变异拓扑拆解.md) | 缺端粒反复粘拉留下 `16→8→4→2` 阶梯台阶及 `< 20 kb` 自我 **`Fold-back`** 倒位，外显子 `WES` 几乎失明 |
+| [肿瘤突变负荷 TMB 阈值 10 mut/Mb 与 Panel 偏差校准](肿瘤体细胞与精准肿瘤/肿瘤突变负荷TMB阈值10mutMb与Panel偏差校准.md) | `FDA ≥ 10 mut/Mb` 需足够编码区 **`≥ 1.0–1.5 Mb`** 控泊松方差、扣驱动热点富集偏差及洗净 `FFPE/SNP` |
+| [微卫星不稳定性：MSIsensor 与错配修复 dMMR 检测](肿瘤体细胞与精准肿瘤/微卫星不稳定性MSIsensor与错配修复dMMR检测.md) | `MSIsensor` 卡方对比 `10–25 bp` 微卫星直方图漂移比例，躲开 `> 30 bp` 长均聚物短读扩增滑移失真 |
+| [同源重组缺陷 HRD 三疤痕：LOH、TAI、LST 与 HRDetect](肿瘤体细胞与精准肿瘤/同源重组缺陷HRD三疤痕LOH_TAI_LST与HRDetect.md) | 结合 `LOH+TAI+LST ≥ 42` 抓启动子沉默 `BRCAness`；`WGS` 用 **`HRDetect ≥ 0.7`**, 注意回复突变掩盖历史疤痕 |
+| [游离肿瘤 ctDNA 片段组学：167 bp 核小体与 CHIP 突变陷阱](肿瘤体细胞与精准肿瘤/游离肿瘤ctDNA片段组学167bp核小体与CH突变陷阱.md) | 正常核小体 **`167 bp`** vs 肿瘤左移 **`~145 bp`**；老年人血检必同步测配对白细胞 `Buffy Coat` 排除 `CHIP` 伪阳性 |
+| [超低频纠错双链 Duplex UMI 压低测序误差至十万分之一](肿瘤体细胞与精准肿瘤/超低频纠错双链Duplex_UMI压低测序误差至十万分之一.md) | 单链 `SSCS` 洗不掉体外单链 `C>T/8-oxoG` 损伤；**`DCS`** 交叉验互补双螺旋两条链降误差 `< 10⁻⁵–10⁻⁶` |
+| [超低深液体活检：ichorCNA 监测肿瘤组分与 MRD 追踪](肿瘤体细胞与精准肿瘤/超低深液体活检ichorCNA监测肿瘤组分与MRD追踪.md) | `ichorCNA` 仅凭 `0.1× ULP-WGS` 分箱 `HMM` 无先验算 **`TFx ≥ 3%`**；`< 0.5%` 早期 `MRD` 须回切 `Duplex UMI` |
+
 ---
 
-返回[知识库总览](../README.md) ｜ 进入[公共基座导航](../00-公共基座/README.md) ｜ 返回[专题一导航](../01-测序技术与基因组变异/README.md) ｜ 返回[专题二导航](../02-群体遗传与选择信号/README.md) ｜ 返回[专题三导航](../03-GWAS与Post-GWAS/README.md) ｜ 返回[专题四导航](../04-转录组与多组学定量/README.md) ｜ 返回[专题五导航](../05-基因组预测与数量遗传/README.md) ｜ 返回[专题六导航](../06-序列比对组装与分子演化/README.md) ｜ 返回[专题七导航](../07-转录调控网络剪接与因果推断/README.md) ｜ 返回[专题八导航](../08-蛋白质结构预测与功能设计/README.md) ｜ 返回[专题九导航](../09-宏基因组与微生物组全流程/README.md) ｜ 进入[专题十导航](../10-空间组学与单细胞多模态整合/README.md) ｜ 进入[专题十一导航](../11-生物基础模型与Transformer应用/README.md) ｜ 进入[专题十二导航](../12-T2T基因组与图泛基因组/README.md) ｜ 进入[专题十三（蛋鸡）导航](../13-蛋鸡遗传育种与生信实战/README.md)
+返回[知识库总览](../README.md) ｜ 进入[公共基座导航](../00-公共基座/README.md) ｜ 返回[专题一导航](../01-测序技术与基因组变异/README.md) ｜ 返回[专题二导航](../02-群体遗传与选择信号/README.md) ｜ 返回[专题三导航](../03-GWAS与Post-GWAS/README.md) ｜ 返回[专题四导航](../04-转录组与多组学定量/README.md) ｜ 返回[专题五导航](../05-基因组预测与数量遗传/README.md) ｜ 返回[专题六导航](../06-序列比对组装与分子演化/README.md) ｜ 返回[专题七导航](../07-转录调控网络剪接与因果推断/README.md) ｜ 返回[专题八导航](../08-蛋白质结构预测与功能设计/README.md) ｜ 返回[专题九导航](../09-宏基因组与微生物组全流程/README.md) ｜ 进入[专题十导航](../10-空间组学与单细胞多模态整合/README.md) ｜ 进入[专题十一导航](../11-生物基础模型与Transformer应用/README.md) ｜ 进入[专题十二导航](../12-T2T基因组与图泛基因组/README.md) ｜ 进入[专题十三（蛋鸡）导航](../13-蛋鸡遗传育种与生信实战/README.md) ｜ 进入[专题十四（表观与 3D 染色质）导航](../14-表观基因组与三维染色质架构/README.md) ｜ 进入[专题十五（质谱蛋白与代谢组）导航](../15-质谱蛋白组与非靶向代谢组全流程/README.md) ｜ 进入[专题十六（病毒与流行病追踪）导航](../16-病毒基因组与流行病学实时追踪/README.md) ｜ 进入[专题十七（全长异构体与表观转录）导航](../17-全长异构体与表观转录组/README.md) ｜ 进入[专题十八（系统生物与代谢建模）导航](../18-系统生物学与代谢通量建模/README.md) ｜ 进入[专题十九（免疫信息与免疫组库）导航](../19-免疫信息学与适应性免疫组库/README.md) ｜ 进入[专题二十（CRISPR 筛选与扰动）导航](../20-CRISPR功能筛选与PerturbSeq/README.md) ｜ 进入[专题二十一（肿瘤体细胞与精准肿瘤）导航](../21-肿瘤体细胞基因组与精准肿瘤/README.md)

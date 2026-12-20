@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;ichorcna_ref&quot;:&quot;Adalsteinsson et al., Nat Commun 2017&quot;,&quot;ulp_wgs_depth_x&quot;:0.1,&quot;bin_size_mb&quot;:1,&quot;reliable_tfx_lod_pct&quot;:3}">
+  <title id="title">ichorCNA（Adalsteinsson 2017）：0.1× 超低深浅测定量肿瘤组分 TFx 与 MRD 边界</title>
+  <desc id="desc">ichorCNA无需肿瘤先验仅靠约0.1× ULP-WGS全基因组1 Mb分箱HMM模型估出SCNAs及血浆肿瘤组分TFx；精准边界TFx&gt;=3%，早术后&lt;0.5% MRD需换Duplex。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ichorCNA（Adalsteinsson 2017）：0.1× 超低深浅测定量肿瘤组分 TFx 与 MRD 边界</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ichorCNA无需肿瘤先验仅靠约0.1× ULP-WGS全基因组1 Mb分箱HMM模型估出SCNAs及血浆肿瘤组分TFx；精准边界TFx&gt;=3%，早术后&lt;0.5% MRD需换Duplex</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">极低廉全景透视：仅 0.1× ULP-WGS 即看清全局 SCNA 与 TFx</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每百万 1 Mb 大分箱积累数十万 reads 抹平随机方差，免原发瘤先验直接出数</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不可强越之检测物理学界限：TFx ≥ 3% vs &lt; 0.5% 早期 MRD</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">中晚期药耐负荷追踪神器；根治术后微残必须切回 Duplex UMI 面板或联合片段组</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ichorCNA（Nat Commun 2017）随血浆真实肿瘤占比变化的估算保真度边界</text>
+  <text id="t10" x="178" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ichorCNA 测出 TFx %</text>
+  <line x1="178" y1="466.0" x2="423" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="427.3333333333333" x2="423" y2="427.3333333333333" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="433.3333333333333" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">10</text>
+  <line x1="178" y1="357.73333333333335" x2="423" y2="357.73333333333335" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="363.73333333333335" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">28</text>
+  <line x1="178.0" y1="466" x2="178.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="178.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="205.22222222222223" y1="466" x2="205.22222222222223" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="205.22222222222223" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="268.74074074074076" y1="466" x2="268.74074074074076" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="268.74074074074076" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">10</text>
+  <line x1="404.85185185185185" y1="466" x2="404.85185185185185" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="404.85185185185185" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="178" y1="350" x2="178" y2="466" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <line x1="178" y1="466" x2="423" y2="466" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="300.5" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">真实血浆肿瘤循环占比 TFx %</text>
+  <path d="M 178.000,466.000 L 404.852,369.333" stroke="#596B79" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" id="g38" />
+  <path d="M 182.537,457.493 L 205.222,453.627 L 250.593,434.680 L 314.111,408.773 L 395.778,372.427" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g39" />
+  <line x1="205.22222222222223" y1="466.0" x2="205.22222222222223" y2="357.73333333333335" stroke="#795B25" stroke-width="2" stroke-dasharray="4 3" id="g40" />
+  <line x1="455" y1="376" x2="482" y2="376" stroke="#287F80" stroke-width="3.5" id="g41" />
+  <text id="t19" x="493" y="382" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">TFx &gt;= 3% 高精贴合</text>
+  <line x1="455" y1="412" x2="482" y2="412" stroke="#BE6F60" stroke-width="3.5" id="g43" />
+  <text id="t20" x="493" y="418" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">&lt; 3% 基线箱方差限</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g45" />
+  <text id="t21" x="98" y="604" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ichorCNA 算法两步核心拆解（Adalsteinsson et al., Nat Commun 2017）</text>
+  <text id="t22" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 划出全基因组约 2,500 个 **`1 Mb`** 大窗计算覆盖计数并用 **`LOESS`**</text>
+  <text id="t23" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">洗掉 GC / Mappability 偏倚；</text>
+  <text id="t24" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 运行联合多状态隐马尔可夫模型（`HMM`）同时拟合血浆全局 **`Tumor</text>
+  <text id="t25" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Fraction (TFx)`** 与区段整型拷贝数态！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g51" />
+  <text id="t26" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">中晚期患者动态监控组合拳（ULP-WGS 筛选 → 深度 WES 分型）</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当转移性前列腺癌/乳腺癌患者穿刺组织取不到或无法确定该不该花几万元送全</text>
+  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">外显子液检时：</text>
+  <text id="t29" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 先花极其低廉的费用扫一次 **`0.1× ichorCNA`**，凡实测 **`TFx ≥ 5%–</text>
+  <text id="t30" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">10%`** 的血浆即可直接拿去做深测外显子精准还原纯度倍性！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F7ECE8" id="g57" />
+  <text id="t31" x="862" y="570" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">慎防拿 0.1× 去强测早癌术后微小残留（&lt; 0.5% TFx）导致假阴误判</text>
+  <text id="t32" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 对于极低负荷如 0.1% ctDNA 的术后复发早筛患者，大窗口拷贝变动完全淹没在</text>
+  <text id="t33" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">0.1× 随机背景杂音里；必须改由个性化 `Duplex UMI` 面板追捕点突变！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Adalsteinsson et al., Nat Commun 2017 (ichorCNA 0.1x ULP-WGS HMM, reliable LOD ~ 3% tumor fraction).</text>
+</svg>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;clonal_ccf_cutoff&quot;:[0.8,1.0],&quot;subclonal_example_pct&quot;:15,&quot;vaccine_peptide_length_aa&quot;:[25,30]}">
+  <title id="title">新抗原终极优先矩阵：主克隆 CCF ≥ 0.8 + HLA 留存 + 自体交叉排雷</title>
+  <desc id="desc">针对仅占 15% 亚克隆的新抗原疫苗必遭其余 85% 细胞逃逸复发；须选全纯度校正主克隆 CCF ≈ 1.0、对应 HLA 未被 LOH 丢弃并经自体蛋白相似清筛。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">新抗原终极优先矩阵：主克隆 CCF ≥ 0.8 + HLA 留存 + 自体交叉排雷</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">针对仅占 15% 亚克隆的新抗原疫苗必遭其余 85% 细胞逃逸复发；须选全纯度校正主克隆 CCF ≈ 1.0、对应 HLA 未被 LOH 丢弃并经自体蛋白相似清筛</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">亚克隆分支靶点致命教训 vs 主干克隆 CCF ≥ 0.8 统治力</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">只杀死携带亚克隆突变的 15% 癌细胞，剩余 85% 肿瘤立马疯长复发</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">终极安全出厂闸门：全正常蛋白 BLASTP 过滤防心肌神经交叉毒</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">避免杀伤性 T 细胞认出仅差 1 颗类似氨基酸的心脏/中枢正常肽</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g18" />
+  <text id="t9" x="98" y="298" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">主克隆 vs 亚克隆疫苗临床结局对比（肿瘤演化树上的 CCF 分数）</text>
+  <text id="t10" x="188" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">癌细胞覆盖占比 CCF %</text>
+  <line x1="188" y1="466.0" x2="628" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="173" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="188" y1="415.5652173913044" x2="628" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="173" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="188" y1="365.1304347826087" x2="628" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="173" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="188.0" y1="466" x2="188.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="188.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="364.0" y1="466" x2="364.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="364.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="540.0" y1="466" x2="540.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="540.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="188" y1="350" x2="188" y2="466" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="188" y1="466" x2="628" y2="466" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">靶向候选抗原克隆性归属</text>
+  <rect x="277.2" y="369.16521739130434" width="68" height="96.83478260869566" rx="4" fill="#287F80" opacity="0.88" id="g36" />
+  <text id="t18" x="311.2" y="361.16521739130434" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">主干 Clonal (CCF≈1.0)</text>
+  <rect x="453.2" y="450.8695652173913" width="68" height="15.130434782608688" rx="4" fill="#BE6F60" opacity="0.88" id="g38" />
+  <text id="t19" x="487.2" y="442.8695652173913" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">分支 Subclonal (15% 必复发)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t20" x="98" y="604" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">什么是癌症细胞分数（CCF, Cancer Cell Fraction）？</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 直接看裸测 DNA VAF = 0.25 极易受混入大量正常成纤维细胞（纯度仅 40%）误</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">导！</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 利用肿瘤纯度 Purity 与局部绝对拷贝数（如 ASCAT / PURPLE）还原每枚突变</text>
+  <text id="t24" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  真实存在于多少百分比肿瘤细胞体内：CCF ≥ 0.8–1.0 方列为主干 Clonal 靶点</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F7ECE8" id="g47" />
+  <text id="t26" x="862" y="298" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">历史血泪教训：自体交叉反应毒性过滤（Cross-reactivity Filter）</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 曾有靶向 MAGE-A3 的强效工程 TCR 临床试验竟迅速击毙患者——只因该合成肽在</text>
+  <text id="t28" x="862" y="377" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  核心 TCR 接触面向位置竟与人类健康心肌肌联蛋白（Titin）一个天然九肽极其相似！</text>
+  <text id="t29" x="862" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 筛选流水线末尾必须执行全正常人类蛋白组同源扫描（BLASTP + 关键位置 4–8 aa</text>
+  <text id="t30" x="862" y="479" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  精确比对），淘汰任何跟重要生命脏器（心、脑、肺高表达正常蛋白）高度近亲者！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F6F0E3" id="g53" />
+  <text id="t31" x="862" y="570" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">个性化 mRNA / 多肽疫苗组合构建（25–30 aa 长肽串联策略）</text>
+  <text id="t32" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 实际临床常一并包裹 10–20 个覆盖多主克隆、多不同未丢失 HLA（兼顾 Class</text>
+  <text id="t33" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">I + II</text>
+  <text id="t34" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  抗原递呈以激发 CD4 辅助协同效应）的 25–30 mer 长肽形成复合鸡尾酒疫苗</text>
+  <text id="t35" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，全面封死单靶点逃逸！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g59" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">McGranahan et al., Science 2016 (Clonal neoantigens CCF ~ 1.0); Linette et al., Blood 2013 (Titin cross-reactivity).</text>
+</svg>

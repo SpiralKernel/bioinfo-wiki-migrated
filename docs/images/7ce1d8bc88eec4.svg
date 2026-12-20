@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;wbc_peak_bp&quot;:167,&quot;ctdna_peak_range_bp&quot;:[135,150],&quot;chip_genes&quot;:[&quot;DNMT3A&quot;,&quot;TET2&quot;,&quot;ASXL1&quot;,&quot;TP53&quot;],&quot;required_control&quot;:&quot;Matched Buffy Coat WBCs&quot;}">
+  <title id="title">血浆 cfDNA 片段组特征（167 bp vs ~145 bp）与克隆性造血 CHIP 防坑铁律</title>
+  <desc id="desc">正常细胞核小体凋亡留167 bp峰而肿瘤ctDNA因去H1连接臂左移浓缩于~145 bp (135-150 bp)；高龄正常白细胞CHIP带TP53/DNMT3A极易混假须配Buffy Coat排雷。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">血浆 cfDNA 片段组特征（167 bp vs ~145 bp）与克隆性造血 CHIP 防坑铁律</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">正常细胞核小体凋亡留167 bp峰而肿瘤ctDNA因去H1连接臂左移浓缩于~145 bp (135-150 bp)；高龄正常白细胞CHIP带TP53/DNMT3A极易混假须配Buffy Coat排雷</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">片段长度物理签名：167 bp 核小体核心 vs ~145 bp ctDNA</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">虚拟筛选 90–150 bp 片段窗口可无损成倍富集低丰度循环肿瘤 DNA</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">老年人血液最大假阳性炸弹：克隆造血 CHIP (TP53/DNMT3A)</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">必须同抽患者同管白细胞层 Buffy Coat 同步深测方排除血源伪影！</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">血浆游离 DNA 双端插入片段长度（Insert Size）特征分布对比</text>
+  <text id="t10" x="178" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">片段密度分布</text>
+  <line x1="178" y1="466.0" x2="423" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="414.2142857142857" x2="423" y2="414.2142857142857" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="420.2142857142857" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="178" y1="362.42857142857144" x2="423" y2="362.42857142857144" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="368.42857142857144" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="198.41666666666666" y1="466" x2="198.41666666666666" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="198.41666666666666" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="290.2916666666667" y1="466" x2="290.2916666666667" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="290.2916666666667" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">145</text>
+  <line x1="335.20833333333337" y1="466" x2="335.20833333333337" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="335.20833333333337" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">167</text>
+  <line x1="402.58333333333337" y1="466" x2="402.58333333333337" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="402.58333333333337" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <line x1="178" y1="350" x2="178" y2="466" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <line x1="178" y1="466" x2="423" y2="466" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="300.5" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">血浆 cfDNA 插入长度 (bp)</text>
+  <path d="M 218.833,461.857 L 269.875,451.500 L 310.708,422.500 L 335.208,366.571 L 357.667,426.643 L 392.375,457.714" stroke="#596B79" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g38" />
+  <path d="M 208.625,451.500 L 249.458,416.286 L 290.292,376.929 L 316.833,422.500 L 335.208,443.214 L 371.958,459.786" stroke="#BE6F60" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g39" />
+  <line x1="455" y1="376" x2="482" y2="376" stroke="#BE6F60" stroke-width="3.5" id="g40" />
+  <text id="t19" x="493" y="382" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ctDNA 左移 (~145bp)</text>
+  <line x1="455" y1="412" x2="482" y2="412" stroke="#596B79" stroke-width="3.5" id="g42" />
+  <text id="t20" x="493" y="418" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正常凋亡主峰 (167bp)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t21" x="98" y="604" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何肿瘤释放的 ctDNA 比正常白细胞短了 ~20 bp 且呈 10 bp 振荡？</text>
+  <text id="t22" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 正常核小体核心（`~147 bp`）外紧锁 `~20 bp` H1 接头蛋白 = 经典的 `167</text>
+  <text id="t23" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">bp` 尖峰；</text>
+  <text id="t24" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 肿瘤染色质疏松脱落 H1 连接臂被核酸酶从裸露大螺旋一侧顺 10 bp 螺距修剪至</text>
+  <text id="t25" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">**`~135–150 bp`**！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F7ECE8" id="g50" />
+  <text id="t26" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">致命误诊防范：克隆性造血 CHIP 假冒复发转移！</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 临床统计：在 `&gt; 60–70` 岁健康人群中高达 10%–20% 存在外周正常白细胞</text>
+  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">携带良性扩增突变；</text>
+  <text id="t29" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 除 **`DNMT3A / TET2 / ASXL1`** 外，竟然极高频出现跟所有实体瘤共享的</text>
+  <text id="t30" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">**`TP53 / KRAS`** 体细胞突变！</text>
+  <text id="t31" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 不配对测 **同一离心管的底层白细胞层 (Buffy Coat `WBCs`)**，根本无法</text>
+  <text id="t32" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">把血液自生假阳性剔出去！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g58" />
+  <text id="t33" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">组织与血浆联测时的采血管防细胞破裂规范</text>
+  <text id="t34" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若普通 EDTA 采血管静置超 `4 小时` 未离心，大批活白细胞会在管内溶血放出</text>
+  <text id="t35" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">海量基因组碎 DNA，瞬间将极罕见的 ctDNA 信号彻底稀释归零（必用 `Streck`</text>
+  <text id="t36" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">保存管或即时双离心）！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Cristiano et al., Nature 2019 (DELFI ctDNA 135-150 bp vs 167 bp); Razavi et al., Nat Med 2019 (Matched WBCs eliminate CHIP).</text>
+</svg>

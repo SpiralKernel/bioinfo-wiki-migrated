@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;memote_ref&quot;:&quot;Lieven et al., Nat Biotechnol 2020&quot;,&quot;test_name&quot;:&quot;test_reaction_mass_balance&quot;,&quot;sbml_spec&quot;:&quot;SBML Level 3 fbc&quot;,&quot;detects_egc&quot;:true}">
+  <title id="title">MEMOTE（Lieven 等, Nat Biotechnol 2020）：原子守恒、电荷平衡与无效能量闭环</title>
+  <desc id="desc">MEMOTE 测试套件严密核验 SBML Level 3 fbc 模型的反应原子/电荷守恒、化学计量一致性及关断外部进料仍产 ATP 的 EGC 永动机闭环。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MEMOTE（Lieven 等, Nat Biotechnol 2020）：原子守恒、电荷平衡与无效能量闭环</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MEMOTE 测试套件严密核验 SBML Level 3 fbc 模型的反应原子/电荷守恒、化学计量一致性及关断外部进料仍产 ATP 的 EGC 永动机闭环</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物理守恒第一性原则：原子数与净电荷必分毫不差</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">内部漏记一颗质子 H+ 或 H2O 即能被求解器利用刷出无限 ATP</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无效能量生成循环（EGC）自检与 MEMOTE 综合分</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">断绝碳源却仍能空手产出 ATP 意味模型含有热力学致命闭环！</text>
+  <rect x="78" y="266" width="678" height="168" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 质量与电荷守恒（test_reaction_mass_balance）</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 除 Exchange 跨边界摄取、Demand 与组装 Biomass 外，全部内部反应的</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  C/H/O/N/P/S 原子总数及总电荷数必须左右两边精确相等！</text>
+  <rect x="78" y="452" width="678" height="168" rx="12" fill="#F6F0E3" id="g22" />
+  <text id="t12" x="98" y="484" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 无效能量循环（Energy Generating Cycles, EGC）抓捕</text>
+  <text id="t13" x="98" y="512" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 自检招式：关闭全部外部葡萄糖/谷氨酰胺/氧等进料边界后最大化 ATP 水解；</text>
+  <text id="t14" x="98" y="538" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若仍能凭空算出 v_ATP &gt; 0，证明存在由可逆方向标错组成的永动机假闭环！</text>
+  <rect x="78" y="638" width="678" height="158" rx="12" fill="#EBF1F7" id="g26" />
+  <text id="t15" x="98" y="670" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 跨库注释深度与 SBML Level 3 fbc 合规性</text>
+  <text id="t16" x="98" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 检验 BiGG/KEGG/ChEBI/InChIKey 覆盖度与 CI/CD（GitHub Actions）自动</text>
+  <text id="t17" x="98" y="724" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">评分报告。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g30" />
+  <text id="t18" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">断碳源测试：真模型（零产 ATP）vs 含 EGC 漏水坏模型</text>
+  <text id="t19" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ATP 空转生成速率</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g33" />
+  <text id="t20" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="415.5652173913044" x2="1382" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g35" />
+  <text id="t21" x="947" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">600</text>
+  <line x1="962" y1="365.1304347826087" x2="1382" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t22" x="947" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1200</text>
+  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <text id="t23" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t24" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <text id="t25" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t26" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全断碳源与养分输入状态下检测</text>
+  <rect x="1045.6" y="466.0" width="68" height="4" rx="4" fill="#287F80" opacity="0.88" id="g48" />
+  <text id="t27" x="1079.6" y="458.0" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合格守恒模型: 0 (通过)</text>
+  <rect x="1213.6" y="388.6666666666667" width="68" height="77.33333333333331" rx="4" fill="#BE6F60" opacity="0.88" id="g50" />
+  <text id="t28" x="1247.6" y="380.6666666666667" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">含 EGC 漏水环: +1000 报废!</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g52" />
+  <text id="t29" x="862" y="604" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何早期大量发表过的 GEM 过不了 MEMOTE 的基本一致性检测？</text>
+  <text id="t30" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 过去把几百个跨库反应贴到一起时常默认全设成双向可逆 [-1000, +1000]，顺</text>
+  <text id="t31" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">便</text>
+  <text id="t32" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  凑成一条正反向转氨+脱氨同时绕圈把 NADH 变 ATP 的永动机，彻底毁掉定量真</text>
+  <text id="t33" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实性！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Lieven et al., Nat Biotechnol 2020 (MEMOTE: mass/charge balance, stoichiometric consistency &amp; EGC check).</text>
+</svg>

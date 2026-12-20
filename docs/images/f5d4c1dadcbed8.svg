@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;downstream_window_bp&quot;:20,&quot;genomic_a_cutoff_pct&quot;:[60,75],&quot;immune_platform&quot;:&quot;ONT Direct RNA (DRS)&quot;}">
+  <title id="title">寡聚 dT 错误内引发（Intrapriming）制造大量假短转录本机理与排雷</title>
+  <desc id="desc">oligo-dT 引物常在内含子或外显子 8–15 nt 富 A 基因组区偷跑起扩，冒充真实 FLNC；下游 20 bp 基因组腺苷酸 %A ≥ 60%–75% 须剔除。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">寡聚 dT 错误内引发（Intrapriming）制造大量假短转录本机理与排雷</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">oligo-dT 引物常在内含子或外显子 8–15 nt 富 A 基因组区偷跑起扩，冒充真实 FLNC；下游 20 bp 基因组腺苷酸 %A ≥ 60%–75% 须剔除</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物理偷跑：Oligo(dT) 退火在基因内 A-rich 序列</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">带人工接头外貌酷似 FLNC，实为半途腰斩的假 3′ 截断！</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SQANTI3 生信防线：扫描下游 20 bp 基因组 %A</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">只要紧邻 3′ 下游基因组含 ≥ 60%–75% A 即标伪清除</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因组对照拓扑：真成熟 mRNA 加尾 vs 基因内假引物偷跑</text>
+  <text id="t10" x="112" y="326" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">真实全长（poly(A) 尾巴在基因组上根本不存在）：</text>
+  <rect x="112" y="344" width="340" height="34" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g21" />
+  <text id="t11" x="282" y="366" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Exon 1 + Exon 2 + 真实 3′ UTR</text>
+  <rect x="458" y="344" width="240" height="34" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="1.5" id="g23" />
+  <text id="t12" x="578" y="366" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">转录后酶加 AAAAA... 尾（基因组无 A）</text>
+  <text id="t13" x="112" y="412" fill="#BE6F60" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Intrapriming 假截断（内含子内部天然含连续 AAAAAAAA 序列）：</text>
+  <rect x="112" y="432" width="184" height="34" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="1.5" id="g26" />
+  <text id="t14" x="204" y="454" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Exon 1 + 截断内含子</text>
+  <rect x="306" y="432" width="392" height="34" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="2" id="g28" />
+  <text id="t15" x="502" y="454" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">基因组自有 AAAAAAAA 骗来 oligo-dT！</text>
+  <text id="t16" x="112" y="504" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 投影回基因组检查 3′ 下游 20 bp：%A ≥ 60%–75% 或 ≥6 连续 A 即抓获！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g31" />
+  <text id="t17" x="98" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">如果不清洗 Intrapriming 会发生什么灾难？</text>
+  <text id="t18" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 高达半数标注在参考列表外的新“3′ UTR 极短未知转录本”与“内含子</text>
+  <text id="t19" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  新亚型”其实全部都是同一个 pre-mRNA 上的内部错误引物产物，直接</text>
+  <text id="t20" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  污染下游 APA 切换分析并将新基因发现假阳性拉高数倍！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g36" />
+  <text id="t21" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实验测算：新发现短 3′ 端下游 20 bp 基因组腺苷酸 %A 分布</text>
+  <text id="t22" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">密度分布 %</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t23" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="415.5652173913044" x2="1382" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t24" x="947" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">60</text>
+  <line x1="962" y1="365.1304347826087" x2="1382" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t25" x="947" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">120</text>
+  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t26" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1088.0" y1="466" x2="1088.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t27" x="1088.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">30</text>
+  <line x1="1214.0" y1="466" x2="1214.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <text id="t28" x="1214.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">60</text>
+  <line x1="1340.0" y1="466" x2="1340.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <text id="t29" x="1340.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">90</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t30" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3′ 末梢下游 20 bp 基因组 %A 比例</text>
+  <path d="M 1004.000,411.362 L 1067.000,388.667 L 1130.000,428.174 L 1193.000,455.913 L 1256.000,463.478" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g56" />
+  <path d="M 1172.000,460.957 L 1235.000,434.058 L 1289.600,393.710 L 1331.600,405.478 L 1365.200,444.986" stroke="#BE6F60" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" id="g57" />
+  <line x1="1214.0" y1="466.0" x2="1214.0" y2="365.1304347826087" stroke="#795B25" stroke-width="2" stroke-dasharray="5 4" id="g58" />
+  <text id="t31" x="1067.0" y="378.5797101449275" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真 PAS 峰</text>
+  <text id="t32" x="1306.4" y="381.94202898550725" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Intrapriming 假峰</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g61" />
+  <text id="t33" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">如何真·免疫 Intrapriming？正交对比 ONT Direct RNA (DRS)</text>
+  <text id="t34" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 因为 ONT DRS 不经任何体外寡聚 dT 反转录扩增，而是拿蛋白接头直接贴在天</text>
+  <text id="t35" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">然</text>
+  <text id="t36" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  末端带电的 poly(A) 尾巴牵引穿孔——内含子里的基因组内部 A 根本没尾可接</text>
+  <text id="t37" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，</text>
+  <text id="t38" x="862" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  天然完全免疫 Intrapriming 伪影！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SQANTI3 intrapriming audit: inspect downstream 20 bp genomic %A &gt;= 60-75% &amp; A-stretch.</text>
+</svg>

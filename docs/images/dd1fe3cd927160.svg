@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;ode_valid_copies_gt&quot;:[100,1000],&quot;low_copy_mrna&quot;:[5,20],&quot;dna_copies&quot;:[1,2],&quot;ssa_algorithm&quot;:&quot;Gillespie SSA&quot;}">
+  <title id="title">确定性常微分 ODE vs 随机 Gillespie SSA 算法边界：低拷贝分子生死跳跃</title>
+  <desc id="desc">分子拷贝 N &gt;&gt; 100–1,000 时确定性 ODE 极其精准；一旦降至 1–2 基因 DNA 拷贝配 5–20 mRNA，ODE 单一平滑均线完全掩盖双稳态自发跳变，必用离散 SSA。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">确定性常微分 ODE vs 随机 Gillespie SSA 算法边界：低拷贝分子生死跳跃</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分子拷贝 N &gt;&gt; 100–1,000 时确定性 ODE 极其精准；一旦降至 1–2 基因 DNA 拷贝配 5–20 mRNA，ODE 单一平滑均线完全掩盖双稳态自发跳变，必用离散 SSA</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">连续确定性 ODE（r.simulate）：大分子均值平滑轨迹</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">假设浓度连续无穷可微，仅适用于高拷贝（N &gt;&gt; 100–1,000）体系</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">离散整数随机 SSA（Gillespie）：精准还原单细胞噪音开关</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">追踪整数 0,1,2... 分子，捕获基因低拷贝双稳态随机翻越分水岭！</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同一基因开关模型对比：确定性均值死线 vs 随机跳跃分化双峰</text>
+  <text id="t10" x="178" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">细胞内蛋白分子数</text>
+  <line x1="178" y1="466.0" x2="468" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="414.2142857142857" x2="468" y2="414.2142857142857" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="420.2142857142857" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">25</text>
+  <line x1="178" y1="362.42857142857144" x2="468" y2="362.42857142857144" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="368.42857142857144" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="178.0" y1="466" x2="178.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="178.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="316.0952380952381" y1="466" x2="316.0952380952381" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="316.0952380952381" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="454.1904761904762" y1="466" x2="454.1904761904762" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="454.1904761904762" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="178" y1="350" x2="178" y2="466" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="178" y1="466" x2="468" y2="466" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="323.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仿真时间轴 (min)</text>
+  <path d="M 178.000,420.429 L 219.429,420.429 L 274.667,420.429 L 357.524,420.429 L 454.190,420.429" stroke="#596B79" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" id="g36" />
+  <path d="M 178.000,420.429 L 219.429,428.714 L 255.333,395.571 L 302.286,374.857 L 371.333,379.000 L 454.190,370.714" stroke="#287F80" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g37" />
+  <path d="M 178.000,420.429 L 227.714,416.286 L 266.381,447.357 L 329.905,457.714 L 398.952,455.643 L 454.190,457.714" stroke="#BE6F60" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g38" />
+  <line x1="498" y1="370" x2="525" y2="370" stroke="#596B79" stroke-width="3.5" id="g39" />
+  <text id="t18" x="536" y="376" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">确定性 ODE: 卡死 22 平线!</text>
+  <line x1="498" y1="400" x2="525" y2="400" stroke="#287F80" stroke-width="3.5" id="g41" />
+  <text id="t19" x="536" y="406" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SSA 轨迹 A: 跃迁高态 (~45)</text>
+  <line x1="498" y1="430" x2="525" y2="430" stroke="#BE6F60" stroke-width="3.5" id="g43" />
+  <text id="t20" x="536" y="436" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">SSA 轨迹 B: 掉入低态 (~4)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g45" />
+  <text id="t21" x="98" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">什么时候 ODE 必然欺骗你？（低拷贝临界线警示）</text>
+  <text id="t22" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 细菌或真核细胞内某转录因子对应的 DNA 启动子本身永远只有 1–2 份拷贝！</text>
+  <text id="t23" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 产生出来的 mRNA 常徘徊于 5–20 条分子之间——单一次偶然降解即可让局部</text>
+  <text id="t24" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  蛋白跌空引发正反馈开关永久性倒向 OFF 状态（或反之跃入耐药高态持留菌）</text>
+  <text id="t25" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g51" />
+  <text id="t26" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Gillespie 随机模拟算法（SSA）数学核心与算力边界</text>
+  <text id="t27" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 将每个反应速率转换成微观“随机倾向函数（Propensity）” a_j(X)；</text>
+  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 每步精确生成两个随机数：① 下一次单分子反应何时刻发生 Δt（指数分布）</text>
+  <text id="t29" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">、</text>
+  <text id="t30" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  ② 究竟是哪一条反应中奖发生（按倾向比例轮盘抽签），严格递增/减 1 整数个</text>
+  <text id="t31" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分子；</text>
+  <text id="t32" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 算力注意：百万拷贝高丰度反应不能硬跑精确 SSA（会慢到冻结），可改用 τ</text>
+  <text id="t33" x="862" y="482" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">-leaping。</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F6F0E3" id="g60" />
+  <text id="t34" x="862" y="570" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">转换率常数陷阱：切勿用“微摩尔 μM 常数”直接喂给 SSA！</text>
+  <text id="t35" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 二级双分子结合反应 k_det [A][B] 中的宏观浓度的量纲（μM⁻¹ s⁻¹）与</text>
+  <text id="t36" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">微观单分子</text>
+  <text id="t37" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  碰撞体积里的倾向率 k_stoch = k_det / (N_A · V)（单位 molecules⁻¹ s</text>
+  <text id="t38" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">⁻¹）直接挂钩于</text>
+  <text id="t39" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  细胞有效容积 V！忘记除以 (阿伏伽德罗常数 × 细胞体积) 会让随机结果满盘</text>
+  <text id="t40" x="862" y="728" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">皆错！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Gillespie 1977 (SSA exact stochastic simulation) vs continuous deterministic ODE (valid for N &gt;&gt; 100-1000).</text>
+</svg>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;amplicon_length_bp&quot;:[300,400],&quot;primer_pools&quot;:2,&quot;amplicon_count_approx&quot;:98,&quot;dropout_depth_example&quot;:3}">
+  <title id="title">ARTIC 平铺多重 PCR 扩增方案：两管奇偶交错覆盖与扩增子脱落（Dropout）</title>
+  <desc id="desc">ARTIC 将 ~30 kb 病毒切分约 98–100 个交错重叠扩增子分入 Pool 1 与 Pool 2；新变种引物结合区突变会诱发局部覆盖骤降至 0×–5× 脱落。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ARTIC 平铺多重 PCR 扩增方案：两管奇偶交错覆盖与扩增子脱落（Dropout）</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ARTIC 将 ~30 kb 病毒切分约 98–100 个交错重叠扩增子分入 Pool 1 与 Pool 2；新变种引物结合区突变会诱发局部覆盖骤降至 0×–5× 脱落</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ARTIC 两管奇偶交错平铺（Tiled Amplicon）机理</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分 Pool 1 (奇) 与 Pool 2 (偶) 避开相邻重合引物抢占短连接</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">变异逃逸导致整段 ~400 bp 扩增子脱落（Dropout）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅凭 3′ 端最后 1–5 nt 错配就足以令特定扩增区坍塌成 0×</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两管交错布局示意图：为何必须分成奇数池与偶数池？</text>
+  <rect x="112" y="336" width="172" height="34" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g20" />
+  <text id="t10" x="198" y="358" fill="#527DA6" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Amp 1 (Pool 1)</text>
+  <rect x="318" y="336" width="172" height="34" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g22" />
+  <text id="t11" x="404" y="358" fill="#527DA6" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Amp 3 (Pool 1)</text>
+  <rect x="524" y="336" width="172" height="34" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g24" />
+  <text id="t12" x="610" y="358" fill="#527DA6" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Amp 5 (Pool 1)</text>
+  <rect x="215" y="400" width="172" height="34" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g26" />
+  <text id="t13" x="301" y="422" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Amp 2 (Pool 2)</text>
+  <rect x="421" y="400" width="172" height="34" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="2.5" id="g28" />
+  <text id="t14" x="507" y="422" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Amp 4 脱落 (0×!)</text>
+  <text id="t15" x="112" y="474" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若把 Amp 1 和 Amp 2 混同一管反应，重叠小片段引物对会优先疯扩成无用短产物！</text>
+  <text id="t16" x="112" y="510" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 红色 Amp 4 因引物区突变脱落：两侧 Amp 3/5 无法填满其中心 ~250–350 nt 深沟。</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g32" />
+  <text id="t17" x="98" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么低载量临床拭子（Ct 25–32）非用 ARTIC 不可？</text>
+  <text id="t18" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 直接宏转录组对 Ct 30 样常常只有几十条碎片根本拼不起完整病毒；</text>
+  <text id="t19" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• ARTIC 用 ~98–100 对 300–400 bp 特异引物靶向定向富集，把微量 RNA 放</text>
+  <text id="t20" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">大百万倍，</text>
+  <text id="t21" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  令单管几毛钱成本就能跑出高完整度追踪基因组（常规要求 Ct ≤ 30–32）。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g38" />
+  <text id="t22" x="862" y="298" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">覆盖深度滑坡实景：引物退火端突变造就单扩增子深井（Dropout）</text>
+  <text id="t23" x="952" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">测序深度 (×)</text>
+  <line x1="952" y1="466.0" x2="1392" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t24" x="937" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="952" y1="415.5652173913044" x2="1392" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t25" x="937" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">600</text>
+  <line x1="952" y1="365.1304347826087" x2="1392" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g45" />
+  <text id="t26" x="937" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1200</text>
+  <line x1="1025.3333333333333" y1="466" x2="1025.3333333333333" y2="472" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t27" x="1025.3333333333333" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">74</text>
+  <line x1="1098.6666666666667" y1="466" x2="1098.6666666666667" y2="472" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <text id="t28" x="1098.6666666666667" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="1172.0" y1="466" x2="1172.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g51" />
+  <text id="t29" x="1172.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">76</text>
+  <line x1="1245.3333333333333" y1="466" x2="1245.3333333333333" y2="472" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t30" x="1245.3333333333333" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">77</text>
+  <line x1="1318.6666666666667" y1="466" x2="1318.6666666666667" y2="472" stroke="#596B79" stroke-width="1.5" id="g55" />
+  <text id="t31" x="1318.6666666666667" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">78</text>
+  <line x1="952" y1="350" x2="952" y2="466" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <line x1="952" y1="466" x2="1392" y2="466" stroke="#596B79" stroke-width="1.5" id="g58" />
+  <text id="t32" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">ARTIC 扩增子编号 (示例刺突区)</text>
+  <rect x="1003.3333333333333" y="388.6666666666667" width="44" height="77.33333333333331" rx="3" fill="#527DA6" opacity="0.88" id="g60" />
+  <text id="t33" x="1025.3333333333333" y="380.6666666666667" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">920×</text>
+  <rect x="1076.6666666666667" y="393.71014492753625" width="44" height="72.28985507246375" rx="3" fill="#527DA6" opacity="0.88" id="g62" />
+  <text id="t34" x="1098.6666666666667" y="385.71014492753625" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">860×</text>
+  <rect x="1150.0" y="465.74782608695654" width="44" height="4" rx="3" fill="#BE6F60" opacity="0.88" id="g64" />
+  <text id="t35" x="1172.0" y="457.74782608695654" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Dropout 3×</text>
+  <rect x="1223.3333333333333" y="391.18840579710144" width="44" height="74.81159420289856" rx="3" fill="#527DA6" opacity="0.88" id="g66" />
+  <text id="t36" x="1245.3333333333333" y="383.18840579710144" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">890×</text>
+  <rect x="1296.6666666666667" y="386.9855072463768" width="44" height="79.01449275362319" rx="3" fill="#527DA6" opacity="0.88" id="g68" />
+  <text id="t37" x="1318.6666666666667" y="378.9855072463768" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">940×</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g70" />
+  <text id="t38" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">应对准则：湿实验换方案 + 生信端严格标注 N</text>
+  <text id="t39" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 持续跟踪官方引物版本迭代（如 ARTIC V3 → V4.1 → V5.3.2 增补简并引物）；</text>
+  <text id="t40" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 生信侧对任何跌破最小深度门槛（-m 10 或 -m 20）的脱落位置零妥协打入 N！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g74" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Quick et al. (ARTIC Network / PrimalSeq); ~400 bp tiled amplicons split across odd Pool 1 &amp; even Pool 2.</text>
+</svg>

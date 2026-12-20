@@ -1,0 +1,60 @@
+---
+title: "基因组尺度代谢网络 GEM 构建、GPR 逻辑与 MEMOTE 质控"
+topic: "18-系统生物学与代谢通量建模"
+updated: "2026-12-19"
+---
+
+# `01｜基因组尺度代谢网络 GEM 构建`、`GPR` 逻辑与 `MEMOTE` 质控
+
+> **本篇定位**：没有经过物理化学校验的代谢反应集合，在求解器里哪怕能算出一堆数字，本质上也是“凭空变出永动机能量”的算术幻觉！本篇打通 **基因组尺度代谢重建（`GEM`）** 的两条工程构建流（传统自下而上 vs `CarveMe` 自上而下裁剪）、把基因组基因映射到反应速率的 **`GPR` 布尔公式**，以及发表与复用任何模型前必过的质量守恒审判台 **`MEMOTE`**。
+
+---
+
+## 一、代谢网络重建双路线：自下而上 `Bottom-up` vs `CarveMe` 自上而下裁剪
+
+如何从一颗刚刚测完组装的细菌或真核物种基因组注释，建出一套能直接放进线性规划预测生长的表网络？（图 18-01-1）：
+
+![基因组尺度代谢重建双路线：传统Bottom-up需繁琐Gap-filling vs CarveMe从已平衡通用全景模型自上而下裁剪](assets/18-01-gem-bottomup-vs-carveme-topdown.svg)
+
+1. **传统自下而上路线（Bottom-up Reconstruction）的修补泥潭**：
+   * 基因功能注释（如 `KEGG / MetaCyc / BiGG Models` ID 对齐） $\to$ 逐条拼凑酶反应 $\to$ 极易留下数百个 **代谢死胡同（Dead-end Metabolites）**，造成全模型直接放进测试培养基预测 **生长率为 `0`（无法产出完整生物质前体）**，必须经过极其耗时的人工文献考证或黑盒 `Gap-filling` 才算勉强跑通，还顺手极易带入质量不平的漏水反应。
+2. **`CarveMe`（Machado 等, *Nucleic Acids Research* 2018）自上而下裁剪范式**：
+   * **完全颠倒思路**：先人工严密校对出一套 **跨物种超级“通用代谢模型（Universal Model）”**——该总库自身保证每一条内部反应在元素和电荷层面严格守恒、绝对不带热力学永动机，且能正常运行生产基础生物质；
+   * 面对任何新测序微生物，用 **`DIAMOND / HMMER`** 扫描基因组基因与通用反应酶库同源得分，随后求解混合整数线性规划（MILP），在 **保留生物质可生长最小连通性约束前提下，把缺少基因组同源证据的多余反应从通用全集里干净“雕刻裁剪（Carving）”掉**，一键吐出 **即买即用、可仿真（Simulation-ready）的高质量单菌及群落 GEM**！
+3. **`BiGG` 统一标准化命名空间**：所有构建务必尽量对齐国际共享标准 **`BiGG Models` ID（如 `glc__D_e`, `PYK`）** 与跨库映射（`KEGG / ChEBI / MetaNetX`），否则不同实验室算出来的矩阵根本无法交叉合并对照。
+
+---
+
+## 二、`GPR`（基因–蛋白–反应）布尔关联：`AND` 复合物 vs `OR` 同工酶
+
+把基因敲除或转录组表达变化映射进反应速度的桥梁不是一对一连线，而是严格反映生化学四级结构的 **布尔逻辑关系式（`GPR`, Gene-Protein-Reaction Rules）**（图 18-01-2）：
+
+![基因蛋白反应GPR布尔规则示意图：多亚基酶复合物用AND串联而可替代同工酶用OR并联](assets/18-01-gpr-boolean-and-or-rules.svg)
+
+1. **`AND` 逻辑——多亚基蛋白酶复合物（Enzyme Complex）**：
+   * 如果某步关键酶由 3 个必需亚基共同组装起效，例如 `(GeneA AND GeneB AND GeneC)`，敲除其中 **任意一个** 基因，整个反应通量上限立刻归零 (`v = 0`)；映射转录组表达时取短板 **`min(exprA, exprB, exprC)`**（木桶效应）。
+2. **`OR` 逻辑——同工酶替代途径（Isoenzymes）**：
+   * 如果细胞内存在两条都能单独催化这一步的旁系同工酶 `(Isozyme1 OR Isozyme2)`，单独敲掉 `Isozyme1` 时 `Isozyme2` 立刻补位顶上，反应依然畅通；只有 **双双同时敲除** 才令该反应失活！映射表达量时通常取 **`max` 或 `sum`**。
+3. **混合复合表达式**：真实细胞广泛存在 **`(Subunit1 AND Subunit2) OR AlternateEnzyme`** 的多层级嵌套布尔规则，这也是后续 `in silico` 预测“单敲毫无影响、双敲瞬间全线死灭（合成致死）”的最核心数学基础！
+
+---
+
+## 三、`MEMOTE`（Lieven 等, *Nat Biotechnol* 2020）：把“化学永动机”挡在门外
+
+发布在顶刊但质量不过关的早期模型常存在一个致命笑柄：不给模型喂任何碳源、把培养基全部进料关闭（`Glucose uptake = 0`），求解器却居然能够凭空造出几百份 `ATP` 无中生有继续增长！ **`MEMOTE`**（Metabolic Model Testing, Lieven 等, *Nature Biotechnology* 2020）成为全球出版界强制质控金标准（图 18-01-3）：
+
+![MEMOTE全方位代谢模型体检框架：质量电荷原子守恒、化学计量一致性、SBML fbc标准与Energy Generating Cycles查杀](assets/18-01-memote-mass-charge-egc-qc.svg)
+
+| `MEMOTE` 核心审计类别 | 严厉检查的底线物理规律与规范 | 典型失败 BUG 与后果 |
+|---|---|---|
+| **1. 原子质量与电荷守恒<br>（`Mass & Charge Balance`, `test_reaction_mass_balance`）** | 除系统边界交换（Exchange）、需求（Demand/Sink）及生物质（Biomass）伪反应例外外，**100% 内部生化反应左右两侧 C/H/O/N/P/S 原子数与总电荷必须分毫不差严密相等！** | 只要写漏了一颗质子 `H+` 或一分子水 `H2O`，求出的最优解立刻借那条漏洞无限套利“无中生有产能量/碳架”！ |
+| **2. 化学计量一致性与无效能量循环（`EGC`, Unbounded Loops）** | 验证矩阵 `S` 不存在“封闭纯正通量环路凭空自产 ATP/NADH（Thermodynamically Infeasible Cycles / Energy-Generating Cycles）” | 关掉全部外部碳源营养输入，如果 ATP 水解反应依然能维持 `v_ATP > 0`，即坐实存在 `EGC` 永动机伪回路——模型结果全盘报废！ |
+| **3. 跨库注释与 `SBML Level 3 fbc` 标准格式** | 核查基因/代谢物/反应是否在 `BiGG / KEGG / ChEBI / InChIKey` 上拥有规范映射且按 **`SBML Level 3 fbc`** 规范保存上下界与 `BOF` | 缺乏规范命名与单位，导致他人或 CI 自动化测试完全无法读入复现与跨库融合！ |
+
+---
+
+## 关联关键词卡
+
+* [基因组尺度代谢网络GEM与CarveMe构建](../关键词库/系统生物学与代谢建模/基因组尺度代谢网络GEM与CarveMe构建.md)
+* [基因蛋白反应GPR布尔逻辑AND_OR映射](../关键词库/系统生物学与代谢建模/基因蛋白反应GPR布尔逻辑AND_OR映射.md)
+* [代谢模型质控MEMOTE质量电荷守恒与无效循环](../关键词库/系统生物学与代谢建模/代谢模型质控MEMOTE质量电荷守恒与无效循环.md)

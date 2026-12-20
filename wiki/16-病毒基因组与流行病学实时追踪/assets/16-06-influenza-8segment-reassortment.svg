@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;segments&quot;:[&quot;PB2&quot;,&quot;PB1&quot;,&quot;PA&quot;,&quot;HA&quot;,&quot;NP&quot;,&quot;NA&quot;,&quot;MP&quot;,&quot;NS&quot;],&quot;segment_count&quot;:8,&quot;reassortment_detection&quot;:&quot;Phylogenetic incongruence / Tanglegram&quot;}">
+  <title id="title">分节段病毒甲型流感（8 段 RNA）重配机制与系统发育拓扑冲突</title>
+  <desc id="desc">甲型流感携带 8 段独立负链 RNA，共感染宿主内宛如洗牌般打包重配形成表面抗原转换（Shift），致使 HA 树与 NA/PB2 树产生强烈 Tanglegram 拓扑冲突。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分节段病毒甲型流感（8 段 RNA）重配机制与系统发育拓扑冲突</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">甲型流感携带 8 段独立负链 RNA，共感染宿主内宛如洗牌般打包重配形成表面抗原转换（Shift），致使 HA 树与 NA/PB2 树产生强烈 Tanglegram 拓扑冲突</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">8 节段共打包洗牌：抗原转换（Antigenic Shift）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">人株内脏聚合酶 PB2/PB1 拼接禽株新衣壳 HA/NA</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">逐段构建独立进化树比对拓扑冲突（Tanglegram）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一个毒株连线跨大簇斜穿跳转即实锤重配历史事件</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">共感染宿主（如猪）内部重配：8 个 RNA 节段重组出新大流行株</text>
+  <rect x="112" y="336" width="66" height="46" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g20" />
+  <text id="t10" x="145" y="364" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PB2</text>
+  <rect x="188" y="336" width="66" height="46" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g22" />
+  <text id="t11" x="221" y="364" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PB1</text>
+  <rect x="264" y="336" width="66" height="46" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g24" />
+  <text id="t12" x="297" y="364" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PA</text>
+  <rect x="340" y="336" width="66" height="46" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="2" id="g26" />
+  <text id="t13" x="373" y="364" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">HA</text>
+  <rect x="416" y="336" width="66" height="46" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g28" />
+  <text id="t14" x="449" y="364" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">NP</text>
+  <rect x="492" y="336" width="66" height="46" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="2" id="g30" />
+  <text id="t15" x="525" y="364" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">NA</text>
+  <rect x="568" y="336" width="66" height="46" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g32" />
+  <text id="t16" x="601" y="364" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">MP</text>
+  <rect x="644" y="336" width="66" height="46" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g34" />
+  <text id="t17" x="677" y="364" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">NS</text>
+  <text id="t18" x="112" y="424" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 绿框 (PB2/PB1/PA/NP/MP/NS)：来自宿主适应极佳的原有猪/人流感毒株骨架（含 PB2 E627K 等）</text>
+  <text id="t19" x="112" y="462" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 红框 (HA / NA)：重配自野生禽流感病毒的全新免疫逃逸表面抗原糖蛋白！</text>
+  <text id="t20" x="112" y="502" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 重配（Reassortment）瞬间跨过缓慢点突变积攒，一步造出人群毫无预存抗体的全新大流行毒株！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g39" />
+  <text id="t21" x="98" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕功能共适应约束（Segment Co-adaptation）</text>
+  <text id="t22" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 虽然理论上 8 个节段可排列出 2⁸ = 256 种组合，但并非任意搭配均能存活；</text>
+  <text id="t23" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 例如核心聚合酶复合物 PB1-PB2-PA 与某些特定 HA 间常存在跨段协调兼容性</text>
+  <text id="t24" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">限制。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t25" x="862" y="298" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">系统发育冲突（Phylogenetic Incongruence）Tanglegram 揪出重配</text>
+  <text id="t26" x="975" y="326" fill="#527DA6" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">HA 基因独立进化树</text>
+  <text id="t27" x="1385" y="326" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PB2 基因独立进化树</text>
+  <circle cx="1040" cy="366" r="7" fill="#527DA6" stroke="#25384B" stroke-width="1.5" id="g48" />
+  <circle cx="1315" cy="366" r="7" fill="#527DA6" stroke="#25384B" stroke-width="1.5" id="g49" />
+  <line x1="1048" y1="366" x2="1307" y2="366" stroke="#527DA6" stroke-width="1.8" id="g50" />
+  <text id="t28" x="875" y="371" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">经典禽 H5 株</text>
+  <text id="t29" x="1332" y="371" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">禽 PB2 分支</text>
+  <circle cx="1040" cy="416" r="7" fill="#BE6F60" stroke="#25384B" stroke-width="1.5" id="g53" />
+  <circle cx="1315" cy="466" r="7" fill="#BE6F60" stroke="#25384B" stroke-width="1.5" id="g54" />
+  <line x1="1048" y1="416" x2="1307" y2="466" stroke="#BE6F60" stroke-width="2.5" id="g55" />
+  <text id="t30" x="875" y="421" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">重配新毒株*</text>
+  <text id="t31" x="1332" y="471" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">→ 跳入人源 PB2 簇*</text>
+  <circle cx="1040" cy="466" r="7" fill="#287F80" stroke="#25384B" stroke-width="1.5" id="g58" />
+  <circle cx="1315" cy="416" r="7" fill="#287F80" stroke="#25384B" stroke-width="1.5" id="g59" />
+  <line x1="1048" y1="466" x2="1307" y2="416" stroke="#287F80" stroke-width="1.8" id="g60" />
+  <text id="t32" x="875" y="471" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">季节性人 H1</text>
+  <text id="t33" x="1332" y="421" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">人源 PB2 簇</text>
+  <text id="t34" x="880" y="520" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">↑ 交叉红线斜跨簇界：HA 属禽族而 PB2 属人族，完美坐实历史重配事件！</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g64" />
+  <text id="t35" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">常规流感监控流水线标准姿势（Nextstrain Flu / TreeSort）</text>
+  <text id="t36" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 千万别用一段基因组代替全貌：日常监测分明单建 HA 树定抗原簇与 NA 树追踪</text>
+  <text id="t37" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">耐药，</text>
+  <text id="t38" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  深入溯源必跑全 8 段独立树对照 PDDM 或 TreeSort 自动化重配边检测！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Influenza A 8 segments (PB2, PB1, PA, HA, NP, NA, MP, NS); Antigenic shift &amp; phylogenetic incongruence tanglegram.</text>
+</svg>

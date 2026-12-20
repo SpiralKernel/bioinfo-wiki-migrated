@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;enrich2_ref&quot;:&quot;Rubin et al., Genome Biology 2017&quot;,&quot;stage1_method&quot;:&quot;Weighted Least Squares (WLS)&quot;,&quot;stage2_method&quot;:&quot;DerSimonian-Laird Random Effects&quot;}">
+  <title id="title">Enrich2（Rubin, Genome Biol 2017）：加权最小二乘 WLS 与随机效应整合模型</title>
+  <desc id="desc">直接算终末/起始比值在早期致死掉零时噪声暴涨且抹平高低计数精度差别；Enrich2依泊松逆方差跑WLS斜率加跨重复随机效应汇总Score/SE。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Enrich2（Rubin, Genome Biol 2017）：加权最小二乘 WLS 与随机效应整合模型</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">直接算终末/起始比值在早期致死掉零时噪声暴涨且抹平高低计数精度差别；Enrich2依泊松逆方差跑WLS斜率加跨重复随机效应汇总Score/SE</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">天真的终点除法陷阱：log2(T_end / T0) 遭早期清零彻底扭曲</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">致死突变早于 T1 掉空归零后在终点变成 0/1 噪声；10 条和 1万条权重混为一谈</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Enrich2（Genome Biol 2017）双阶统计学精算引擎</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">层一：时间轴逆方差 WLS 拟合斜率；层二：DerSimonian-Laird 随机效应融合 SE</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">极高深度（1万条）vs 极低计数（10条）在 WLS 里的方差权重</text>
+  <text id="t10" x="178" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">log(Variant/WT 比)</text>
+  <line x1="178" y1="356.8235294117647" x2="423" y2="356.8235294117647" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="362.8235294117647" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="408.0" x2="423" y2="408.0" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="414.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-1.5</text>
+  <line x1="178" y1="459.1764705882353" x2="423" y2="459.1764705882353" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="465.1764705882353" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-3.0</text>
+  <line x1="178.0" y1="466" x2="178.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="178.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="283.0" y1="466" x2="283.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="283.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="388.0" y1="466" x2="388.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="388.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">6</text>
+  <line x1="178" y1="350" x2="178" y2="466" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="178" y1="466" x2="423" y2="466" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="300.5" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">筛选采样时间点 (天)</text>
+  <path d="M 178.000,356.824 L 248.000,384.118 L 318.000,411.412 L 388.000,438.706" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g36" />
+  <path d="M 178.000,356.824 L 248.000,401.176 L 318.000,394.353 L 388.000,442.118" stroke="#BE6F60" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3" id="g37" />
+  <line x1="455" y1="376" x2="482" y2="376" stroke="#287F80" stroke-width="3.5" id="g38" />
+  <text id="t18" x="493" y="382" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高计数精确斜率 (重权)</text>
+  <line x1="455" y1="412" x2="482" y2="412" stroke="#BE6F60" stroke-width="3.5" id="g40" />
+  <text id="t19" x="493" y="418" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低计数波动噪点 (轻权)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g42" />
+  <text id="t20" x="98" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Enrich2（Rubin et al., Genome Biol 2017）两层黄金数学拆解</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **层一（单个重复内部多时间点 WLS）**：按各时间点计数倒数估算泊松采样</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">方差</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  $\sigma^2 \approx 1/(c_{v,t}+0.5) + 1/(c_{WT,t}+0.5) + \dots$，以逆</text>
+  <text id="t24" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">方差加权拟合斜率 $\hat{\beta}$；</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **层二（跨独立重复 Meta 随机效应）**：用 DerSimonian–Laird 兼顾组间</text>
+  <text id="t26" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">异质性 $\tau^2$！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g50" />
+  <text id="t27" x="862" y="298" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FACS 分箱流式筛选（Sort-seq / VAMP-seq）为何同样依赖 Enrich2？</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 流式细胞分选后得到各区间 Bins 读数，利用野生型为基准校正每个格门比例后</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">即可</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  等价算出精确加权均值表型分及精确标准误 `SE`；</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 千万避免拿未校准、缺乏标准误估计的纯原始排名分直接丢进临床门槛判定！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t32" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">零计数偏移（+0.5 Pseudocount）与极小深度剔除</text>
+  <text id="t33" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 尽管公式自带 `+0.5` 平滑防真零崩溃，若起始点 `T0` 本身不足 `15–20</text>
+  <text id="t34" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">reads`，仍应在分析前强行清出高噪声低可靠名单！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Rubin et al., Genome Biology 2017 (Enrich2: Poisson WLS time-course slope &amp; DerSimonian-Laird random effects).</text>
+</svg>

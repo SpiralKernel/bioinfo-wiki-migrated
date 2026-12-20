@@ -59,6 +59,24 @@ updated: "2026-12-19"
 
 ---
 
+## 四、数学对比（肝 `TPM` 成分挤占）与单细胞 `SoupX` 剔除鸡有核红细胞游离汤脚本
+
+假设未开产育成母鸡肝脏共有 100 万条文库读段，其中代谢管家基因 `G_metab` 实际表达 **2,000** 份（`TPM = 2,000`）。进入产蛋巅峰期后，卵巢雌激素驱动肝脏疯狂爆出 **400,000** 份 `VTG2 / APOV1` 卵黄前体转录本（吞占总测序盘面 `40%`），哪怕此时这只母鸡 `G_metab` 在细胞内真实绝对分子拷贝数丝毫不动仍维持 **2,000** 份，若单纯拿全池除以总和算 `TPM / FPKM`，`G_metab` 的表观数值会被活生生挤压跌落到 $2000 \times (1 - 0.40) \approx 1200$（看似“大幅显著下调”！）；**唯有借助 `DESeq2` 中位数比例因子或 `edgeR TMM` 剔除头部 40% 极高偏斜卵黄蛋白方稳住代谢基准**！
+
+```r
+# R SoupX：清扫禽类血液自带“有核红细胞”破裂游离出的全域 HBAD / HBA1 环境污染汤！
+library(Seurat)
+library(SoupX)
+
+sc <- load10X("cellranger_layer_liver_out/")
+hb_genes <- c("HBAD", "HBA1", "HBBA")
+useToEst <- estimateNonExpressingCells(sc, nonExpressedGeneList = list(RBC = hb_genes), clusters = sc$metaData$clusters)
+sc <- calculateContaminationFraction(sc, list(RBC = hb_genes), useToEst = useToEst)
+clean_counts <- adjustCounts(sc, roundToInt = TRUE)
+```
+
+---
+
 ## 关联关键词卡
 
 * [ChickenGTEx顺式调控与直系同源映射](../../关键词库/蛋鸡遗传育种/ChickenGTEx顺式调控与直系同源映射.md)

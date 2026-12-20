@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;profile_ref&quot;:&quot;Raue et al., Bioinformatics 2009&quot;,&quot;chi2_95_cutoff&quot;:3.84,&quot;types&quot;:[&quot;Identifiable&quot;,&quot;Practical Non-identifiable&quot;,&quot;Structural Non-identifiable&quot;]}">
+  <title id="title">结构不可辨识（Structural）vs 实际不可辨识（Practical）：剖面似然定界</title>
+  <desc id="desc">Raue 等（2009）剖面似然一眼判别：结构冗余呈水平平线（测再多数据也无解须重参数化）；实际不可辨识单边未越过 95% 阈值线需加密采样。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构不可辨识（Structural）vs 实际不可辨识（Practical）：剖面似然定界</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Raue 等（2009）剖面似然一眼判别：结构冗余呈水平平线（测再多数据也无解须重参数化）；实际不可辨识单边未越过 95% 阈值线需加密采样</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构不可辨识：数学结构天然冗余（完全平坦剖面线）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无论把仪器测序频率提高一百万倍，乘积 s·k_prod 照样永远拆不开</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实际不可辨识：数据采样太稀或信噪太差（单侧开口）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">理论方程其实可解，加测高密度瞬态脉冲或降噪即可把碗壁闭合</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">剖面似然（Profile Likelihood, Raue 2009）三态诊断几何图</text>
+  <text id="t10" x="165" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">剖面 χ²(θᵢ)</text>
+  <line x1="165" y1="466.0" x2="430" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="150" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="165" y1="415.5652173913044" x2="430" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="150" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">4</text>
+  <line x1="165" y1="365.1304347826087" x2="430" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="150" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8</text>
+  <line x1="191.5" y1="466" x2="191.5" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="191.5" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-2</text>
+  <line x1="297.5" y1="466" x2="297.5" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="297.5" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="403.5" y1="466" x2="403.5" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="403.5" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="165" y1="350" x2="165" y2="466" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <line x1="165" y1="466" x2="430" y2="466" stroke="#596B79" stroke-width="1.5" id="g34" />
+  <text id="t17" x="297.5" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">参数偏离 Δlog(θᵢ)</text>
+  <line x1="165.0" y1="417.5826086956522" x2="430.0" y2="417.5826086956522" stroke="#795B25" stroke-width="1.8" stroke-dasharray="5 4" id="g36" />
+  <path d="M 191.500,362.609 L 233.900,410.522 L 271.000,453.391 L 297.500,463.478 L 324.000,452.130 L 361.100,408.000 L 403.500,360.087" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g37" />
+  <path d="M 191.500,370.174 L 239.200,413.043 L 297.500,463.478 L 350.500,450.870 L 414.100,442.043" stroke="#527DA6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 3" id="g38" />
+  <path d="M 180.900,462.848 L 297.500,462.848 L 414.100,462.848" stroke="#BE6F60" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g39" />
+  <line x1="462" y1="366" x2="489" y2="366" stroke="#287F80" stroke-width="3.5" id="g40" />
+  <text id="t18" x="500" y="372" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">可辨识: U形封口越 95% 线</text>
+  <line x1="462" y1="396" x2="489" y2="396" stroke="#527DA6" stroke-width="3.5" id="g42" />
+  <text id="t19" x="500" y="402" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实际不可辨: 右端敞口未封</text>
+  <line x1="462" y1="426" x2="489" y2="426" stroke="#BE6F60" stroke-width="3.5" id="g44" />
+  <text id="t20" x="500" y="432" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构不可辨: 平躺死直线!</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g46" />
+  <text id="t21" x="98" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">95% 置信界限横虚线（Δχ² = 3.84）含义</text>
+  <text id="t22" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 计算方法：逐步强行固定目标参数 θᵢ 在一系列网格值上，让其余全部参数自</text>
+  <text id="t23" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">由优化</text>
+  <text id="t24" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  最小化残差 χ²(θᵢ)；只有在双侧都清晰冲出 95% 卡方线 χ² &gt; min +</text>
+  <text id="t25" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3.84 时，</text>
+  <text id="t26" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  该单参数才真正获得一个有限且封口的严格置信区间！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F7ECE8" id="g53" />
+  <text id="t27" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">破局结构不可辨识（平线）：重参数化与绝对定标测量</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 经典例子：荧光免疫或相对质谱只读出 Y(t) = s · [P*(t)]，放大比例因子 s</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">未知，</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  导致合成速度 k_syn 与放大因子 s 仅以乘积出现，剖面永远水平平躺；</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 处方：用代码或符号分析消元重合并成无量纲复合新参数，或去实验室做一次已</text>
+  <text id="t32" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">知</text>
+  <text id="t33" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  浓度纯重组蛋白绝对标准曲线定出确定放大比例 s！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g61" />
+  <text id="t34" x="862" y="570" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">破局实际不可辨识（单边不封口）：加密抢拍瞬态窗口</text>
+  <text id="t35" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 常见是因为初始加入生长因子前 5 分钟上升波谷完全漏测只采了 1h, 2h, 4h，</text>
+  <text id="t36" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">使</text>
+  <text id="t37" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  任何高于某阈值的高速率都看起来一样瞬间冲顶导致右端敞口；</text>
+  <text id="t38" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 精准对策：定向在上升陡坡区补采 30s, 1m, 2m, 5m 高密时间点立刻将右碗壁封</text>
+  <text id="t39" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">死！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t40" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Raue et al., Bioinformatics 2009 (Profile likelihood identifiability &amp; Δχ² = 3.84 for 95% pointwise CI).</text>
+</svg>

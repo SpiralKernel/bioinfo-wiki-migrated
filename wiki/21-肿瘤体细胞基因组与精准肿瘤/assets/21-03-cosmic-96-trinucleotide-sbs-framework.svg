@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;cosmic_ref&quot;:&quot;Alexandrov et al., Nature 2020&quot;,&quot;sbs_channels&quot;:96,&quot;dbs_channels&quot;:78,&quot;id_channels&quot;:83}">
+  <title id="title">COSMIC v3（Alexandrov, Nature 2020）：SBS-96 三联体、DBS-78 与 ID-83</title>
+  <desc id="desc">COSMIC将单碱基突变按嘧啶归并及左右相邻上下文分为96频道SBS，另有78类连续双碱基DBS和83类微同源与均聚物插删ID频道。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">COSMIC v3（Alexandrov, Nature 2020）：SBS-96 三联体、DBS-78 与 ID-83</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">COSMIC将单碱基突变按嘧啶归并及左右相邻上下文分为96频道SBS，另有78类连续双碱基DBS和83类微同源与均聚物插删ID频道</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">COSMIC 96 三联体编码：把随机点变成可追溯“指纹码”</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">6 类主替换 (C&gt;A/G/T, T&gt;A/C/G) × 左 4 碱基 × 右 4 碱基 = 96 通道</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不可漏掉 DBS-78 与 ID-83 互补联破病因谜题</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">UV CC&gt;TT (DBS1)、顺铂 DBS5 与微同源大缺失 BRCAness (ID6) 全靠它们</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">COSMIC v3 三大互补突变目录结构（Alexandrov et al., Nature 2020）</text>
+  <rect x="108" y="332" width="616" height="54" rx="7" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g20" />
+  <text id="t10" x="124" y="355" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. SBS-96（Single Base Substitutions）</text>
+  <text id="t11" x="124" y="376" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">嘧啶中心 6 类 × 5′/3′ 上下文 16 组 = 96 频道（带链偏倚扩至 192/288）</text>
+  <rect x="108" y="402" width="616" height="54" rx="7" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g23" />
+  <text id="t12" x="124" y="425" fill="#795B25" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. DBS-78（Doublet Base Substitutions）</text>
+  <text id="t13" x="124" y="446" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">紧邻连续双核苷酸同步改变共 78 种组合；精确诊断 UV CC&gt;TT 与顺铂损伤</text>
+  <rect x="108" y="472" width="616" height="54" rx="7" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g26" />
+  <text id="t14" x="124" y="495" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. ID-83（Small Indels &amp; Microhomology）</text>
+  <text id="t15" x="124" y="516" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区均聚滑动 [T]n (dMMR ID1/2) vs MMEJ 微同源长缺失 (HRD BRCAness ID6)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g29" />
+  <text id="t16" x="98" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么必需按“嘧啶中心（C / T）”折叠互逆互补链？</text>
+  <text id="t17" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 一枚 `G&gt;A` 突变其实恰好等价于在互补反链上的 `C&gt;T` 突变；若不分主链折</text>
+  <text id="t18" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">叠归并，就会平白分裂出双倍冗余且依赖参考方向人为的虚假 192 维度，丢失物</text>
+  <text id="t19" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">理反应统一性！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g34" />
+  <text id="t20" x="862" y="298" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全外显子 WES vs 全基因组 WGS 计数矩阵归一矫正 (Opportunities)</text>
+  <text id="t21" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 人类基因组外显子编码区的 `GC` 比例（尤其 `CpG` 密度）显著高于非编码内</text>
+  <text id="t22" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">含子；</text>
+  <text id="t23" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当把在全外显子面板提取到的 `SBS-96` 计数值跟基于 WGS 算好的 COSMIC</text>
+  <text id="t24" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">标准</text>
+  <text id="t25" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  谱对齐比较时，必须除以两者对应三核苷酸频次机会比例做 **Trinucleotide</text>
+  <text id="t26" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Normalization**！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g42" />
+  <text id="t27" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕混杂测序伪影（COSMIC Sequencing Artifacts）</text>
+  <text id="t28" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• COSMIC 数据库专门列出了已知属于纯生信/制样假阳特征的清单（例如</text>
+  <text id="t29" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">`SBS27, 43, 45..60`），在解析结果出现时须优先按测序污染剔除汇报！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g46" />
+  <text id="t30" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Alexandrov et al., Nature 2020 (PCAWG / COSMIC v3 96 SBS, 78 DBS, 83 ID framework).</text>
+</svg>

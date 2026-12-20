@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;cobrapy_ref&quot;:&quot;Ebrahim et al., BMC Syst Biol 2013&quot;,&quot;steady_state_eq&quot;:&quot;S*v = 0&quot;,&quot;objective&quot;:&quot;BOF (Biomass Objective Function)&quot;}">
+  <title id="title">通量平衡分析基础：化学计量矩阵 S·v = 0 与生物质目标函数 BOF</title>
+  <desc id="desc">COBRApy（Ebrahim 2013）靠稳态守恒 S·v = 0 与边界 lb ≤ v ≤ ub 筑成多面体解空间，并通过最大化生物质合成反应 BOF 预测细胞最大生长率。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">通量平衡分析基础：化学计量矩阵 S·v = 0 与生物质目标函数 BOF</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">COBRApy（Ebrahim 2013）靠稳态守恒 S·v = 0 与边界 lb ≤ v ≤ ub 筑成多面体解空间，并通过最大化生物质合成反应 BOF 预测细胞最大生长率</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何不测 2,000 个酶 Km/kcat 也能解全网流率？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">细胞代谢物快速平衡使拟稳态 S·v = 0 在倍增时间尺度极准</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">线性规划多面体最大化：max cᵀv (s.t. S·v=0, lb≤v≤ub)</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将全部前体按细胞实测组分组装成 BOF 伪反应作为进化目标</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">高维稳态可行凸多面体（Solution Space）与目标向量推进</text>
+  <path d="M 160.000,492.000 L 240.000,366.000 L 490.000,358.000 L 620.000,434.000 L 540.000,506.000 L 160.000,492.000" stroke="#527DA6" stroke-width="2.5" fill="#EBF1F7" stroke-linecap="round" stroke-linejoin="round" id="g20" />
+  <line x1="370" y1="444" x2="480" y2="364" stroke="#BE6F60" stroke-width="3" marker-end="url(#arrow)" id="g21" />
+  <circle cx="490" cy="358" r="8" fill="#BE6F60" stroke="#25384B" stroke-width="1.8" id="g22" />
+  <text id="t10" x="490" y="338" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">最优生长率顶点 Z* = max v_BOF</text>
+  <text id="t11" x="415" y="534" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">可行多面体内满足 S·v = 0 且 lb ≤ v ≤ ub（外部属不可行区）</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g25" />
+  <text id="t12" x="98" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">S·v = 0 方程内部几何含义（m 行代谢物 × n 列反应）</text>
+  <text id="t13" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 因为反应数目通常远超代谢物种类（n &gt; m，典型 2500 反应 × 1800 物质），</text>
+  <text id="t14" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  方程组高度欠定，形成高维连续多面体空间（零空间 Null Space + 上下界裁剪</text>
+  <text id="t15" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）；</text>
+  <text id="t16" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 外部摄取上限 lb/ub（例葡萄糖 ≤ 10 mmol/gDW/h）决定生长极限天花板！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g31" />
+  <text id="t17" x="862" y="298" fill="#795B25" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生物质目标函数 BOF（Biomass Objective Function）由什么拼成？</text>
+  <text id="t18" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 不是凭空想象！需按实验干重测定目标微生物真实的宏观化学组成配方：</text>
+  <text id="t19" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  ① 20 种氨基酸按蛋白比例；② 4 种脱氧/核糖核苷酸；③ 细胞壁肽聚糖与脂质</text>
+  <text id="t20" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t21" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  ④ 关键维生素辅酶 + 聚合合成消耗的生长相关维持能量 GAM (ATP)；</text>
+  <text id="t22" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 缺任意一种必需前体都会因化学计量卡壳令 v_BOF 立刻跌零！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g38" />
+  <text id="t23" x="862" y="570" fill="#596B79" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">COBRApy（Ebrahim 等, BMC Syst Biol 2013）标准 Python 工程接口</text>
+  <text id="t24" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 全面取代旧版商用 MATLAB 工具箱，一行 model.optimize() 调度</text>
+  <text id="t25" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GLPK/HiGHS/Gurobi；</text>
+  <text id="t26" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 无缝集成 Pandas / SciPy / MEMOTE 实现全自动化百万次通量扰动！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
+  <text id="t27" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Ebrahim et al., BMC Syst Biol 2013 (COBRApy); Orth et al., Nat Biotechnol 2010 (FBA &amp; BOF).</text>
+</svg>

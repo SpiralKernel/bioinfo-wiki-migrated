@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;bagel2_ref&quot;:&quot;Kim &amp; Hart, Genome Med 2021&quot;,&quot;ceg2_count&quot;:684,&quot;neg1_count&quot;:927,&quot;bf_high_conf&quot;:[5,10]}">
+  <title id="title">多条件设计 MAGeCK MLE（Beta分数）vs 致死打分 BAGEL2（Bayes Factor）</title>
+  <desc id="desc">MAGeCK MLE通过负二项GLM分解多时间点交互Beta并借EM过滤钝刀sgRNA；BAGEL2用核心必备CEG2 vs非必备NEG1算Bayes Factor。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多条件设计 MAGeCK MLE（Beta分数）vs 致死打分 BAGEL2（Bayes Factor）</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">MAGeCK MLE通过负二项GLM分解多时间点交互Beta并借EM过滤钝刀sgRNA；BAGEL2用核心必备CEG2 vs非必备NEG1算Bayes Factor</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多时间点 / 双基因突变 + 加药交互矩阵：用 MAGeCK MLE</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">避免把 T0/T7/T14 切碎硬跑多次 RRA；Beta 直接量化斜率交互与向导效度</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单看适应度/细胞必死枯竭筛选（Drop-out）：用 BAGEL2</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">借助 684 CEG2 与 927 NEG1 核密度模型直接算高纯 Bayes Factor (BF &gt; 5–10)</text>
+  <rect x="78" y="266" width="678" height="252" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAGeCK MLE（Li et al., 2015）多变量设计矩阵优势</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 写入截距基线（T0）+ 遗传背景（WT vs Mut）+ 处理交互（DMSO vs Drug）</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">设计矩阵；</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 负二项 GLM 同时估计每基因在对应条件下净选择效应 **Beta (β)**（类比</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">线性模型斜率）；</text>
+  <text id="t14" x="98" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **EM 算法隐变量**：同步拟合每条 sgRNA 自身概率效率 $p_i$，自动剥除失</text>
+  <text id="t15" x="98" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">效哑弹向导污染！</text>
+  <rect x="78" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g26" />
+  <text id="t16" x="98" y="570" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BAGEL2（Kim &amp; Hart, Genome Med 2021）有监督核心逻辑</text>
+  <text id="t17" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 在极大规模先验数据积累的基础上定义真必备 **`CEG2` (684)** 与非必备</text>
+  <text id="t18" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">**`NEG1` (927)**；</text>
+  <text id="t19" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 对待测全样本计算每条 sgRNA 的折叠变化落入 CEG2 vs NEG1 密度分布的概率</text>
+  <text id="t20" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">比，</text>
+  <text id="t21" x="98" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  集成 **10-fold 交叉验证 + 多重靶点脱靶罚分** 输出直观可比 **`Bayes</text>
+  <text id="t22" x="98" y="728" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Factor (BF)`**。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g34" />
+  <text id="t23" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三款主流计分引擎场景决策矩阵对比</text>
+  <rect x="872" y="332" width="618" height="54" rx="7" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g36" />
+  <text id="t24" x="888" y="355" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAGeCK RRA (双组直面比较)</text>
+  <text id="t25" x="888" y="376" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两两比较（处理 vs 对照）；耐药强阳性筛选或单组枯竭；输出极速稳健</text>
+  <rect x="872" y="402" width="618" height="54" rx="7" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g39" />
+  <text id="t26" x="888" y="425" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAGeCK MLE (纵向与交互设计)</text>
+  <text id="t27" x="888" y="446" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">多时间点 T0→T7→T14 轨迹；或识别“药物仅杀伤 Mut 不杀 WT”合成致死</text>
+  <rect x="872" y="472" width="618" height="54" rx="7" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g42" />
+  <text id="t28" x="888" y="495" fill="#795B25" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">BAGEL2 (Drop-out 致死专精)</text>
+  <text id="t29" x="888" y="516" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">严密量化必需基因清单；自带正负对照基准评估且可无缝结合低假阳门槛</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g45" />
+  <text id="t30" x="862" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">使用 MLE 绝不可踩的低基线噪声陷阱</text>
+  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 起始 T0 质粒/早期池内原本读数极低（如 `&lt; 30 reads`）的 sgRNA，哪怕稍</text>
+  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">微丢失 5 条</text>
+  <text id="t33" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  就足以把 GLM MLE 迭代梯度扯飞给出虚假巨额负 Beta；跑前必删极低计数线</text>
+  <text id="t34" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Li et al., Genome Biol 2015 (MAGeCK MLE Beta); Kim &amp; Hart, Genome Med 2021 (BAGEL2 Bayes Factor).</text>
+</svg>

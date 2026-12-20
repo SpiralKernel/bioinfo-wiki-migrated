@@ -70,6 +70,48 @@ $$W = W_0 + \Delta W = W_0 + \frac{\alpha}{r}\, B A, \qquad W_0 \in \mathbb{R}^{
 
 ---
 
+## 四、实战代码：`PEFT LoRA` 微调 DNA/蛋白基础模型 + `FlashAttention-2` 加载
+
+```python
+import torch
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from peft import LoraConfig, get_peft_model, TaskType
+
+# 1. 以 FlashAttention-2 + bf16 加载生物序列 Transformer 骨干，避开 O(L^2) 显存爆炸
+model_id = "InstaDeepAI/nucleotide-transformer-v2-500m-multi-species"
+tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=True)
+base_model = AutoModelForSequenceClassification.from_pretrained(
+    model_id, num_labels=2, torch_dtype=torch.bfloat16,
+    attn_implementation="flash_attention_2", trust_remote_code=True
+)
+
+# 2. 注入 r=8 低秩 LoRA 旁路：仅训练 ~0.2% 参数（例如 4096x4096 降至 65,536 参数）
+lora_cfg = LoraConfig(
+    task_type=TaskType.SEQ_CLS, r=8, lora_alpha=16, lora_dropout=0.05,
+    target_modules=["query", "value"]
+)
+model = get_peft_model(base_model, lora_cfg)
+model.print_trainable_parameters()
+
+# 3. 验证 6-mer 分词在遇到 1 bp 移码插入后的 Token 破坏现象
+seq_ref = "ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG"
+seq_ins = "ATGGCCAATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG" # 仅插入 1 个 A
+print("Ref tokens:", tokenizer.tokenize(seq_ref)[:6])
+print("Ins tokens:", tokenizer.tokenize(seq_ins)[:6]) # 观察非重叠 6-mer 全局右移重划
+```
+
+---
+
+## 五、序列基础模型工程踩坑排障表
+
+| 报错或训练异常 | 根本原因排查 | 处理对策 |
+|---|---|---|
+| **微调长序列（`> 8 kb`）瞬时报错 `CUDA OutOfMemoryError`** | 未开启 `flash_attention_2` 或注意力评分矩阵按 FP32 $O(L^2)$ 完整落盘显存 | 切换 `bf16 + flash_attention_2` 或选用亚二次骨架（`HyenaDNA / StripedHyena`）、开启 `gradient_checkpointing_enable()` |
+| **验证集 `Loss` 突然归零过拟合，测试新位点完全盲猜** | 训练集含大量同源家族相似副本或微调学习率/Epoch 过大破坏了预训练 `RoPE` 权重 | 先按 **`MMseqs2` 或染色体留出切分**；降低 `LoRA` 学习率至 `1e-4` 并添加权重衰减与早停 |
+| **携带 1 bp Indel 的致病突变打分毫无变动或异常波动** | 非重叠固定 `6-mer` / `BPE` 将下游所有词元框全部重组 | 对单碱基移码与剪接边界预测任务强制切用 **`1-mer` 单碱基分辨率模型**（如 `Evo 2 / AlphaGenome / SpliceAI`） |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

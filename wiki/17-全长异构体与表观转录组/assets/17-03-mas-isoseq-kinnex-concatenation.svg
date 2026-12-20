@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;mas_ref&quot;:&quot;Al'Khafaji et al., Nat Biotechnol 2023&quot;,&quot;concatenation_fold&quot;:[8,16],&quot;throughput_gain_fold&quot;:[12,32],&quot;deconcat_tool&quot;:&quot;skera&quot;}">
+  <title id="title">MAS-ISO-seq / PacBio Kinnex（Al’Khafaji 2023）：编程串联使通量飙升 12–32 倍</title>
+  <desc id="desc">单细胞 cDNA 仅 ~1.0–1.5 kb 严重浪费 15–20 kb HiFi 读长；MAS-ISO-seq 编程串联 8–16 个 cDNA 经 skera 拆分输出 12–32× 通量增益。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAS-ISO-seq / PacBio Kinnex（Al’Khafaji 2023）：编程串联使通量飙升 12–32 倍</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单细胞 cDNA 仅 ~1.0–1.5 kb 严重浪费 15–20 kb HiFi 读长；MAS-ISO-seq 编程串联 8–16 个 cDNA 经 skera 拆分输出 12–32× 通量增益</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统单细胞 Iso-Seq 效率困境：大炮打蚊子</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">每次聚合酶能力跑 15–20 kb，单测 1.2 kb 小分子太贵</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">MAS-ISO-seq / Kinnex 编程串联拼车（12–32× 通量）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">USER 酶定向连接 8–16 分子，测后按接头标签 skera 精准拆包</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">cDNA 编程串联阵列（MAS Array）与 skera 无损解码架构</text>
+  <rect x="104" y="344" width="128" height="48" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g20" />
+  <text id="t10" x="168" y="372" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">cDNA #1 (CB+UMI)</text>
+  <rect x="234" y="354" width="22" height="28" rx="3" fill="#F6F0E3" stroke="#795B25" stroke-width="1.5" id="g22" />
+  <text id="t11" x="245" y="372" fill="#795B25" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">L</text>
+  <rect x="259" y="344" width="128" height="48" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g24" />
+  <text id="t12" x="323" y="372" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">cDNA #2 (CB+UMI)</text>
+  <rect x="389" y="354" width="22" height="28" rx="3" fill="#F6F0E3" stroke="#795B25" stroke-width="1.5" id="g26" />
+  <text id="t13" x="400" y="372" fill="#795B25" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">L</text>
+  <rect x="414" y="344" width="128" height="48" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g28" />
+  <text id="t14" x="478" y="372" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">cDNA #3 (CB+UMI)</text>
+  <rect x="544" y="354" width="22" height="28" rx="3" fill="#F6F0E3" stroke="#795B25" stroke-width="1.5" id="g30" />
+  <text id="t15" x="555" y="372" fill="#795B25" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">L</text>
+  <rect x="569" y="344" width="128" height="48" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g32" />
+  <text id="t16" x="633" y="372" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">cDNA #4 (CB+UMI)</text>
+  <text id="t17" x="104" y="434" fill="#527DA6" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 依次串联 8 至 16 个单细胞短分子 → 凑足 ~12–20 kb 最优高产 PacBio HiFi 阵列！</text>
+  <text id="t18" x="104" y="470" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 测完经 skera 工具识别各连接标签 L，瞬间无损拆回各自携带 CB + UMI 的独立全长分子！</text>
+  <text id="t19" x="104" y="506" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 全长通量瞬间暴增 12–32×，单颗测序芯片就能喂饱大规模单细胞发育/肿瘤图谱！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g37" />
+  <text id="t20" x="98" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">串联长度为何刚好定在 8–16 个 cDNA（12–20 kb）？</text>
+  <text id="t21" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• PacBio Revio / Sequel IIe 环形共识测序存在最佳插入片段物理曲线：过短</text>
+  <text id="t22" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">则</text>
+  <text id="t23" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  大部分单圈时间浪费在跑接头上；而长至 12–20 kb 既能保障 &gt;Q20–Q30</text>
+  <text id="t24" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CCS 精度</text>
+  <text id="t25" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  又让每个 ZMW 零模波导孔每小时吐出的有效信息量达到最高峰！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t26" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">全长转录本有效通量增益对比（标准单细胞 vs MAS-ISO-seq）</text>
+  <text id="t27" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对有效全长产出 (×)</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
+  <text id="t28" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="417.6666666666667" x2="1382" y2="417.6666666666667" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
+  <text id="t29" x="947" y="423.6666666666667" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">15</text>
+  <line x1="962" y1="369.3333333333333" x2="1382" y2="369.3333333333333" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
+  <text id="t30" x="947" y="375.3333333333333" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
+  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t31" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g55" />
+  <text id="t32" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g57" />
+  <text id="t33" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g59" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t34" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">测序方案比较</text>
+  <rect x="1045.6" y="462.77777777777777" width="68" height="3.2222222222222285" rx="4" fill="#596B79" opacity="0.88" id="g62" />
+  <text id="t35" x="1079.6" y="454.77777777777777" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">传统单分子: 1×</text>
+  <rect x="1213.6" y="395.1111111111111" width="68" height="70.88888888888891" rx="4" fill="#527DA6" opacity="0.88" id="g64" />
+  <text id="t36" x="1247.6" y="387.1111111111111" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Kinnex / MAS: 12–32×</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g66" />
+  <text id="t37" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕串联环节的假连接与低效率片段偏差</text>
+  <text id="t38" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 确保 skera 严格设定匹配接头评分阈值；若因标签残留污染未能完整切开的二</text>
+  <text id="t39" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">联体</text>
+  <text id="t40" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  读段，后续必须由 isoseq refine 与 SQANTI3 再次排查剔除假融合！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g71" />
+  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Al'Khafaji et al., Nat Biotechnol 2023 (MAS-ISO-seq / PacBio Kinnex, 8-16x concatenation, 12-32x gain).</text>
+</svg>

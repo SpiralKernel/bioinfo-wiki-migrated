@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;gates&quot;:5,&quot;cis_phasing_required&quot;:true,&quot;final_candidates_typical&quot;:[10,20]}">
+  <title id="title">个性化肿瘤新抗原疫苗五重临床漏斗（pVACseq / TESLA 过滤准则）</title>
+  <desc id="desc">DNA 体细胞变定相 → RNA-seq 突变链确有转录 → 4位 HLA 配 LOHHLA 确认留存 → NetMHCpan EL ≤0.5% + DAI → 主克隆 CCF ≥0.8 与自体耐受过滤。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">个性化肿瘤新抗原疫苗五重临床漏斗（pVACseq / TESLA 过滤准则）</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">DNA 体细胞变定相 → RNA-seq 突变链确有转录 → 4位 HLA 配 LOHHLA 确认留存 → NetMHCpan EL ≤0.5% + DAI → 主克隆 CCF ≥0.8 与自体耐受过滤</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从 300 个 DNA 外显子突变里筛出 10–20 个真有效疫苗靶点</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">层层硬卡漏斗剔除未转录、顺式未定相、HLA 被删与亚克隆逃逸伪靶</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不可缺少的核心协同流：DNA WES + Normal DNA + 肿瘤 RNA</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单靠纯 DNA 外显子跑新抗原设计有 70%–90% 都属于打出去无效的空包弹</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床级五道严密筛选漏斗（300 DNA 突变 → 10–20 高保真候选）</text>
+  <rect x="104.0" y="326" width="626" height="36" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g20" />
+  <text id="t10" x="417" y="349" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G1: 体细胞 SNV/移码/融合 + 顺式邻近种系单倍型 CIS-Phasing (~300)</text>
+  <rect x="127.0" y="370" width="580" height="36" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="2" id="g22" />
+  <text id="t11" x="417" y="393" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G2: 同病人 RNA-seq 确认基因 TPM≥1–5 且突变等位链真表达 (~100)</text>
+  <rect x="147.0" y="414" width="540" height="36" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g24" />
+  <text id="t12" x="417" y="437" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G3: OptiType/HLA-HD 4-digit + LOHHLA 验证对应等位未丢失 (~70)</text>
+  <rect x="164.0" y="458" width="506" height="36" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g26" />
+  <text id="t13" x="417" y="481" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G4: NetMHCpan-4.1 EL %Rank ≤0.5–2.0% + DAI/TCR 暴露核验 (~25)</text>
+  <rect x="176.0" y="502" width="482" height="36" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g28" />
+  <text id="t14" x="417" y="525" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">G5: 主克隆 CCF ≥0.8–1.0 + 正常人蛋白 BLASTP 去自免交叉 (~12 终选)</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F7ECE8" id="g30" />
+  <text id="t15" x="862" y="298" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么必须强制做“顺式邻近种系 SNP 定相（CIS-Phasing）”？</text>
+  <text id="t16" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 如果病人新抗原所在的外显子 8-mer 窗口内刚好顺带带着一个先天遗传的</text>
+  <text id="t17" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  良性生殖系 SNP（例如野生型本来是 Val 而病人体内是 Met），常规按参考拼</text>
+  <text id="t18" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">出的</text>
+  <text id="t19" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  多肽连突变加错了，造出的疫苗长成“参考背景+突变”，与病人真实肿瘤相差</text>
+  <text id="t20" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1 颗</text>
+  <text id="t21" x="862" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  氨基酸！用 WhatsHap / pVACseq phasing 把同物理分子单倍型真实拼实！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g38" />
+  <text id="t22" x="862" y="570" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么移码插入缺失（Frameshift Indels）常碾压单点替换？</text>
+  <text id="t23" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 单核苷酸替换仅仅改掉 1 个氨基酸，全链有 8 个位置与自身正常蛋白高度雷同</text>
+  <text id="t24" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t25" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 移码 Indel 从断点开始彻底打乱后续密码子阅读框，生出一段长达几十个氨基</text>
+  <text id="t26" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">酸的</text>
+  <text id="t27" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  全陌生“外星序列”，同时造出多个能同时结合多个自身 HLA 的超强无中枢耐</text>
+  <text id="t28" x="862" y="728" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">受新肽！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g46" />
+  <text id="t29" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TESLA Consortium (Wells et al., Cell 2020) &amp; Hundal et al. (pVACseq / pVACtools) clinical pipeline.</text>
+</svg>

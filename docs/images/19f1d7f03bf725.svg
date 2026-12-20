@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;method&quot;:&quot;pFBA&quot;,&quot;pfba_objective&quot;:&quot;min sum(|v_i|)&quot;,&quot;advanced_model&quot;:&quot;GECKO / ecModel&quot;}">
+  <title id="title">警惕 FBA 简并多解性陷阱（Alternative Optima）与简约通量 pFBA 解法</title>
+  <desc id="desc">标准 FBA 最优解面往往是一块含无数平行分流的平坦平台，随求解器变数乱跳；pFBA 在维持最大生长率下二次优化 min Σ|v_i| 找最省酶单解。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕 FBA 简并多解性陷阱（Alternative Optima）与简约通量 pFBA 解法</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">标准 FBA 最优解面往往是一块含无数平行分流的平坦平台，随求解器变数乱跳；pFBA 在维持最大生长率下二次优化 min Σ|v_i| 找最省酶单解</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">标准 FBA 致命黑箱：同等最大生长下存在无数分流解</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">换个求解器甚至换一行反应顺序，内部旁路流向可能翻个个儿</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">pFBA（Parsimonious FBA）：二次优化总通量和最小</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">基于“合成越多酶越耗核糖体/ATP”生物经济学原理收敛洁净代表解</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">几何直观：标准 FBA 最优是一整块平行边界“平台”（非唯一顶点）</text>
+  <path d="M 140.000,496.000 L 200.000,384.000 L 560.000,384.000 L 660.000,466.000 L 540.000,518.000 L 140.000,496.000" stroke="#BE6F60" stroke-width="2.5" fill="#F7ECE8" stroke-linecap="round" stroke-linejoin="round" id="g20" />
+  <line x1="180" y1="384" x2="580" y2="384" stroke="#287F80" stroke-width="4" id="g21" />
+  <text id="t10" x="380" y="332" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">整个水平线段上任意一点生长率 v_BOF 完全一样达到最大 Z*！</text>
+  <circle cx="230" cy="384" r="8" fill="#527DA6" stroke="#25384B" stroke-width="1.8" id="g23" />
+  <circle cx="530" cy="384" r="8" fill="#795B25" stroke="#25384B" stroke-width="1.8" id="g24" />
+  <text id="t11" x="230" y="364" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">pFBA 最优解 (总和最小)</text>
+  <text id="t12" x="530" y="364" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">默认随机撞点 (带冗余绕圈)</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#EBF1F7" id="g27" />
+  <text id="t13" x="98" y="604" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两步法数学形式化（cobra.flux_analysis.pfba）</text>
+  <text id="t14" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Step 1：先算得传统单目标最大生物质生长极限 Z* = max v_BOF；</text>
+  <text id="t15" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Step 2：新增约束锁定 v_BOF ≥ γ·Z*（默认 γ=1.0），更换目标为</text>
+  <text id="t16" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  min Σ |v_i|（最小化全网络总反应通量绝对值和），吐出最紧凑无冗绕流！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#E8F3F0" id="g32" />
+  <text id="t17" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么细胞自身也倾向于 pFBA 的“简约原则”？</text>
+  <text id="t18" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 生物体内任何一条反应速率都背后需要核糖体投入昂贵的氨基酸与 ATP 翻译出</text>
+  <text id="t19" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  大量蛋白质酶体来支撑催化（Proteome Allocation Constraint）；</text>
+  <text id="t20" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 毫无生理意义却白白加大总通量的无效并行支路在真实进化竞争中会被淘汰，</text>
+  <text id="t21" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  因而 pFBA 在大肠杆菌、酵母定量中心碳预测上吻合度远超随意取出的常规 FBA</text>
+  <text id="t22" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F6F0E3" id="g39" />
+  <text id="t23" x="862" y="570" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">更前沿升级：整合酶分子量与催化周转率的 ecModel / GECKO</text>
+  <text id="t24" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• pFBA 对所有反应施加了等权重的 L1 最小惩罚；若进一步引入实测单酶参数</text>
+  <text id="t25" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  k_cat（周转率）与分子量 MW 约束（Σ v_i · MW_i / k_cat,i ≤ P_total）</text>
+  <text id="t26" x="862" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，即为</text>
+  <text id="t27" x="862" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  近年来最精准预测溢出代谢（Overflow Metabolism / 巴斯德或瓦博格效应）</text>
+  <text id="t28" x="862" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">的酶约束模型！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g46" />
+  <text id="t29" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Lewis et al., Mol Syst Biol 2010 (pFBA); Sánchez et al., Mol Syst Biol 2017 (GECKO enzyme constraints).</text>
+</svg>

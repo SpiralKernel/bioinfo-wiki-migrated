@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;hexamers&quot;:[&quot;AAUAAA&quot;,&quot;AUUAAA&quot;],&quot;upstream_window_nt&quot;:[-30,-10],&quot;canonical_pas_pct&quot;:[70,80],&quot;cluster_window_nt&quot;:[20,30]}">
+  <title id="title">长读长直测 Poly(A) 位点精准聚类、AAUAAA 六聚体审计与剪接偶联</title>
+  <desc id="desc">长读与 PAS-seq 按 20–30 nt 窗聚拢末端众数消除 ±10–20 nt 切割微抖动，必须在切割上游 -10~-30 nt 检验 AAUAAA/AUUAAA 六聚体（占 ~70%–80%）。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">长读长直测 Poly(A) 位点精准聚类、AAUAAA 六聚体审计与剪接偶联</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">长读与 PAS-seq 按 20–30 nt 窗聚拢末端众数消除 ±10–20 nt 切割微抖动，必须在切割上游 -10~-30 nt 检验 AAUAAA/AUUAAA 六聚体（占 ~70%–80%）</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">从猜台阶到直读尾：单碱基峰聚簇（LAPA / TAPAS）</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 20–30 nt 窗口合并切割抖动，同时揭露外显子剪接—加尾偶联</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">铁面真伪审计线：上游 -10~-30 nt AAUAAA 保守信号</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">缺乏规范 PAS 信号而下游高 %A 者统统踢回 Intrapriming 假象堆</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">物理切割点上游精准空间结构：-10 到 -30 nt 六聚体锚区</text>
+  <rect x="118" y="360" width="145" height="48" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g20" />
+  <text id="t10" x="190" y="388" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">AAUAAA / AUUAAA</text>
+  <text id="t11" x="190" y="344" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">-10 ~ -30 nt 上游</text>
+  <line x1="263" y1="384" x2="348" y2="384" stroke="#25384B" stroke-width="2" marker-end="url(#arrow)" id="g23" />
+  <rect x="352" y="360" width="130" height="48" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g24" />
+  <text id="t12" x="417" y="388" fill="#795B25" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">切割 CS 众数 (±20nt)</text>
+  <rect x="496" y="360" width="196" height="48" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="1.5" id="g26" />
+  <text id="t13" x="594" y="388" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">下游 U/GU-rich (CstF)</text>
+  <text id="t14" x="118" y="456" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• AAUAAA 与 AUUAAA 合计占人类真实功能 poly(A) 位点约 70%–80%；</text>
+  <text id="t15" x="118" y="496" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 切刀天然有 ±10–20 nt 微小位置抖动，聚成 20–30 nt PAS Cluster 再定众数最稳！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g30" />
+  <text id="t16" x="98" y="604" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">长读长的终极降维优势：揭示剪接与加尾的协同耦合（Splicing-APA）</text>
+  <text id="t17" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 只有一条长分子完整读出“前面选了外显子 3a 的分子，是不是 90% 都在</text>
+  <text id="t18" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  后面选择了近端 poly(A) 尾”；短读或纯末端 PAS-seq 永远看不到前段剪接连</text>
+  <text id="t19" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">锁！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g35" />
+  <text id="t20" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">真实 PAS 簇 vs Intrapriming 假聚类的上游六聚体富集峰对比</text>
+  <text id="t21" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">AAUAAA 出现频率 %</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t22" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="415.5652173913044" x2="1382" y2="415.5652173913044" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t23" x="947" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">40</text>
+  <line x1="962" y1="365.1304347826087" x2="1382" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
+  <text id="t24" x="947" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">80</text>
+  <line x1="992.0" y1="466" x2="992.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t25" x="992.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-40</text>
+  <line x1="1112.0" y1="466" x2="1112.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t26" x="1112.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-20</text>
+  <line x1="1232.0" y1="466" x2="1232.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t27" x="1232.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1352.0" y1="466" x2="1352.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t28" x="1352.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">20</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t29" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">相对切割位点 CS (nt)</text>
+  <path d="M 992.000,462.217 L 1052.000,450.870 L 1112.000,372.696 L 1172.000,448.348 L 1232.000,463.478 L 1352.000,464.739" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g55" />
+  <path d="M 992.000,463.478 L 1112.000,462.217 L 1232.000,463.478 L 1352.000,462.217" stroke="#BE6F60" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" id="g56" />
+  <text id="t30" x="1124.0" y="362.6086956521739" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">-20 nt 典型峰!</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g58" />
+  <text id="t31" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">直接测 poly(A) 长度工具链（ONT DRS / HiFi FLNC）</text>
+  <text id="t32" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Dorado / nanopolish-polya / tailfindr 可直接由电流停留时间算出每条单</text>
+  <text id="t33" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分子</text>
+  <text id="t34" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  mRNA 精确携带了 30 个还是 250 个腺苷酸（调控稳定性和翻译潜能的关键指标</text>
+  <text id="t35" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Canonical PAS hexamers AAUAAA/AUUAAA (-10 to -30 nt, ~70-80%); 20-30 nt PAS cluster resolution.</text>
+</svg>

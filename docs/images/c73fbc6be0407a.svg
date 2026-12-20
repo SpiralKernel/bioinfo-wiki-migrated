@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;glm_formula&quot;:&quot;~ Condition + Assay + Condition:Assay&quot;,&quot;tools&quot;:[&quot;anota2seq&quot;,&quot;Xtail&quot;,&quot;DESeq2&quot;],&quot;confounding_phenomenon&quot;:&quot;Translational Buffering&quot;}">
+  <title id="title">翻译效率（TE）正确统计建模：交互广义线性模型 vs 裸算 RPF / RNA 陷阱</title>
+  <desc id="desc">严禁裸算 RPF/RNA 直接 t 检验；必用 ~ Condition + Assay + Condition:Assay 交互模型或 anota2seq / Xtail 分离真实翻译变化与转录缓冲。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">翻译效率（TE）正确统计建模：交互广义线性模型 vs 裸算 RPF / RNA 陷阱</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">严禁裸算 RPF/RNA 直接 t 检验；必用 ~ Condition + Assay + Condition:Assay 交互模型或 anota2seq / Xtail 分离真实翻译变化与转录缓冲</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">致命误操作：直接计算 Ratio = RPF / RNA 跑检验</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">低表达分母轻微波动放大十倍造假阳，更错把缓冲当真下调</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正道解法：双因素交互 GLM 或 anota2seq（APV）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">协同传代 RPF 与 RNA 双组离散度方差拆清真翻译重编</text>
+  <rect x="78" y="266" width="678" height="168" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">陷阱 1：低计数分母假飙升与方差异质性</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当 mRNA 计数本身仅有 5–10 条读段时，随机抽样偏差 2 条就会令直接商</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  (RPF/RNA) 在倍比柱状图里虚高 5–10 倍，瞬间霸占伪显著榜单前列！</text>
+  <rect x="78" y="452" width="678" height="168" rx="12" fill="#F6F0E3" id="g22" />
+  <text id="t12" x="98" y="484" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">陷阱 2：转录变化触发的“假 TE 反向漂移”（回归均值 + 缓冲）</text>
+  <text id="t13" x="98" y="512" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当转录本 RNA 猛涨 4× 而细胞靠核糖体满载保持蛋白总量恒定（RPF 涨 1.1×）</text>
+  <text id="t14" x="98" y="538" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，</text>
+  <text id="t15" x="98" y="564" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  裸算 RPF/RNA 暴跌貌似“强力翻译抑制”，实为经典的转录缓冲机制（</text>
+  <text id="t16" x="98" y="590" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Buffering）！</text>
+  <rect x="78" y="638" width="678" height="158" rx="12" fill="#EBF1F7" id="g28" />
+  <text id="t17" x="98" y="670" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">正统统计处方：DESeq2 交互公式（与 anota2seq / Xtail）</text>
+  <text id="t18" x="98" y="698" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• design = ~ Condition + Assay + Condition:Assay，严格检验交互项 Δ</text>
+  <text id="t19" x="98" y="724" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">log2TE。</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#E8F3F0" id="g32" />
+  <text id="t20" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">anota2seq 四维正则分类解偶：谁在驱动最终蛋白产量变化？</text>
+  <text id="t21" x="952" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RPF log2FC</text>
+  <line x1="952" y1="466.0" x2="1227" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g35" />
+  <text id="t22" x="937" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-3</text>
+  <line x1="952" y1="414.8235294117647" x2="1227" y2="414.8235294117647" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t23" x="937" y="420.8235294117647" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="952" y1="363.6470588235294" x2="1227" y2="363.6470588235294" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t24" x="937" y="369.6470588235294" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">3</text>
+  <line x1="952.0" y1="466" x2="952.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t25" x="952.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">-3</text>
+  <line x1="1078.923076923077" y1="466" x2="1078.923076923077" y2="472" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <text id="t26" x="1078.923076923077" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1205.8461538461538" y1="466" x2="1205.8461538461538" y2="472" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t27" x="1205.8461538461538" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="952" y1="350" x2="952" y2="466" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <line x1="952" y1="466" x2="1227" y2="466" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t28" x="1089.5" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">mRNA log2FC</text>
+  <line x1="952.0" y1="466.0" x2="1205.8461538461538" y2="363.6470588235294" stroke="#596B79" stroke-width="1.5" stroke-dasharray="5 4" id="g50" />
+  <circle cx="1172.0" cy="377.2941176470588" r="6" fill="#527DA6" stroke="#25384B" stroke-width="1.5" id="g51" />
+  <circle cx="1087.3846153846155" cy="373.88235294117646" r="6" fill="#BE6F60" stroke="#25384B" stroke-width="1.5" id="g52" />
+  <circle cx="1176.2307692307693" cy="411.4117647058823" r="6" fill="#795B25" stroke="#25384B" stroke-width="1.5" id="g53" />
+  <line x1="1265" y1="370" x2="1292" y2="370" stroke="#527DA6" stroke-width="3.5" id="g54" />
+  <text id="t29" x="1303" y="376" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同步转录驱动</text>
+  <line x1="1265" y1="400" x2="1292" y2="400" stroke="#BE6F60" stroke-width="3.5" id="g56" />
+  <text id="t30" x="1303" y="406" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">纯翻译效率飙升 (TE+)</text>
+  <line x1="1265" y1="430" x2="1292" y2="430" stroke="#795B25" stroke-width="3.5" id="g58" />
+  <text id="t31" x="1303" y="436" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">转录缓冲 (稳蛋白)</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g60" />
+  <text id="t32" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么做多组学蛋白组验证时要参考 anota2seq 分层？</text>
+  <text id="t33" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 只有把纯 Translation（斜偏离对角线）与 Buffering（落在横轴上稳定维持</text>
+  <text id="t34" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋白不变）</text>
+  <text id="t35" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  清楚剥离，你才能真正预测下游 MS 蛋白组里究竟哪个蛋白量会如实跃迁改变！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g65" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Oertlin et al., Nucleic Acids Res 2019 (anota2seq); Xiao et al. (Xtail); DESeq2 interaction ~Assay+Condition+Assay:Condition.</text>
+</svg>

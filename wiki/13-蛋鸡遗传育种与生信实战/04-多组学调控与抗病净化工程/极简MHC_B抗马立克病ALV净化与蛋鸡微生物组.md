@@ -62,6 +62,29 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战双防线代码：完整参考去有核宿主 DNA 与 `decontam` 输卵管低生物量去污
+
+```bash
+# 1. Bowtie2 针对含完整 chrZ + chrW + chrM 的 GRCg7b 彻底剔除有核蛋鸡宿主读段
+# 若忘记放进 chrW 与线粒体 MT，极易将雌鸡体内海量母源残片漏进后面微生物物种定性库！
+bowtie2 -p 16 -x GRCg7b_complete_ZWM \
+  -1 sample_R1.fq.gz -2 sample_R2.fq.gz \
+  --un-conc-gz clean_microbial_R%.fq.gz \
+  -S /dev/null
+```
+
+```r
+# 2. R decontam：专门针对输卵管/子宫低生物量拭子利用无菌空白对照 (NegControl) 洗掉试剂盒菌组 (Kitome)
+library(phyloseq)
+library(decontam)
+
+sample_data(ps)$is.neg <- sample_data(ps)$Sample_or_Control == "Control Sample"
+contam_prev <- isContaminant(ps, method = "prevalence", neg = "is.neg", threshold = 0.5)
+ps_clean <- prune_taxa(!contam_prev$contaminant, ps)
+```
+
+---
+
 ## 关联关键词卡
 
 * [鸡Chr16极简MHC_B与chNHE1抗ALV_J](../../关键词库/蛋鸡遗传育种/鸡Chr16极简MHC_B与chNHE1抗ALV_J.md)

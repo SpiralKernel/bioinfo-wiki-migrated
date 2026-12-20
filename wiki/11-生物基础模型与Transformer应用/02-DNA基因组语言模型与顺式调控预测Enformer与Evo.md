@@ -63,6 +63,31 @@
 
 ---
 
+## 五、数理算例与个人基因组方向一致性代码校验模板
+
+记某人携带 `eQTL` 替代等位基因 $A \to G$（$\beta_{\text{obs}} > 0$ 表示增表达）。**跨基因评价**算的是 $\text{Corr}_g(\hat{y}_g, y_g)$（模型只要记住管家基因比组织特异基因高很多就能拿 `0.85`）；而真正临床/育种关注的是同一基因内部个体间差值 $\Delta \hat{y}_{i,g} = f(\text{seq}_{i,g}^{\text{Alt}}) - f(\text{seq}_{i,g}^{\text{Ref}})$ 的相关系数 $\text{Corr}_i(\Delta \hat{y}_{i,g}, y_{i,g})$ 与方向一致率：
+
+```python
+import numpy as np
+from scipy.stats import spearmanr, pearsonr
+
+# 规范验证 Enformer / Borzoi 等基因组模型在 fine-mapped eQTL 上的“真等位效应方向校准”
+def audit_personal_eqtl_sensitivity(obs_beta, pred_alt_minus_ref):
+    r_pearson, _ = pearsonr(obs_beta, pred_alt_minus_ref)
+    rho_spearman, _ = spearmanr(obs_beta, pred_alt_minus_ref)
+    sign_concordance = np.mean(np.sign(obs_beta) == np.sign(pred_alt_minus_ref))
+    print(f"Allelic Pearson r={r_pearson:.3f}, Spearman rho={rho_spearman:.3f}, Sign concordance={sign_concordance:.1%}")
+    if sign_concordance < 0.65:
+        print("WARNING: 参考基因训练模型常出现符号反转 (Sasse/Huang 2023)! 勿仅凭跨基因 R^2 下因果结论。")
+```
+
+| 常见评估失误场景 | 根因排查 | 修正原则 |
+|---|---|---|
+| **模型预测出某强增强子效应显著，实测患者队列 `eQTL` 刚好反向** | 在单参考基因组上练出的模型靠捕获邻近顺式共变关联，未能学习真正等位基因剂量斜率 | 对个人表达预测务必与 **`PrediXcan / SuSiE`** 等群体线性基线同台比拼符号一致率 |
+| **短窗裁剪（`2 kb` 启动子）遗漏远端 `50 kb` 增强子重排影响** | 接收域过窄无法看见拓扑域 `TAD` 内远程调控激活子 | 切用 **`Enformer (196 kb)` / `Borzoi (524 kb)` / `AlphaGenome (1 Mb)`** 长窗架构 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;diploid_max_copies&quot;:2,&quot;amulet_overlap_gt&quot;:2,&quot;downstream_tools&quot;:[&quot;Gene Activity Score&quot;,&quot;chromVAR&quot;,&quot;Seurat/GLUE label transfer&quot;]}">
+  <title id="title">scATAC 专属除双胞法 AMULET（同位 &gt;2 片段）与 Gene Activity Score 桥接</title>
+  <desc id="desc">二倍体单细胞在同基因组位点最多仅允许 2 条染色质拷贝；AMULET 精准擒获 RNA 工具捉不到的同型双胞，再借基因活性注释。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">scATAC 专属除双胞法 AMULET（同位 &gt;2 片段）与 Gene Activity Score 桥接</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">二倍体单细胞在同基因组位点最多仅允许 2 条染色质拷贝；AMULET 精准擒获 RNA 工具捉不到的同型双胞，再借基因活性注释</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何转录组 Scrublet / DoubletFinder 面对同型双胞会漏检？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两颗相同细胞类型混包在一起没有任何互斥 Marker 差异</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AMULET 物理拷贝防线（&gt;2 片段）+ Gene Activity 桥接注释</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同位重叠出现 3+ 个独立片段铁证双胞体，加权距离得伪基因分</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">AMULET（Thibodeau 等, Genome Biol 2021）绝妙物理学逻辑</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 正常二倍体单细胞在人类基因组任意单碱基坐标点，物理极限只有母源与父源共 2 条 DNA</text>
+  <text id="t11" x="98" y="348" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拷贝；</text>
+  <text id="t12" x="98" y="370" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 去除相同起止 PCR 扩增重复后，同一个细胞条形码下在完全重叠位点绝对不可能切出第</text>
+  <text id="t13" x="98" y="392" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3 个独立碎片；</text>
+  <text id="t14" x="98" y="414" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 若频繁观测到同一单细胞在某峰内重叠 &gt;2 个（3/4/5 个）独特起止片段，直接铁证抓出</text>
+  <text id="t15" x="98" y="436" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">双/多胞体！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g26" />
+  <text id="t16" x="98" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">杀手锏优势：专抓“同型双胞体（Homotypic Doublets）”！</text>
+  <text id="t17" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">传统基于模拟混合表达的算法只能识别“T细胞+巨噬细胞”这种异型双胞体；</text>
+  <text id="t18" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">两颗 T 细胞粘在一起看似信号翻倍却难定型，AMULET 照样靠 &gt;2 拷贝物理冲突</text>
+  <text id="t19" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">精准清除！</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F7ECE8" id="g31" />
+  <text id="t20" x="98" y="692" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">使用边界告警：排除整倍多倍体与高拷贝肿瘤扩增区！</text>
+  <text id="t21" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">分析高度非整倍体癌细胞（如四倍体）或已知超级拷贝数扩增基因位点时，务必</text>
+  <text id="t22" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">先屏蔽异常 CNV 区再跑 AMULET！</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F6F0E3" id="g35" />
+  <text id="t23" x="862" y="298" fill="#795B25" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无配对 RNA 时如何给 scATAC 细胞簇准确命名？—— Gene Activity Score</text>
+  <text id="t24" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">利用基因主体及启动子上游各距离的开放碎片（按距 TSS 距离指数衰减加权求和</text>
+  <text id="t25" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）换算单细胞“伪表达”矩阵；</text>
+  <text id="t26" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从而借用常规 scRNA 已知 Marker（如 CD3D / MS4A1）快速完成聚类注释，再</text>
+  <text id="t27" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 Seurat/GLUE 跨组学投影对齐。</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g41" />
+  <text id="t28" x="862" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">chromVAR 转录因子活性偏差计算核心避坑</text>
+  <text id="t29" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计算每个单细胞相对全局期望背景在特定 TF 基序（Motif）上的可及性富集</text>
+  <text id="t30" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Z-score 偏差（chromVAR），</text>
+  <text id="t31" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">注意在核对基序富集驱动因子前需比对真实表达/基因活性（因为同一家族如</text>
+  <text id="t32" x="862" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">SOX/ETS 共享极近似基序！）。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g47" />
+  <text id="t33" x="862" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Multiome 黄金配置</text>
+  <text id="t34" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若采用 10x Multiome 同核双测 RNA+ATAC，务必结合主题十第 04 篇 WNN 加权</text>
+  <text id="t35" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">图同步融合双模态注释。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Thibodeau et al., Genome Biol 2021 (AMULET: &gt;2 overlapping fragments at diploid locus); chromVAR 识别 TF 基序活性。</text>
+</svg>

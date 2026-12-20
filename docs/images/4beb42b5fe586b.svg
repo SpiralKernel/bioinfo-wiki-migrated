@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;tad_size_range&quot;:[&quot;100 kb&quot;,&quot;2 Mb&quot;],&quot;boundary_metric&quot;:&quot;Insulation Score local minima&quot;,&quot;hazard&quot;:&quot;Enhancer hijacking upon boundary deletion&quot;}">
+  <title id="title">拓扑关联域 TAD（100 kb–2 Mb）与 Insulation Score 绝缘边界划定</title>
+  <desc id="desc">TAD 内部高频自互作呈三角亮块；通过菱形滑窗计算 Insulation Score 并找局部深谷极小值即可精确定位边界与增强子劫持断点。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">拓扑关联域 TAD（100 kb–2 Mb）与 Insulation Score 绝缘边界划定</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TAD 内部高频自互作呈三角亮块；通过菱形滑窗计算 Insulation Score 并找局部深谷极小值即可精确定位边界与增强子劫持断点</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">100 kb–2 Mb 拓扑关联域（TAD）与增强子隔离机制</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">同一 TAD 共享调控微环境，跨边界接触急剧跌落保护邻近基因</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">滑窗绝缘分数（Insulation Score）定位 TAD 境界壁</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计算正上方菱形框总互作取 log₂，局部极小值深谷即精确边界</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">沿主对角线滑窗计算 Insulation Score 轨迹与境界壁极小值</text>
+  <text id="t10" x="178" y="336" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Insulation log₂</text>
+  <line x1="178" y1="457.51020408163265" x2="638" y2="457.51020408163265" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="463.51020408163265" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-1.0</text>
+  <line x1="178" y1="415.0612244897959" x2="638" y2="415.0612244897959" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="421.0612244897959" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.0</text>
+  <line x1="178" y1="372.61224489795916" x2="638" y2="372.61224489795916" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="378.61224489795916" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.0</text>
+  <line x1="178.0" y1="466" x2="178.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="178.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="321.75" y1="466" x2="321.75" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="321.75" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="465.5" y1="466" x2="465.5" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="465.5" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="609.25" y1="466" x2="609.25" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="609.25" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="178" y1="362" x2="178" y2="466" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <line x1="178" y1="466" x2="638" y2="466" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="408.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">基因组坐标 (Mb)</text>
+  <path d="M 192.375,395.959 L 249.875,384.498 L 300.188,400.204 L 343.312,455.388 L 386.438,397.233 L 436.750,381.951 L 487.062,401.478 L 530.188,452.416 L 573.312,393.837 L 616.438,387.469" stroke="#527DA6" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g38" />
+  <circle cx="343.3125" cy="455.38775510204084" r="6" fill="#BE6F60" stroke="#FFFFFF" stroke-width="1.5" id="g39" />
+  <circle cx="530.1875" cy="452.41632653061225" r="6" fill="#BE6F60" stroke="#FFFFFF" stroke-width="1.5" id="g40" />
+  <line x1="390" y1="320" x2="417" y2="320" stroke="#BE6F60" stroke-width="3.5" id="g41" />
+  <text id="t19" x="428" y="326" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">深谷极小值 = TAD 绝缘边界</text>
+  <rect x="78" y="568" width="678" height="120" rx="12" fill="#E8F3F0" id="g43" />
+  <text id="t20" x="98" y="600" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么需要多窗尺度（Diamond Window, 100–500 kb）互验？</text>
+  <text id="t21" x="98" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在 10–50 kb bin 分辨率上结合边界强度阈值（Boundary strength），可以清</text>
+  <text id="t22" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">晰筛掉稀疏读段缺失导致的噪音假深谷！</text>
+  <rect x="78" y="702" width="678" height="112" rx="12" fill="#F4F7F8" id="g47" />
+  <text id="t23" x="98" y="734" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">经典尺度与跨物种保守性</text>
+  <text id="t24" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">哺乳动物 TAD 通常跨 100 kb – 2 Mb，不同组织发育间边界位置大体高度保守。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g50" />
+  <text id="t25" x="862" y="298" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">结构变异撕裂 TAD 边界的致命后果：增强子劫持（Enhancer Hijacking）</text>
+  <text id="t26" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若一次基因组缺失或倒位正好把 TAD_1 与 TAD_2 中间的绝缘边界墙删除，</text>
+  <text id="t27" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原本仅限在 TAD_1 里激活的超级增强子立刻越界跨向原本被严密隔离的 TAD_2</text>
+  <text id="t28" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">癌基因或发育基因，</text>
+  <text id="t29" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">引爆异常异位高表达与肢体畸形或恶性肿瘤！</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g56" />
+  <text id="t30" x="862" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生信划界实战工具选型</text>
+  <text id="t31" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• cooltools insulation：直接在 .cool / .mcool 矩阵滑菱形窗输出绝缘分数与</text>
+  <text id="t32" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">boundary_strength；</text>
+  <text id="t33" x="862" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 早期 Directionality Index (DI)：通过衡量上下游非对称交互趋势切换定界</text>
+  <text id="t34" x="862" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，对参数窗口较敏感。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#F6F0E3" id="g62" />
+  <text id="t35" x="862" y="692" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">注意 TAD 内部的亚域嵌套（Sub-TADs）</text>
+  <text id="t36" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">小窗（100 kb）常在 1 Mb 大 TAD 内划出精细 Sub-TAD 层次，汇报边界差异务必</text>
+  <text id="t37" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">固定相同窗口大小！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TAD 典型尺度 100 kb–2 Mb；Insulation Score 见 Crane et al., Nature 2015，以局部深谷标识绝缘边界。</text>
+</svg>

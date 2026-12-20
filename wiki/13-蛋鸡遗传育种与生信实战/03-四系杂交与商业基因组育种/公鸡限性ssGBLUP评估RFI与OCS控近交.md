@@ -46,6 +46,35 @@ updated: "2026-12-19"
 
 ---
 
+## 五、实战 R 代码：`OptiSel` 基于真实 `G` 矩阵控制 $\Delta F \le 0.5\%$ 最优配种贡献与 `LR` 交叉验证
+
+```r
+# 1. R OptiSel：联立 ssGBLUP 综合选择指数与基因组亲缘矩阵 G 限制单代近交增量 <= 0.5%
+library(optiSel)
+
+# pheno 含 Indiv, Sex ("male"/"female"), Index (综合 GEBV 指数), 可选隐性致死载体标签
+cand <- candes(phen = pheno, G = G_matrix, quiet = FALSE)
+con <- list(
+  ub.G = cand$mean$G + 0.005 * (1 - cand$mean$G), # 控制 delta F <= 0.5%！
+  ub   = setNames(c(rep(0.05, sum(pheno$Sex=="male")), rep(0.01, sum(pheno$Sex=="female"))), pheno$Indiv)
+)
+fit_ocs <- opticont("max.Index", cand, con)
+```
+
+```python
+# 2. Legarra-Reverter (LR) 验证法检验 ssGBLUP 对无表型幼龄公鸡预测真实收益（非简单 R^2！）
+import numpy as np
+
+def lr_validation(ebv_whole, ebv_partial, mean_kinship_diag_minus_mean):
+    """whole=含后代全表型评估; partial=遮蔽年轻公鸡后代/女儿表型后的早期 EBV"""
+    bias = np.mean(ebv_partial) - np.mean(ebv_whole)
+    slope = np.cov(ebv_whole, ebv_partial)[0, 1] / np.var(ebv_partial) # 理想无夸大扩散斜率 ~ 1.0
+    lr_acc = np.sqrt(np.cov(ebv_whole, ebv_partial)[0, 1] / mean_kinship_diag_minus_mean)
+    return dict(bias=round(bias, 4), dispersion_slope=round(slope, 3), lr_accuracy=round(lr_acc, 3))
+```
+
+---
+
 ## 关联关键词卡
 
 * [公鸡限性产蛋性状ssGBLUP与世代间隔](../../关键词库/蛋鸡遗传育种/公鸡限性产蛋性状ssGBLUP与世代间隔.md)

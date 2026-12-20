@@ -53,6 +53,31 @@ Commercial 蛋鸡采样动辄数千份血样，牧场现场记录难免混入极
 
 ---
 
+## 五、实战检验代码：`chrZ / chr1–5` 测序深度比核查性别与 `PLINK chrZ` 独立质控
+
+```bash
+# 1. WGS/低深度样本：用 samtools/mosdepth 按常染色体与性染色体各自统计深度自动抓出公母错标个体
+samtools idxstats sample.bam | awk '
+  $1 ~ /^(chr)?[1-5]$/ {auto_len+=$2; auto_reads+=$3}
+  $1 ~ /^(chr)?Z$/     {z_len=$2; z_reads=$3}
+  $1 ~ /^(chr)?W$/     {w_len=$2; w_reads=$3}
+  END {
+    z_ratio = (z_reads/z_len) / (auto_reads/auto_len);
+    w_ratio = (w_reads/w_len) / (auto_reads/auto_len);
+    printf("Z/Auto=%.2f (Male~1.0, Female~0.5) | W/Auto=%.2f\n", z_ratio, w_ratio)
+  }'
+
+# 2. 商用芯片数据：必须指定 38 对常染色体再单独检查 chrZ（39 号）纯合/杂合 F 值分布
+plink --bfile layer_raw --chr-set 38 --chr 39 --het --out layer_chrZ_sexcheck
+```
+
+| 性染色体异常信号 | 原因与机制解释 | 处理方案 |
+|---|---|---|
+| **系统表型标为公鸡，实测 `Z/Auto = 0.52` 且 `W/Auto = 0.45`** | 育雏期翻肛鉴别或牧场系谱采血贴错标签 | 果断依据 `chrZ/chrW` 分子性别修正或剔除；限性评估错误公鸡标签会污染全半同胞家系均值 |
+| **母鸡样本 `chrZ` 非 PAR 区突然出现高达 `5%–10%` 强假杂合位点** | 选用的参考序列（如未带 `chrW` 的 `GRCg7w`）导致 `chrW` 旁系同源碎片错贴到了 `chrZ` 上 | 立即切换带完整 **`chrZ + chrW`** 的参考（`GRCg7b` / `GGswu1`）重新比对后再做性染色体调用 |
+
+---
+
 ## 关联关键词卡
 
 * [鸟类ZW性染色体与不完全剂量补偿](../../关键词库/蛋鸡遗传育种/鸟类ZW性染色体与不完全剂量补偿.md)

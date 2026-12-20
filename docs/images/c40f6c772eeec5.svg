@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;bin_size_bp&quot;:500,&quot;engines&quot;:[&quot;ArchR (Iterative LSI, .arrow)&quot;,&quot;SnapATAC2 (Spectral embedding, .h5ad)&quot;],&quot;scale_cells_million&quot;:1}">
+  <title id="title">单细胞表观双代旗舰：ArchR (Iterative LSI) vs SnapATAC2 (Jaccard 谱嵌入)</title>
+  <desc id="desc">避开先全群混建峰淹没稀有细胞的缺陷，ArchR 借 500 bp 分箱 + Iterative LSI，SnapATAC2 凭 Rust 谱嵌入无痛缩放至百万细胞。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单细胞表观双代旗舰：ArchR (Iterative LSI) vs SnapATAC2 (Jaccard 谱嵌入)</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">避开先全群混建峰淹没稀有细胞的缺陷，ArchR 借 500 bp 分箱 + Iterative LSI，SnapATAC2 凭 Rust 谱嵌入无痛缩放至百万细胞</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何不能在未经分群的原始混合细胞上直接 Call Peak？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅占 1% 的稀有细胞增强子会被 99% 主流背景彻底埋没</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ArchR (R 外存 .arrow) vs SnapATAC2 (Python/Rust 谱嵌入)</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对比分箱迭代构建、深度鲁棒性与超百万细胞规模扩展力</text>
+  <rect x="78" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">历史级谬误：未先聚类就在全混合样本 BAM 上运行一遍 MACS2 建峰</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如果一个器官里 90% 是普通成纤维细胞，只占 1% 的稀有神经元/干细胞特异打</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">开了几百个决定命运的增强子：</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在全混合大杂烩里这 1% 读段根本达不到建峰显著性门槛，还没开始下游聚类就</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">被永久切除丢失！</text>
+  <rect x="78" y="468" width="678" height="174" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t14" x="98" y="500" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">现代共解第一步：先拿 500 bp 无偏基因组网格窗口做初始分群！</text>
+  <text id="t15" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无需预先知道哪些地方是 Peak，把全基因组均匀切成几百万个 500 bp 格子做初</text>
+  <text id="t16" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">始降维分出大类亚群，</text>
+  <text id="t17" x="98" y="580" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">再回到每个孤立纯化亚群单独建峰（Pseudo-bulk MACS2）并迭代去重叠拼成无</text>
+  <text id="t18" x="98" y="606" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">偏全峰集！</text>
+  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g30" />
+  <text id="t19" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">细胞碎片过滤基础线</text>
+  <text id="t20" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">单细胞 QC 同样套用单细胞版 TSS Enrichment（一般 &gt;4–6）与至少 &gt;1,000–</text>
+  <text id="t21" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3,000 个独立核碎片门槛。</text>
+  <rect x="842" y="270" width="678" height="64" rx="5" fill="#EBF1F7" id="g34" />
+  <text id="t22" x="922.0" y="307.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心对比维度</text>
+  <text id="t23" x="1128.0" y="307.8" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ArchR (R 生态旗舰)</text>
+  <text id="t24" x="1387.0" y="307.48" fill="#527DA6" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">SnapATAC2 (Python/Rust 新生代)</text>
+  <rect x="842" y="336" width="678" height="64" rx="5" fill="#F2F6F7" id="g38" />
+  <text id="t25" x="922.0" y="373.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">底层存储加速</text>
+  <text id="t26" x="1128.0" y="373.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">磁盘压缩列存 .arrow 索引防内存爆</text>
+  <text id="t27" x="1387.0" y="373.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Rust 原生多线程直读 AnnData .h5ad</text>
+  <rect x="842" y="402" width="678" height="64" rx="5" fill="#E8F3F0" id="g42" />
+  <text id="t28" x="922.0" y="439.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心降维数学</text>
+  <text id="t29" x="1128.0" y="439.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">多轮 Iterative LSI（反复聚焦高变）</text>
+  <text id="t30" x="1387.0" y="439.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Jaccard/余弦相似度 + 拉普拉斯谱嵌入</text>
+  <rect x="842" y="468" width="678" height="64" rx="5" fill="#F2F6F7" id="g46" />
+  <text id="t31" x="922.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">深度偏差鲁棒</text>
+  <text id="t32" x="1128.0" y="505.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">中度依赖踢除 LSI_1 与迭代校正</text>
+  <text id="t33" x="1387.0" y="504.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">数学证对测序深度波动极鲁棒无需启发删维</text>
+  <rect x="842" y="534" width="678" height="64" rx="5" fill="#E8F3F0" id="g50" />
+  <text id="t34" x="922.0" y="571.8" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">百万细胞扩展</text>
+  <text id="t35" x="1128.0" y="571.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">十万级表现稳，百万级文件 I/O 稍重</text>
+  <text id="t36" x="1387.0" y="571.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">极速轻松扩展至 10⁶+ 超大型表观图谱</text>
+  <rect x="842" y="594" width="678" height="220" rx="12" fill="#EBF1F7" id="g54" />
+  <text id="t37" x="862" y="626" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">怎么在项目选 ArchR vs SnapATAC2？</text>
+  <text id="t38" x="862" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 深度浸泡 R 生态、追求全套内置 Footprint / 峰值共关联（Peak2Gene）及优</text>
+  <text id="t39" x="862" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">雅报告：首选 ArchR；</text>
+  <text id="t40" x="862" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 面临 ≥20 万–百万细胞超大队列、需要 Python 无缝衔接 scVI / MultiVI /</text>
+  <text id="t41" x="862" y="732" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GLUE 深度集成模型：首选 SnapATAC2！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
+  <text id="t42" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Granja et al., Nat Genet 2021 (ArchR); Zhang et al., Nat Methods 2024 (SnapATAC2); 皆基于 500 bp 无偏分箱破除混峰失真。</text>
+</svg>

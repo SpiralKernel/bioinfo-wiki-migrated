@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;nfr_lt_bp&quot;:100,&quot;mononucleosome_bp&quot;:[180,200],&quot;dinucleosome_bp&quot;:[380,400]}">
+  <title id="title">ATAC-seq 插入片段大小周期图谱：NFR 与单/双核小体阶梯诊断</title>
+  <desc id="desc">双端测序片长精确呈现 &lt;100 bp 核小体游离区（NFR）、~180–200 bp 单核小体与 ~380–400 bp 双核小体周期条带。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ATAC-seq 插入片段大小周期图谱：NFR 与单/双核小体阶梯诊断</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">双端测序片长精确呈现 &lt;100 bp 核小体游离区（NFR）、~180–200 bp 单核小体与 ~380–400 bp 双核小体周期条带</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">健康文库锯齿周期阶梯：NFR + 单/双核小体峰</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">证明染色质完整且 Tn5 反应温和精准停留在连接区</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">死细胞与过消化畸形图谱（切勿强行分析）</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">无周期光滑斜坡代表核内蛋白散架或核酸酶彻底碎化</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">典型 ATAC-seq 双端插入片段分布（健康周期 vs 破碎）</text>
+  <text id="t10" x="178" y="322" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">相对峰度</text>
+  <line x1="178" y1="462.0" x2="638" y2="462.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="163" y="468.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="178" y1="412.0" x2="638" y2="412.0" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="163" y="418.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="178" y1="362.0" x2="638" y2="362.0" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="163" y="368.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="248.76923076923077" y1="462" x2="248.76923076923077" y2="468" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="248.76923076923077" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="319.53846153846155" y1="462" x2="319.53846153846155" y2="468" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="319.53846153846155" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">200</text>
+  <line x1="461.0769230769231" y1="462" x2="461.0769230769231" y2="468" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="461.0769230769231" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">400</text>
+  <line x1="602.6153846153846" y1="462" x2="602.6153846153846" y2="468" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="602.6153846153846" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">600</text>
+  <line x1="178" y1="348" x2="178" y2="462" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <line x1="178" y1="462" x2="638" y2="462" stroke="#596B79" stroke-width="1.5" id="g36" />
+  <text id="t18" x="408.0" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">插入片段长度 TLEN (bp)</text>
+  <path d="M 199.231,450.000 L 224.000,370.000 L 252.308,440.000 L 280.615,442.000 L 312.462,394.000 L 351.385,444.000 L 400.923,448.000 L 454.000,420.000 L 510.615,452.000 L 592.000,440.000 L 630.923,457.000" stroke="#287F80" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g38" />
+  <path d="M 199.231,437.000 L 234.615,390.000 L 284.154,408.000 L 347.846,424.000 L 425.692,438.000 L 517.692,448.000 L 616.769,455.000" stroke="#BE6F60" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" id="g39" />
+  <line x1="360" y1="372.0" x2="387" y2="372.0" stroke="#287F80" stroke-width="3.5" id="g40" />
+  <text id="t19" x="398" y="378.0" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">健康文库（周期清晰）</text>
+  <line x1="360" y1="392.0" x2="387" y2="392.0" stroke="#BE6F60" stroke-width="3.5" id="g42" />
+  <text id="t20" x="398" y="398.0" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">破碎死细胞（无周期斜坡）</text>
+  <rect x="78" y="568" width="678" height="120" rx="12" fill="#E8F3F0" id="g44" />
+  <text id="t21" x="98" y="600" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">第一强峰解读（&lt; 100 bp, 40–80 bp 为主）</text>
+  <text id="t22" x="98" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核小体游离区（NFR）：代表没有核小体阻碍的高活性启动子与强增强子；提取</text>
+  <text id="t23" x="98" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">NFR 片段做 TF 结合极具优势。</text>
+  <rect x="78" y="702" width="678" height="112" rx="12" fill="#F4F7F8" id="g48" />
+  <text id="t24" x="98" y="734" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单 / 双核小体周期来源</text>
+  <text id="t25" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">~180–200 bp 代表跨切 1 颗核小体（~147 bp + 两翼接头）；~380–400 bp 为</text>
+  <text id="t26" x="98" y="788" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨切相邻 2 颗核小体。</text>
+  <rect x="842" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g52" />
+  <text id="t27" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">信号报警：完全看不到 200 bp 与 400 bp 周期台阶！</text>
+  <text id="t28" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如果直方图坍塌成一条单调向右下滑的平坡：说明样品发生严重细胞凋亡死亡或</text>
+  <text id="t29" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Tn5 酶过消化；</text>
+  <text id="t30" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核内DNA暴露导致随处乱切、信号背景彻底糊死——通常 TSS Enrichment &lt; 5，</text>
+  <text id="t31" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">建议直接淘汰重测！</text>
+  <rect x="842" y="468" width="678" height="174" rx="12" fill="#F6F0E3" id="g58" />
+  <text id="t32" x="862" y="500" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">反向失衡：只有庞大 200 bp 却不见 &lt; 100 bp NFR 主峰</text>
+  <text id="t33" x="862" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">提示转座酶浓度偏低或细胞核穿透不充分，导致游离连接区未切充分，灵敏度大</text>
+  <text id="t34" x="862" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">幅跳水。</text>
+  <rect x="842" y="660" width="678" height="154" rx="12" fill="#EBF1F7" id="g62" />
+  <text id="t35" x="862" y="692" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分片段筛选高级操作</text>
+  <text id="t36" x="862" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">部分下游 TF 足迹分析会仅保留 &lt;100 bp NFR 片段建峰，同时拿 ~180–247 bp</text>
+  <text id="t37" x="862" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">片段专门反推核小体精确占定位相（NucleoATAC）。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">健康周期峰位：&lt;100 bp (NFR)、~180–200 bp (mono)、~380–400 bp (di); Picelli / Buenrostro 标准。</text>
+</svg>

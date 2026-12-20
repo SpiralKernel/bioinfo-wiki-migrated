@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;qc_interval_samples&quot;:[6,10],&quot;blank_ratio_min&quot;:3,&quot;qc_rsd_cutoff_pct&quot;:[20,30],&quot;drift_methods&quot;:[&quot;LOESS (QC-RLSC)&quot;,&quot;SERRF&quot;]}">
+  <title id="title">Pooled QC 序列信号漂移校正（LOESS / SERRF）与 RSD &gt; 30% 硬滤波</title>
+  <desc id="desc">随机化样本顺序并每 6–10 针穿插相同混标 Pooled QC 拟合非线性响应漂移曲线；校正后强制清除 Blank 不达标与 QC RSD &gt; 20%–30% 伪特征。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pooled QC 序列信号漂移校正（LOESS / SERRF）与 RSD &gt; 30% 硬滤波</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">随机化样本顺序并每 6–10 针穿插相同混标 Pooled QC 拟合非线性响应漂移曲线；校正后强制清除 Blank 不达标与 QC RSD &gt; 20%–30% 伪特征</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">质谱连续进样漂移危机：第 1 天 vs 第 3 天信号掉幅</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">组别如不随机打乱顺序，生物差异与仪器污染漂移彻底死锁！</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Pooled QC 贯序混标：校正曲线 + 硬 RSD 门禁双重保真</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用 QC 样本 100% 纯仪器波动拟合 LOESS/SERRF 回调样本真值</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">校正前后对比：贯序 Pooled QC 捕捉信号衰减与曲线拉平</text>
+  <text id="t10" x="180" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">QC 强度%</text>
+  <line x1="180" y1="466.0" x2="470" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g21" />
+  <text id="t11" x="165" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="180" y1="410.76190476190476" x2="470" y2="410.76190476190476" stroke="#DFE7EC" stroke-width="1.5" id="g23" />
+  <text id="t12" x="165" y="416.76190476190476" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
+  <line x1="180" y1="355.5238095238095" x2="470" y2="355.5238095238095" stroke="#DFE7EC" stroke-width="1.5" id="g25" />
+  <text id="t13" x="165" y="361.5238095238095" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
+  <line x1="180.0" y1="466" x2="180.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g27" />
+  <text id="t14" x="180.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="249.04761904761904" y1="466" x2="249.04761904761904" y2="472" stroke="#596B79" stroke-width="1.5" id="g29" />
+  <text id="t15" x="249.04761904761904" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">25</text>
+  <line x1="318.0952380952381" y1="466" x2="318.0952380952381" y2="472" stroke="#596B79" stroke-width="1.5" id="g31" />
+  <text id="t16" x="318.0952380952381" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">50</text>
+  <line x1="387.1428571428571" y1="466" x2="387.1428571428571" y2="472" stroke="#596B79" stroke-width="1.5" id="g33" />
+  <text id="t17" x="387.1428571428571" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">75</text>
+  <line x1="456.1904761904762" y1="466" x2="456.1904761904762" y2="472" stroke="#596B79" stroke-width="1.5" id="g35" />
+  <text id="t18" x="456.1904761904762" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100</text>
+  <line x1="180" y1="350" x2="180" y2="466" stroke="#596B79" stroke-width="1.5" id="g37" />
+  <line x1="180" y1="466" x2="470" y2="466" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <text id="t19" x="325.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">连续进样序列编号 (Run Order)</text>
+  <path d="M 191.048,359.943 L 218.667,364.362 L 246.286,374.305 L 279.429,380.933 L 312.571,389.771 L 345.714,398.610 L 378.857,404.133 L 412.000,412.971 L 445.143,418.495" stroke="#BE6F60" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g40" />
+  <path d="M 191.048,365.467 L 218.667,363.257 L 246.286,366.571 L 279.429,364.362 L 312.571,367.676 L 345.714,365.467 L 378.857,364.362 L 412.000,368.781 L 445.143,365.467" stroke="#287F80" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g41" />
+  <line x1="500" y1="376" x2="527" y2="376" stroke="#BE6F60" stroke-width="3.5" id="g42" />
+  <text id="t20" x="538" y="382" fill="#BE6F60" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">校正前漂移下降</text>
+  <line x1="500" y1="408" x2="527" y2="408" stroke="#287F80" stroke-width="3.5" id="g44" />
+  <text id="t21" x="538" y="414" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">LOESS/SERRF 回调</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g46" />
+  <text id="t22" x="98" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">绝对不能破的实验进样编排死命令</text>
+  <text id="t23" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 采集最开始先空跑 5–10 针混标 QC 彻底润洗平衡色谱柱表面；</text>
+  <text id="t24" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 全部实验组与对照组随机混排进样！绝不可先打完所有正常组再打疾病组；</text>
+  <text id="t25" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 每隔 6–10 针真实实验样本必插 1 针同一管 Pooled QC + 定期空白 Blank。</text>
+  <rect x="842" y="270" width="678" height="128" rx="5" fill="#EBF1F7" id="g51" />
+  <text id="t26" x="923.5" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">质控过滤闸门</text>
+  <text id="t27" x="1132.5" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">数理检查规则与软件实现</text>
+  <text id="t28" x="1390.0" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">行业通用安全阈值线</text>
+  <rect x="842" y="400" width="678" height="128" rx="5" fill="#E8F3F0" id="g55" />
+  <text id="t29" x="923.5" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">1. Blank 过滤</text>
+  <text id="t30" x="1132.5" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">样本平均强度须碾压溶剂空白本底</text>
+  <text id="t31" x="1390.0" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Sample/Blank ≥ 3–5× 除背景杂峰</text>
+  <rect x="842" y="530" width="678" height="128" rx="5" fill="#FAFCFC" id="g59" />
+  <text id="t32" x="923.5" y="599.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">2. LOESS/SERRF</text>
+  <text id="t33" x="1132.5" y="599.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">按 QC 时间序列波动做非线性回归校正</text>
+  <text id="t34" x="1390.0" y="599.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">精确除数还原夹杂其间的样本真值</text>
+  <rect x="842" y="660" width="678" height="128" rx="5" fill="#E8F3F0" id="g63" />
+  <text id="t35" x="923.5" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">3. QC RSD 滤波</text>
+  <text id="t36" x="1132.5" y="729.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">校准后核算全部 QC 重复针相对标准差</text>
+  <text id="t37" x="1390.0" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">强制剔除 RSD &gt; 20%–30% 不稳特征</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g67" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Dunn et al., Nat Protoc 2011 (Pooled QC &amp; RSD); Fan et al., Anal Chem 2019 (SERRF).</text>
+</svg>

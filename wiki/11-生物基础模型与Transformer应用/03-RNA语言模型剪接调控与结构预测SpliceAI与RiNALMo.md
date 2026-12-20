@@ -51,6 +51,26 @@
 
 ---
 
+## 五、数理原理（字母熵差 `2.0 vs 4.32 bits`）与 `SpliceAI / Pangolin` CLI 实战
+
+相比 20 种氨基酸具有理论最大单字母香农熵 $\log_2(20) \approx 4.32\text{ bits}$，4 种核糖核苷酸的单字熵仅 $\log_2(4) = \mathbf{2.00\text{ bits}}$，且 `6` 种常见配对（`A-U, U-A, G-C, C-G, G-U, U-G`）在 `4×4 = 16` 组合里占 **`37.5%`** 几率导致随机串极其容易碰撞出伪共变茎环，这是纯单家族统计配分比对远不如蛋白质直接（`RiNALMo` 靠海量跨家族非编码序列预训练破局）的信息论根源。
+
+```bash
+# 1. SpliceAI（基于 ±5,000 nt 即 10 kb 侧翼上下文预测深内含子隐匿剪接突变，-D 设为 500 捕获远端变化）
+spliceai -I somatic_or_rare.vcf -O spliceai_annotated.vcf \
+  -R GRCh38.fa -A grch38 -D 500
+
+# 2. Pangolin（输出脑、心、肝、睾丸四组织特异性剪接获得/丢失 ΔScore）
+pangolin -d 500 -c 1 -s 0 spliceai_annotated.vcf GRCh38.fa gencode.v44.db pangolin_out
+```
+
+| 剪接模型与实测矛盾 | 底层机制分析 | 排查方案 |
+|---|---|---|
+| **`SpliceAI ΔScore = 0.85` 高危报警，患者血液 `RNA-seq rMATS` 竟零异常接头** | ① 靶基因不在血液组织表达（`TPM ≈ 0`）；或 ② 产生 `PTC` 遭 `NMD` 迅速毁灭 | 检查目标受累组织表达及 `WASP ASE` 等位比例失衡；或对血液基因改查基因总体下调 |
+| **短读长测序在深内含子 `> 1 kb` 报出候选却无从下手** | 旧剪接打分工具仅看拼接边界 `±20 bp` 完全盲视深内含子伪外显子激活 | 务必使用覆盖 `±5,000 nt` 感受野的 `SpliceAI / Pangolin` 配 `-D 500+` 参数 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

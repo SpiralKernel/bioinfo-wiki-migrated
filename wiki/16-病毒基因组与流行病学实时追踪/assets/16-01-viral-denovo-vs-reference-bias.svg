@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;divergence_identity_cutoff_pct&quot;:[75,80],&quot;example_large_deletion&quot;:&quot;ORF8 Δ382&quot;,&quot;deletion_length_nt&quot;:382}">
+  <title id="title">参考引导比对的 Reference Bias 盲区：抹杀大型缺失 ORF8 Δ382 与新病毒</title>
+  <desc id="desc">核苷酸一致性低于 75%–80% 时参考比对器拒绝映射，且常把 ORF8 Δ382 等大型连续缺失掩盖或误填参考碱基，须靠 de novo 组装无偏还原。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">参考引导比对的 Reference Bias 盲区：抹杀大型缺失 ORF8 Δ382 与新病毒</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">核苷酸一致性低于 75%–80% 时参考比对器拒绝映射，且常把 ORF8 Δ382 等大型连续缺失掩盖或误填参考碱基，须靠 de novo 组装无偏还原</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单线性参考比对共识（Mapping Consensus）三大盲区</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">序列分化 &gt;20% 直接掉包，大片段插入缺失被参考底色抹平</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">de novo 从头组装恢复完整结构真实面貌</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">不假设已知骨架，准确还原连续缺失 ORF8 Δ382 与新株插入</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">参考偏倚实战事故：ORF8 Δ382 大缺失被抹平与高分歧区掉包</text>
+  <text id="t10" x="112" y="326" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">真实新发/变异毒株（真实丢掉整段 382 nt ORF8 序列）：</text>
+  <rect x="112" y="344" width="240" height="34" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="1.5" id="g21" />
+  <text id="t11" x="232" y="366" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">ORF7a/b 上游读段</text>
+  <rect x="362" y="344" width="150" height="34" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="1.5" id="g23" />
+  <text id="t12" x="437" y="366" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Δ382 物理缺失</text>
+  <rect x="522" y="344" width="180" height="34" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="1.5" id="g25" />
+  <text id="t13" x="612" y="366" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">N 基因下游</text>
+  <text id="t14" x="112" y="412" fill="#BE6F60" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">粗心参考映射输出（软裁剪读段截断 → 低深缺口被参考覆盖或误报 N）：</text>
+  <rect x="112" y="432" width="590" height="34" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="1.5" id="g28" />
+  <text id="t15" x="407" y="454" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">旧参考填充掩饰缺失 —— 看起来好像还保留着完整 ORF8！</text>
+  <text id="t16" x="112" y="502" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高分歧糖蛋白/RBD（一致性 &lt; 75%–80%）：bwa/bowtie 直接拒比全段丢包！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#EBF1F7" id="g31" />
+  <text id="t17" x="98" y="604" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">何时走“参考引导共识”？何时必须坚持“de novo 组装”？</text>
+  <text id="t18" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 已知爆发株同源追查（分歧 &lt; 2%–5%）：参考扩增子流水线最快最省样；</text>
+  <text id="t19" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 野生宿主病毒普查、跨种跳跃新株或怀疑结构重排缺失：必选 de novo；</text>
+  <text id="t20" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 最佳组合：先 de novo 拼出完整 Contig 确认骨架结构，再回贴做抛光校验！</text>
+  <rect x="842" y="270" width="678" height="128" rx="5" fill="#EBF1F7" id="g36" />
+  <text id="t21" x="921.0" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">生信陷阱类型</text>
+  <text id="t22" x="1130.0" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">参考比对法表现</text>
+  <text id="t23" x="1390.0" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">de novo 组装优势</text>
+  <rect x="842" y="400" width="678" height="128" rx="5" fill="#E8F3F0" id="g40" />
+  <text id="t24" x="921.0" y="468.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">大连续缺失
+(如 ORF8 Δ382)</text>
+  <text id="t25" x="1130.0" y="469.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">软裁剪丢读段，缺口易被误填 N 或参考</text>
+  <text id="t26" x="1390.0" y="469.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">横跨断点气泡直接在组装图连续跨越合并</text>
+  <rect x="842" y="530" width="678" height="128" rx="5" fill="#FAFCFC" id="g44" />
+  <text id="t27" x="921.0" y="598.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">高度分歧新株
+(一致性 &lt;80%)</text>
+  <text id="t28" x="1130.0" y="598.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">比对器不收留高错配 reads 直接全区白板</text>
+  <text id="t29" x="1390.0" y="599.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">完全脱离参考序列约束从零重建真实序列</text>
+  <rect x="842" y="660" width="678" height="128" rx="5" fill="#E8F3F0" id="g48" />
+  <text id="t30" x="921.0" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">超长新型插入</text>
+  <text id="t31" x="1130.0" y="729.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅留 Soft-clip 残端无法重构插入内部</text>
+  <text id="t32" x="1390.0" y="728.84" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">直接沿正确 k-mer 路径延展恢复全长插入</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Reference-guided mapping bias masks divergent viral strains and large deletions (e.g. ORF8 Δ382).</text>
+</svg>

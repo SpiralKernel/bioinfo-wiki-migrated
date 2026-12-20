@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;be_refs&quot;:[&quot;Hanna et al., Cell 2021&quot;,&quot;Cuella-Martin et al., Cell 2021&quot;],&quot;editing_window_nt&quot;:[4,8],&quot;editors&quot;:[&quot;CBE (C-&gt;T)&quot;,&quot;ABE (A-&gt;G)&quot;]}">
+  <title id="title">碱基编辑筛选（CBE / ABE）：4–8 nt 狭窗编辑与“旁观者突变”注释混淆陷阱</title>
+  <desc id="desc">CBE(C-&gt;T)与ABE(A-&gt;G)无需DSB即可大批量测试点突变，但4-8 nt编辑窗常把紧挨的无关邻近同碱基顺手改出副突变导致归因乌龙。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">碱基编辑筛选（CBE / ABE）：4–8 nt 狭窗编辑与“旁观者突变”注释混淆陷阱</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CBE(C-&gt;T)与ABE(A-&gt;G)无需DSB即可大批量测试点突变，但4-8 nt编辑窗常把紧挨的无关邻近同碱基顺手改出副突变导致归因乌龙</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">无 DSB 点对点筛查革命：CBE (C→T) 与 ABE (A→G)</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">借助单链缺口酶 nCas9(D10A) 规避高拷贝 CNV 假阳性并细拆错义功能</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">生信头号陷阱：编辑窗 4–8 nt 内的旁观者（Bystander）混淆</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">窗口相邻旁观 C/A 顺带出无义早停或第二错义，严禁只标单点氨基酸！</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">20-nt 靶链序列内部的活性窗口（Activity Window 4–8 nt）实物示意图</text>
+  <rect x="104" y="344" width="52" height="60" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g20" />
+  <text id="t10" x="130" y="368" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P1</text>
+  <text id="t11" x="130" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="164" y="344" width="52" height="60" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g23" />
+  <text id="t12" x="190" y="368" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P2</text>
+  <text id="t13" x="190" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="224" y="344" width="52" height="60" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g26" />
+  <text id="t14" x="250" y="368" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P3</text>
+  <text id="t15" x="250" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="284" y="344" width="52" height="60" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g29" />
+  <text id="t16" x="310" y="368" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P4</text>
+  <text id="t17" x="310" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="344" y="344" width="52" height="60" rx="6" fill="#F7ECE8" stroke="#BE6F60" stroke-width="2" id="g32" />
+  <text id="t18" x="370" y="368" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P5</text>
+  <text id="t19" x="370" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">靶C</text>
+  <rect x="404" y="344" width="52" height="60" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g35" />
+  <text id="t20" x="430" y="368" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P6</text>
+  <text id="t21" x="430" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="464" y="344" width="52" height="60" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g38" />
+  <text id="t22" x="490" y="368" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P7</text>
+  <text id="t23" x="490" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">旁C!</text>
+  <rect x="524" y="344" width="52" height="60" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g41" />
+  <text id="t24" x="550" y="368" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P8</text>
+  <text id="t25" x="550" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="584" y="344" width="52" height="60" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g44" />
+  <text id="t26" x="610" y="368" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P9</text>
+  <text id="t27" x="610" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <rect x="644" y="344" width="52" height="60" rx="6" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g47" />
+  <text id="t28" x="670" y="368" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">P10</text>
+  <text id="t29" x="670" y="390" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">N</text>
+  <text id="t30" x="104" y="444" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 目标 P5 改为 C→T 旨在测试 Arg→His 错义，但若 P7 恰好也是 C 且处于 4–8 nt 窗内，会同步变成终止子 Stop!</text>
+  <text id="t31" x="104" y="488" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Hanna &amp; Cuella-Martin (Cell 2021)：对这种复合旁观编辑必须在注解表中显式标记 Ambiguous/Stop Flag！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g52" />
+  <text id="t32" x="98" y="604" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">PAM-relaxed 工程扩展变体（SpCas9-NG / SpRY）大幅推升覆盖率</text>
+  <text id="t33" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 经典 NGG 限制令人类外显子约仅 ~25–30% 的 SNV 恰好落在黄金 4–8 nt 编</text>
+  <text id="t34" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">辑框内；</text>
+  <text id="t35" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 引入识别 NGN 或近任意 NNN PAM 的 SpCas9-NG / SpRY，使可评估编码变体</text>
+  <text id="t36" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">一举跨过 60%–80%！</text>
+  <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g58" />
+  <text id="t37" x="862" y="298" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分离功能（Separation-of-Function, SOF）与耐药扫描独特价值</text>
+  <text id="t38" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 全基因组 KO 把整个蛋白切没了；唯有碱基编辑 tiling 文库能在如 `BRCA1 /</text>
+  <text id="t39" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">53BP1`</text>
+  <text id="t40" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  或激酶域内精密扫出“不破坏表达却专毁某一相互作用接口或阻断靶向药结合”</text>
+  <text id="t41" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">的精确单点（SOF/GOF）！</text>
+  <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g64" />
+  <text id="t42" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">文库必备特殊阴性对照：同义突变组 + 经典剪接位点阳性对照</text>
+  <text id="t43" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 除了传统 NTC，碱基筛选池必加几百条已知破坏必需基因剪接供/受体位点</text>
+  <text id="t44" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">`Splice-site` 的真阳性 sgRNA 校准窗口真实工作活性！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
+  <text id="t45" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hanna et al., Cell 2021 &amp; Cuella-Martin et al., Cell 2021 (Pooled BE screens, 4-8 nt window &amp; bystander flags).</text>
+</svg>

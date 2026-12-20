@@ -62,6 +62,34 @@ DNA 与蛋白先天有从 `5'→3'` 或 `N→C` 的唯一一维先后顺序，�
 
 ---
 
+## 五、实战基准对比代码：强迫 `scFM` 同台对比 `scVI` 与“线性均值偏移 `Pearson Δ`”
+
+```python
+import numpy as np
+from scipy.stats import pearsonr
+from sklearn.linear_model import Ridge
+
+# 1. 绝不直接对未居中绝对矩阵算 Pearson(y_hat, y_true)！正确评测 Perturbation Delta：
+def eval_perturbation_delta(y_pred, y_true, y_ctrl_mean):
+    delta_pred = y_pred - y_ctrl_mean
+    delta_true = y_true - y_ctrl_mean
+    r_all, _ = pearsonr(y_pred, y_true)          # 虚高骗局：仅预测全零波动也能刷到 ~0.95！
+    r_delta, _ = pearsonr(delta_pred, delta_true) # 真实指标：衡量纯扰动响应方向是否抓准！
+    top20 = np.argsort(np.abs(delta_true))[-20:]
+    r_top20, _ = pearsonr(delta_pred[top20], delta_true[top20])
+    return dict(misleading_r_all=round(r_all, 3), true_pearson_delta=round(r_delta, 3), top20_deg_r=round(r_top20, 3))
+
+# 2. Ahlmann-Eltze (2025) 最简强基线：训练集全部已见扰动的均值漂移或基因共表达线性岭回归
+# 训练阶段：Y_delta ≈ X_gene_embed @ W；预测新未见单敲/双敲直接计算均值偏移或加法叠加！
+```
+
+| 单细胞大模型应用误区 | 实际基准结果（Kedzierska & Ahlmann-Eltze 2025） | 实战工程替代准则 |
+|---|---|---|
+| **冻住 `Geneformer / scGPT` 零样本嵌入直接做多批次整合** | 技术批次依然与生物信号高度耦合，聚类纯度常弱于无监督 `scVI` / `Harmony` | 常规整合分析必先把 **`HVG + PCA + Harmony / scVI`** 设为默认第一基线 |
+| **凭测试集全基因 `Pearson r = 0.96` 宣称完美预测单基因扰动** | 只是记住了细胞系高表达稳态均值底数，一旦看 **`Pearson Δ`** 常劣于 `Mean-shift` | 论文与汇报中 **必须强制同时报告 `Pearson Δ` 与 `Top-20 DEG` 相关性** |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

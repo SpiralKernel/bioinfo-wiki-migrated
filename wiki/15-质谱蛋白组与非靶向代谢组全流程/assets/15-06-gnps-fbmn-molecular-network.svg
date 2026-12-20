@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;fbmn_ref&quot;:&quot;Nothias et al., Nat Methods 2020&quot;,&quot;dark_matter_pct&quot;:[80,90],&quot;modified_cosine_default&quot;:0.7,&quot;preserves_isomers_by_rt&quot;:true}">
+  <title id="title">GNPS 特征分子网络（FBMN, Nothias 等 2020）：保留异构体与点亮暗物质簇</title>
+  <desc id="desc">FBMN 把定量峰面积与精确保留时间融入网络保留同质量异构体独立节点，并用改进余弦相似度将已知锚点延伸注释未知代谢暗物质。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">GNPS 特征分子网络（FBMN, Nothias 等 2020）：保留异构体与点亮暗物质簇</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">FBMN 把定量峰面积与精确保留时间融入网络保留同质量异构体独立节点，并用改进余弦相似度将已知锚点延伸注释未知代谢暗物质</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Classical MN 盲区 vs FBMN（Nothias 2020）飞跃</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">注入精确 RT 与样本定量面积，终于把同分异构体拆成独立节点</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">改进余弦（Modified Cosine）：已知节点点亮未知邻簇</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">允许差一个 +14.02 Da 甲基或 +15.99 Da 羟基的碎片并线相连</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">FBMN 同源分子网络簇：锚定节点（Level 2）照亮未知化学邻居</text>
+  <line x1="185" y1="422" x2="428" y2="360" stroke="#527DA6" stroke-width="2.5" id="g20" />
+  <line x1="185" y1="422" x2="428" y2="484" stroke="#287F80" stroke-width="2.5" id="g21" />
+  <circle cx="185" cy="422" r="16" fill="#287F80" stroke="#25384B" stroke-width="2" id="g22" />
+  <text id="t10" x="185" y="372" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Level 2 锚点</text>
+  <text id="t11" x="185" y="392" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">已知母核 M</text>
+  <text id="t12" x="295" y="370" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+15.99 Da (+O)</text>
+  <circle cx="428" cy="360" r="15" fill="#795B25" stroke="#25384B" stroke-width="2" id="g26" />
+  <text id="t13" x="428" y="326" fill="#795B25" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">暗物质 1 (羟基衍生物)</text>
+  <text id="t14" x="295" y="486" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">+14.02 Da (+CH2)</text>
+  <circle cx="428" cy="484" r="15" fill="#527DA6" stroke="#25384B" stroke-width="2" id="g29" />
+  <text id="t15" x="428" y="522" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">暗物质 2 (甲基同系物)</text>
+  <circle cx="635" cy="422" r="15" fill="#BE6F60" stroke="#25384B" stroke-width="2" id="g31" />
+  <text id="t16" x="635" y="382" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">异构体 B</text>
+  <text id="t17" x="635" y="456" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同质量不同 RT</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g34" />
+  <text id="t18" x="98" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么生物样里高达 80%–90% MS2 谱是“代谢暗物质”？</text>
+  <text id="t19" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 人类参考数据库主要收录市售药与常见基础代谢通路标准品；</text>
+  <text id="t20" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 而肠道菌群共代谢物、植物次生修饰产物及外源环境暴露体（Exposome）</text>
+  <text id="t21" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  经过宿主羟基/硫酸酯/糖苷化二次修饰后几乎全不在库中，FBMN 顺藤摸瓜连簇</text>
+  <text id="t22" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <rect x="842" y="270" width="678" height="128" rx="5" fill="#EBF1F7" id="g40" />
+  <text id="t23" x="916.0" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">网络演进维度</text>
+  <text id="t24" x="1122.5" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">早期经典网络</text>
+  <text id="t25" x="1387.5" y="339.48" fill="#287F80" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">特征分子网络 FBMN (2020)</text>
+  <rect x="842" y="400" width="678" height="128" rx="5" fill="#E8F3F0" id="g44" />
+  <text id="t26" x="916.0" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">输入特征来源</text>
+  <text id="t27" x="1122.5" y="469.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅读原始 MS2 文件粗暴聚并共识谱</text>
+  <text id="t28" x="1387.5" y="469.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">MZmine/XCMS 解卷积定量表 + 代表 MS2</text>
+  <rect x="842" y="530" width="678" height="128" rx="5" fill="#FAFCFC" id="g48" />
+  <text id="t29" x="916.0" y="599.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">同分异构体 fate</text>
+  <text id="t30" x="1122.5" y="599.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同质不同 RT 异构体被生生压成假单节点</text>
+  <text id="t31" x="1387.5" y="599.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">保留精确 RT 标签成为两独立可定量节点</text>
+  <rect x="842" y="660" width="678" height="128" rx="5" fill="#E8F3F0" id="g52" />
+  <text id="t32" x="916.0" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">节点定量呈现</text>
+  <text id="t33" x="1122.5" y="729.48" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">仅粗数触发 MS2 次数（近似半定量）</text>
+  <text id="t34" x="1387.5" y="729.16" fill="#25384B" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">直接用 MS1 精密峰面积画各组占比饼图</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Nothias et al., Nat Methods 2020 (GNPS Feature-Based Molecular Networking, FBMN).</text>
+</svg>

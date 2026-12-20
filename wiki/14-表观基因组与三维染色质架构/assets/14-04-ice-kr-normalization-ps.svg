@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;balancing_methods&quot;:[&quot;ICE (Iterative Correction)&quot;,&quot;KR (Knight-Ruiz)&quot;],&quot;scaling_law&quot;:&quot;P(s) ~ s^-1 (fractal globule)&quot;,&quot;oe_transform&quot;:&quot;Observed / Expected(|i - j|)&quot;}">
+  <title id="title">接触矩阵均衡（ICE / KR）与基因组距离幂律衰减 O/E 变换 P(s)</title>
+  <desc id="desc">原始 Hi-C 计数受酶切位点、GC 与可比对率严重扭曲；需先做 ICE/KR 平衡使行列和相等，再除以 P(s) 得 Observed/Expected。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">接触矩阵均衡（ICE / KR）与基因组距离幂律衰减 O/E 变换 P(s)</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">原始 Hi-C 计数受酶切位点、GC 与可比对率严重扭曲；需先做 ICE/KR 平衡使行列和相等，再除以 P(s) 得 Observed/Expected</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么绝对不能拿“原始裸 Hi-C 矩阵”比互作强度？</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">酶切热点与高 GC 带来几倍假高亮条纹；须经 ICE / KR 行列等价平衡</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">线性距离威力曲线 P(s) 与 O/E (Observed / Expected)</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">剥除 P(s) ~ s⁻¹ 顺式物理贴近主轴，照亮远距离真正三维热点</text>
+  <rect x="78" y="266" width="678" height="174" rx="12" fill="#F7ECE8" id="g18" />
+  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">原始接触计数（Raw Matrix）的三大系统偏倚来源</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">哪怕两条染色质三维上毫无特异互作，限制性内切酶密度高、序列唯一可比对性</text>
+  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">好（高 Mappability）、</text>
+  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">GC 适中的 bin 在矩阵里也呈现刺眼的高亮十字条纹，彻底混淆真实三维聚集。</text>
+  <rect x="78" y="458" width="678" height="174" rx="12" fill="#E8F3F0" id="g23" />
+  <text id="t13" x="98" y="490" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">矩阵迭代平衡数学法则（ICE 与 KR Balancing）</text>
+  <text id="t14" x="98" y="518" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">假定观测计数 M_ij ≈ b_i · b_j · T_ij（b_i 为局部技术可见度偏倚）；</text>
+  <text id="t15" x="98" y="544" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Cooler ICE 与 Juicer KR 算法同时求解各区间矫正系数，令校正后的矩阵每行</text>
+  <text id="t16" x="98" y="570" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">与每列交互总和严格相等！</text>
+  <rect x="78" y="650" width="678" height="164" rx="12" fill="#F6F0E3" id="g28" />
+  <text id="t17" x="98" y="682" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">稀疏低覆区丢弃前哨</text>
+  <text id="t18" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">着丝粒或黑名单空洞如果仅剩一两条错配 read，强制行归一会炸出无穷大噪声条</text>
+  <text id="t19" x="98" y="736" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">纹——均衡前必须先将极端稀疏行清零屏蔽！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g32" />
+  <text id="t20" x="862" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">顺式接触概率随基因组线性距离 s 衰减规律 P(s)</text>
+  <text id="t21" x="950" y="322" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">log₁₀ P(s)</text>
+  <line x1="950" y1="443.0" x2="1400" y2="443.0" stroke="#DFE7EC" stroke-width="1.5" id="g35" />
+  <text id="t22" x="935" y="449.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-3</text>
+  <line x1="950" y1="405.0" x2="1400" y2="405.0" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t23" x="935" y="411.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-2</text>
+  <line x1="950" y1="367.0" x2="1400" y2="367.0" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t24" x="935" y="373.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">-1</text>
+  <line x1="1055.0" y1="462" x2="1055.0" y2="468" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <text id="t25" x="1055.0" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1205.0" y1="462" x2="1205.0" y2="468" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <text id="t26" x="1205.0" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="1355.0" y1="462" x2="1355.0" y2="468" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t27" x="1355.0" y="492" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="950" y1="348" x2="950" y2="462" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <line x1="950" y1="462" x2="1400" y2="462" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t28" x="1175.0" y="527" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">log₁₀(线性距离 s / 100 kb)</text>
+  <path d="M 980.000,359.400 L 1055.000,378.400 L 1130.000,397.400 L 1205.000,416.400 L 1280.000,435.400 L 1355.000,454.400" stroke="#527DA6" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" id="g50" />
+  <line x1="1138" y1="354.15999999999997" x2="1165" y2="354.15999999999997" stroke="#527DA6" stroke-width="3.5" id="g51" />
+  <text id="t29" x="1176" y="360.15999999999997" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分形球状体主轴 P(s) ~ s⁻¹</text>
+  <rect x="842" y="568" width="678" height="246" rx="12" fill="#EBF1F7" id="g53" />
+  <text id="t30" x="862" y="600" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">计算 O/E（Observed / Expected）矩阵解除近邻偏压</text>
+  <text id="t31" x="862" y="628" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在同条染色体上距离 s = 50 kb 的两个点天然碰撞率比距离 s = 2 Mb 高百倍以</text>
+  <text id="t32" x="862" y="654" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">上！</text>
+  <text id="t33" x="862" y="680" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">因此分析远距区室与结构相关性时，必须将 ICE 平衡后的实测值除以同一距离 s</text>
+  <text id="t34" x="862" y="706" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">下的均值 P(s)：</text>
+  <text id="t35" x="862" y="732" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  O/E_ij = T_ij / Expected(|i − j|)  ⇒  彻底凸显跨越兆碱基的真实特异物理</text>
+  <text id="t36" x="862" y="758" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">吸引或排斥！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">ICE (Imakaev et al., Nat Methods 2012) &amp; KR (Knight-Ruiz) 解决一维系统偏向；O/E 是 A/B 区室与环计算底座。</text>
+</svg>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;tracer&quot;:&quot;[1,2-13C2]-Glucose&quot;,&quot;emp_signature&quot;:&quot;M+2&quot;,&quot;oxppp_signature&quot;:&quot;M+1&quot;}">
+  <title id="title">13C 同位素代谢流示踪原理：[1,2-13C2]-葡萄糖解析平行与可逆途径</title>
+  <desc id="desc">仅凭糖耗速率 FBA 无法分辨糖酵解 EMP 与磷酸戊糖 oxPPP 分流比；[1,2-13C2]-葡萄糖经 EMP 生成 M+2 丙酮酸而经 oxPPP 脱 C1 生成 M+1 丙酮酸。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">13C 同位素代谢流示踪原理：[1,2-13C2]-葡萄糖解析平行与可逆途径</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">仅凭糖耗速率 FBA 无法分辨糖酵解 EMP 与磷酸戊糖 oxPPP 分流比；[1,2-13C2]-葡萄糖经 EMP 生成 M+2 丙酮酸而经 oxPPP 脱 C1 生成 M+1 丙酮酸</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">纯质量守恒盲区：EMP 与 oxPPP 在化学式上互为黑箱</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">消耗同样 1 分子葡萄糖并产出还原力/丙酮酸，外部计量分不清谁走几成</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">[1,2-13C2]-葡萄糖重碳原子裂分指纹：M+2 vs M+1</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">用质谱精准测定质量同位素异构体分布 MID 反推胞内绝对碳分流比</text>
+  <rect x="78" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="98" y="298" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">碳骨架裂变图解：同一颗 [1,2-13C2]-葡萄糖（1,2 位挂重碳 ●）双路命运</text>
+  <rect x="112" y="344" width="210" height="44" rx="6" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g20" />
+  <text id="t10" x="217" y="371" fill="#795B25" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">[1,2-13C2] 葡萄糖: ●-●-○-○-○-○</text>
+  <line x1="326" y1="356" x2="390" y2="336" stroke="#527DA6" stroke-width="2.5" marker-end="url(#arrow)" id="g22" />
+  <rect x="396" y="316" width="316" height="44" rx="6" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g23" />
+  <text id="t11" x="554" y="343" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">EMP 糖酵解: 直接劈半 → M+2 丙酮酸 (●●○)</text>
+  <line x1="326" y1="378" x2="390" y2="412" stroke="#287F80" stroke-width="2.5" marker-end="url(#arrow)" id="g25" />
+  <rect x="396" y="392" width="316" height="56" rx="6" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g26" />
+  <text id="t12" x="554" y="416" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">oxPPP 氧化途径: 脱去 C1 重碳变成 ●CO2！</text>
+  <text id="t13" x="554" y="438" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">回流再编重组 → 特征产生 M+1 丙酮酸 (●○○)</text>
+  <text id="t14" x="112" y="504" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 只需要测量胞内乳酸或丙酮酸在 GC-MS / LC-MS 上 M+1 vs M+2 峰面积占比，精确直算通路比！</text>
+  <rect x="78" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g30" />
+  <text id="t15" x="98" y="604" fill="#287F80" font-size="19" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">同位素还能看破最隐蔽的“正逆双向快速交换流（Exchange Flux）”</text>
+  <text id="t16" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 某些反应（如净流率只有 v_net = 1 单位，但其实正反应冲过去 50、逆反应</text>
+  <text id="t17" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  同时又冲回来 49！）在传统代谢学里完全隐身；重同位素混合洗牌的快慢直接</text>
+  <text id="t18" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  暴露这股惊人的 50 vs 49 双向交换底流！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g35" />
+  <text id="t19" x="862" y="298" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实测丙酮酸 Mass Isotopomer Distribution (MID) 质谱图谱对照</text>
+  <text id="t20" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">占总丙酮酸摩尔比 %</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
+  <text id="t21" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="414.8235294117647" x2="1382" y2="414.8235294117647" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
+  <text id="t22" x="947" y="420.8235294117647" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">45</text>
+  <line x1="962" y1="363.6470588235294" x2="1382" y2="363.6470588235294" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
+  <text id="t23" x="947" y="369.6470588235294" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">90</text>
+  <line x1="995.1578947368421" y1="466" x2="995.1578947368421" y2="472" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t24" x="995.1578947368421" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
+  <line x1="1105.6842105263158" y1="466" x2="1105.6842105263158" y2="472" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t25" x="1105.6842105263158" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
+  <line x1="1216.2105263157894" y1="466" x2="1216.2105263157894" y2="472" stroke="#596B79" stroke-width="1.5" id="g48" />
+  <text id="t26" x="1216.2105263157894" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
+  <line x1="1326.7368421052631" y1="466" x2="1326.7368421052631" y2="472" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t27" x="1326.7368421052631" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">3</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g52" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <text id="t28" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">重同位素增量 (M + k)</text>
+  <rect x="971.1578947368421" y="400.03921568627453" width="48" height="65.96078431372547" rx="4" fill="#596B79" opacity="0.88" id="g55" />
+  <text id="t29" x="995.1578947368421" y="392.03921568627453" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">M+0: 58%</text>
+  <rect x="1081.6842105263158" y="450.078431372549" width="48" height="15.921568627450995" rx="4" fill="#BE6F60" opacity="0.88" id="g57" />
+  <text id="t30" x="1105.6842105263158" y="442.078431372549" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">M+1(PPP): 14%</text>
+  <rect x="1192.2105263157894" y="434.156862745098" width="48" height="31.84313725490199" rx="4" fill="#527DA6" opacity="0.88" id="g59" />
+  <text id="t31" x="1216.2105263157894" y="426.156862745098" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">M+2(EMP): 28%</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g61" />
+  <text id="t32" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实验前务必用 13C-MFA 算法预先模拟最佳示踪剂组合！</text>
+  <text id="t33" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• [1,2-13C2]-Glc 对分离糖酵解/PPP 最敏；而追踪线粒体谷氨酰胺回补与还原</text>
+  <text id="t34" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">羧化</text>
+  <text id="t35" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  （癌细胞常用）则须换用 [U-13C5]-谷氨酰胺或 [1-13C]-谷氨酰胺配对组合！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g66" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">13C-MFA resolves parallel EMP (M+2) vs oxPPP (M+1) pathways and reversible exchange fluxes via MID.</text>
+</svg>
