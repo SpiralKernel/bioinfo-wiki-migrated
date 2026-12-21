@@ -53,6 +53,76 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：`COBRApy` 守恒体检与 `MEMOTE` 标准化审计
+
+### 1. `COBRApy` 读入 SBML 模型：检查质量/电荷守恒、封阻反应与 EGC 永动机
+
+```python
+import cobra
+from cobra.flux_analysis import find_blocked_reactions
+
+# 读入本地 SBML Level 3 fbc 模型（离线演练可改用 cobra.io.load_model("textbook")）
+model = cobra.io.read_sbml_model("draft_gem.xml")
+print(f"Model: {model.id} | Rxns: {len(model.reactions)} | Mets: {len(model.metabolites)} | Genes: {len(model.genes)}")
+
+# 1) 检查内部反应的原子质量/电荷守恒（跳过交换/需求/汇集边界反应及生物质伪反应）
+boundary_ids = {r.id for r in model.boundary}
+missing_chem, imbalanced = [], []
+
+for rxn in model.reactions:
+    if rxn.id in boundary_ids or "biomass" in rxn.id.lower():
+        continue
+    # 关键：若代谢物缺少 formula/charge，check_mass_balance() 可能遗漏真实失衡，须单独标记
+    if any(not m.formula or m.charge is None for m in rxn.metabolites):
+        missing_chem.append(rxn.id)
+        continue
+    mb = rxn.check_mass_balance()
+    if any(abs(val) > 1e-6 for val in mb.values()):
+        imbalanced.append((rxn.id, mb))
+
+print(f"Missing formula/charge rxns: {len(missing_chem)} | Mass/charge imbalanced rxns: {len(imbalanced)}")
+
+# 2) 扫描在当前边界约束下永远无法承载通量的封阻反应 (Blocked Reactions)
+blocked = find_blocked_reactions(model)
+print(f"Blocked reactions: {len(blocked)} / {len(model.reactions)}")
+
+# 3) 边界约束与 EGC（无效能量循环）冒烟测试：关闭全部外部摄取，检验 ATP 维持反应能否凭空产 ATP
+with model:
+    for ex in model.exchanges:
+        ex.lower_bound = 0.0
+    if "ATPM" in model.reactions:
+        model.reactions.ATPM.lower_bound = 0.0
+        model.objective = "ATPM"
+        egc_sol = model.optimize()
+        print(f"Zero-uptake max ATPM flux: {egc_sol.objective_value:.6f} (应严格等于 0)")
+```
+
+### 2. `MEMOTE` 一键生成发表级质控报告（与 `CarveMe` 构建衔接）
+
+```bash
+# （可选）使用 CarveMe 从蛋白组序列自上而下雕刻可仿真 GEM：
+# carve organism_proteins.faa -o draft_gem.xml --gapfill M9
+
+# 1) 生成交互式 HTML 全维度质量审计快照（含评分总览、原子/电荷平衡、化学计量一致性和跨库注释率）
+memote report snapshot --filename memote_report.html draft_gem.xml
+
+# 2) 在 CI/修模迭代中仅定向重跑质量与电荷守恒测试，加速定位修复
+memote run --pytest-args "-k 'test_reaction_mass_balance or test_reaction_charge_balance'" draft_gem.xml
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| 关闭全部外部碳源摄取后，生长率或 `ATPM` 通量仍 `> 0` | 内部反应缺失 `H+`/`H2O` 导致原子不平，或存在可逆转运/氧化还原闭合 `EGC` 永动机环路 | 先排查 `imbalanced` 反应表修正化学式与质子，再用 `MEMOTE` 检查无界通量环并核对转运反应热力学方向 |
+| `rxn.check_mass_balance()` 返回空字典 `{}`，但 `MEMOTE` 仍报守恒失败 | 参与代谢物缺失 `formula` 或 `charge` 字段，导致 COBRApy 跳过对应元素平衡检查 | 统计并补全 `missing_chem` 代谢物的标准 `ChEBI / BiGG` 分子式与生理 pH 下电荷后再复测 |
+| 已知可生长培养基下 `model.optimize()` 返回 `0` 或 `infeasible` | 必需微量元素/辅因子 `EX_*` 下界误锁为 `0`，或非生长维持项 `ATPM` 下界高于最大产 ATP 能力 | 在 `with model:` 中临时将 `ATPM.lower_bound = 0` 并核对 `model.medium` 营养清单，逐项定位真正缺口 |
+| 直接修改 `model.medium["EX_o2_e"] = 0` 后模型仍表现为有氧生长 | `model.medium` 返回的是新拷贝字典，就地修改不会写回反应边界 | 先取出 `med = model.medium; med["EX_o2_e"] = 0.0`，再显式回写 `model.medium = med` |
+
+---
+
 ## 关联关键词卡
 
 * [基因组尺度代谢网络GEM与CarveMe构建](../关键词库/系统生物学与代谢建模/基因组尺度代谢网络GEM与CarveMe构建.md)

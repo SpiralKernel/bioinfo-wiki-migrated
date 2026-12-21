@@ -49,6 +49,76 @@
 
 ---
 
+## 四、跨参考坐标安全迁移与 `SV-eQTL` 关联实战工作流模板
+
+```bash
+# 1. 区间 BED 迁移（显式保留并审计 unMapped 丢失清单，绝不静默忽略）
+liftOver grch38_peaks.bed grch38ToChm13v2.over.chain.gz \
+  chm13_peaks.bed chm13_unmapped.bed -minMatch=0.95
+wc -l grch38_peaks.bed chm13_peaks.bed chm13_unmapped.bed
+
+# 2. 基因注释 GTF/GFF3 迁移：放弃逐行 liftOver，改用 Liftoff 完整保留外显子共线与编码框
+liftoff -g gencode.v44.gtf -o chm13_lifted.gtf \
+  -polish -copies -p 16 T2T_CHM13v2.0.fa GRCh38.fa
+
+# 3. 变异 VCF 迁移：使用 bcftools +liftover 自动校验参考碱基、反向互补与 REF/ALT 交换（INFO/SWAP）
+bcftools +liftover input_grch38.vcf.gz -Ou -- \
+  -s GRCh38.fa -f T2T_CHM13v2.0.fa -c grch38ToChm13v2.over.chain.gz \
+  --reject rejected_variants.vcf.gz \
+  | bcftools sort -Oz -o lifted_chm13.vcf.gz
+tabix -p vcf lifted_chm13.vcf.gz
+
+# 4. 基于 PanGenie / SVIM-asm 分型结果运行顺式 SV-eQTL 关联（tensorQTL）
+plink2 --vcf cohort_sv_phased.vcf.gz --maf 0.01 --make-bed --out cohort_sv_plink
+python3 -m tensorqtl cohort_sv_plink expr_norm.bed.gz sv_eqtl_cis \
+  --covariates covariates.txt --mode cis --window 1000000
+```
+
+```python
+import pandas as pd
+import pysam
+
+# 5. 历史 GWAS Summary Statistics 迁移后强制核验 REF/ALT 与 BETA 符号翻转
+comp = str.maketrans("ACGT", "TGCA")
+revcomp = lambda seq: seq.translate(comp)[::-1]
+fasta = pysam.FastaFile("T2T_CHM13v2.0.fa")
+gwas = pd.read_csv("gwas_lifted_chm13.tsv", sep="\t")  # 含 CHR, POS, REF, ALT, BETA
+
+actions, new_beta = [], []
+for row in gwas.itertuples(index=False):
+    ref, alt = row.REF.upper(), row.ALT.upper()
+    new_ref = fasta.fetch(str(row.CHR), int(row.POS) - 1, int(row.POS) - 1 + len(ref)).upper()
+    # 回文 SNP（A/T 或 C/G）无法仅靠碱基区分正负链翻转，必须显式剔除或借助等位频率复核
+    if len(ref) == 1 and len(alt) == 1 and {ref, alt} in ({"A", "T"}, {"C", "G"}):
+        actions.append("DROP_PALINDROMIC"); new_beta.append(float("nan"))
+    elif new_ref == ref:
+        actions.append("KEEP"); new_beta.append(row.BETA)
+    elif new_ref == alt:
+        actions.append("SWAP_FLIP_BETA"); new_beta.append(-row.BETA)
+    elif new_ref == revcomp(ref):
+        actions.append("STRAND_COMP_KEEP"); new_beta.append(row.BETA)
+    elif new_ref == revcomp(alt):
+        actions.append("STRAND_COMP_SWAP_FLIP_BETA"); new_beta.append(-row.BETA)
+    else:
+        actions.append("MISMATCH_DROP"); new_beta.append(float("nan"))
+
+gwas["liftover_audit"], gwas["BETA_aligned"] = actions, new_beta
+print(gwas["liftover_audit"].value_counts())
+```
+
+---
+
+## 五、参考迁移与 `SV-eQTL` / 图 GWAS 常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`UCSC liftOver` 后大量编码外显子或重复区 GWAS 峰值消失** | 新版 `CHM13` 展开了原 `GRCh38` 塌陷或误拼区域，导致单段坐标分裂落入 `unMapped`（`Split / Duplicated`） | 基因注释改用 `Liftoff`；对高价值丢失区域检查 `unMapped` 原因，必要时拿原始 `FASTQ/CRAM` 直接回帖 `CHM13` 重检 |
+| **迁移后局部区域 GWAS 效应 `BETA / Z` 与 eQTL 方向整体反号** | 该区在两版参考间发生倒位纠偏或 `REF/ALT` 参考等位基因互换，但仅替换了坐标未翻转效应符号 | 使用 `bcftools +liftover` 并按新版 `.fa` 逐位点核对 `REF/ALT` 与链向，发生 `SWAP` 时严格取反 `BETA/Z`，回文位点单独审慎过滤 |
+| **把 `CHM13` 重映射汇总统计配 `GRCh38` 旧版 `LD` 跑 `SuSiE` 报发散或假双信号** | 跨参考结构重排与倒位使新旧版本局部连锁不平衡矩阵结构不再匹配，破坏精细定位二次型一致性 | 严禁混用跨版本 `LD` 矩阵；精细定位必须使用与新参考坐标同源比对人群计算出的匹配 `LD` 面板 |
+| **多等位 `VNTR / CNV` 强行编码成二等位标记导致 `SV-eQTL` 效能骤降** | 具有 `2/4/7/11` 等连续拷贝态的复杂变异被二值化压扁，丢失了剂量线性效应信息 | 保留真实拷贝数剂量矩阵或泛基因组图路径/节点深度特征进入 LMM / `tensorQTL`，避免机械二等位拆解失真 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

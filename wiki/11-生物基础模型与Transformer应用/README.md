@@ -1,18 +1,18 @@
 ---
 title: "11. 生物基础模型与 Transformer 应用 · 专题导航"
 topic: "11-生物基础模型与Transformer应用"
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 
 # 专题十一：生物基础模型与 Transformer 应用
 
-本专题沿着“**生物序列 Attention 与分词工程（`1-mer / 6-mer / BPE` + `RoPE / Hyena / LoRA`）→ DNA 基因组调控大模型（`Enformer / Borzoi / Nucleotide Transformer / Evo 2` 与个体 eQTL 符号失效真相）→ RNA 语言模型与剪接预测（`SpliceAI / Pangolin / RiNALMo`）→ 单细胞基础模型实证基准（`Geneformer / scGPT` vs 线性基线）→ 跨模态对齐（`ESM3 / ChemBERTa-SELFIES / UNI-CONCH-BLEEP`）→ 防泄漏切分、可解释性边界与主动学习闭环**”的严格科学路线，共分为 **6 篇核心长文**，配套 18 张关键词卡片与 18 张出版级 SVG 配图。
+本专题沿着“**生物序列 Attention 与分词工程（`1-mer / 6-mer / BPE` + `RoPE / Hyena / LoRA`）→ DNA 基因组调控大模型（`Enformer / Borzoi / Nucleotide Transformer / Evo 2` 与个体 eQTL 符号失效真相）→ RNA 语言模型与剪接预测（`SpliceAI / Pangolin / RiNALMo`）→ 单细胞基础模型实证基准（`Geneformer / scGPT` vs 线性基线）→ 跨模态对齐（`ESM3 / ChemBERTa-SELFIES / UNI-CONCH-BLEEP`）→ 防泄漏切分、可解释性边界与主动学习闭环 → `LoRA / QLoRA` 参数高效微调实战**”的严格科学路线，共分为 **7 篇核心长文**，配套 18 张关键词卡片与 18 张出版级 SVG 配图。
 
 > **与全库其他专题的衔接边界**：本专题聚焦于 **Transformer 架构在跨模态生命数据中的表征学习、缩放规律、零样本真实上限与工程防泄漏评测**。蛋白结构折叠物理度量及分子动力学实操详见 [专题八 · 蛋白质结构预测与功能设计](../08-蛋白质结构预测与功能设计/README.md)；顺式调控湿实验足迹与剪接定量实测详见 [专题七 · 转录调控网络剪接与因果推断](../07-转录调控网络剪接与因果推断/README.md)；空间组学物理分辨率与队列统计护栏详见 [专题十 · 空间组学与单细胞多模态整合](../10-空间组学与单细胞多模态整合/README.md)。
 
 ---
 
-## 长文阅读主线（6 篇）
+## 长文阅读主线（7 篇）
 
 | 序号 | 篇目 | 核心解决的问题 | 状态 |
 |---:|---|---|---|
@@ -22,6 +22,7 @@ updated: "2026-12-19"
 | 04 | [单细胞基础模型（scFM）解剖与现实基准：`Geneformer` 与 `scGPT`](04-单细胞基础模型scGPT与Geneformer零样本基准真相.md) | `Geneformer` 秩排序编码（`2,048 / 4,096`, `Genecorpus-30M`）vs `scGPT`（`51` 分箱）；**Kedzierska 2025 与 Ahlmann-Eltze 2025 实证基准：零样本与扰动预测常逊于 `scVI` 与简单线性基线** | **已完成（3 张配图）** |
 | 05 | [跨模态生物大模型：分子图–蛋白交互、病理图像与 `ESM3`](05-跨模态生物大模型分子图病理图像与ESM3对齐.md) | `ESM3` 序列/结构/功能统一 Token；分子 `SMILES` 语法脆弱性 vs `SELFIES` 恒有效生成（`ChemBERTa / MolFormer`）；计算病理 `UNI / CONCH` 与 H&E 映射 `BLEEP / HisToGene` 极限 | **已完成（3 张配图）** |
 | 06 | [生物大模型防泄漏评测、可解释性陷阱与主动学习闭环](06-生物大模型防泄漏评测可解释性陷阱与湿实验闭环.md) | `MMseqs2 ≤30%` 蛋白聚簇、染色体 `Chr` 留出与患者级隔离；**`Attention ≠ Explanation`（Jain & Wallace 2019）梯度与反事实扰动正交校准**；主动学习接轨湿实验闭环 | **已完成（3 张配图）** |
+| 07 | [生物大模型微调：`LoRA`、`QLoRA` 与参数高效迁移实战](07-生物大模型微调LoRA_QLoRA与参数高效迁移实战.md) | `Linear Probe / Adapter / LoRA (ΔW=BA)` 与 `QLoRA (NF4)` 在 `ESM-2 / Nucleotide Transformer` 的显存与过拟合权衡；`<500` 样本冻结 vs `query/value` 注入；`MMseqs2 30%` 防泄漏与 `peft` 实战 | **已完成** |
 
 ---
 

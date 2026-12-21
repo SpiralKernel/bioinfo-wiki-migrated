@@ -54,6 +54,116 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 原始谱图转 `mzML` 与 `DIA-NN` 两步无库（Library-free）检索
+
+```bash
+# 1. Thermo .raw 转标准索引 mzML（Linux 推荐 ThermoRawFileParser；或 Windows/Wine 使用 ProteoWizard msconvert）
+ThermoRawFileParser.sh -d=raw_files/ -o=mzml_files/ -f=2
+# 若使用 msconvert（确保执行厂商级质心化，勿把 Profile 模式直接塞进搜库引擎）：
+# msconvert raw_files/*.raw --mzML --zlib --filter "peakPicking vendor msLevel=1-" -o mzml_files/
+
+# 2. DIA-NN 无库深度学习预测 + 两步法（Empirical Library Pass）定量骨架
+# --fasta-search --predictor : 启用 FASTA 理论酶切 + 深度学习预测碎片强度与 iRT
+# --gen-spec-lib --reanalyse : 第一轮筛选高可信肽段生成样本实测库，第二轮开启 MBR 精扫全队列
+# --mass-acc / --mass-acc-ms1: 明确设定 MS2/MS1 质量容差（ppm）；设为 0 时由 DIA-NN 自动估测
+# --window                   : 色谱洗脱扫描窗口宽度（扫描周期数）；设为 0 时自动估计
+diann \
+  --dir mzml_files/ \
+  --fasta ref/uniprot_human_reviewed_cRAP.fasta \
+  --fasta-search \
+  --predictor \
+  --gen-spec-lib \
+  --out-lib results/diann_empirical.parquet \
+  --out results/report.tsv \
+  --matrices \
+  --qvalue 0.01 \
+  --reanalyse \
+  --mass-acc 15 \
+  --mass-acc-ms1 15 \
+  --window 10 \
+  --cut K*,R* \
+  --missed-cleavages 1 \
+  --min-pep-len 7 --max-pep-len 30 \
+  --min-pr-charge 2 --max-pr-charge 4 \
+  --unimod4 \
+  --var-mods 1 \
+  --var-mod UniMod:35,15.994915,M \
+  --threads 16
+```
+
+### 4.2 Python（`pyteomics`）原始 `mzML` 体检：MS1/MS2 扫描数、TIC 漂移与 DIA 窗口/前体质量检查
+
+```python
+import numpy as np
+import pandas as pd
+from pyteomics import mzml
+
+def audit_mzml_qc(mzml_path: str, ref_lock_mz: float = 445.120025):
+    """统计 MS1/MS2 扫描数、TIC 随保留时间漂移、DIA 隔离窗分布及常见背景锁定离子质量偏差（ppm）。"""
+    ms1_records, ms2_windows, lock_ppm_errors = [], [], []
+
+    with mzml.read(mzml_path) as reader:
+        for spec in reader:
+            level = spec.get("ms level")
+            rt = float(spec["scanList"]["scan"][0].get("scan start time", np.nan))
+            tic = float(spec.get("total ion current", 0.0))
+
+            if level == 1:
+                ms1_records.append((rt, tic))
+                # 检查聚硅氧烷背景校准离子（如 ESI+ 445.120025 m/z）质量偏差（ppm）
+                mzs = spec.get("m/z array", np.array([]))
+                ints = spec.get("intensity array", np.array([]))
+                mask = np.abs(mzs - ref_lock_mz) / ref_lock_mz * 1e6 < 25.0
+                if np.any(mask):
+                    best_mz = mzs[mask][np.argmax(ints[mask])]
+                    lock_ppm_errors.append((best_mz - ref_lock_mz) / ref_lock_mz * 1e6)
+            elif level == 2:
+                precursor = spec.get("precursorList", {}).get("precursor", [{}])[0]
+                iso = precursor.get("isolationWindow", {})
+                target = iso.get("isolation window target m/z")
+                lo = iso.get("isolation window lower offset", 0.0)
+                hi = iso.get("isolation window upper offset", 0.0)
+                if target is not None:
+                    ms2_windows.append((round(float(target), 2), round(float(lo + hi), 2)))
+
+    ms1_df = pd.DataFrame(ms1_records, columns=["rt_min", "tic"])
+    win_df = pd.DataFrame(ms2_windows, columns=["target_mz", "width_mz"])
+
+    # 评估 TIC 稳定性：对比梯度中段（25%–75% RT）中位数与尾段衰减比
+    q25, q75 = ms1_df["rt_min"].quantile([0.25, 0.75])
+    mid_tic = ms1_df.loc[ms1_df["rt_min"].between(q25, q75), "tic"].median()
+    summary = {
+        "ms1_scans": len(ms1_df),
+        "ms2_scans": len(win_df),
+        "ms2_per_ms1_cycle": round(len(win_df) / max(len(ms1_df), 1), 2),
+        "unique_dia_windows": win_df.drop_duplicates().shape[0],
+        "median_mid_rt_tic": f"{mid_tic:.2e}",
+        "tic_cv_mid_rt": round(ms1_df.loc[ms1_df["rt_min"].between(q25, q75), "tic"].std() / max(mid_tic, 1.0), 3),
+        "median_lock_ppm": round(float(np.median(lock_ppm_errors)), 2) if lock_ppm_errors else np.nan,
+        "iqr_lock_ppm": round(float(np.subtract(*np.percentile(lock_ppm_errors, [75, 25]))), 2) if lock_ppm_errors else np.nan,
+    }
+    return summary, ms1_df, win_df.value_counts().head(5)
+
+# 示例调用：
+# qc_stats, ms1_curve, top_windows = audit_mzml_qc("mzml_files/Sample01.mzML")
+# print(qc_stats)
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| `DIA-NN` 鉴定蛋白数暴跌（远低于同平台常规水平）或运行耗时激增数倍 | `FASTA` 混入多物种冗余序列、未删非规范 isoform，或无库模式勾选了过多可变修饰（`--var-mods > 2`）导致理论库爆炸、1% FDR 门槛被诱饵挤压 | 替换为单一物种 UniProt Reviewed（Swiss-Prot）精简库 + `cRAP`，将可变修饰收敛至仅 `Oxidation (M)`（`--var-mods 1`），核查酶切与固定修饰 `Carbamidomethyl (C)` |
+| 某几针样本 TIC 中段骤降或呈锯齿状断崖归零，下游矩阵整列高缺失 | 电喷雾喷针堵塞、气泡进样或色谱柱压异常触发喷雾中断 | 先运行 `audit_mzml_qc` 检查各针 `ms1_scans` 与 `tic_cv_mid_rt`；将喷雾中断针从建库与定量矩阵中剔除并安排复测，切忌强靠 `MBR` 补齐 |
+| `DIA-NN` 报质量误差警告或 `MSFragger` 鉴定率极低但 TIC 正常 | 仪器长时间未校正导致前体/碎片整体漂移超 `±15–20 ppm`，或 `.raw` 转 `.mzML` 时漏做 `peakPicking` 质心化 | 检查 `median_lock_ppm`（若整体偏移 `> 10 ppm` 须重校仪器或在搜索阶段放宽初始质量校准窗口/开启 `--mass-acc 0` 自动优化）；确认 `mzML` 为 Centroid 模式 |
+| `DDA` 大队列跨样本缺失值超 40%，`PCA` 首主成分被上机批次主导 | `DDA Top-N` 固有随机欠采样与未控制 `RT` 漂移的 `MBR` 叠加 | 优先在实验设计阶段切向 `DIA`；既有 `DDA` 数据开启 `IonQuant` 受控 `MBR`（`MBR FDR ≤ 0.01`），并对高缺失特征严格设定组内检出率门禁后再做统计建模 |
+
+---
+
 ## 关联关键词卡
 
 * [质谱采集DDA随机缺失与DIA嵌合解卷积](../关键词库/质谱蛋白与代谢组/质谱采集DDA随机缺失与DIA嵌合解卷积.md)

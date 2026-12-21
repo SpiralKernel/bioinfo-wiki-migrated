@@ -53,7 +53,7 @@ Commercial 蛋鸡采样动辄数千份血样，牧场现场记录难免混入极
 
 ---
 
-## 五、实战检验代码：`chrZ / chr1–5` 测序深度比核查性别与 `PLINK chrZ` 独立质控
+## 四、实战检验代码：`chrZ / chr1–5` 测序深度比核查性别与 `PLINK chrZ` 独立质控
 
 ```bash
 # 1. WGS/低深度样本：用 samtools/mosdepth 按常染色体与性染色体各自统计深度自动抓出公母错标个体

@@ -44,7 +44,7 @@ $$s_i^m = \operatorname{clip}_{[0, 200]}\!\left(\frac{A_i^{m \mid m}}{A_i^{m \mi
 
 ![Seurat WNN 跨模态近邻预测权重机制图解](assets/10-04-seurat-wnn-modality-weights-math.svg)
 
-### 2. Seurat v5.3.0 工程细节与 RNA+ATAC 第一 LSI 剔除陷阱
+### 2. Seurat v5.3.0 工程细节与 RNA+ATAC 深度相关 LSI 维度剔除陷阱
 
 ```r
 # CITE-seq (RNA + ADT)
@@ -57,17 +57,20 @@ obj <- FindMultiModalNeighbors(
 obj <- RunUMAP(obj, nn.name = "weighted.nn", reduction.name = "wnn.umap")
 obj <- FindClusters(obj, graph.name = "wsnn", algorithm = 3)
 
-# 10x Multiome (RNA + scATAC-seq): ATAC 务必从第 2 维 LSI 开始
+# 10x Multiome (RNA + scATAC-seq): 先用 DepthCor() 检查各 LSI 维与测序深度相关性，
+# 按 |r| > 0.5–0.7 动态剔除深度主轴（最常见为 LSI_1），切忌不看相关性而无脑硬写死跳过第 1 维
+DepthCor(multi)
+atac_dims <- 2:40  # 示例：仅当 DepthCor 确认 LSI_1 与测序深度高度相关（|r| > 0.5–0.7）时剔除第 1 维
 multi <- FindMultiModalNeighbors(
   object = multi,
   reduction.list = list("pca", "lsi"),
-  dims.list = list(1:50, 2:40),
+  dims.list = list(1:50, atac_dims),
   modality.weight.name = "RNA.weight"
 )
 ```
 
 > [!WARNING]
-> **Multiome 必踩陷阱**：在 scATAC-seq TF-IDF + SVD 降维（`RunSVD`）中，**第一主成分 `LSI_1` 几乎总是高度相关于每颗细胞的测序深度（总片段数）而非生物学染色质差异**。在传入 `FindMultiModalNeighbors` 时若误将 `dims.list` 设为 `1:40`，深度偏差会直接扭曲 ATAC 局部邻域及其 WNN 权重分配。
+> **Multiome 必踩陷阱**：在 scATAC-seq TF-IDF + SVD 降维（`RunSVD`）中，**常有某一主成分（最常见为 `LSI_1`）高度相关于每颗细胞的测序深度（总片段数）而非生物学染色质差异**。在传入 `FindMultiModalNeighbors` 前，务必先用 `DepthCor(obj)` 检查各 `LSI` 维与测序深度的相关系数，**按 $|r| > 0.5\text{–}0.7$ 动态剔除深度主轴**（而非不经检验直接纳入 `1:40`，也不要无脑硬写死跳过第 1 维），否则深度偏差会直接扭曲 ATAC 局部邻域及其 WNN 权重分配。
 
 ---
 
@@ -98,7 +101,7 @@ scvi.model.TOTALVI.setup_anndata(
 vae = scvi.model.TOTALVI(adata)
 vae.train()
 adata.obsm["X_totalVI"] = vae.get_latent_representation()
-_, protein_fg_prob = vae.get_protein_foreground_probability(return_mean=True)
+protein_fg_prob = vae.get_protein_foreground_probability(return_mean=True)
 ```
 
 ### 2. `MultiVI`：兼容“同细胞双测 + 单模态独立样本”的混合对齐
@@ -147,7 +150,7 @@ glue = scglue.models.fit_SCGLUE({"rna": rna, "atac": atac}, guidance)
 
 在 `10x Cell Ranger ATAC / ARC` 产出的 `fragments.tsv.gz` 中，**每一行代表一条经过 PCR 去重后的唯一染色质切出片段**（列 1–4 为 `chrom, start, end, barcode`），第 5 列是该唯一片段支持的原始 PCR 重复读对数（`readSupport`）。
 - 切勿用 `readSupport` 直接当作片段可及性加权定量，否则会直接引入 PCR 扩增偏倚；
-- 区分“片段区间重叠（Fragment overlap）”与“Tn5 转座酶切口双端计数（Insertion sites：`start + 4 bp` 与 `end - 5 bp`）”。单碱基足迹分析（Footprinting）和紧密峰定量依赖精确 Tn5 切口，而粗略的片段全长重叠会把数百 bp 的长片段铺满相邻区域。
+- 区分“片段区间重叠（Fragment overlap）”与“Tn5 转座酶切口双端计数（Insertion sites）”，并严防**二次偏移**：从**原始未校正的 BAM/BED 比对片段**提取 Tn5 切口时，需按转座酶 9 bp 错位做 `+4 bp / -5 bp` 偏移；而 **10x Cell Ranger ATAC / ARC 输出的 `fragments.tsv.gz` 本身已经完成了 `+4 bp / -5 bp` 的 Tn5 偏移校正**，直接输入 `Signac / ArchR` 做峰定量或单碱基足迹分析（Footprinting）时**切勿二次偏移**。此外，紧密峰定量与足迹分析依赖片段双端的精确切口坐标，而粗略的片段全长重叠会把数百 bp 的长片段铺满相邻区域。
 
 ### 2. 单细胞 ATAC 极度稀疏下的假相关性（Metacell 聚合必要性与伪重复警告）
 
@@ -165,7 +168,7 @@ glue = scglue.models.fit_SCGLUE({"rna": rna, "atac": atac}, guidance)
 
 ## 五、实战排查清单（Multi-omics Audit Checklist）
 
-- [ ] **WNN / Multiome 降维**：验证 `scATAC-seq` 是否从 `LSI 2:N` 起步（剔除了深度相关的 `LSI 1`）；核对逐细胞 `RNA.weight / ATAC.weight` 分布是否符合已知生物学边界（例如红系/髓系/淋巴系标志性分离）。
+- [ ] **WNN / Multiome 降维**：已用 `DepthCor(obj)` 检查 `scATAC-seq` 各 `LSI` 维与测序深度的相关性，并按 $|r| > 0.5\text{–}0.7$ 动态剔除深度主轴（最常见为 `LSI_1`，避免不看相关性而无脑硬写死跳过第 1 维）；核对逐细胞 `RNA.weight / ATAC.weight` 分布是否符合已知生物学边界（例如红系/髓系/淋巴系标志性分离）。
 - [ ] **CITE-seq ADT 背景剥离**：检查 `isotype` 阴性对照抗体表达基线及 `totalVI` 前景概率分布，确认高丰度标签（如 `CD45`）未因液滴环境游离抗体被整体判为阳性。
 - [ ] **无配对跨模态融合 (`GLUE / MultiVI`)**：先验检查基因与峰的特征匹配率（`check_graph` 连通度），确认跨模态混淆矩阵（如用配对数据集隐藏一侧模态评估细胞类型迁移准确率）达标后再推论单模态。
 - [ ] **Peak2Gene 防泄漏底线**：核查软件主版本（如 `Signac` 版本锁定），统计显著 Peak-Gene 对中位于目标或相邻基因启动子区（`TSS ± 2 kb`）的比例，并将距离、相关性阈值与 GC/可及性匹配背景置换一并公开。

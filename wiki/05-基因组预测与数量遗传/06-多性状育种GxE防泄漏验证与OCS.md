@@ -122,21 +122,32 @@ $$
 ## 5. 实战工作流模板：`sommer` 双性状 `G×E`、LR 法验证诊断与 `OCS` 优化骨架
 
 ```r
-# --- 模块 A：双性状 / 多环境 GBLUP (sommer) 与 LR 法 (Legarra-Reverter) 验证 ---
+# --- 模块 A：双性状 vs 多环境 G×E / 反应规范 GBLUP (sommer) 与 LR 法 (Legarra-Reverter) 验证 ---
 library(sommer)
 
-# 1. 双性状混合模型（sommer >= 4.5 mmes 接口）：先 stackTraits 生成长表，再通过 trait 交互配随机/残差结构
-#    若仍使用较老 sommer::mmer(cbind(trait1, trait2) ~ ..., vsr(...)) 请对照对应版本手册！
-dat_long <- stackTraits(dat_pheno, traits = c("trait1", "trait2")) # 含 value, trait, hys, animal, record 列
 Ginv <- solve(G_pd); dimnames(Ginv) <- dimnames(G_pd); attr(Ginv, "inverse") <- TRUE
 
+# 1a. 双性状混合模型（sommer >= 4.5 mmes 接口）：先 stackTraits 生成长表，再通过 trait 交互配随机/残差结构
+#     若仍使用较老 sommer::mmer(cbind(trait1, trait2) ~ ..., vsr(...)) 请对照对应版本手册！
+dat_long <- stackTraits(dat_pheno, traits = c("trait1", "trait2")) # 含 value, trait, hys, animal, record 列
 fit_bivar <- mmes(
   fixed  = value ~ trait * hys,                             # 各性状独立估计场年季基线
   random = ~ vsm(usm(trait), ism(animal), Gu = Ginv),       # usm(trait) 估计全 2x2 遗传协方差阵 Sigma_A
   rcov   = ~ vsm(usm(trait), ism(record)),                  # 同记录两性状之间的残差协方差阵 Sigma_E
   data   = dat_long
 )
-cov_est <- covmatrix_mmes(fit_bivar)                        # 提取遗传协方差阵、遗传相关 r_G 及其标准误！
+cov_bivar <- covmatrix_mmes(fit_bivar, term = 1)            # term=1 指定提取第 1 个随机项的遗传协方差阵 Sigma_A（据此算 r_G，配合 vpredict 求标准误）
+
+# 1b. 多环境 G×E 模型（显式包含环境 env；与双性状不同，跨环境残差常按环境设异方差 dsm(env)）
+fit_gxe <- mmes(
+  fixed  = yield ~ env + hys,                               # 各环境与场年季固定效应基线
+  random = ~ vsm(usm(env), ism(animal), Gu = Ginv),         # 离散环境非结构化 G×E：估计跨环境遗传协方差阵与 r_G(e, e')
+  rcov   = ~ vsm(dsm(env), ism(units)),                     # 允许不同环境拥有独立残差方差
+  data   = dat_env                                          # 含 yield, env(因子), hys, animal 列
+)
+cov_gxe <- covmatrix_mmes(fit_gxe, term = 1)
+# 若环境为连续梯度 env_grad（中心化，对应第 2 节反应规范 g_i(e) = a_{0i} + a_{1i}e），
+# 可将随机项替换为随机回归反应规范：random = ~ vsm(usm(leg(env_grad, 1)), ism(animal), Gu = Ginv)
 
 # 2. LR 法校验框架（比较仅用局部早期的 u_partial vs 包含后续全部记录的 u_whole，锁定验证群 val_ids）：
 check_LR <- function(u_partial, u_whole, val_ids) {
@@ -186,7 +197,7 @@ solve_ocs <- function(ebv, K_pd, is_male, penalty_lambda = 5.0, max_contrib = 0.
 
 ---
 
-## 5. 配套关键词与参考文献
+## 6. 配套关键词与参考文献
 
 ### 本篇关联关键词卡片
 * **多性状与育种决策（本篇新增）**：[多性状育种与选择指数](../关键词库/基因组预测与数量遗传/多性状育种与选择指数.md) · [G×E 反应规范与杂种优势](../关键词库/基因组预测与数量遗传/GxE反应规范与杂种优势.md) · [GS 防泄漏验证与 OCS 配种优化](../关键词库/基因组预测与数量遗传/GS防泄漏验证与OCS配种优化.md)

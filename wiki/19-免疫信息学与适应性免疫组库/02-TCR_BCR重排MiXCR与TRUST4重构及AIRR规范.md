@@ -51,8 +51,8 @@ updated: "2026-12-20"
 ## 四、数学公式：克隆性指数与等深度稀释（`Rarefaction`）定标
 
 给定已清除非生产性重排（仅留 `productive == TRUE`）且经 `UMI` 去重后含 $N$ 个独立克隆型、各克隆分子占比为 $p_i = n_i / \sum_{k=1}^N n_k$ 的免疫组库样本，**香农多样性熵** 与 **克隆集中度 (`Clonality`)** 严格定义如下：
-$$H = -\sum_{i=1}^{N} p_i \ln(p_i), \qquad \text{Clonality} = 1 - \frac{H}{\ln(N)}$$
-当千万细胞均等分散时 $H \to \ln(N)$，故 $\text{Clonality} \to 0$；一旦某单一抗原驱动克隆霸占全池 $95\%$ 拷贝，熵 $H$ 趋向极小而 $\text{Clonality} \to 1$。注意 $N$（总观察独特克隆种类数）强烈依赖抽样总深度 $M$ ——跨样品对比丰富度之前务必将所有样本按共同最小阈值 $M_{\min}$（如均抽样至 `10,000` 个有效 `UMI` 免疫分子）无放回重抽样拉平，防止把测得深错当免疫多样性高！
+$$H = -\sum_{i=1}^{N} p_i \ln(p_i), \qquad \text{Clonality} = 1 - \frac{H}{\ln(N)} \quad (N > 1)$$
+需注意该公式仅定义于 $N > 1$（当样本呈极端单克隆 $N = 1$ 时按定义直接记为 $\text{Clonality} = 1.0$，避免除以 $\ln(1) = 0$）。当千万细胞均等分散时 $H \to \ln(N)$，故 $\text{Clonality} \to 0$；一旦某单一抗原驱动克隆霸占全池 $95\%$ 拷贝，熵 $H$ 趋向极小而 $\text{Clonality} \to 1$。注意 $N$（总观察独特克隆种类数）强烈依赖抽样总深度 $M$ ——跨样品对比丰富度之前务必将所有样本按共同最小阈值 $M_{\min}$（如均抽样至 `10,000` 个有效 `UMI` 免疫分子）无放回重抽样拉平，防止把测得深错当免疫多样性高！
 
 ---
 
@@ -80,11 +80,24 @@ import numpy as np
 
 # 3. 依据 AIRR rearrangement.tsv 清理 Non-productive 并计算 Clonality 指数
 df = pd.read_csv("sample_airr.tsv", sep="\t")
-prod = df[(df["productive"] == True) & (df["cdr3_aa"].notna())].copy()
-counts = prod.groupby("cdr3_aa")["duplicate_count"].sum().values
-p = counts / counts.sum()
-clonality = 1.0 - (-np.sum(p * np.log(p)) / np.log(len(p)))
-print(f"Productive clonotypes={len(p)}, Clonality={clonality:.4f}")
+# 兼容 AIRR 可选字段 cdr3_aa 与必填连接区字段 junction_aa（优先使用 cdr3_aa，缺失时回退 junction_aa）
+clone_col = "cdr3_aa" if ("cdr3_aa" in df.columns and df["cdr3_aa"].notna().any()) else "junction_aa"
+# 按 AIRR 规范，分子计数优先使用 UMI 折叠计数（umi_count / consensus_count）；无 UMI 时才回退 duplicate_count
+count_col = next((c for c in ("umi_count", "consensus_count", "duplicate_count") if c in df.columns), None)
+
+prod = df[(df["productive"] == True) & (df[clone_col].notna())].copy()
+counts = prod.groupby(clone_col)[count_col].sum().values if count_col else prod.groupby(clone_col).size().values
+counts = counts[counts > 0]
+p = counts / counts.sum() if counts.sum() > 0 else np.array([])
+
+if len(p) == 0:
+    clonality = np.nan
+elif len(p) == 1:
+    clonality = 1.0  # 极端单克隆 (N = 1) 按定义记为 1.0，避免除以 ln(1) = 0 产生 ZeroDivisionError / NaN
+else:
+    clonality = 1.0 - (-np.sum(p * np.log(p)) / np.log(len(p)))
+
+print(f"Clone={clone_col}, Count={count_col}, Productive clonotypes={len(p)}, Clonality={clonality:.4f}")
 ```
 
 ---

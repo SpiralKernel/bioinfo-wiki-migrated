@@ -55,6 +55,124 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 `DIA-NN` 输出 `MaxLFQ` 矩阵 + R `MSstats` 差异建模与 MNAR 左截断缺失边界核查
+
+```bash
+# DIA-NN 启用 --reanalyse (MBR) 与 --matrices 自动产出基于 MaxLFQ 延迟归一化的蛋白矩阵 report.pg_matrix.tsv
+diann \
+  --dir mzml_dia/ \
+  --fasta ref/uniprot_human_reviewed_cRAP.fasta \
+  --fasta-search --predictor --gen-spec-lib \
+  --qvalue 0.01 --reanalyse --matrices \
+  --mass-acc 15 --mass-acc-ms1 15 --window 10 \
+  --out results/report.tsv --threads 16
+```
+
+```r
+library(MSstats)
+library(data.table)
+
+# 1. 读取 DIA-NN 长表（report.tsv）与实验分组注释表（Run, Condition, BioReplicate）
+raw_diann <- fread("results/report.tsv")
+annot <- fread("metadata/msstats_annotation.csv")
+
+# 2. 转换为 MSstats 标准格式（在母离子与蛋白组双层强制 1% q-value）
+quant_input <- DIANNtoMSstatsFormat(
+  input = raw_diann,
+  annotation = annot,
+  global_qvalue_cutoff = 0.01,
+  qvalue_cutoff = 0.01,
+  pg_qvalue_cutoff = 0.01,
+  use_log_file = FALSE
+)
+
+# 3. 延迟中位数归一化 + Tukey 中位数打磨汇总（TMP）
+# MBimpute = TRUE 使用加速失效时间模型（AFT）按左截断 MNAR 处理缺失；
+# 若需评估插补对结果的影响，可同时对照 MBimpute = FALSE 的非插补结果！
+processed_imp <- dataProcess(
+  quant_input,
+  normalization = "equalizeMedians",
+  summaryMethod = "TMP",
+  censoredInt = "NA",
+  MBimpute = TRUE,
+  maxQuantileforCensored = 0.999,
+  use_log_file = FALSE
+)
+
+# 4. 构造对比矩阵并做显著性检验（示例：Treat vs Control）
+levels_cond <- levels(processed_imp$ProteinLevelData$GROUP)
+comparison <- matrix(c(-1, 1), nrow = 1, dimnames = list("Treat_vs_Ctrl", levels_cond))
+res <- groupComparison(contrast.matrix = comparison, data = processed_imp, use_log_file = FALSE)
+fwrite(res$ComparisonResult, "results/msstats_diff_proteins.tsv", sep = "\t")
+```
+
+### 4.2 Python 实战：MNAR 左截断缺失值插补边界诊断 & 多批次 `TMT` 公共桥接通道（`Bridge`）归一化
+
+```python
+import numpy as np
+import pandas as pd
+from scipy.stats import spearmanr
+
+def audit_mnar_and_impute_safe(log2_mat: pd.DataFrame, group_map: dict, min_group_valid: float = 0.5,
+                               downshift: float = 1.8, width: float = 0.3, seed: int = 42):
+    """
+    1) 检验缺失率与平均丰度的负相关性（确认是否符合 MNAR 检测限左截断机制）；
+    2) 仅对至少在一组内有效检出率 >= min_group_valid 的蛋白执行有界左尾抽样（MinProb），
+       防止对“全组全空”或“纯随机高丰度 MCAR 缺失”强行捏造假低值。
+    """
+    miss_rate = log2_mat.isna().mean(axis=1)
+    mean_int = log2_mat.mean(axis=1)
+    valid_both = miss_rate.gt(0) & mean_int.notna()
+    rho, pval = spearmanr(miss_rate[valid_both], mean_int[valid_both])
+
+    # 按分组过滤：至少有一个生物学分组满足 >= min_group_valid 检出率
+    keep_mask = pd.Series(False, index=log2_mat.index)
+    for grp in set(group_map.values()):
+        cols = [s for s, g in group_map.items() if g == grp and s in log2_mat.columns]
+        keep_mask |= (log2_mat[cols].notna().mean(axis=1) >= min_group_valid)
+
+    filt = log2_mat.loc[keep_mask].copy()
+    rng = np.random.default_rng(seed)
+    imputed = filt.copy()
+    for col in imputed.columns:
+        obs = imputed[col].dropna()
+        mu_shift = obs.mean() - downshift * obs.std()
+        sd_shift = obs.std() * width
+        na_idx = imputed[col].isna()
+        imputed.loc[na_idx, col] = rng.normal(mu_shift, sd_shift, size=na_idx.sum())
+
+    return {"mnar_spearman_rho": round(float(rho), 3), "mnar_p": float(pval), "kept_proteins": len(filt)}, imputed
+
+def tmt_bridge_normalize(raw_tmt_by_plex: dict, bridge_col: str = "TMT126_Bridge") -> pd.DataFrame:
+    """多套 TMT 队列基于各自套内公共 Bridge 通道完成跨批次比率锚定与列中位数对齐。"""
+    norm_frames = []
+    for plex_id, df in raw_tmt_by_plex.items():
+        log2_df = np.log2(df.replace(0, np.nan))
+        # 步骤 A：套内样本总强度中位数对齐（校正单通道上样微差）
+        col_meds = log2_df.median(axis=0)
+        log2_df = log2_df.sub(col_meds - col_meds.median(), axis=1)
+        # 步骤 B：减去本套 Bridge 公共混池通道，转化为跨套可比的相对对数比值
+        rel_df = log2_df.sub(log2_df[bridge_col], axis=0).drop(columns=[bridge_col])
+        rel_df.columns = [f"{plex_id}_{c}" for c in rel_df.columns]
+        norm_frames.append(rel_df)
+    return pd.concat(norm_frames, axis=1, join="inner")
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| `TMT` 差异蛋白显著性很高（`FDR < 0.001`），但几乎所有 `|log2FC|` 都被压在 `0.2–0.5` 之间 | 常规 `TMT MS2` 宽隔离窗导致共分离干扰肽段引起严重比率压缩（Ratio Compression） | 核查质谱采集方法是否为 `MS2` 定量；若已测完数据切勿死守 `|log2FC| ≥ 1` 盲切，需结合阳性对照或靶向 `PRM` 验证真实倍数；新队列优先切 `SPS-MS3` 或 `FAIMS-MS2` |
+| 多套 `TMT` 拼接后 `PCA` 样本严格按套号（Plex 1/2/3）分群，生物学差异完全被淹没 | 各套之间未布设或未正确扣除公共 `Bridge` 混池通道，直接拼合了原始报告离子强度 | 用 `tmt_bridge_normalize` 先按每套 `Bridge` 通道做比率锚定，再检查残余批次效应（仅在实验设计与批次非共线时辅以 `limma::removeBatchEffect`） |
+| 无标记 `LFQ` 差异分析里冒出一批原本某组全缺失、插补后却算出极端显著 `FC` 的伪差异蛋白 | 对 `MCAR` 高丰度随机缺失错误套用了极低左尾 `MinProb` 插补，或未在 `MSstats` 对照无插补敏感性 | 运行 `audit_mnar_and_impute_safe` 检查缺失率与丰度的负相关（`rho < -0.5` 才支持左截断假设），并对高缺失蛋白要求至少在单组检出率 `≥ 50%–70%` |
+| 开启 `MBR` 后原本预期不存在的外源敲除蛋白或空白组竟出现稳定定量值 | 跨运行匹配（`MBR`）缺少严格 `Transfer FDR` 校验，从噪声基线硬积分挖回假峰 | 在 `FragPipe / IonQuant` 中强制设置 `MBR FDR ≤ 0.01`，在 `DIA-NN` 中避免把基质差异悬殊的样本（如血清与组织裂解液）强行放在同一批次开启 `--reanalyse` |
+
+---
+
 ## 关联关键词卡
 
 * [无标记定量MaxLFQ与延迟归一化原理](../关键词库/质谱蛋白与代谢组/无标记定量MaxLFQ与延迟归一化原理.md)

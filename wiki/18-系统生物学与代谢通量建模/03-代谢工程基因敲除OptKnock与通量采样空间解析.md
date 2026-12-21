@@ -49,6 +49,98 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：合成致死筛选、生产包络曲线与通量采样
+
+### 1. `single_gene_deletion` + `double_gene_deletion` 筛选合成致死基因对
+
+```python
+from cobra.io import load_model
+from cobra.flux_analysis import single_gene_deletion, double_gene_deletion
+
+model = load_model("textbook")
+wt_growth = model.slim_optimize(error_value=None)
+assert wt_growth > 0
+
+# 1) 单基因敲除：区分必需基因（< 5% WT）与存活基因（>= 50% WT）
+single_res = single_gene_deletion(model, processes=1)
+single_res["gene"] = single_res["ids"].apply(lambda s: next(iter(s)))
+
+viable_genes = single_res.loc[
+    single_res["status"].eq("optimal") & (single_res["growth"] >= 0.50 * wt_growth),
+    "gene",
+].tolist()
+print(f"WT growth={wt_growth:.4f} | Viable single-KO genes={len(viable_genes)}/{len(model.genes)}")
+
+# 2) 仅在“单敲存活”基因池内跑双基因敲除，精准捕捉合成致死对 (Synthetic Lethal Pairs)
+double_res = double_gene_deletion(model, gene_list1=viable_genes, processes=1)
+# 关键：double_gene_deletion 结果包含单元素自配对集合，必须过滤 len(ids) == 2
+pairs_only = double_res[double_res["ids"].apply(len) == 2].copy()
+
+# 双敲致死判据：求解可行但生长坍塌 (< 5% WT)，或因无法满足 ATPM 维持约束变为 infeasible
+sl_pairs = pairs_only[
+    (pairs_only["status"] != "optimal")
+    | (pairs_only["growth"].fillna(0.0) < 0.05 * wt_growth)
+]
+print(f"Synthetic lethal pairs found: {len(sl_pairs)}")
+print(sl_pairs[["ids", "growth", "status"]].head(10))
+```
+
+### 2. 生产包络曲线（`production_envelope`）评估生长–产物偶联权衡与 `OptGPSampler` 采样校验
+
+```python
+from cobra.flux_analysis import production_envelope
+from cobra.sampling import OptGPSampler
+
+biomass_id = "Biomass_Ecoli_core"
+product_id = "EX_etoh_e"  # 以厌氧乙醇分泌为例评估生长-产物偶联
+
+def eval_coupling(mdl, knockouts=()):
+    with mdl:
+        # 切换厌氧条件（注意 medium 必须重新赋值回模型）
+        med = mdl.medium
+        med["EX_o2_e"] = 0.0
+        mdl.medium = med
+        for rxn_id in knockouts:
+            mdl.reactions.get_by_id(rxn_id).knock_out()
+        env = production_envelope(
+            mdl,
+            reactions=[biomass_id],
+            objective=product_id,
+            carbon_sources="EX_glc__D_e",
+            points=15,
+        )
+    return env[[biomass_id, "flux_minimum", "flux_maximum", "carbon_yield_maximum"]]
+
+# 对比野生型 vs 敲除竞争副产物途径（乳酸脱氢酶 LDH_D + 磷酸转乙酰酶 PTAr）
+env_wt = eval_coupling(model)
+env_ko = eval_coupling(model, knockouts=("LDH_D", "PTAr"))
+print("=== WT anaerobic ethanol envelope (tail @ near-max growth) ===")
+print(env_wt.tail(4))
+print("=== KO(LDH_D, PTAr) growth-coupled envelope (关注最大生长处 flux_minimum > 0) ===")
+print(env_ko.tail(4))
+
+# 3) 无目标可行空间均匀采样（例如固定维持 >= 80% 生长率或在分化细胞中仅施加上下游实测交换边界）
+with model:
+    model.reactions.get_by_id(biomass_id).lower_bound = 0.80 * wt_growth
+    sampler = OptGPSampler(model, processes=1, thinning=100, seed=42)
+    samples = sampler.sample(500)  # 生产分析建议 >= 5000 样本并做多链收敛检验
+    assert (sampler.validate(samples) == "v").all(), "存在违反稳态或边界约束的非法采样点！"
+    print(samples[["PFK", "G6PDH2r", biomass_id]].describe())
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| `double_gene_deletion` 把单敲就致死的基因也混进“合成致死对” | 未剔除返回表中的单元素自配对（`len(ids) == 1`），且未预先把单敲必需基因排除在候选池外 | 仅将 `single_gene_deletion` 存活基因传入 `gene_list1`，并严格过滤 `ids.apply(len) == 2` |
+| 用 `dropna()` 清洗敲除结果后漏掉了真实致死突变体 | 当模型含非零 `ATPM` 下界时，致命敲除常表现为 `status == "infeasible"` 且 `growth = NaN` | 单独归类 `status != "optimal"` 的记录并确认是能量崩溃所致，切忌粗暴丢弃 `NaN` |
+| 敲除副产物基因后，目标产物理论最大值 `flux_maximum` 并未升高 | 基因敲除只能裁剪可行多面体，永远无法突破野生型的理论上限 | 评价 `OptKnock` 生长偶联的黄金指标是最大生长率处产物的**最低保障通量 `flux_minimum > 0`**，而非上限提升 |
+| `Flux Sampling` 两次独立运行得到的均值差异明显 | `thinning` 步长过小或样本量不足（如仅几百点），马尔可夫链尚未充分混合 | 增大 `thinning`（`≥ 100–500`）与采样规模（`≥ 5,000`），校验 `sampler.validate(samples)` 全为 `"v"` 并对比双独立链分布 |
+
+---
+
 ## 关联关键词卡
 
 * [合成致死双基因敲除与缺口填补GapFilling](../关键词库/系统生物学与代谢建模/合成致死双基因敲除与缺口填补GapFilling.md)

@@ -70,6 +70,17 @@ tidk plot --tsv telo_out/sample_telo_telomeric_repeat_windows.tsv -o telo_peaks
 
 ---
 
+## 四、T2T 混合组装与单倍型分相常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`Switch Error < 0.1%` 但 `Hamming Error` 飙升至 `30%–50%`** | 单倍型组装在跨越大片纯合沙漠或着丝粒区时发生单次亲本身份大翻车，整条臂嵌合错挂 | 优先引入父母本 `yak` Trio 分相或检查 `Hi-C` 长距 `cis` 接触占比是否充足；结合 `Merqury` 亲本特异 $k$-mer 块图（blob plot）定位断点 |
+| **着丝粒 `HOR` 或近端着丝粒 `rDNA` 仍残留大量断裂与气泡** | `ONT Ultra-Long`（`≥ 100 kb`）有效覆盖深度不足（通常需 `≥ 20–30×`），无法一口跨越巨型串联重复 | 统计 `ONT ≥ 100 kb` 读段实际覆盖度；不足时补测超长读长，并在 `Verkko` / `hifiasm --ul` 中复查原始组装图 `.gfa` 局部打结位置 |
+| **`tidk` 仅在染色体一端检出端粒基序，另一端空白** | 末端亚端粒高度重复导致组装提前截断，或物种真实端粒基序与默认 `TTAGGG` 不一致 | 先用 `tidk explore` 无假设探测物种真实端粒基序；若确实缺失端粒，可用 `ONT UL` 局部补洞工具（如 `TGS-GapCloser` / `quarTeT`）定向延伸核验 |
+| **`hifiasm --h1/--h2` 运行后两条单倍型长度失衡或杂合区塌陷** | `Hi-C` 文库近距自连污染过高、或基因组高度近交导致局部杂合度过低触发强制去冗余误判 | 审视 `Hi-C` 有效长距 `cis` 比例；近交/纯合材料需调低或关闭过度去重参数（如谨慎核查 `-l` 等级）并用 `Merqury` 核验双单倍型完整性 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：
@@ -78,5 +89,5 @@ tidk plot --tsv telo_out/sample_telo_telomeric_repeat_windows.tsv -o telo_peaks
   * [端粒基序检测 tidk 与无间隙 CHM13 指标](../关键词库/T2T与泛基因组/端粒基序检测tidk与无间隙CHM13指标.md)
 * **核心文献**：
   1. **Rautiainen M, Nurk S, Walenz BP, et al. (2023).** *Telomere-to-telomere assembly of diploid chromosomes with Verkko.* Nature Biotechnology 41:1474–1482.
-  2. **Cheng H, Jarvis ED, Fedrigo O, et al. (2024).** *Haplotype-resolved assembly of diploid genomes without parental data / hifiasm ultra-long extensions.* Nature Methods 21:967–970.
+  2. **Cheng H, Asri M, Lucas J, Koren S, Li H (2024).** *Scalable telomere-to-telomere assembly for diploid and polyploid genomes with double graph.* Nature Methods 21:967–970.
   3. **Nurk S, Koren S, Rhie A, et al. (2022).** *The complete sequence of a human genome (T2T-CHM13).* Science 376:44–53.

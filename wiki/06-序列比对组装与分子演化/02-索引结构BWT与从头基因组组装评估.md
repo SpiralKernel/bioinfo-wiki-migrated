@@ -115,7 +115,8 @@ merqury.sh hifi.meryl hap1.ctg.fa hap2.ctg.fa merqury_out
 * **前序衔接**：[三代单分子长读长测序原理：PacBio HiFi 与 Nanopore](../01-测序技术与基因组变异/02-三代单分子长读长测序原理.md) · [HiFi 与 CCS 同分子共识](../关键词库/测序原理/HiFi与CCS同分子共识.md)
 
 ### 参考文献
-1. **Burrows M, Wheeler DJ (1994)** & **Ferragina P, Manzini G (2000).** *BWT & Opportunistic data structures (FM-index).* FOCS 2000.
-2. **Cheng H, Concepcion GT, Feng X, Zhang H, Li H (2021).** *Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm.* Nature Methods 18:170–175. DOI: [10.1038/s41592-020-01056-5](https://doi.org/10.1038/s41592-020-01056-5)
-3. **Rhie A, Walenz BP, Koren S, Phillippy AM (2020).** *Merqury: reference-free quality, completeness, and phasing assessment for genome assemblies.* Genome Biology 21:245. DOI: [10.1186/s13059-020-02134-9](https://doi.org/10.1186/s13059-020-02134-9)
-4. **Manni M, Berkeley MR, Seppey M, et al. (2021).** *BUSCO update: novel and streamlined workflows along with broader and deeper phylogenetic coverage.* Mol Biol Evol 38(10):4647–4654.
+1. **Burrows M, Wheeler DJ (1994).** *A block-sorting lossless data compression algorithm.* DEC Systems Research Center Technical Report 124.
+2. **Ferragina P, Manzini G (2000).** *Opportunistic data structures with applications.* IEEE FOCS 2000.
+3. **Cheng H, Concepcion GT, Feng X, Zhang H, Li H (2021).** *Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm.* Nature Methods 18:170–175. DOI: [10.1038/s41592-020-01056-5](https://doi.org/10.1038/s41592-020-01056-5)
+4. **Rhie A, Walenz BP, Koren S, Phillippy AM (2020).** *Merqury: reference-free quality, completeness, and phasing assessment for genome assemblies.* Genome Biology 21:245. DOI: [10.1186/s13059-020-02134-9](https://doi.org/10.1186/s13059-020-02134-9)
+5. **Manni M, Berkeley MR, Seppey M, et al. (2021).** *BUSCO update: novel and streamlined workflows along with broader and deeper phylogenetic coverage.* Mol Biol Evol 38(10):4647–4654.

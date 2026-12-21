@@ -57,6 +57,104 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 `ARTIC` 扩增子端到端流：`minimap2 / bwa mem` + `ivar trim` + `ivar consensus` + 引物错配掩蔽
+
+```bash
+# 1. 短读长比对到参考基因组并排序建索引（扩增子数据严禁 MarkDuplicates 去重！）
+minimap2 -ax sr -t 8 ref/MN908947.3.fa clean_R1.fastq.gz clean_R2.fastq.gz | \
+  samtools view -b -F 4 - | \
+  samtools sort -@ 4 -o sample.sorted.bam
+# 等价 BWA-MEM 用法：bwa mem -t 8 ref/MN908947.3.fa clean_R1.fastq.gz clean_R2.fastq.gz | samtools view -b -F 4 - | samtools sort -o sample.sorted.bam
+samtools index sample.sorted.bam
+
+# 2. ivar trim 软裁剪 ARTIC 引物区间（防止合成旧引物把真实病毒突变洗白回参考碱基）
+# -e : 保留未命中引物坐标的读段（部分扩增子建库需视文库模式慎选，纯 PCR 末端建库常去掉 -e）
+ivar trim \
+  -i sample.sorted.bam \
+  -b primers/ARTIC_V5.3.2_primers.bed \
+  -p sample.trimmed \
+  -q 20 -m 30 -s 4 -e
+
+samtools sort -@ 4 -o sample.trimmed.sorted.bam sample.trimmed.bam
+samtools index sample.trimmed.sorted.bam
+
+# 3. 检出变异并用 ivar getmasked 排查“落在引物结合区的新发突变”（必要时剔除受污染扩增子读段）
+samtools mpileup -aa -A -d 0 -B -Q 0 --reference ref/MN908947.3.fa sample.trimmed.sorted.bam | \
+  ivar variants -p sample.variants -q 20 -t 0.03 -m 10 -r ref/MN908947.3.fa
+
+ivar getmasked \
+  -i sample.variants.tsv \
+  -b primers/ARTIC_V5.3.2_primers.bed \
+  -f primers/ARTIC_V5.3.2_pair_info.tsv \
+  -p sample.masked_primers
+
+# 4. 生成共识基因组（-m 10 最低 10x 掩蔽为 N；常规临床监测常用 -t 0.75，部分宽松流水线用 -t 0.6）
+samtools mpileup -aa -A -d 0 -Q 0 sample.trimmed.sorted.bam | \
+  ivar consensus -p sample.consensus -q 20 -t 0.75 -m 10 -n N
+
+# 5. 导出逐碱基覆盖深度表，供下游定位脱落（Dropout）扩增子
+samtools depth -aa sample.trimmed.sorted.bam > sample.depth.tsv
+```
+
+### 4.2 Python 实战：逐扩增子脱落（Dropout）监控、共识覆盖率检查与阴性对照（`NTC`）污染判定
+
+```python
+import numpy as np
+import pandas as pd
+
+def audit_amplicon_qc(depth_tsv: str, primer_bed: str, consensus_fa: str,
+                      ntc_depth_tsv: str | None = None, min_depth: int = 10):
+    """核查共识序列 Non-N 覆盖度、逐扩增子中位深度（抓 Dropout）及 NTC 气溶胶污染水平。"""
+    depth = pd.read_csv(depth_tsv, sep="\t", names=["chrom", "pos", "dp"])
+    bed = pd.read_csv(primer_bed, sep="\t", header=None, usecols=[0, 1, 2, 3],
+                      names=["chrom", "start", "end", "name"])
+    # 按扩增子编号聚合左右引物，估算每个扩增子的内部插入区间
+    bed["amp_id"] = bed["name"].str.replace(r"_(LEFT|RIGHT).*$", "", regex=True)
+    amps = bed.groupby("amp_id").agg(amp_start=("end", "min"), amp_end=("start", "max")).reset_index()
+
+    dp_arr = depth["dp"].to_numpy()
+    amp_stats = []
+    for row in amps.itertuples(index=False):
+        seg = dp_arr[max(row.amp_start, 0): max(row.amp_end, 1)]
+        med_dp = float(np.median(seg)) if len(seg) > 0 else 0.0
+        amp_stats.append((row.amp_id, row.amp_start, row.amp_end, med_dp, med_dp < min_depth))
+    amp_df = pd.DataFrame(amp_stats, columns=["amp_id", "start", "end", "median_dp", "is_dropout"])
+
+    # 统计共识序列有效非 N 比例（GISAID 通常要求 >= 90%–95%）
+    seq = "".join(line.strip().upper() for line in open(consensus_fa) if not line.startswith(">"))
+    non_n_pct = round((len(seq) - seq.count("N")) / max(len(seq), 1) * 100.0, 2)
+
+    ntc_cov10_pct = None
+    if ntc_depth_tsv is not None:
+        ntc = pd.read_csv(ntc_depth_tsv, sep="\t", names=["chrom", "pos", "dp"])
+        ntc_cov10_pct = round(float((ntc["dp"] >= min_depth).mean() * 100.0), 2)
+
+    summary = {
+        "genome_non_N_pct": non_n_pct,
+        "median_genome_depth": float(np.median(dp_arr)),
+        "dropout_amplicon_count": int(amp_df["is_dropout"].sum()),
+        "dropout_amplicons": amp_df.loc[amp_df["is_dropout"], "amp_id"].tolist()[:10],
+        "ntc_ge10x_pct": ntc_cov10_pct,
+        "ntc_alert": (ntc_cov10_pct is not None and ntc_cov10_pct > 5.0),
+    }
+    return summary, amp_df
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| 已知主流谱系的经典特征突变在共识序列里离奇“返祖”变回参考碱基 | 忘记运行 `ivar trim`，或传入的引物 `.bed` 版本与实际建库试剂盒（如 `V3` vs `V4.1/V5.3.2`）不匹配导致引物区未切干净 | 核对湿实验引物批次并重新运行 `ivar trim`，在 `IGV` 中检查该坐标是否恰好落在邻近扩增子的 `20–30 bp` 引物末端内 |
+| 刺突蛋白等特定区间连续出现 `300–400 bp` 成片 `N`（单扩增子脱落） | 新变种突变落在该扩增子引物 `3'` 端引发 PCR 结合失效，或 `Pool 1 / Pool 2` 混池浓度失衡 | 运行 `audit_amplicon_qc` 定位具体脱落 `amp_id`；升级至最新 `ARTIC V5.3.2` 补强引物并在实验端单独增补该对引物浓度；生信端死守 `-m 10 -n N` 绝不强填参考碱基 |
+| 扩增子数据跑完去重后覆盖深度断崖暴跌 `95%+`，共识满屏 `N` | 误套了 WGS 的 `gatk MarkDuplicates` / `samtools markdup`——扩增子读段起止坐标天然完全一致，被错误当成 PCR 重复全删光 | 立即从扩增子流水线彻底移除一切基于坐标的去重步骤（`MarkDuplicates`），只保留 `ivar trim` 与碱基质量过滤 |
+| 同批次低载量样本（`Ct > 30`）突然出现与旁边高载量样本完全一致的罕见突变 | 40 轮多重 PCR 引发气溶胶交叉污染或建库条码跳跃（Index Hopping） | 第一时间核查同批阴性水对照 `NTC`（若 `ntc_ge10x_pct > 5%` 立即标红预警），将低载量异常样本隔离复测并加强 PCR 前后物理分区与 UDG 防污染处理 |
+
+---
+
 ## 关联关键词卡
 
 * [平铺扩增子ARTIC引物脱落与结合位点突变](../关键词库/病毒基因组与流行病/平铺扩增子ARTIC引物脱落与结合位点突变.md)

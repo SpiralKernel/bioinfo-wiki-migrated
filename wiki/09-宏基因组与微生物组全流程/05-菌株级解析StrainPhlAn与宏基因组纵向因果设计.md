@@ -51,7 +51,7 @@ updated: "2026-12-17"
 在药物干预前后、母婴第 `0/7/30/180` 天随访、或者 FMT 治疗随访队列中，每个受试者被连续采了多次样本（详参 [纵向队列混合效应 MaAsLin2 防伪重复设计](../关键词库/宏基因组/纵向队列混合效应MaAsLin2防伪重复设计.md)）：
 * **最大统计红线——伪重复（Pseudoreplication）**：假设队列仅有 **`10` 位患者（5 例应答 vs 5 例不应答）**，每人每周采 `8` 次共凑成 **`80` 份样本**。如果直接忽略个人归属、把 `80` 份样本混入普通独立检验（错误当成 `n=40 vs 40`），仅个体内部基线自相关就会人造出极低假 $P$ 值把偶然的个体专有菌放大成“群体通用显著标志物”！
 * **唯一正解——线性混合效应模型（`MaAsLin2` vs `LinDA`）**：
-  * 使用 **`MaAsLin2`**（Mallick et al., 2021）声明 `random_effects = c("Subject_ID")`（注意 `MaAsLin2` 的 `fixed_effects` 按变量向量形式拟合主效应；若需检验 **`Group * Timepoint`** 斜率交互项，可显式构造交互列输入 `MaAsLin2`，或直接采用支持标准 R 混合模型公式的 **`MicrobiomeStat::linda(..., formula = '~ Group * Timepoint + (1 | Subject_ID)')`**！）；
+  * 使用 **`MaAsLin2`**（Mallick et al., 2021）声明 `random_effects = c("SubjectID")`（注意 `MaAsLin2` 不直接支持 R 公式交互符 `Group:Timepoint`，若要检验不同组×时间相对基线变化，**应仅将单一组合因子 `Group_Time` 配合参考基线放入 `fixed_effects`**，切勿与 `Group`、`Timepoint` 同时塞入导致设计矩阵秩亏；若需显式检验 **`Group * Timepoint`** 交互斜率，则改用支持标准 R 混合模型公式的 **`lme4::lmer`** 或 **`MicrobiomeStat::linda(..., formula = '~ Group * Timepoint + Age + BMI + (1 | SubjectID)')`**！）；
   * **尺度和归一化匹配警告**：若上游已将矩阵自行做过 `CLR` 转换，传入 `MaAsLin2` 时必须把 **`normalization = "NONE", transform = "NONE"`**（并严查低流行度预过滤是否应在原相对丰度层面进行！）；若喂入绝对定量菌量 `QMP` 表也切忌开启 `TSS` 把总负荷重新除以掉！此外除随机截距外，小样本推断（自由度近似）、时间自相关或非线性趋势需依据具体随访设计另行建模。
   * **动态生态指标**：在 FMT 研究中计算相对于自身基线 `t=0` 或供体的 `Bray–Curtis / Aitchison` 轨迹，并结合 `inStrain` 测算供体菌株持续定植率（**统计时需预先剔除移植前基线已经存在的同源共享菌株及各时间点覆盖不足不可比较的菌株！**）。
 
@@ -86,29 +86,36 @@ inStrain compare -i sample_A.IS sample_B.IS -o cohort_strain_compare.IS -s all_r
 ```
 
 ```r
-# --- 模块 C：R 语言 MaAsLin2 与 LinDA 纵向混合效应（演示交互项 Time * Group 与尺度匹配） ---
+# --- 模块 C：R 语言 MaAsLin2 与 LinDA / lme4 纵向混合效应（满秩写法与尺度匹配） ---
 library(Maaslin2)
 library(MicrobiomeStat)
 
-# 1. LinDA 直接用标准 R 公式检验 Group * Timepoint 交互与 (1 | Subject_ID) 随机截距：
-#    (feature.dat: 行=物种、列=样本的原始相对或计数表)
-linda_res <- linda(
-  feature.dat = t(features_df), meta.dat = metadata_df,
-  formula = "~ Group * Timepoint + Age + BMI + (1 | Subject_ID)",
-  feature.dat.type = "proportion", prev.filter = 0.10
-)
-
-# 2. 若用 MaAsLin2（传入原相对丰度表时设 TSS+LOG；若输入预先算好的 CLR 矩阵必须设 NONE+NONE！）：
-metadata_df$Group_Time <- interaction(metadata_df$Group, metadata_df$Timepoint)
+# 方式 ①（MaAsLin2 满秩组合因子写法）：
+# MaAsLin2 不直接支持 R 公式交互符 Group:Timepoint，切勿将 Group、Timepoint 与 Group_Time 同时写入 fixed_effects（否则设计矩阵完全共线秩亏！）
+# 正确做法：仅传入单一组合因子 Group_Time 并显式指定参考基线（如 Control_T0），检验各组×时间相对基线的变化；
+# 传入原相对丰度表时设 TSS+LOG；若输入预先算好的 CLR 矩阵必须设 NONE+NONE！
+metadata_df$Group_Time <- interaction(metadata_df$Group, metadata_df$Timepoint, sep = "_")
 fit_long <- Maaslin2(
   input_data     = features_df,
   input_metadata = metadata_df,
   output         = "maaslin2_longitudinal_out",
-  fixed_effects  = c("Group", "Timepoint", "Group_Time", "Age", "BMI"),
-  random_effects = c("Subject_ID"),
+  fixed_effects  = c("Group_Time", "Age", "BMI"),
+  reference      = c("Group_Time,Control_T0"),
+  random_effects = c("SubjectID"),
   normalization  = "TSS", transform = "LOG",
   min_prevalence = 0.10, cores = 4
 )
+
+# 方式 ②（显式检验 Group * Timepoint 交互斜率）：
+# 对需要直接拆出主效应与 Group:Timepoint 交互项 P 值的场景，改用支持标准 R 公式的 LinDA（或对单个特征用 lme4::lmer）：
+#   (feature.dat: 行=物种、列=样本的原始相对或计数表)
+linda_res <- linda(
+  feature.dat = t(features_df), meta.dat = metadata_df,
+  formula = "~ Group * Timepoint + Age + BMI + (1 | SubjectID)",
+  feature.dat.type = "proportion", prev.filter = 0.10
+)
+# 若针对 CLR 变换后的单个目标菌属/通路做精细混合效应推断，亦可使用：
+# lme4::lmer(clr_abundance ~ Group * Timepoint + Age + BMI + (1 | SubjectID), data = metadata_df)
 ```
 
 ---

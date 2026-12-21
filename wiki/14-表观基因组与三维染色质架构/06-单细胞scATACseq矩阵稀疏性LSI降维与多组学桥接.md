@@ -54,6 +54,76 @@ updated: "2026-12-19"
 
 ---
 
+## 四、`scATAC-seq`（`SnapATAC2 + AMULET`）稀疏降维与基因活性实战工作流模板
+
+```bash
+# 1. AMULET 物理双胞体检测（基于二倍体同位点重叠片段 > 2 铁律，连同型双胞体也能精准擒获）
+# 参数依次为：<fragments.tsv.gz> <singlecell.csv> <常染色体列表> <重复/高拷贝屏蔽BED> <输出目录> <AMULET脚本目录>
+bash /opt/AMULET/AMULET.sh \
+  fragments.tsv.gz singlecell.csv \
+  /opt/AMULET/human_autosomes.txt \
+  /opt/AMULET/RestrictionRepeatLists/restrictionlist_repeats_segdups_rmsk_hg38.bed \
+  amulet_out/ /opt/AMULET
+# 产出 amulet_out/MultipletBarcodes_01.txt（q <= 0.01 双胞体条形码清单）
+```
+
+```python
+import numpy as np
+import snapatac2 as snap
+from scipy.stats import pearsonr
+
+# 2. 导入 10x fragments（10x 已含 +4/-5 偏移，勿重复偏移）并执行细胞质控 + 剔除 AMULET 双胞体
+data = snap.pp.import_fragments(
+    "fragments.tsv.gz", chrom_sizes=snap.genome.hg38,
+    file="scatac_sample.h5ad", sorted_by_barcode=False
+)
+snap.metrics.tsse(data, snap.genome.hg38)
+snap.pp.filter_cells(data, min_counts=3000, min_tsse=7, max_counts=100000)
+
+with open("amulet_out/MultipletBarcodes_01.txt") as fh:
+    amulet_doublets = {line.strip() for line in fh if line.strip()}
+keep_mask = ~data.obs_names.isin(amulet_doublets)
+data.subset(obs_indices=np.where(keep_mask)[0])
+
+# 3. 构建 500 bp 全基因组固定分箱矩阵 -> 高变特征选择 -> 拉普拉斯谱嵌入降维
+snap.pp.add_tile_matrix(data, bin_size=500)
+snap.pp.select_features(data, n_features=250000)
+snap.tl.spectral(data, n_comps=30)
+
+# 4. 强制核查各降维轴与测序深度 log10(n_fragment) 的相关性，剔除 |r| > 0.5 的技术深度维！
+emb = data.obsm["X_spectral"]
+log_depth = np.log10(data.obs["n_fragment"].to_numpy() + 1.0)
+keep_dims = []
+for k in range(emb.shape[1]):
+    r, _ = pearsonr(emb[:, k], log_depth)
+    if abs(r) <= 0.5:
+        keep_dims.append(k)
+    else:
+        print(f"剔除深度高度相关维度 comp_{k}: r = {r:.3f}")
+
+data.obsm["X_spectral_clean"] = emb[:, keep_dims]
+snap.pp.knn(data, use_rep="X_spectral_clean")
+snap.tl.leiden(data, resolution=0.8)
+snap.tl.umap(data, use_rep="X_spectral_clean")
+
+# 5. 计算 Gene Activity Score 矩阵，桥接 Marker 注释与独立 scRNA-seq 跨模态整合
+gene_mat = snap.pp.make_gene_matrix(data, gene_anno=snap.genome.hg38)
+gene_mat.write("scatac_gene_activity.h5ad")
+```
+
+---
+
+## 五、`scATAC-seq` 降维、双胞清洗与跨模态桥接常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`UMAP` 呈一条细长渐变带，分群几乎完全由总碎片深度主导** | 未核查并剔除与 `log10(nFrags)` 强相关的技术维度（常见于 `LSI_1` 达到 `|r| > 0.85`） | 在构图聚类前强制计算每一维与测序深度的 Pearson $r$，一律剔除 `|r| > 0.5–0.7` 的深度主轴后再跑 `KNN / UMAP` |
+| **稀有细胞亚群（`< 1%`）在聚类中完全失踪或被吞并进大群** | 沿用旧式流程先混群 bulk call peak 再建矩阵，稀有群特异峰被背景淹没未能进入特征集 | 改用 `SnapATAC2 / ArchR` 先基于 `500 bp` 全基因组固定分箱完成粗聚，再在各分群内部合并调用群特异峰（MACS3） |
+| **在肿瘤非整倍体或高倍体肝细胞样本中，`AMULET` 误杀大批正常单细胞** | 多倍体或局部拷贝数扩增区物理上天然存在 `> 2` 条染色体拷贝，触发 `AMULET` 超二片段报警 | 运行 `AMULET` 前在 `repeatfilter.bed` 中一并屏蔽已知体细胞扩增区，并与 `Scrublet` 模拟双胞分数双轨交叉校验 |
+| **仅凭 `Gene Activity Score` 给细胞定型后，与同组织 `scRNA-seq` 比例严重冲突** | 染色质预先开放（Priming）并不等同于 mRNA 同步转录，且远端增强子未计入简单基因体窗口 | 将 `Gene Activity` 仅作初始粗注释与跨模态桥接锚点，进一步结合 `chromVAR` TF 基序活性及 `GLUE / Seurat` 联合整合确认 |
+
+---
+
 ## 关联关键词卡
 
 * [scATACseq极度稀疏TF_IDF与LSI降维陷阱](../关键词库/表观与三维染色质/scATACseq极度稀疏TF_IDF与LSI降维陷阱.md)

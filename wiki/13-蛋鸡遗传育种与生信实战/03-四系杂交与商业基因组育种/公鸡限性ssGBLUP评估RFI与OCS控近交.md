@@ -46,7 +46,7 @@ updated: "2026-12-19"
 
 ---
 
-## 五、实战 R 代码：`OptiSel` 基于真实 `G` 矩阵控制 $\Delta F \le 0.5\%$ 最优配种贡献与 `LR` 交叉验证
+## 三、实战 R 代码：`OptiSel` 基于真实 `G` 矩阵控制 $\Delta F \le 0.5\%$ 最优配种贡献与 `LR` 交叉验证
 
 ```r
 # 1. R OptiSel：联立 ssGBLUP 综合选择指数与基因组亲缘矩阵 G 限制单代近交增量 <= 0.5%
@@ -61,15 +61,22 @@ con <- list(
 fit_ocs <- opticont("max.Index", cand, con)
 ```
 
+> **LR 验证准确度公式（Legarra & Reverter, 2018）**：$\hat{acc}_{LR} = \sqrt{\frac{\operatorname{cov}(\hat{u}_w, \hat{u}_p)}{(1+\bar{F}-2\bar{f})\hat{\sigma}_a^2}}$，其中 $\hat{u}_w$、$\hat{u}_p$ 分别为全表型与遮蔽后代表型下的育种值，$\hat{\sigma}_a^2$ 为目标性状加性遗传方差估计值，$1+\bar{F}-2\bar{f}$ 为验证群体亲缘矩阵对角线均值减去全矩阵均值的缩放系数。
+
 ```python
 # 2. Legarra-Reverter (LR) 验证法检验 ssGBLUP 对无表型幼龄公鸡预测真实收益（非简单 R^2！）
 import numpy as np
 
-def lr_validation(ebv_whole, ebv_partial, mean_kinship_diag_minus_mean):
-    """whole=含后代全表型评估; partial=遮蔽年轻公鸡后代/女儿表型后的早期 EBV"""
+def lr_validation(ebv_whole, ebv_partial, sigma_a2, mean_kinship_diag_minus_mean):
+    """
+    ebv_whole: 含后代全表型评估的育种值 (u_w)
+    ebv_partial: 遮蔽年轻公鸡后代/女儿表型后的早期育种值 (u_p)
+    sigma_a2: 加性遗传方差估计值 (sigma_a^2)
+    mean_kinship_diag_minus_mean: 验证群体亲缘缩放系数 (1 + F_bar - 2 * f_bar)
+    """
     bias = np.mean(ebv_partial) - np.mean(ebv_whole)
     slope = np.cov(ebv_whole, ebv_partial)[0, 1] / np.var(ebv_partial) # 理想无夸大扩散斜率 ~ 1.0
-    lr_acc = np.sqrt(np.cov(ebv_whole, ebv_partial)[0, 1] / mean_kinship_diag_minus_mean)
+    lr_acc = np.sqrt(np.cov(ebv_whole, ebv_partial)[0, 1] / (sigma_a2 * mean_kinship_diag_minus_mean))
     return dict(bias=round(bias, 4), dispersion_slope=round(slope, 3), lr_accuracy=round(lr_acc, 3))
 ```
 

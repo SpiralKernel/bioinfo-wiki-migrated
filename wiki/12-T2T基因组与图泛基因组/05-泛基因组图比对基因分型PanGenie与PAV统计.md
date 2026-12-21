@@ -53,9 +53,10 @@ PanGenie -i sample_illumina_reads.fastq \
 
 ### 1. Heaps 定律生长模型（Tettelin 等, 2008）与开放/闭合判定
 
-新增基因组带来的新基因发现率按幂律函数规律衰减：$\Delta n \propto N^{-\alpha}$（等效总泛基因规模随基因组数近似满足 $P(N) \approx \kappa N^{\gamma}$）：
-- **开放泛基因组（Open Pangenome, 常见于水稻、玉米、大豆、人类及多栖息地细菌）**：递增指数 $\gamma > 0$（$\alpha \le 1$），哪怕纳入上百个材料新基因与独特结构变异仍保持持续增长不饱和；
-- **闭合泛基因组（Closed Pangenome）**：$\gamma \to 0$（$\alpha > 1$），测定少数代表材料后整个种群基因库迅速趋于平稳饱和（实际采样不足或高度单克隆物种）。
+新增基因组带来的新基因发现率按幂律函数规律衰减：$\Delta n \propto N^{-\alpha}$（当 $\alpha < 1$ 时，积分后总泛基因规模随基因组数近似满足幂律增长 $P(N) \approx \kappa N^{\gamma}$，其中 $\gamma = 1 - \alpha$）：
+- **开放泛基因组（Open Pangenome, 常见于水稻、玉米、大豆、人类及多栖息地细菌）**：$\alpha < 1$（对应幂律增速 $\gamma = 1 - \alpha > 0$），总泛基因规模呈幂律持续递增不饱和，哪怕纳入上百个材料仍不断涌现新基因与独特结构变异；
+- **对数增长临界边界（$\alpha = 1, \gamma = 0$）**：恰处于开放与闭合的分界点，新增速率按调和级数（$\Delta n \propto N^{-1}$）衰减，总泛基因规模呈**对数增长**（$P(N) \propto \ln N$，数学上仍发散开放，但不属于 $\gamma > 0$ 的幂律增长）；
+- **闭合泛基因组（Closed Pangenome）**：$\alpha > 1$，级数收敛，测定少数代表材料后整个种群基因库迅速趋于平稳饱和（常见于生态位高度特化或高度单克隆物种）。
 *(注：画拟合曲线时务必展示全部随机抽样排列组合的上下分布包络带，防止特定选株顺序制造伪突变拐点。)*
 
 ### 2. 泛基因组领域最高发的低级灾变：**拿“从头注释工具漏标差异”当成生物学真 `PAV` 缺失！**
@@ -68,6 +69,64 @@ PanGenie -i sample_illumina_reads.fastq \
 > **合格 PAV 验证两步铁律（缺一不可）**：
 > 1. **必须用同源投射工具如 `Liftoff`（Shumate & Salzberg, *Bioinformatics*, 2021）或 `miniprot` 把所有非冗余泛基因序列重新反向映射到每一个个体组装基因组上**：只要在品种 B 的基因组 DNA 上能以 `>90%` 覆盖度和完整开放阅读框比对找回，它就只是“上游注释漏标”，绝对不是真缺失！
 > 2. **结合原始 Illumina / HiFi 测序深度交叉校验**：即使组装版因为装配缝隙丢失某段序列，如果在品种 B 原始未经组装的高精度测序读段中依然能满深度比中该基因编码外显子，则属于**组装不完整假缺失**而非真实遗传 `PAV`！
+
+---
+
+## 四、图比对（`vg giraffe / GraphAligner`）、组装变异与 `PAV` 去伪实战工作流模板
+
+```bash
+# 1. 短读长图比对（vg giraffe）+ 基于图覆盖度的变异分型（vg pack + vg call）及线性回投（vg surject）
+vg giraffe -Z pangenome.gbz \
+  -f sample_R1.fq.gz -f sample_R2.fq.gz \
+  -t 16 > sample.gam
+
+vg pack -x pangenome.gbz -g sample.gam -Q 5 -t 16 -o sample.pack
+vg call pangenome.gbz -k sample.pack -s SAMPLE_ID -t 16 > sample.graph.vcf
+
+# 若需兼容传统线性 BAM 下游流程，可按主参考路径无损投影回线性坐标
+vg surject -x pangenome.gbz -b -t 16 sample.gam \
+  | samtools sort -@ 8 -o sample.surjected.bam
+samtools index sample.surjected.bam
+
+# 2. 长读长穿图比对（GraphAligner）与分相组装级结构变异检出（SVIM-asm）
+GraphAligner -g pangenome.gfa -f sample_hifi.fastq.gz -a sample_hifi.gaf -x vg -t 16
+
+minimap2 -a -x asm5 --cs -r2k -t 16 ref.fa sample.hap1.fa | samtools sort -@ 8 -o hap1.bam
+minimap2 -a -x asm5 --cs -r2k -t 16 ref.fa sample.hap2.fa | samtools sort -@ 8 -o hap2.bam
+samtools index hap1.bam && samtools index hap2.bam
+svim-asm diploid svim_out/ hap1.bam hap2.bam ref.fa
+
+# 3. 合格 PAV 去伪双校验：Liftoff 反向同源投射 + mosdepth 原始读段外显子覆盖度核验
+liftoff -g pan_genes.gff3 -o target_lifted.gff3 -u target_unmapped.txt -p 16 target_asm.fa ref.fa
+mosdepth -t 8 -b pan_genes_cds.bed target_cov target_reads_to_ref.bam
+```
+
+```python
+import pandas as pd
+
+# 4. 合并 Liftoff 投射覆盖度与原始读段深度，构建防“注释漏标”伪缺失的 0/1 PAV 判定表
+# 假设 liftoff_cov.tsv 含 [gene_id, sample, lift_cov]，read_depth.tsv 含 [gene_id, sample, mean_depth, sample_median]
+lift = pd.read_csv("liftoff_cov.tsv", sep="\t")
+depth = pd.read_csv("read_depth.tsv", sep="\t")
+df = lift.merge(depth, on=["gene_id", "sample"], how="outer").fillna({"lift_cov": 0.0, "mean_depth": 0.0})
+
+# 双重去伪门控：只要基因组同源投射覆盖 >= 90%，或原始测序读段深度 >= 样本中位深度的 25%，即判为“存在 (1)”
+df["present"] = ((df["lift_cov"] >= 0.90) | (df["mean_depth"] >= 0.25 * df["sample_median"])).astype(int)
+pav_matrix = df.pivot(index="gene_id", columns="sample", values="present").fillna(0).astype(int)
+pav_matrix.to_csv("curated_pav_matrix.tsv", sep="\t")
+print(f"PAV 矩阵维度: {pav_matrix.shape}（Core 基因数={(pav_matrix.sum(axis=1) == pav_matrix.shape[1]).sum()}）")
+```
+
+---
+
+## 五、图比对、`PanGenie` 分型与 `PAV` 统计常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`PanGenie` 漏检某临床样本独有的新发大片段缺失/插入** | `PanGenie` 本质是对“已知分相图谱面板气泡”做 $k$-mer 分型，无法发现面板外的新发孤儿变异 | `PanGenie` 用于群体已知多态 SV 高精分型；新发罕见结构变异需结合长读长 `SVIM-asm / Sniffles2` 或局部从头组装补查 |
+| **直接合并各品种从头注释后报出数千个差异 `PAV` 缺失基因** | 不同材料基因预测软件（`BRAKER / Maker`）漏标或外显子边界切分不一致伪装成假缺失 | 强制执行 `Liftoff` 反向同源投射 + 原始测序读段 `mosdepth` 覆盖度双重复核，剔除注释漏标与组装缺口假阳性 |
+| **`vg giraffe` 运行极慢或生成的 `.gam` 文件占用数百 GB 磁盘** | 未配套预建 `.min / .dist` 索引导致现场重算，或全队列无压缩落盘原始 `GAM` | 优先使用 `Minigraph-Cactus --giraffe` 同步输出的完整 `.gbz / .dist / .min` 索引三件套，并通过管道直连 `vg pack` 减少大文件落盘 |
+| **Heaps 定律曲线出现剧烈锯齿或伪饱和拐点** | 仅按单一固定样本添加顺序（例如先加近缘系再加远缘野生种）拟合，引入强烈顺序偏倚 | 对样本排列顺序执行 `≥ 100` 次随机置换抽样，展示均值曲线与分位数包络带后再拟合幂律指数 $\alpha$ |
 
 ---
 

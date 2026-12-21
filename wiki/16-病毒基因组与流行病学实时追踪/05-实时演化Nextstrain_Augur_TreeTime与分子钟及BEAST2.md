@@ -51,6 +51,134 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 `IQ-TREE2` 构树 + `TreeTime` 时间信号校验 + `Nextstrain Augur` 完整实时演化骨架
+
+```bash
+# 1. 最大似然进化树构建（枝长为替换数 subs/site，无时间约束，供 Root-to-Tip 时间信号体检）
+iqtree2 -s results/aligned_qc_pass.fasta -m GTR+G -nt AUTO -bb 1000 --prefix results/ml_tree
+
+# 2. TreeTime 独立分子钟回归体检（自动检测离群时钟样本并输出斜率与 R²）
+treetime clock \
+  --tree results/ml_tree.treefile \
+  --dates metadata/samples.tsv \
+  --aln results/aligned_qc_pass.fasta \
+  --outdir results/treetime_clock
+
+# 3. Nextstrain Augur 核心实时追踪骨架（亚采样 -> 对齐 -> 构树 -> 时间校准 -> 地理迁移 -> Auspice 导出）
+augur filter \
+  --sequences data/sequences.fasta --metadata metadata/samples.tsv \
+  --group-by region year month --sequences-per-group 50 \
+  --min-length 27000 --output results/filtered.fasta
+
+augur align --sequences results/filtered.fasta --reference-sequence ref/reference.gb \
+  --output results/aligned.fasta --fill-gaps --nthreads 8
+
+augur tree --alignment results/aligned.fasta --output results/tree_raw.nwk --nthreads 8
+
+# --clock-filter-iqd 4 : 自动剔除残差超过 4 倍四分位距的错录日期/超速异常离群样本
+augur refine \
+  --tree results/tree_raw.nwk --alignment results/aligned.fasta --metadata metadata/samples.tsv \
+  --output-tree results/timetree.nwk --output-node-data results/branch_lengths.json \
+  --timetree --coalescent opt --date-confidence --clock-filter-iqd 4
+
+augur ancestral --tree results/timetree.nwk --alignment results/aligned.fasta \
+  --output-node-data results/nt_muts.json --inference joint
+
+augur traits --tree results/timetree.nwk --metadata metadata/samples.tsv \
+  --columns region division --confidence --output-node-data results/traits.json
+
+augur export v2 \
+  --tree results/timetree.nwk --metadata metadata/samples.tsv \
+  --node-data results/branch_lengths.json results/nt_muts.json results/traits.json \
+  --auspice-config config/auspice_config.json --output auspice/outbreak.json
+```
+
+### 4.2 Python 实战：复现 **Root-to-Tip 时间信号回归（TempEst 逻辑）**、离群排查与 SNP-时间窗假传播链初筛
+
+```python
+import numpy as np
+import pandas as pd
+from Bio import Phylo
+from scipy.stats import linregress, poisson
+
+def root_to_tip_temporal_audit(newick_path: str, meta_tsv: str, iqd_cutoff: float = 4.0):
+    """
+    复现 TempEst / TreeTime clock 核心逻辑：
+      - 计算无时间约束 ML 树根到每个叶节点的累计遗传距离；
+      - 与采样十进制年份（decimal_year）做线性回归，评估进化速率斜率、R² 与时间信号显著性；
+      - 以 4×IQR 残差门禁揪出错录采样日期或超速异常离群毒株。
+    """
+    tree = Phylo.read(newick_path, "newick")
+    meta = pd.read_csv(meta_tsv, sep="\t")
+    dt = pd.to_datetime(meta["date"], errors="coerce")
+    meta["decimal_year"] = dt.dt.year + (dt.dt.dayofyear - 1) / 365.25
+    date_map = dict(zip(meta["strain"], meta["decimal_year"]))
+
+    rows = []
+    for tip in tree.get_terminals():
+        if tip.name in date_map and np.isfinite(date_map[tip.name]):
+            rows.append((tip.name, date_map[tip.name], float(tree.distance(tree.root, tip))))
+    df = pd.DataFrame(rows, columns=["strain", "decimal_year", "rtt_divergence"])
+
+    fit = linregress(df["decimal_year"], df["rtt_divergence"])
+    df["pred_div"] = fit.slope * df["decimal_year"] + fit.intercept
+    df["residual"] = df["rtt_divergence"] - df["pred_div"]
+    med = df["residual"].median()
+    iqr = float(np.subtract(*np.percentile(df["residual"], [75, 25])))
+    df["is_clock_outlier"] = (df["residual"] - med).abs() > iqd_cutoff * max(iqr, 1e-9)
+
+    summary = {
+        "n_tips": len(df),
+        "clock_rate_subs_per_site_yr": round(float(fit.slope), 6),
+        "r_squared": round(float(fit.rvalue ** 2), 4),
+        "p_value": float(fit.pvalue),
+        "temporal_signal_ok": bool(fit.slope > 0 and fit.rvalue ** 2 >= 0.1 and fit.pvalue < 0.01),
+        "n_outliers": int(df["is_clock_outlier"].sum()),
+    }
+    return summary, df
+
+def screen_transmission_pair(snp_diff: int, delta_days: float,
+                             genome_len: int = 29903, sub_rate_yr: float = 9e-4,
+                             max_direct_snps: int = 2, max_serial_days: float = 14.0):
+    """
+    结合 SNP 距离阈值与采样时间窗快速排除假直接传播链：
+    若两者 SNP 差远超分子钟泊松上界（或时间差超合理代际窗），提示存在未采样中间宿主或独立输入。
+    （精细推断未采样病例与传播方向请将时间树输入 R 包 TransPhylo::inferTTree）
+    """
+    expected_snps = genome_len * sub_rate_yr * (abs(delta_days) / 365.25)
+    p_obs_or_more = float(poisson.sf(max(snp_diff - 1, 0), max(expected_snps, 1e-6)))
+    plausible_direct = (snp_diff <= max_direct_snps) and (abs(delta_days) <= max_serial_days)
+    return {
+        "expected_snps": round(expected_snps, 2),
+        "poisson_tail_p": round(p_obs_or_more, 4),
+        "plausible_direct_link": plausible_direct,
+    }
+```
+
+> **精细传播树补充（R `TransPhylo` 骨架）**：当需要显式估算未采样中间感染者概率与谁传给谁的方向后验时，可将 `TreeTime` 或 `BEAST 2` 产出的严格定标时间树输入 `TransPhylo`：
+> ```r
+> library(ape); library(TransPhylo)
+> phy <- read.tree("results/timetree.nwk")
+> ptree <- ptreeFromPhylo(phy, dateLastSample = 2026.50)
+> # w.shape / w.scale 参数化世代间隔 Gamma 分布（单位：年），dateT 为采样截止日期
+> res <- inferTTree(ptree, mcmcIterations = 50000, w.shape = 2.0, w.scale = 2.5 / 365, dateT = 2026.55)
+> ```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| Root-to-Tip 回归斜率为负或 $R^2 < 0.05$，时间树给出的 `tMRCA` 置信区间横跨数年 | 采样时间窗口过短（如仅跨越 1–2 周）、样本包含大量重组合并株或置根外群选择错误 | 在 `TempEst` 中开启 Best-fitting Root 复核，剔除重组体与时钟离群点；若真实时间信号仍不足，切勿强估自由速率，须在 `TreeTime --clock-rate` 或 `BEAST 2` 中使用强信息文献先验速率 |
+| `BEAST 2` 跑完 `BDSKY` 显示某周有效再生数 $R_e(t)$ 突然飙升，与实际流行病学病例数矛盾 | 该时段本地加强测序导致入库采样率骤增，而 `BDSKY` 模型把 `Sampling Proportion (ψ)` 设成了全程恒定常数 | 按监测政策节点为 `Sampling Proportion` 设置分段切换时间点，或在 `Tracer` 中联合对照非参数 `Skygrid` 轨迹与确诊病例曲线交叉验证 |
+| `BEAST 2` MCMC 运行结束后 `Tracer` 显示关键参数 `ESS < 100`、后验轨迹剧烈漂移不收敛 | 参数化过于复杂（如小样本硬套高维非参数模型）、初始链长不足或严格分子钟无法容纳极快演化的慢性感染株 | 延长 MCMC 步数（如 `10^8` 步并合理加大 Burn-in）、简化替变/时钟模型先验，确保全部核心参数 `ESS ≥ 200` 且至少两条独立 MCMC 链收敛至一致后验分布 |
+| `augur traits` 地理溯源几乎把所有外部输入都归因给了测序量最大的某个地区/国家 | 公共库存在极端地理采样偏倚，未在 `augur filter` 做时空均衡亚采样 | 必须在构树前按 `--group-by region year month` 严格执行亚采样平衡，并反复做多次随机亚采样敏感性试验确认祖先地理结论稳健 |
+
+---
+
 ## 关联关键词卡
 
 * [实时演化Nextstrain_Augur与TreeTime时间树](../关键词库/病毒基因组与流行病/实时演化Nextstrain_Augur与TreeTime时间树.md)

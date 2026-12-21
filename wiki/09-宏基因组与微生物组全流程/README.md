@@ -1,18 +1,18 @@
 ---
 title: "09. 宏基因组与微生物组全流程 · 专题导航"
 topic: "09-宏基因组与微生物组全流程"
-updated: "2026-12-17"
+updated: "2026-12-21"
 ---
 
 # 专题九：宏基因组与微生物组全流程
 
-本专题面向扩增子测序（`16S / ITS`）与全基因组鸟枪法宏基因组（`Shotgun Metagenomics`）工程实战，沿着“**扩增子单碱基降噪（`ASV / DADA2`）→ 鸟枪法去宿主与双路线物种定量（`Kraken2/Bracken` vs `MetaPhlAn4`）→ 无参考组装分箱与 `CheckM2 / dRep` 质量门控 → `HUMAnN3` 分层功能通路与 `ARGs` 耐药定位 → `StrainPhlAn4 / inStrain` 菌株传播与纵向混合模型 → `QMP / Spike-in` 绝对载量与低生物量 `RIDE` 质控闭环**”的完整分析链条，共分为 **6 篇核心长文**，配套 18 张关键词卡片与 18 张出版级 SVG 配图。
+本专题面向扩增子测序（`16S / ITS`）与全基因组鸟枪法宏基因组（`Shotgun Metagenomics`）工程实战，沿着“**扩增子单碱基降噪（`ASV / DADA2`）→ 鸟枪法去宿主与双路线物种定量（`Kraken2/Bracken` vs `MetaPhlAn4`）→ 无参考组装分箱与 `CheckM2 / dRep` 质量门控 → `HUMAnN3` 分层功能通路与 `ARGs` 耐药定位 → `StrainPhlAn4 / inStrain` 菌株传播与纵向混合模型 → `QMP / Spike-in` 绝对载量与低生物量 `RIDE` 质控闭环 → 病毒组噬菌体挖掘（`geNomad / VirSorter2 + CheckV + iPHoP`）**”的完整分析链条，共分为 **7 篇核心长文**，配套 18 张关键词卡片与 18 张出版级 SVG 配图。
 
 > **前序数学基座衔接**：关于微生物组数据在单纯形上的组成封闭效应（Compositional Closure）、`CLR` 中心化对数比、伪计数敏感度以及 `Bray–Curtis / Aitchison / PERMANOVA + betadisper` 统计边界，详见 [专题四第 05 篇 · 第 3 节](../04-转录组与多组学定量/05-表观基因组与蛋白代谢微生物组定量.md) 与 [微生物组组成封闭与 CLR 距离](../关键词库/转录组与多组学/微生物组组成封闭与CLR距离.md)；本专题聚焦上游原始测序算法、组装分箱、菌株微演化与实验定量校准全工程流。
 
 ---
 
-## 长文阅读主线（6 篇）
+## 长文阅读主线（7 篇）
 
 | 序号 | 篇目 | 核心解决的问题 | 状态 |
 |---:|---|---|---|
@@ -22,6 +22,7 @@ updated: "2026-12-17"
 | 04 | [功能谱定量 HUMAnN3、基因目录与耐药毒力挖掘](04-功能谱定量HUMAnN3基因目录与耐药毒力挖掘.md) | `HUMAnN3` 三级检索（`ChocoPhlAn + DIAMOND + MinPath`）与分层贡献、非冗余基因目录（`TPM / CPM`）、`RNA/DNA` 比值（`20×`）与 `CARD RGI` 潜在可移动性 | **已完成（3 张配图）** |
 | 05 | [菌株级解析 StrainPhlAn 与宏基因组纵向因果设计](05-菌株级解析StrainPhlAn与宏基因组纵向因果设计.md) | `StrainPhlAn4` 与 `inStrain`（`popANI > 99.999%` 示例 vs `conANI`、单样本 `pNpS_variants`）、`SpiecEasi / SparCC`、纵向混合效应 `MaAsLin2 / LinDA` | **已完成（3 张配图）** |
 | 06 | [微生物组实验设计：绝对定量内参、去污染与稳健整合](06-微生物组实验设计绝对定量内参去污染与稳健整合.md) | 流式 `QMP` 与 `Spike-in` 逆转相对假象（总菌降 `5×` 使 `40%→60%` 实为净跌 `-70%`）、`RIDE` 3 物理空白+UDI、`D6300 Mock`、`MMUPHin` 与 `PICRUSt2` 边界 | **已完成（3 张配图）** |
+| 07 | [病毒组噬菌体挖掘：`VirSorter2`、`CheckV` 与宿主预测](07-病毒组噬菌体挖掘VirSorter2_CheckV与宿主预测.md) | `geNomad / VirSorter2` 游离与前噬菌体识别、`CheckV` `MIUViG` 分级与 `DTR` 环化及宿主侧翼边界修剪、`95% ANI / 85% AF` 聚类 `vOTU` 与 `iPHoP` 多证据宿主预测 | **已完成** |
 
 ---
 

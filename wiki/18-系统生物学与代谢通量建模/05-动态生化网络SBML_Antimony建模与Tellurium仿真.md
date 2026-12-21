@@ -48,6 +48,78 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：`Tellurium + Antimony` 对比确定性 `ODE` 与 `Gillespie` 随机双稳态切换
+
+以下脚本用 `Antimony` 构建一个相互抑制的基因双稳态开关（Toggle Switch，稳态吸引子约为 `(A≈56, B≈4)` 与 `(A≈4, B≈56)` 分子/细胞），演示在低拷贝数尺度下 **确定性 `ODE` 锁死在单一吸引子**，而 **`Gillespie SSA` 捕捉到内在随机噪音驱动的自发双稳态翻转**：
+
+```python
+import numpy as np
+import tellurium as te
+
+# 1) 使用 Antimony 语法定义低拷贝数双稳态互抑网络
+# 关键：使用 Gillespie 随机模拟时，所有物种量与速率常数必须采用“离散分子拷贝数”尺度，而非摩尔浓度！
+antimony_model = """
+model toggle_switch
+  compartment cell = 1;
+  species A in cell, B in cell;
+
+  # 初始分子数（位于高 A / 低 B 吸引盆内）
+  A = 40;
+  B = 5;
+
+  # 相互抑制转录合成（Hill 系数 n = 2）与一级降解
+  J_prod_A: -> A; alpha1 / (1 + (B / K)^n);
+  J_deg_A:  A -> ; gamma1 * A;
+  J_prod_B: -> B; alpha2 / (1 + (A / K)^n);
+  J_deg_B:  B -> ; gamma2 * B;
+
+  alpha1 = 15.0; alpha2 = 15.0;
+  gamma1 = 0.25; gamma2 = 0.25;
+  K = 15.0; n = 2.0;
+end
+"""
+
+rr = te.loada(antimony_model)
+
+# 2) 确定性 ODE 仿真（CVODE 求解器）：始终平滑收敛至 (A≈56, B≈4)，永不发生状态跳转
+rr.integrator = "cvode"
+rr.integrator.relative_tolerance = 1e-8
+rr.integrator.absolute_tolerance = 1e-10
+res_ode = rr.simulate(0, 600, 601, selections=["time", "A", "B"])
+print(f"[ODE] Final steady state: A = {res_ode[-1, 1]:.2f}, B = {res_ode[-1, 2]:.2f}")
+
+# 3) Gillespie 随机主方程模拟（SSA）：运行多条独立随机轨迹，统计低拷贝数下的噪声自发翻转率
+n_runs = 20
+switched_runs = 0
+for run_idx in range(n_runs):
+    rr.resetToOrigin()  # 每次新轨迹必须重置物种初始值与时间！
+    rr.integrator = "gillespie"
+    rr.integrator.seed = 100 + run_idx
+    res_ssa = rr.gillespie(0, 600, 601, selections=["time", "A", "B"])
+    # 若轨迹期间出现 B > 40 且 A < 10，判定发生向另一吸引子 (Low-A / High-B) 的随机切换
+    if np.any((res_ssa[:, 2] > 40) & (res_ssa[:, 1] < 10)):
+        switched_runs += 1
+
+print(f"[Gillespie SSA] Spontaneous switching observed in {switched_runs}/{n_runs} trajectories")
+
+# 4) 导出标准 SBML Level 3 模型（结合 SED-ML 可进一步打包为 .omex 并用 te.executeCombineArchive 复现）
+rr.resetToOrigin()
+rr.exportToSBML("toggle_switch.xml", current=False)
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| 运行 `rr.gillespie()` 报错或物种瞬间归零/通量异常 | 直接将摩尔浓度（如 `1e-6 mol/L`）喂给 `Gillespie`，导致整数拷贝数离散化失效 | 通过 $N = C \cdot N_A \cdot V$ 换算为整数分子个数，并同步将二阶结合速率常数按区室体积缩放为分子数尺度 |
+| 多次参数扫描或重复随机轨迹时结果互相串扰 | 新一次仿真前未调用 `rr.resetToOrigin()` 或 `rr.resetAll()`，沿用了上次终点状态 | 每次变更条件或启动新轨迹前务必先重置状态；更稳妥的做法是每组实验从干净 `SBML` 重新加载 |
+| 刚性多尺度生化网络运行 `CVODE` 报 `CV_TOO_MUCH_WORK` | 存在快慢跨度超过 6 个数量级的反应且默认步数上限不足或容差过松 | 显式设置 `rr.integrator.maximum_num_steps = 50000` 并收紧 `relative_tolerance / absolute_tolerance`；严禁人为截断负浓度掩盖发散 |
+| 仅分享 `SBML (.xml)` 文件导致他人复现曲线走势不一致 | 缺失求解器类型（`CVODE` vs `Gillespie`）、容差、时间窗及扰动步骤记录 | 将 `SBML` 与 `SED-ML` 协议打包为标准 `COMBINE Archive (.omex)`，并在交付前用 `te.executeCombineArchive()` 实测回放一致性 |
+
+---
+
 ## 关联关键词卡
 
 * [动力建模生态Tellurium与Antimony_libRoadRunner](../关键词库/系统生物学与代谢建模/动力建模生态Tellurium与Antimony_libRoadRunner.md)

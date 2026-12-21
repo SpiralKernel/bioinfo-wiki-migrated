@@ -46,12 +46,66 @@ updated: "2026-12-19"
 ![全球抑制下普通CPM假平等化vs利用重组酶残留1-5% E. coli DNA Spike-in恢复真下调](assets/14-02-cuttag-ecoli-spikein-norm.svg)
 
 * **假象发生原理**：因为抑制剂洗掉了全细胞 80% 的修饰位点，测序机器仍旧从处理组文库抽满 `5M reads`！结果剩下的那寥寥 `20%` 顽固未洗脱位点每座峰值分到的相对比例 **`CPM` 反倒暴涨了 `4–5` 倍**——让你得出“加了抑制剂反而局部激活大片 `H3K27me3`”的彻底颠倒结论！
-* **天然自带内标的巧妙化解（`E. coli` Carry-over Spike-in）**：
-  * `CUT&Tag` 与 `CUT&RUN` 所用的重组蛋白 **`pA-Tn5` 与 `pA-MNase` 皆是在大肠杆菌（*Escherichia coli*）工程菌内表达纯化的**，酶液天然稳定挟带着微量残留的 **`1%–5%` *E. coli* 宿主基因组 DNA**！
-  * 每管实验只要投入等量酶液，就等同于自动打入了恒定量的一份外源参照标尺：
+* **天然自带内标的巧妙化解（`E. coli` Carry-over Spike-in，Meers 等, *eLife* 2019）**：
+  * `CUT&Tag` 与 `CUT&RUN` 所用的重组蛋白 **`pA-Tn5` 与 `pA-MNase` 皆是在大肠杆菌（*Escherichia coli*）工程菌内表达纯化的**，酶液常挟带微量残留的 **`1%–5%` *E. coli* 宿主基因组 DNA**！
+  * **严格前提边界**：该策略高度依赖**同一批次 `pA-Tn5 / pA-MNase` 酶液，且各待比对样本投入严格等量的酶与磁珠**（并保持一致的反应与洗涤流程），唯有如此才能将残留细菌 DNA 视作近似恒量的外源参照标尺：
     * **对照正常细胞**：目标宿主 `H3K27me3` 片段极多，`E. coli` 读段仅占总测序量的 **`1%`**；
     * **加药全局清除组**：由于目标染色质无信号可切，固定量的残留 `E. coli` DNA 相对占领的测序读段比例飙升到 **`4%–5%`**！
-  * **标准内标校正因子计算**：直接按各样本比对至 *E. coli* 基因组的唯一读段数反比设置归一化尺度因子（`Scale Factor = 10,000 / E. coli_reads_i`，或在比对 `hg38 + E. coli` 联合参考后再换算 `bedGraph`），无需额外购买混入外源果蝇染色质即刻还原真实全局大幅下调真相！（注：若用商业超净纯化零残留酶，须手动混入固定比例果蝇 `S2` 细胞或定量外部标品 DNA）。
+  * **标准内标校正因子计算与跨批警示**：满足同批等量前提时，可直接按各样本比对至 *E. coli* 基因组的唯一读段数反比设置归一化尺度因子（`Scale Factor = 10,000 / E. coli_reads_i`，或在比对 `hg38 + E. coli` 联合参考后再换算 `bedGraph`），无需额外购买混入外源染色质即可还原真实全局大幅下调真相；**若开展跨批次实验（不同批次酶液残留细菌 DNA 比例波动显著）或使用超净商用酶，严禁依赖 carry-over，必须手动混入定量的外源固定比例 DNA 标品或果蝇 `S2` 细胞内标**。
+
+---
+
+## 四、`CUT&Tag` *E. coli* 内标定量与 `SEACR` 建峰实战工作流模板
+
+```bash
+# 1. 目标基因组比对（Henikoff CUT&Tag 标准 Bowtie2 参数，也可改用 hg38+E.coli 联合索引一次比对）
+bowtie2 --end-to-end --very-sensitive --no-mixed --no-discordant --phred33 \
+  -I 10 -X 700 -p 16 -x hg38_bt2_idx \
+  -1 H3K27me3_R1.fq.gz -2 H3K27me3_R2.fq.gz \
+  | samtools view -@ 8 -bS -f 2 -F 1804 -q 30 - \
+  > H3K27me3.hg38.bam
+
+# 2. 同批等量 pA-Tn5 酶液前提下，独立比对 E. coli K-12 计算 carry-over 内标缩放因子
+# （注：跨批次或超净商用酶请改为比对外源定量 DNA / 果蝇 S2 内标参考基因组！）
+ECOLI_PAIRS=$(bowtie2 --end-to-end --very-sensitive --no-overlap --no-dovetail \
+  --no-mixed --no-discordant --phred33 -I 10 -X 700 -p 16 -x ecoli_K12_bt2_idx \
+  -1 H3K27me3_R1.fq.gz -2 H3K27me3_R2.fq.gz 2> ecoli_align.log \
+  | samtools view -c -f 66 -F 1804 -)
+
+SCALE=$(awk -v n="$ECOLI_PAIRS" 'BEGIN{printf "%.6f", 10000 / n}')
+echo "E. coli mapped pairs = ${ECOLI_PAIRS}, Spike-in scale_factor = ${SCALE}"
+
+# 3. 双端 BAM 转为精确片段区间（BED）并按内标因子生成归一化 bedGraph
+samtools sort -n -@ 8 H3K27me3.hg38.bam \
+  | bedtools bamtobed -bedpe -i stdin \
+  | awk '$1 == $4 && ($6 - $2) < 1000 {print $1"\t"$2"\t"$6}' \
+  | sort -k1,1 -k2,2n > H3K27me3.fragments.bed
+
+bedtools genomecov -bg -scale "${SCALE}" \
+  -i H3K27me3.fragments.bed -g hg38.chrom.sizes \
+  > H3K27me3.spikein.bedgraph
+
+# 4. SEACR 稀疏峰调用（配同批内标归一后的 IgG 对照）+ ENCODE Blacklist 清洗
+# 关键：输入已完成 Spike-in 缩放，第 3 参数必须填 non，切忌填 norm 把全局真实差异再次抹平！
+bash SEACR_1.3.sh H3K27me3.spikein.bedgraph IgG.spikein.bedgraph \
+  non stringent seacr_out/H3K27me3
+
+bedtools intersect -v \
+  -a seacr_out/H3K27me3.stringent.bed \
+  -b hg38-blacklist.v2.bed \
+  > seacr_out/H3K27me3.clean.peaks.bed
+```
+
+---
+
+## 五、`ChIP-seq / CUT&Tag` 定量与建峰常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **用抑制剂全局清除组蛋白修饰后，差异分析反而报出大片“显著上调”** | 使用 `CPM/RPKM` 相对归一，或跑 `SEACR` 时第 3 参数误设 `norm` 将 Spike-in 全局尺度重新拉齐 | 改用严格内标 `scale_factor` 缩放 `bedGraph`，且 `SEACR` 必须配 `non` 模式保留全局绝对下调幅度 |
+| **不同批次实验用 *E. coli* carry-over 校正后重复间信号剧烈漂移** | 不同批次纯化的 `pA-Tn5/pA-MNase` 残留细菌 DNA 浓度波动极大，破坏“恒量标尺”假设 | *E. coli* carry-over 仅限**同批次等量酶液**对比；跨批次实验务必改为定量添加外源游离 DNA 标品或果蝇 `S2` 细胞内标 |
+| **`CUT&Tag` 靶向异染色质修饰却在活跃启动子/超级增强子打出假峰** | `pA-Tn5` 对极度裸露开放染色质有固有亲和偏好，且反应/洗涤盐浓度偏低未充分洗去非特异结合 | 洗涤阶段提高至高盐条件（如 `300 mM NaCl` 体系），并强制挂载同批次 `IgG` 阴性对照与 Blacklist 掩膜过滤 |
+| **用常规 `MACS2` 跑 `H3K27me3` CUT&Tag 宽修饰域被切得支离破碎** | `CUT&Tag` 空白背景近乎全零，破坏 `MACS2` 局部泊松背景 $\lambda_{\text{bg}}$ 估计假设 | 稀疏低背景数据优先改用 `SEACR`（宽域修饰可用 `relaxed` 或 `stringent` 配 `IgG`）或 `GoPeaks` 等专精召唤器 |
 
 ---
 

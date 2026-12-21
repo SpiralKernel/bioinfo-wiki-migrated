@@ -27,7 +27,7 @@ updated: "2026-12-20"
 
 ![两大纠偏方法对决：CRISPRcleanR无需事先知道细胞CNV谱按坐标分段中位数扣减、Chronos显式建模增殖动力学与复制延迟精准提纯依赖](assets/20-03-crisprcleanr-segment-vs-chronos-dynamics.svg)
 
-| 矫正策略 | `CRISPRcleanR` (Iorio et al., *Nat Commun* 2018) | `CERES` (Meyers 2017) vs **`Chronos`** (Dempster et al., *Genome Biol* 2021) |
+| 矫正策略 | `CRISPRcleanR` (Iorio et al., *BMC Genomics* 2018) | `CERES` (Meyers 2017) vs **`Chronos`** (Dempster et al., *Genome Biol* 2021) |
 |---|---|---|
 | **是否需要配套真实细胞系 `CNV` 数据** | **完全无需额外测 `CNV`**（Unmatched / Unsupervised，自足完成全部除噪） | **依赖先验或同步拟合各细胞系多拷贝基因组分段测序谱** |
 | **核心数学引擎** | 将 `sgRNA` 按基因物理顺序排在染色体长轴上，调用循环二元分段算法（`CBS`）侦测出同一连续区段至少含大量 `sgRNA` 同时异常单边偏移的台阶段，整段拉齐回调中位均值至零 | **`Chronos`** 彻底推翻简单的直线乘法降分：构建了真实描述**转导率、编辑效率滞后延（Lag Phase `~2–4` 天蛋白降耗）、各细胞系绝对倍增生长速率及随基因内拷贝数非线性饱和的 `CN` 毒性函数**的显式细胞群动力学方程 |

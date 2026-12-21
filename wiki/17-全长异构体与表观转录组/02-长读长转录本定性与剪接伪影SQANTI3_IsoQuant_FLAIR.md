@@ -53,6 +53,98 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：非冗余异构体重构与 `SQANTI3` 质控过滤
+
+### 1. 构建非冗余异构体目录（`isoseq collapse` 与 `IsoQuant` 双路线）
+
+```bash
+# 路线 A：PacBio Iso-Seq 官方折叠去冗余（产出 collapsed.gff 与 collapsed.flnc_count.txt）
+# 默认会合并仅 5' 端截断不同的碎片；若需保留严格 5' 差异可加 --do-not-collapse-extra-5exons
+isoseq collapse flnc.sorted.bam collapsed.gff
+
+# 路线 B：IsoQuant 内含子图重构与定量（兼顾 PacBio HiFi 与 ONT，对假新异构体控制更严）
+# ONT 数据将 --data_type 替换为 nanopore
+isoquant.py \
+  --reference GRCh38.primary_assembly.genome.fa \
+  --genedb gencode.v44.annotation.gtf \
+  --complete_genedb \
+  --bam flnc.sorted.bam \
+  --data_type pacbio_ccs \
+  --threads 16 \
+  -o isoquant_out
+```
+
+### 2. `SQANTI3` 结构分类（`FSM/ISM/NIC/NNC`）与规则过滤（踢除 `RT-Switching` / `Intrapriming`）
+
+```bash
+# 1) sqanti3_qc.py 全维度质控分类
+# -c 传入同源短读长 STAR 产出的 SJ.out.tab 验证新剪接接头；
+# --CAGE_peak 与 --polyA_motif_list 分别提供 5' TSS 与 3' PAS 正交证据
+sqanti3_qc.py \
+  collapsed.gff \
+  gencode.v44.annotation.gtf \
+  GRCh38.primary_assembly.genome.fa \
+  --fl_count collapsed.flnc_count.txt \
+  -c short_read.SJ.out.tab \
+  --CAGE_peak human.refTSS_v4.1.hg38.bed \
+  --polyA_motif_list mouse_and_human.polyA_motif.txt \
+  -o sample_sqanti \
+  -d sqanti_qc_out \
+  -t 16 \
+  --report html
+
+# 2) sqanti3_filter.py 按可审计规则（rules）自动清洗 RT-Switching、Intrapriming 与无支撑非规范剪接
+# （也可选用 ml 子命令启用随机森林机器学习过滤器）
+sqanti3_filter.py rules \
+  sqanti_qc_out/sample_sqanti_classification.txt \
+  --isoforms sqanti_qc_out/sample_sqanti_corrected.fasta \
+  --gtf sqanti_qc_out/sample_sqanti_corrected.gtf \
+  --faa sqanti_qc_out/sample_sqanti_corrected.faa \
+  -o sample_filtered \
+  -d sqanti_filter_out
+```
+
+### 3. 质控结果审计脚本（Python 核查四大分类占比与伪影命中率）
+
+```python
+import pandas as pd
+
+clf = pd.read_csv("sqanti_qc_out/sample_sqanti_classification.txt", sep="\t")
+
+# 汇总 FSM / ISM / NIC / NNC 结构分类及伪影比例
+summary = clf.groupby("structural_category").agg(
+    n_isoforms=("isoform", "count"),
+    rts_rate=("RTS_stage", lambda s: (s == True).mean()),
+    intrapriming_rate=("perc_A_downstream_TTS", lambda s: (s >= 60).mean()),
+    non_canonical_rate=("all_canonical", lambda s: (s != "canonical").mean()),
+)
+print(summary)
+
+# 严格高置信新异构体（NIC/NNC）人工复核筛查门槛示例
+high_conf_novel = clf[
+    clf["structural_category"].isin(["novel_in_catalog", "novel_not_in_catalog"])
+    & (~clf["RTS_stage"].fillna(False))
+    & (clf["perc_A_downstream_TTS"].fillna(0) < 60)
+    & (clf["all_canonical"] == "canonical")
+    & (clf["FL"].fillna(0) >= 3)
+    & (clf["min_cov"].fillna(0) >= 3)  # 同源短读长在所有新剪接位点至少 3 条横跨支持
+]
+print(f"High-confidence novel (NIC+NNC) isoforms: {len(high_conf_novel)}")
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| `sqanti3_qc.py` 报大量 `intergenic` 或几乎无 `FSM` 命中 | 参考 `FASTA`、注释 `GTF` 与输入 `GFF` 之间存在染色体命名不一致（如 `chr1` vs `1`） | 统一三者染色体命名风格与基因组版本（GRCh38/hg38），并确认 GTF 含完整 `exon`/`transcript` 特征 |
+| `ISM` 占比异常飙升（`> 40%`） | 文库 RNA 降解导致大量 5'/3' 截断碎片，或折叠时禁用了 5' 端截断合并 | 在 `sqanti3_filter.py` 规则中要求 `ISM` 必须具备 `CAGE` 峰或 `polyA` 基序支持方可保留，否则归入降解碎片剔除 |
+| `NNC` 数量虚高且伴随高 `RTS_stage = TRUE` / `non_canonical` | `ONT` 剪接边界 Indel 滑移或反转录模板切换假内含子未被清理 | 强制传入同源短读 `STAR SJ.out.tab`（`-c`），并在过滤规则中剔除 `RTS_stage == TRUE` 及无短读支撑的非规范剪接 |
+| `Bambu` 在注释完善的物种中吐出过多低可信新转录本 | 自动估算的新奇度阈值 `NDR` 偏宽松，或输入样本间建库深度差异大 | 在人/鼠等高完备参考基因组上显式收紧 `NDR = 0.1`；若仅做已知异构体定量可直接设 `NDR = 0` |
+
+---
+
 ## 关联关键词卡
 
 * [SQANTI3四类剪接分类FSM_ISM_NIC_NNC](../关键词库/全长异构体与表观转录/SQANTI3四类剪接分类FSM_ISM_NIC_NNC.md)

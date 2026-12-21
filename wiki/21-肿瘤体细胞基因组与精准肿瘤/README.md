@@ -1,18 +1,18 @@
 ---
 title: "21. 肿瘤体细胞基因组与精准肿瘤 专题导航"
 topic: "21-肿瘤体细胞基因组与精准肿瘤"
-updated: "2026-12-20"
+updated: "2026-12-21"
 ---
 
 # 专题二十一：肿瘤体细胞基因组、突变特征与精准肿瘤学
 
-本专题聚焦 **肿瘤体细胞基因组与临床精准肿瘤学（`Somatic Genomics, Clonality, Signatures, Structural Catastrophes & Liquid Biopsy`）** 的全链路定量方法——拆解配对/单肿瘤体细胞突变与 `FFPE` 伪影清洗、纯度倍性校正 `CCF` 与亚克隆演化重构、`COSMIC SBS/DBS/ID` 突变特征提取、染色体碎裂 `Chromothripsis` 与染色体外环状 **`ecDNA`** 架构、`TMB / MSI / HRD` 临床伴随诊断边界，以及超低频液体活检 **`Duplex UMI + ichorCNA`** 监测，共 **6 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
+本专题聚焦 **肿瘤体细胞基因组与临床精准肿瘤学（`Somatic Genomics, Clonality, Signatures, Structural Catastrophes, Liquid Biopsy, scCNA & Clinical Fusions/PGx`）** 的全链路定量方法——拆解配对/单肿瘤体细胞突变与 `FFPE` 伪影清洗、纯度倍性校正 `CCF` 与亚克隆演化重构、`COSMIC SBS/DBS/ID` 突变特征提取、染色体碎裂 `Chromothripsis` 与染色体外环状 **`ecDNA`** 架构、`TMB / MSI / HRD` 临床伴随诊断边界、超低频液体活检 **`Duplex UMI + ichorCNA`** 监测，并延伸至单细胞肿瘤克隆推断（`InferCNV / CopyKAT / Numbat`）、临床 RNA 融合基因（`Arriba / STAR-Fusion`）与药物基因组学（`PGx`），共 **8 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
 
 > **跨专题衔接**：小变异与结构变异底层检测机理见[专题一第 04 篇](../01-测序技术与基因组变异/04-基因组变异全景与小变异检测.md)与[专题一第 05 篇](../01-测序技术与基因组变异/05-结构变异CNV与PAV.md)；`HLA LOHHLA` 等位丢失与临床肿瘤新抗原疫苗设计见[专题十九第 01 篇](../19-免疫信息学与适应性免疫组库/01-HLA高多态分型OptiType_arcasHLA与LOHHLA缺失.md)与[专题十九第 06 篇](../19-免疫信息学与适应性免疫组库/06-肿瘤新抗原疫苗筛选全流程与未表达突变假阳性.md)。
 
 ---
 
-## 长文阅读主线（6 篇）
+## 长文阅读主线（8 篇）
 
 | 序号 | 篇目 | 核心解决的问题 | 状态 |
 |---:|---|---|---|
@@ -22,6 +22,8 @@ updated: "2026-12-20"
 | 04 | [基因组灾难事件：`Chromothripsis` 与环状 `ecDNA` 重构](04-基因组灾难事件Chromothripsis与环状ecDNA解析.md) | **`ShatterSeek`（Cortés-Ciriano, *Nat Genet* 2020）** 判别局部拷贝数双态振荡、断裂聚簇与方向随机的 **`Chromothripsis`**；**`AmpliconArchitect`（Deshpande 2019）** 依据拷贝感知断点图区分致死耐药 **`ecDNA` 环** vs `BFB` | **已完成（3 张配图）** |
 | 05 | [临床分子标志物：`TMB`、`MSI` 与 `HRD` 基因疤痕及 `HRDetect`](05-临床肿瘤免疫标志物TMB_MSI与HRD临床基因疤痕.md) | **`TMB ≥ 10 mut/Mb`**（FDA 泛癌指征）面临 `Panel` 小靶区方差与 `FFPE` 虚高坑；**`MSIsensor`（Niu 2014）** 定标 `dMMR/MSI-H`；同源重组缺陷 **`HRD ≥ 42` (`LOH + TAI + LST`)** 与全基因组 **`HRDetect`（Davies 2017）** | **已完成（3 张配图）** |
 | 06 | [液体活检：`cfDNA / ctDNA` 双链 `UMI` 与 `ichorCNA` 追踪](06-液体活检cfDNA_ctDNA双链UMI与ichorCNA低深监测.md) | 识别 **`167 bp` 正常核小体 vs `145 bp` `ctDNA`** 片段组分布；**`Duplex UMI` 双链分子条形码** 将错误率压破 `< 10⁻⁵–10⁻⁶` 捕捉 `< 0.1% VAF` 及警惕 **克隆造血 `CHIP` 假阳**；**`ichorCNA`（Adalsteinsson 2017）** 约 `0.1× ULP-WGS` 无先验定量肿瘤组分 | **已完成（3 张配图）** |
+| 07 | [单细胞肿瘤克隆推断：`InferCNV`、`CopyKAT` 与拷贝数异质性](07-单细胞肿瘤克隆推断InferCNV_CopyKAT与拷贝数异质性.md) | `InferCNV / CopyKAT` 滑动窗口平滑与同组织正常二倍体参考铁律；**`Numbat`（Gao 2023）** 联合定相 `BAF` + 表达 HMM 区分 `cnLOH` 与真二倍体；`scDNA-seq` 解耦遗传亚克隆与非遗传转录可塑性 | **已完成** |
+| 08 | [临床 RNA 融合基因检测：`Arriba / STAR-Fusion` 与药物基因组学 `PGx`](08-临床RNA融合基因检测Arriba_STARFusion与药物基因组学PGx.md) | `STAR-Fusion / Arriba` 分裂与跨对读段证据分级、通读/假基因/RT 伪影清洗、框内与激酶结构域保留核查（`EML4-ALK / NTRK / BCR-ABL1`）；`CYP2D6/2D7` 杂交重组陷阱与 **`Aldy / PyPGx / PharmCAT`** 对接 CPIC 代谢分型 | **已完成** |
 
 ---
 

@@ -66,6 +66,50 @@ modkit pileup aligned_haptagged.bam out_prefix/ \
 
 ---
 
+## 四、长读长原生表观修饰与 `Fiber-seq` 实战工作流模板
+
+```bash
+# 1. ONT Dorado 原位并行碱基识别 + 5mCG/5hmCG 修饰解码（输出无损 modBAM）
+dorado basecaller sup,5mCG_5hmCG pod5_dir/ > unaligned_mod.bam
+
+# 2. 全链路无损保留 MM/ML 标签比对至 T2T-CHM13 参考基因组（核心：-T MM,ML 与 minimap2 -y）
+samtools fastq -T MM,ML unaligned_mod.bam \
+  | minimap2 -ax map-ont -y -t 16 T2T_CHM13v2.0.fa - \
+  | samtools sort -@ 8 -o aligned_mod.bam
+samtools index aligned_mod.bam
+
+# 3. 写入单倍型 HP 标签并按单倍型分拆汇总 5mC / 5hmC（检测 ASM 与着丝粒 CDR 低甲基化谷）
+whatshap haplotag --reference T2T_CHM13v2.0.fa --ignore-read-groups \
+  -o aligned_haptagged.bam phased_variants.vcf.gz aligned_mod.bam
+samtools index aligned_haptagged.bam
+
+modkit pileup aligned_haptagged.bam modkit_asm_out/ \
+  --ref T2T_CHM13v2.0.fa \
+  --cpg --combine-strands \
+  --partition-tag HP \
+  --filter-threshold 0.80 \
+  --threads 16
+
+# 4. Fiber-seq（PacBio HiFi kinetics）单分子 6mA 足迹与核小体定位（fibertools-rs: ft）
+ft predict-m6a hifi_kinetics.bam fiberseq.m6a.bam -t 16
+ft add-nucleosomes fiberseq.m6a.bam fiberseq.nuc.bam -t 16
+# 同步对 WGA 阴性对照运行 ft predict-m6a 评估平台 6mA 背景假阳率，再提取单分子甲基化与核小体表
+ft extract --all fiberseq.nuc.bam -o fiberseq_features.bed.gz
+```
+
+---
+
+## 五、原生表观修饰与 `Fiber-seq` 常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`modkit pileup` 报错无修饰记录或输出全空** | `modBAM` 转 `FASTQ` 再比对时遗漏保留标签参数，导致 `MM / ML` 在中间管道被剥离清空 | 逐段用 `samtools view aligned_mod.bam \| head \| grep "MM:Z:"` 核查；务必使用 `samtools fastq -T MM,ML` 配合 `minimap2 -y` |
+| **脑组织或胚胎样本 `5mC` 水平异常虚高、与 WGBS/oxBS 不一致** | 使用 `5mCG_5hmCG` 联合模型后未在下游按修饰代码（`m` vs `h`）拆分，将 `5hmC` 误并入抑制态 `5mC` | 按 `modkit` 输出第 4 列修饰码显式分离 `m`（5mC）与 `h`（5hmC），严禁将二者直接加总视作纯抑制标记 |
+| **真核样本内源 `6mA` 检出率普遍停在 `1%–2%` 且无调控富集特征** | 测序电信号/动力学上下文固有噪声造成的基线假阳性，而非真实生物 `6mA` 修饰 | 挂载无修饰 PCR 扩增 **WGA 阴性对照**标定平台背景假阳率，调高概率阈值（如 `ML ≥ 230`）并以 WGA 作为统计零假设基线 |
+| **`modkit --partition-tag HP` 输出绝大多数位点归入 `ungrouped`** | 输入 BAM 未跑 `whatshap/hiphase haplotag`，或读段太短/纯合沙漠区跨度过大未能锚定杂合 SNP | 检查 `whatshap haplotag` 标记比例及 VCF 与 BAM 染色体命名是否一致；提高超长读长占比以跨越长纯合区 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

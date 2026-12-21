@@ -54,6 +54,116 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 `SIRIUS + ZODIAC + CSI:FingerID + CANOPUS` 命令行从头注释（承接 `MZmine / XCMS` 导出的 `FBMN MGF`）
+
+```bash
+# 输入：由 MZmine 3/4 或 XCMS 导出的 FBMN 二级谱合并文件（fbmn_ms2.mgf，含母离子 m/z、RT、MS1 同位素与 MS2 碎片）
+# 下列参数适配 SIRIUS 5.8+ CLI（若使用 SIRIUS 6，子命令复数形式如 fingerprints/structures 略有微调，运行 sirius --help 核对）
+sirius \
+  --input fbmn_export/fbmn_ms2.mgf \
+  --output results/sirius_project \
+  --cores 16 \
+  formula \
+    --profile orbitrap \
+    --ppm-max 5 \
+    --ppm-max-ms2 10 \
+    --elements-enforced CHNOPS \
+    --elements-considered Cl,Br \
+  zodiac \
+  fingerprint \
+  structure \
+    --database BIO \
+  canopus \
+  write-summaries
+
+# 核心产出文件位于 results/sirius_project/：
+# - formula_identifications.tsv    : 分子式与裂解树评分（ZodiacScore）
+# - structure_identifications.tsv  : CSI:FingerID 候选结构、InChIKey 与 COSMIC ConfidenceScore
+# - canopus_compound_summary.tsv   : CANOPUS 预测的 ClassyFire / NPClassifier 化学大类（MSI Level 3）
+```
+
+### 4.2 Python 实战：严格 `MSI` 分级审计 & 蛋白–代谢多组学通路 ID 对齐（防加合物/异构体重复计数）
+
+```python
+import pandas as pd
+
+def assign_msi_levels(annot_df: pd.DataFrame) -> pd.DataFrame:
+    """
+    严格按 MSI 四级标尺自动核定注释级别，杜绝单靠 MS1 精确质量越级宣称 Level 1/2。
+    期望列：feature_id, has_local_std, delta_rt_min, ms2_cosine, matched_peaks,
+           canopus_class_prob, inchikey_14 (第一段连通性骨架), kegg_cid
+    """
+    def _level(row):
+        # Level 1 硬条件：同机同柱纯标准品 + ΔRT < 0.15 min + MS2 余弦 >= 0.7 & 匹配峰 >= 6
+        if bool(row.get("has_local_std", False)) and row["delta_rt_min"] <= 0.15 \
+                and row["ms2_cosine"] >= 0.70 and row["matched_peaks"] >= 6:
+            return "MSI_Level_1"
+        # Level 2：公共/商业实测二级谱库（GNPS/NIST/MassBank）高相似匹配
+        if row["ms2_cosine"] >= 0.70 and row["matched_peaks"] >= 6:
+            return "MSI_Level_2"
+        # Level 3：无精确标准库匹配，但 CANOPUS 化学大类后验概率 >= 0.70
+        if row.get("canopus_class_prob", 0.0) >= 0.70:
+            return "MSI_Level_3"
+        return "MSI_Level_4"
+
+    out = annot_df.copy()
+    out["MSI_Level"] = out.apply(_level, axis=1)
+    return out
+
+def build_nonredundant_pathway_inputs(metab_annot: pd.DataFrame, prot_diff: pd.DataFrame,
+                                      kegg_pathway_map: pd.DataFrame):
+    """
+    蛋白组 + 代谢组联合 KEGG/Reactome 通路映射前防重复计数审计：
+      1) 代谢物仅纳入 MSI Level 1 & 2（禁止 Level 3/4 模糊猜测混入酶反应节点）；
+      2) 多个加合物/双模式正负峰若映射到同一 KEGG Compound ID（或同一 InChIKey_14），
+         强制按最高 MS2 评分/最强显著性折叠为 1 条唯一化合物实体；
+      3) 蛋白表按规范 UniProt/KEGG Gene ID 去重后再与代谢物表拼合统计每条通路的独立实体数。
+    """
+    high_conf_met = metab_annot.loc[metab_annot["MSI_Level"].isin(["MSI_Level_1", "MSI_Level_2"])].copy()
+    high_conf_met = (
+        high_conf_met.dropna(subset=["kegg_cid"])
+        .sort_values(["ms2_cosine", "abs_log2FC"], ascending=False)
+        .drop_duplicates(subset=["kegg_cid"], keep="first")
+    )
+
+    unique_prot = (
+        prot_diff.dropna(subset=["kegg_gene_id"])
+        .sort_values("padj", ascending=True)
+        .drop_duplicates(subset=["kegg_gene_id"], keep="first")
+    )
+
+    # 汇总每条通路被“唯一蛋白 + 唯一代谢物”共同命中的独立实体数
+    met_hits = kegg_pathway_map.merge(high_conf_met[["kegg_cid"]], left_on="entity_id", right_on="kegg_cid")
+    prot_hits = kegg_pathway_map.merge(unique_prot[["kegg_gene_id"]], left_on="entity_id", right_on="kegg_gene_id")
+
+    summary = (
+        pd.concat([
+            met_hits[["pathway_id", "entity_id"]].assign(omics="Metabolite"),
+            prot_hits[["pathway_id", "entity_id"]].assign(omics="Protein"),
+        ])
+        .drop_duplicates()
+        .groupby(["pathway_id", "omics"])["entity_id"].nunique()
+        .unstack(fill_value=0)
+        .reset_index()
+    )
+    return high_conf_met, unique_prot, summary
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| 审稿人直接拒稿，质疑“代谢物注释证据不足、凭 `MS1` 精确质量乱报标志物” | 仅靠一级 `m/z` 匹配 `HMDB/KEGG` 却在正文写成了确定化合物名称，或把远程 `GNPS` 二级库匹配误标成 `MSI Level 1` | 用 `assign_msi_levels` 全表重贴 `MSI Level 1–4` 标签；附表公开 `Cosine Score`、`Matched Peaks` 与 `ΔRT`；关键生物标志物补购标准品同机同柱验证晋升 `Level 1` |
+| `GNPS FBMN` 分子网络里同分异构体（如亮氨酸与异亮氨酸）被压成单个混合节点，或完全连不上边 | 上游用旧版经典分子网络（Classical MN）合并了不同 `RT` 的同质量峰，或碰撞能量（CE）与公共库差异过大导致共享碎片偏少 | 改用 `MZmine/XCMS → FBMN` 流程保留 `(m/z, RT)` 双坐标；采集多阶梯碰撞能量（如 `10/20/40 eV`）`MS2` 并核对 `Modified Cosine` 阈值（通常 `≥ 0.7`、`≥ 6` 峰） |
+| `SIRIUS + CSI:FingerID` 对大量 `> 800 Da` 大脂质或低质量 `MS2` 报出极荒诞的结构推荐 | 分子质量过大时候选分子式呈指数爆炸，且未检查 `COSMIC ConfidenceScore` 导致低信心强行输出 Top-1 | 严格筛查 `COSMIC ConfidenceScore`（仅保留高置信候选）；对 `> 750 Da` 复杂分子或低信息量 `MS2` 优先采用 `CANOPUS` 汇报 `MSI Level 3` 化学大类而非硬报具体结构 |
+| 蛋白–代谢联合通路富集出现虚假“高度显著”，但核查原始表只对应 1–2 个代谢物 | 同一代谢物的正/负离子双模式及 `[M+H]+ / [M+Na]+ / [M-H2O+H]+` 加合物映射到了同一个 `KEGG CID`，被富集算法重复计了 5–10 次 | 在通路富集前强制运行 `build_nonredundant_pathway_inputs` 按 `KEGG CID / InChIKey_14` 去重，并禁止将 `MSI Level 3/4` 未定性特征强塞入具体 KEGG 酶反应节点 |
+
+---
+
 ## 关联关键词卡
 
 * [代谢组MSI四级鉴定置信标准与MS1陷阱](../关键词库/质谱蛋白与代谢组/代谢组MSI四级鉴定置信标准与MS1陷阱.md)

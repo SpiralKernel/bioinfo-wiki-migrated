@@ -42,7 +42,7 @@ updated: "2026-12-20"
 
 ---
 
-## 四、数学直观：为什么 `CDR1/2 FWR` vs `CDR3` 的选择压力比 $\Sigma$ 能判定“真实抗原驱动”？
+## 三、数学直观：为什么 `CDR1/2 FWR` vs `CDR3` 的选择压力比 $\Sigma$ 能判定“真实抗原驱动”？
 
 在 B 细胞生发中心亲和力成熟演化谱系树上，`BASELINe` 将观测到的非同义突变率（Replacement, $R$）与期望随机背景相比对，区分两大物理区域：
 * **互补决定抗原接触面（`CDR1 + CDR2`）**：一旦随机点突变正好提高了对抗原口袋的亲和度，该子代细胞就在生发中心获得巨量存活信号，呈现出显著超出随机基线的正向选择过剩（**$\Sigma_{\text{CDR}} > 0$**）。
@@ -50,7 +50,7 @@ updated: "2026-12-20"
 
 ---
 
-## 五、实战代码流程：`Immcantation (TIgGER + Change-O)`、`Dandelion` 与 `scRepertoire`
+## 四、实战代码流程：`Immcantation (TIgGER + Change-O)`、`Dandelion` 与 `scRepertoire`
 
 ```r
 # 1. R Immcantation：TIgGER 发现个体化种系 SNP 并在 SHazaM 双峰谷底处自动划分 SHM 家系
@@ -79,7 +79,7 @@ ddl.tl.generate_network(vdj, min_size=1) # 产出 V(D)J Feature Space 与 GEX �
 
 ---
 
-## 六、体细胞超突变与单细胞 V(D)J 排障检查表
+## 五、体细胞超突变与单细胞 V(D)J 排障检查表
 
 | 异常现象 | 底层原因剖析 | 排查与修补策略 |
 |---|---|---|

@@ -52,6 +52,96 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 宏转录组未知病毒发现全流程：`fastp` + `Bowtie2` 去宿主 + `rnaviralSPAdes / MEGAHIT` + `DIAMOND` + `CheckV`
+
+```bash
+# 1. 去接头、polyG/polyA 尾与低质量碱基
+fastp \
+  -i raw_R1.fastq.gz -I raw_R2.fastq.gz \
+  -o clean_R1.fastq.gz -O clean_R2.fastq.gz \
+  --detect_adapter_for_pe --trim_poly_g --trim_poly_x \
+  --qualified_quality_phred 20 --length_required 50 --thread 8
+
+# 2. 宿主基因组 + rRNA 剥离（仅导出双端均未比对到宿主的读段：-f 12 -F 256）
+bowtie2 -x ref/host_genome_and_rRNA -1 clean_R1.fastq.gz -2 clean_R2.fastq.gz -p 16 | \
+  samtools view -b -f 12 -F 256 - | \
+  samtools sort -n -@ 8 - | \
+  samtools fastq -1 unmapped_R1.fastq.gz -2 unmapped_R2.fastq.gz -0 /dev/null -s /dev/null -n -
+
+# 3. Kraken2 快速物种组成摸底（排查细菌/噬菌体压倒性污染）
+kraken2 --db /db/kraken2_pluspf --paired --threads 16 \
+  --report qc/sample.k2report --output /dev/null \
+  unmapped_R1.fastq.gz unmapped_R2.fastq.gz
+
+# 4. 病毒专用从头组装（RNA 病毒首选 rnaviralSPAdes；冠状病毒可用 coronaspades.py 启用 HMM 缝合；
+#    超大深度复杂宏样本内存受限时可回退至 MEGAHIT 或 metaSPAdes）
+rnaviralspades.py -1 unmapped_R1.fastq.gz -2 unmapped_R2.fastq.gz -t 16 -m 64 -o asm_rnaviral
+# megahit -1 unmapped_R1.fastq.gz -2 unmapped_R2.fastq.gz -t 16 --min-contig-len 500 -o asm_megahit
+
+# 5. DIAMOND blastx 蛋白级同源注释（检索 RVDB 或 NCBI NR 蛋白库，突破核酸高分歧盲区）
+diamond blastx \
+  --query asm_rnaviral/scaffolds.fasta \
+  --db /db/rvdb_prot_v29.dmnd \
+  --outfmt 6 qseqid sseqid pident length evalue bitscore stitle \
+  --evalue 1e-5 --max-target-seqs 5 --sensitive --threads 16 \
+  --out annot/viral_diamond_blastx.tsv
+
+# 6. CheckV 评估病毒重叠群完整度、宿主侧翼嵌合（Provirus）与污染风险
+checkv end_to_end asm_rnaviral/scaffolds.fasta checkv_out -d /db/checkv-db-v1.5 -t 16
+```
+
+### 4.2 Python 实战：整合 `CheckV` 与 `DIAMOND` 结果筛选高置信新病毒重叠群并标记宿主嵌合
+
+```python
+import pandas as pd
+
+def triage_viral_contigs(checkv_tsv: str, diamond_tsv: str,
+                         min_len: int = 1000, max_host_genes: int = 2):
+    """联合 CheckV 质量评估与 DIAMOND 蛋白注释，剔除纯宿主假阳性并预警前病毒嵌合。"""
+    cv = pd.read_csv(checkv_tsv, sep="\t")
+    dm_cols = ["qseqid", "sseqid", "pident", "aln_len", "evalue", "bitscore", "stitle"]
+    dm = pd.read_csv(diamond_tsv, sep="\t", names=dm_cols)
+
+    # 每个 contig 仅保留 bitscore 最高的代表病毒蛋白命中
+    best_hit = dm.sort_values("bitscore", ascending=False).drop_duplicates("qseqid")
+    merged = cv.merge(best_hit, left_on="contig_id", right_on="qseqid", how="inner")
+
+    # 筛选条件：长度达标、含至少 1 个病毒基因、宿主基因数受控、CheckV 非极低质量
+    high_conf = merged.loc[
+        (merged["contig_length"] >= min_len)
+        & (merged["viral_genes"] >= 1)
+        & (merged["host_genes"] <= max_host_genes)
+        & (merged["checkv_quality"].isin(["Complete", "High-quality", "Medium-quality"]))
+    ].copy()
+
+    # 若 CheckV 标记 provirus == "Yes"，提示下游务必使用 checkv_out/proviruses.fna 裁剪后的纯净病毒区
+    high_conf["trim_host_flanks_required"] = high_conf["provirus"].eq("Yes")
+    keep_cols = [
+        "contig_id", "contig_length", "checkv_quality", "completeness",
+        "viral_genes", "host_genes", "trim_host_flanks_required", "pident", "stitle",
+    ]
+    return high_conf[keep_cols].sort_values(["completeness", "contig_length"], ascending=False)
+
+# 示例调用：
+# viral_candidates = triage_viral_contigs("checkv_out/quality_summary.tsv", "annot/viral_diamond_blastx.tsv")
+# print(viral_candidates.head(10))
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| `rnaviralSPAdes` 内存爆表（OOM）或单样本卡死十余小时 | 宿主 rRNA/基因组剥离不彻底，或样本某高拷贝病毒区覆盖度超 `100,000×` 造成 De Bruijn 图毛刺爆炸 | 先核对 `bowtie2` 后残余读段数与 `Kraken2` 宿主占比；若病毒深度极端超高，用 `bbnorm.sh target=100` 做数字均一化后再组装，或改用低内存的 `MEGAHIT` |
+| 从头组装得到的病毒全长比参考株短了 `300–400 bp`，怀疑组装断裂 | 既可能是真实的大型结构缺失（如 `ORF8 Δ382`），也可能是末端低深度截断 | 将原始清洗读段回贴至 `de novo` contig 检查断点两侧是否存在连续跨越缺口的配对读段（Spanning Pairs），并用 `minimap2` 比对旧参考核实缺失坐标 |
+| `DIAMOND blastx` 命中大量“未知逆转录病毒 / 噬菌体”，但 `CheckV` 显示 `host_genes` 极高 | 宿主基因组中的内源逆转录病毒元件（ERV）或未剥离干净的伴生细菌前噬菌体混入 | 严格按 `CheckV` 的 `host_genes` 与 `provirus` 标志过滤；新病原发现必须在 `CheckV` 裁剪宿主侧翼并排查试剂盒常见污染病毒（Kitome）后再下结论 |
+| 高度分歧新病毒在 `BLASTn` 完全搜不到命中，误以为样本阴性 | 远缘 RNA 病毒核酸一致性可低至 `< 60%`，核苷酸比对完全失效，仅保守复制酶 `RdRp` 蛋白域保留可辨识同源性 | 务必执行蛋白级 `DIAMOND blastx --sensitive` 或 `HMMER (hmmscan)` 扫描 `RdRp` 结构域，并优先采用 `coronaspades.py / rnaviralspades.py` 跨过低相似区 |
+
+---
+
 ## 关联关键词卡
 
 * [病毒组装rnaviralSPAdes与参考引导偏差](../关键词库/病毒基因组与流行病/病毒组装rnaviralSPAdes与参考引导偏差.md)

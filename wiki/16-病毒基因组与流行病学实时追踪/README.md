@@ -1,18 +1,18 @@
 ---
 title: "16. 病毒基因组与流行病学实时追踪 · 专题导航"
 topic: "16-病毒基因组与流行病学实时追踪"
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 
 # 专题十六：病毒基因组组装、准种变异与实时流行病学追踪
 
-本专题聚焦 **病毒基因组生信与传染病实时监测全流程**——填补高变异 RNA 病毒、小型多聚准种、分节段重配与社区混合污水样本在常规大基因组建库流程下极易踩坑的算法细节，沿着“**宏病毒组 `de novo` 组装与参考引导偏倚 → 平铺扩增子 `ARTIC` 引物脱落与 `N` 掩蔽 → 宿主内 `iSNV` 准种 `iVar / LoFreq` → `Pangolin / UShER` 与 `Nextclade` 质控 → `Nextstrain / Augur / TreeTime` 与 `BEAST 2` 传播动力学 → 流感八节段重配与污水 `Freyja` 解卷积**”系统展开，共 **6 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
+本专题聚焦 **病毒基因组生信与传染病实时监测全流程**——填补高变异 RNA 病毒、小型多聚准种、分节段重配与社区混合污水样本在常规大基因组建库流程下极易踩坑的算法细节，沿着“**宏病毒组 `de novo` 组装与参考引导偏倚 → 平铺扩增子 `ARTIC` 引物脱落与 `N` 掩蔽 → 宿主内 `iSNV` 准种 `iVar / LoFreq` → `Pangolin / UShER` 与 `Nextclade` 质控 → `Nextstrain / Augur / TreeTime` 与 `BEAST 2` 传播动力学 → 流感八节段重配与污水 `Freyja` 解卷积 → 低频抗病毒耐药监测、人兽溢出采样偏倚与 `ONT` 现场实时分型**”系统展开，共 **7 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
 
 > **跨专题衔接**：宏基因组宿主去污、`Kraken2` 分类与通用细菌分箱见[专题九第 02–03 篇](../09-宏基因组与微生物组全流程/02-宏基因组质控去宿主与物种分类Kraken2和MetaPhlAn4.md)；最大似然构树模型选择见[专题六第 05 篇](../06-序列比对组装与分子演化/05-系统发育树构建定年与不完全谱系分选.md)。
 
 ---
 
-## 长文阅读主线（6 篇）
+## 长文阅读主线（7 篇）
 
 | 序号 | 篇目 | 核心解决的问题 | 状态 |
 |---:|---|---|---|
@@ -22,6 +22,7 @@ updated: "2026-12-19"
 | 04 | [病毒动态分型 `Pangolin / UShER` 与 `Nextclade` 质控](04-病毒分型Pangolin_UShER与Nextclade突变质控.md) | **`Pangolin`（O'Toole 2021）** 从早年决策树进化至 **`UShER`** 超快最大简约置树；**`Nextclade`（Aksamentov 2021）** 缺失 `N`、私有突变 `Private Mutations` 与移码 `Frameshift` 评分及病毒重组断点 | **已完成（3 张配图）** |
 | 05 | [实时演化追踪：`Nextstrain / TreeTime` 与 `BEAST 2` 动力学](05-实时演化Nextstrain_Augur_TreeTime与分子钟及BEAST2.md) | **`Nextstrain`（Hadfield 2018）** `Augur + TreeTime + Auspice` 实时传播仪表盘；**Root-to-Tip 回归**核查分子钟时间信号；**`BEAST 2`（Bouckaert 2014）** 贝叶斯天际线反演 $N_e(t)$ 与有效再生数 $R_e(t)$ | **已完成（3 张配图）** |
 | 06 | [分节段病毒重配追踪与污水混样 `Freyja` 谱系解卷积](06-分节段病毒重配追踪与污水混样Freyja谱系解卷积.md) | 甲型流感 `8` 节段独立演化与**抗原转换重配（Reassortment）**：禁止先粗暴串联全基因组（`Concatenation Bias`），必逐节段检验拓扑冲突；**`Freyja`（Karthikeyan, *Nature* 2022）** 用突变条码提前临床数周捕获社区污水隐匿流行株 | **已完成（3 张配图）** |
+| 07 | [病毒耐药突变监测、人兽溢出溯源与 `ONT` 实时分型](07-病毒耐药突变监测人兽溢出溯源与ONT实时分型.md) | HIV / 流感（`NA H275Y / PA I38T`）/ 新冠 `Mpro` **`1%–5%` 低频耐药株**链偏倚与双端一致防假阳性；**`TreeTime mugration / BEAST`** 宿主溢出溯源的采样偏倚陷阱与 **`MASCOT`** 纠偏；**`Dorado --barcode-both-ends`** 防串码、NTC 红线与 `RAMPART` 实时监控 | **已完成（独立长文）** |
 
 ---
 

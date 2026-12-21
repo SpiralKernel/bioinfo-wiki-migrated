@@ -55,6 +55,73 @@ updated: "2026-12-19"
 
 ---
 
+## 四、`ATAC-seq` 全流程与 `ENCODE` 质控实战工作流模板
+
+```bash
+# 1. Bowtie2 双端比对（-X 2000 允许跨越多核小体长插入片段）
+bowtie2 --very-sensitive -X 2000 -p 16 -x hg38_bt2_idx \
+  -1 sample_R1.fq.gz -2 sample_R2.fq.gz \
+  | samtools sort -@ 8 -o sample.raw.bam
+samtools index sample.raw.bam
+
+# 2. 先剔除线粒体 chrM + 仅留高质量正常配对（-f 2 -F 1804 -q 30），再移除 PCR 重复与 Blacklist
+samtools view -@ 8 -h -f 2 -F 1804 -q 30 sample.raw.bam \
+  | awk '$1 ~ /^@/ || ($3 != "chrM" && $3 != "MT")' \
+  | samtools sort -n -@ 8 - \
+  | samtools fixmate -m - - \
+  | samtools sort -@ 8 - \
+  | samtools markdup -r -@ 8 - - \
+  | bedtools intersect -v -abam stdin -b hg38-blacklist.v2.bed \
+  > sample.clean.bam
+samtools index sample.clean.bam
+
+# 3. Tn5 +4/-5 bp 偏移校正（重要区分！）
+# - Bulk ATAC 原始 BAM 需执行偏移（用于足迹或精细切割点建峰）；
+# - 若输入为 10x Cell Ranger ATAC/ARC 产出的 fragments.tsv.gz，官方已预校正 +4/-5，严禁再次偏移！
+alignmentSieve -p 16 --ATACshift -b sample.clean.bam -o sample.shifted.bam
+samtools sort -@ 8 -o sample.shifted.sorted.bam sample.shifted.bam
+samtools index sample.shifted.sorted.bam
+bedtools bamtobed -i sample.shifted.sorted.bam > sample.shifted.bed
+
+# 4. MACS3 开放峰调用（以单切割端点为中心左右各扩 100 bp；因上游已去重故设 --keep-dup all）
+macs3 callpeak -t sample.shifted.bed -f BED -g hs -n sample \
+  --nomodel --shift -100 --extsize 200 --keep-dup all -q 0.01 \
+  --outdir macs3_out
+
+# 5. FRiP 与 ENCODE TSS Enrichment 质控
+TOTAL_READS=$(wc -l < sample.shifted.bed)
+PEAK_READS=$(bedtools intersect -a sample.shifted.bed -b macs3_out/sample_peaks.narrowPeak -u | wc -l)
+awk -v p="$PEAK_READS" -v t="$TOTAL_READS" 'BEGIN{printf "FRiP = %.4f (目标 > 0.20)\n", p/t}'
+
+bamCoverage -b sample.shifted.sorted.bam -o sample.cpm.bw --normalizeUsing CPM -p 16
+computeMatrix reference-point --referencePoint TSS -b 2000 -a 2000 -bs 10 \
+  -S sample.cpm.bw -R hg38_tss.bed -o tss.mat.gz --outFileNameMatrix tss.matrix.tab -p 16
+```
+
+```python
+import numpy as np
+
+# 6. 按 ENCODE 口径计算 TSS Enrichment Score（中心峰值 / 左右最外侧 ±1900–2000 bp 侧翼背景均值）
+mat = np.loadtxt("tss.matrix.tab", skiprows=3)
+profile = np.nanmean(mat, axis=0)  # 每 10 bp 一格，共 400 格（-2000 到 +2000 bp）
+flank_bg = np.mean(np.concatenate([profile[:10], profile[-10:]]))
+tsse = float(np.max(profile) / flank_bg) if flank_bg > 0 else float("nan")
+print(f"ENCODE TSS Enrichment Score = {tsse:.2f}（<5 报废 / >7 合格 / >10 优秀）")
+```
+
+---
+
+## 五、`ATAC-seq` 建库质控与建峰常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **线粒体 `chrM` 比对占比高达 `50%–80%`** | 传统裂解缓冲液未能剥离细胞质线粒体，裸露线粒体 DNA 被 `Tn5` 疯狂切割耗尽测序通量 | 湿实验改用 `Omni-ATAC` 配方（NP-40 + Tween-20 + Digitonin）；生信端务必在建峰与计算 `FRiP` 前彻底滤除 `chrM` |
+| **插入片段长度分布无 `180–200 bp` 核小体周期锯齿** | 细胞死亡率高、内源核酸酶降解或 `Tn5` 过消化导致裸露 DNA 被随机切碎 | 复核细胞活率（目标 `> 85%`）与 `Tn5` 酶/细胞配比；若同时 `TSS Enrichment < 5`，该文库应判定报废重做 |
+| **`FRiP` 勉强达标但 `TSS Enrichment < 5`** | 调用阈值过松或未去重/未滤黑名单导致大量伪宽峰吃进背景读段，虚高 `FRiP` | 以 `TSS Enrichment` 为一票否决核心指标，排查 Blacklist 过滤与 `MAPQ ≥ 30` 清洗步骤是否被跳过 |
+| **转录因子足迹图呈 `9 bp` 双峰分裂或 motif 中心偏移** | Bulk BAM 遗漏 `+4 / -5 bp` 偏移校正，或对已预校正的 `10x fragments.tsv.gz` 误做了二次偏移 | 明确数据来源：Bulk BAM 仅偏移一次（`alignmentSieve --ATACshift`）；`10x fragments` 严禁重复偏移 |
+
+---
+
 ## 关联关键词卡
 
 * [ATACseq_Tn5九碱基错位与正四负五偏移](../关键词库/表观与三维染色质/ATACseq_Tn5九碱基错位与正四负五偏移.md)

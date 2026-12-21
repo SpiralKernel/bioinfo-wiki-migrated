@@ -20,10 +20,10 @@ updated: "2026-12-19"
    * 在搜库前把每一条真实蛋白（`Target`）序列反转（保持相同长度、相同氨基酸组成与近似肽段质量分布，仅打乱真实物理顺序）拼入同一检索空间，或采用随机洗牌伪库（`Decoy`）。
    * 核心假设：任意一段纯属随机碰撞的错误高分谱图（假阳性），落中 `Target` 与落中 `Decoy` 序列的概率完全对称对等。因此 `FDR ≈ N_decoy / N_target`（含合并库 2× 校正因子定义，具体随拼接与竞争打分模式而定），最终过滤出满足 `q-value ≤ 0.01` 的集合。
 2. **为什么只控 `PSM 1% FDR` 会令“蛋白级真实假阳性率”飙升至 `10%–30%+`？**
-   * **结构不对称聚集效应（Asymmetric Clustering）**：假设一次搜索共产出 `10,000` 条通过 `1% FDR` 的二级谱图匹配（`PSM`），即包含 **`9,900` 条真 `PSM`** 与 **`100` 条假 `PSM`**。
-   * 那 **`9,900` 条真 `PSM`** 会高度集中地落回真实的少数高表达蛋白身上（平均每个真蛋白分走 `50–100` 条真 PSM，仅对应 **`~1,000` 个真蛋白**）；
-   * 然而那 **`100` 条完全随机乱撞的假 `PSM`** 彼此毫无关联，几乎**每 1 条假 PSM 各自独立占领 1 条孤立无援的假蛋白（One-hit decoy）**，瞬间制造出接近 **`100` 个假阳性蛋白**！
-   * 核算一下结果：`100` 个假蛋白 / (`1,000` 真 + `100` 假) = **蛋白级真实 `FDR` 直接飙破 `9.1%`（大规模数据甚至超过 `20%–30%+`）**！
+   * **结构不对称聚集效应（Asymmetric Clustering）**：假设全库共鉴定到 `10,000` 条通过 `1% FDR` 的高置信二级谱图匹配（`PSM`），即包含 **`9,900` 条真目标 `PSM`** 与 **`100` 条随机诱饵假阳 `PSM`**（`PSM` 级 `FDR = 1%`）。
+   * 那 **`9,900` 条真 `PSM`** 会集中落回真实表达的蛋白身上——平均每个真蛋白聚集约 **`10` 条 `PSM`**（高丰度蛋白可达数十条，低丰度蛋白仅 `1–2` 条），总计归并出约 **`1,000` 个真目标蛋白**；
+   * 然而那 **`100` 条完全随机散布的诱饵假 `PSM`** 彼此毫无关联，几乎**每 1 条假 PSM 各自独立落入 `100` 个互不重叠的孤立假诱饵蛋白（One-hit decoy）**！
+   * 核算一下结果：`100` 个假蛋白 / (`1,000` 真 + `100` 假) ≈ **`9.1%`**——蛋白级真实 `FDR` 瞬间从 `1%` 恶化飙升近十倍！（若全部真蛋白进一步高度集中到平均分走 `50–100` 条 `PSM`，真蛋白数仅约 `100–200` 个，蛋白级 `FDR` 更会恶化到 **`33%–50%`**！）
    * **不可妥协的工程红线**：必须把 `Target/Decoy` 竞争沿 **`PSM (1%) → Peptide (1%) → Protein Group (1%)`** 三层独立收口（例如 `ProteinProphet + Philosopher / Percolator` 或 `DIA-NN` 双层 `lib + global protein q-value ≤ 0.01`）。
 
 ---
@@ -55,6 +55,105 @@ updated: "2026-12-19"
 | **1. `cRAP` 常见污染蛋白库** | 实验员皮肤/空气落尘的**人源角蛋白（`KRT1, KRT2, KRT9, KRT10...`）**；样品裂解外加或胎牛血清残留的 **牛血清白蛋白（`BSA / ALBU_BOVIN`）**；酶解反应加入的 **测序级猪胰蛋白酶（`Trypsin`）**；链霉亲和素、溶菌酶等 | **建库搜库阶段就必须强制并入完整 `cRAP`（common Repository of Adventitious Proteins）参考序列库！** 若不合并该库，来自人手沾染角蛋白或牛血清的碎片信号极易强行错误匹配成实验物种本身（例如小鼠或植物）相似序列的同源高分蛋白！下游读取定量表第一时间按 `Potential contaminant` 标记与 `REV__`（诱饵）全数剔除 |
 | **2. 单肽段鉴定蛋白（`One-hit wonders`）** | 仅凭孤立 `1` 条肽段跨过阈值而获批的蛋白组 | 尽管现代深度学习引擎结合双层 1% 蛋白 FDR 能保留部分极高可信真实低丰度短蛋白，但在重大标志物宣称、临床转归或高风险蛋白推断前，**强烈建议要求至少 `≥ 2` 条独立唯一/剃刀肽段（`≥ 2 unique/razor peptides`），或对单一支撑肽手工检查其二级 `b/y` 离子连续配对完整度与镜像谱相似性** |
 | **3. 仅靠修饰位点鉴定（`Only identified by site`）** | MaxQuant 等中仅因携带某种低置信可变修饰而被列入名单、并无干净未修饰主干支撑的条目 | 下游常规全蛋白组表达定量与差异分析前默认全部清除，避免虚高蛋白数与噪声污染PCA |
+
+---
+
+## 四、实战工作流模板
+
+### 4.1 `MSFragger` + `Philosopher`（Target-Decoy 三级 1% FDR + `Picked` 蛋白推断与 `Razor` 分配）
+
+```bash
+# 1. 初始化 Philosopher 工作区，自动向目标库并入 cRAP 常见污染库与反转诱饵序列（前缀 rev_）
+mkdir -p fragger_run && cd fragger_run
+philosopher workspace --init
+philosopher database --custom ../ref/uniprot_human_reviewed.fasta --contam
+DB_FASTA=$(ls -1 *-decoys-contam-*.fas | head -n 1)
+
+# 2. 运行 MSFragger 闭库检索（需在 closed_fragger.params 中指向 $DB_FASTA 并设置 decoy_prefix = rev_）
+java -Xmx32G -jar /opt/MSFragger/MSFragger.jar ../config/closed_fragger.params ../mzml_files/*.mzML
+
+# 3. PeptideProphet 对 PSM 重打分（启用半参数非对称分布与精确质量模型）
+philosopher peptideprophet \
+  --decoyprobs --ppm --accmass --nonparam --expectscore \
+  --decoy rev_ \
+  --database "${DB_FASTA}" \
+  ../mzml_files/*.pepXML
+
+# 4. ProteinProphet 跨全队列执行简约蛋白推断（构建不可区分 Protein Group）
+philosopher proteinprophet \
+  --maxppmdiff 2000000 \
+  --output combined \
+  interact-*.pep.xml
+
+# 5. 三层独立 FDR 收口：--picked 启用 Picked Target-Decoy 策略防大蛋白偏倚，--razor 落定共享肽归属
+philosopher filter \
+  --sequential \
+  --picked \
+  --razor \
+  --psm 0.01 \
+  --pep 0.01 \
+  --prot 0.01 \
+  --tag rev_ \
+  --pepxml interact-*.pep.xml \
+  --protxml combined.prot.xml
+
+# 6. 导出结构化 psm.tsv / peptide.tsv / protein.tsv 供下游定量与审计
+philosopher report
+```
+
+### 4.2 Python 审计 `Philosopher` 结果：清污（`cRAP / rev_`）、校验蛋白级 FDR 与 `Razor` / 单肽蛋白筛查
+
+```python
+import pandas as pd
+
+def audit_protein_table(protein_tsv: str, peptide_tsv: str, min_razor_peptides: int = 2):
+    """审计蛋白推断结果：剔除诱饵与 cRAP 污染、核查单肽段蛋白比例与 Razor 共享肽占比。"""
+    prot = pd.read_csv(protein_tsv, sep="\t")
+    pep = pd.read_csv(peptide_tsv, sep="\t")
+
+    # 1. 识别并剔除反转诱饵（rev_）及 cRAP 常见污染（contam_）
+    is_decoy = prot["Protein"].astype(str).str.startswith("rev_")
+    is_contam = prot["Protein"].astype(str).str.contains("contam_", case=False, na=False)
+    clean_prot = prot.loc[~is_decoy & ~is_contam].copy()
+
+    # 2. 统计 One-hit wonders（仅凭 1 条唯一/Razor 肽段支撑的蛋白）
+    # Philosopher protein.tsv 中 "Total Peptides" 含该蛋白组归属的 Razor + Unique 肽段
+    razor_col = "Combined Total Peptides" if "Combined Total Peptides" in clean_prot.columns else "Total Peptides"
+    unique_col = "Combined Unique Peptides" if "Combined Unique Peptides" in clean_prot.columns else "Unique Peptides"
+
+    one_hit_mask = clean_prot[razor_col] < min_razor_peptides
+    zero_unique_mask = clean_prot[unique_col] == 0
+
+    # 3. 核查肽段表中共享肽（Mapped Proteins 非空）被 Razor 规则归属的比例
+    shared_peps = pep["Mapped Proteins"].notna() & (pep["Mapped Proteins"].astype(str).str.strip() != "")
+
+    report = {
+        "raw_protein_groups": len(prot),
+        "removed_decoys": int(is_decoy.sum()),
+        "removed_cRAP_contaminants": int(is_contam.sum()),
+        "clean_protein_groups": len(clean_prot),
+        "one_hit_wonders_flagged": int(one_hit_mask.sum()),
+        "groups_without_unique_peptide": int(zero_unique_mask.sum()),
+        "shared_peptide_fraction": round(float(shared_peps.mean()), 4),
+    }
+    high_conf_prot = clean_prot.loc[~one_hit_mask].copy()
+    return report, high_conf_prot
+
+# 示例调用：
+# stats, filtered_proteins = audit_protein_table("fragger_run/protein.tsv", "fragger_run/peptide.tsv")
+# print(stats)
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| 差异分析榜单前列惊现大量 `KRT1/KRT9/KRT10`、`ALBU_BOVIN` 或 `TRYP_PIG` | 建库时漏加 `cRAP` 污染序列库，或下游读取 `protein.tsv` / `proteinGroups.txt` 时忘记过滤 `contam_` / `Potential contaminant` | 立即回溯 FASTA 并用 `philosopher database --contam` 重新建库搜库（防止外源污染强行错配到宿主同源蛋白）；在定量入口强制剔除 `rev_` 与 `contam_` |
+| 蛋白数虚高但大量低丰度“新标志物”在验证实验完全无法重复 | 仅在 `PSM` 级卡了 `1% FDR` 未做蛋白级 `Picked` 竞争过滤，或者大量放行了单肽段 `One-hit wonders` | 开启 `philosopher filter --sequential --picked --prot 0.01`，在差异标志物筛选前要求 `≥ 2` 条独立 `Razor + Unique` 肽段，或对单肽蛋白逐张核验 MS2 镜像谱 |
+| 某基因家族两个同源异构体中一个暴涨、另一个离奇缺失 | 共享肽段被 `Razor` 规则单向排他划归给总肽段更多的代表蛋白组，次要异构体缺少专属 `Unique` 肽段支撑 | 检索 `peptide.tsv` 中的 `Mapped Proteins` 列核对是否有专属 `Unique` 肽段；若无唯一肽证据，论文结论必须按 `Protein Group` 汇报，不可断言特定单一异构体 |
+| 启用 `--picked` 后蛋白总数明显低于未启用版本，怀疑软件出错 | 正常现象——经典拼接诱饵法在长蛋白上存在偏倚，未去偏时会漏放更多假阳性蛋白 | 核查 `removed_decoys` 与蛋白级经验 `q-value` 曲线；坚持以 `Picked Protein FDR ≤ 1%` 为最终发布口径，切勿为追求“多报几百个蛋白”而放宽蛋白级 FDR |
 
 ---
 

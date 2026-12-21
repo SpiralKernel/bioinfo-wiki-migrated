@@ -51,6 +51,110 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：长读长定量与 `DRIMSeq + DEXSeq + stageR` 两阶段 DTU 检验
+
+### 1. 长读长异构体定量（`IsoQuant` 基因组比对路线 & `oarfish` 转录组比对路线）
+
+```bash
+# 若为 PacBio Kinnex / MAS-ISO-seq 单细胞串联阵列，上游先用 skera 解连再提取并校正 CB/UMI：
+# skera split hifi_reads.bam mas16_primers.fasta segmented.bam -j 16
+# lima --isoseq -> isoseq tag -> isoseq refine --require-polya -> isoseq correct --barcodes 10x_whitelist.txt -> isoseq groupdedup
+
+# 路线 A：IsoQuant 直接从基因组比对 BAM 定量（产出 transcript_counts.tsv；单细胞可按细胞类型汇聚为 pseudobulk BAM）
+isoquant.py \
+  --reference GRCh38.primary_assembly.genome.fa \
+  --genedb gencode.v44.annotation.gtf \
+  --complete_genedb \
+  --bam ctrl_1.bam ctrl_2.bam ctrl_3.bam trt_1.bam trt_2.bam trt_3.bam \
+  --labels ctrl_1 ctrl_2 ctrl_3 trt_1 trt_2 trt_3 \
+  --data_type pacbio_ccs \
+  --threads 16 \
+  -o isoquant_dtu
+
+# 路线 B：oarfish 极速 EM 定量（需先将长读长比对到转录组 FASTA，保留多比对 -N 100 与 --eqx）
+# PacBio HiFi 用 -ax map-hifi；ONT 用 -ax map-ont
+for s in ctrl_1 ctrl_2 ctrl_3 trt_1 trt_2 trt_3; do
+  minimap2 -ax map-hifi -N 100 --eqx -t 16 gencode.v44.transcripts.fa ${s}.fastq.gz \
+    | samtools view -@ 4 -bh -o ${s}.tx.bam
+  oarfish --alignments ${s}.tx.bam --output oarfish_out/${s} \
+    --threads 16 --model-coverage
+done
+```
+
+### 2. R 实战：`DRIMSeq` 预过滤 + `DEXSeq` 检验 + `stageR` 两阶段 FDR 控制（OFDR）
+
+```r
+library(DRIMSeq)
+library(DEXSeq)
+library(stageR)
+
+# 1) 读入样本信息与异构体计数矩阵（列：gene_id, feature_id 及各样本计数；
+#    若是单细胞数据，建议按“生物学重复 × 细胞类型”汇总为伪混池 Pseudobulk 矩阵）
+samps <- data.frame(
+  sample_id = c("ctrl_1", "ctrl_2", "ctrl_3", "trt_1", "trt_2", "trt_3"),
+  condition = factor(c("ctrl", "ctrl", "ctrl", "trt", "trt", "trt"), levels = c("ctrl", "trt"))
+)
+counts_df <- read.delim("isoform_counts_with_gene_id.tsv", check.names = FALSE)
+
+# 2) 用 DRIMSeq::dmFilter 剔除低表达噪声与单异构体基因（单异构体基因不可能发生切换）
+d <- dmDSdata(counts = counts_df, samples = samps)
+n_total <- nrow(samps)
+n_small <- min(table(samps$condition))
+d <- dmFilter(
+  d,
+  min_samps_feature_expr = n_small, min_feature_expr = 10,
+  min_samps_feature_prop = n_small, min_feature_prop = 0.1,
+  min_samps_gene_expr    = n_total, min_gene_expr    = 10
+)
+
+# 3) 构建 DEXSeq 对象并以交互项 condition:exon 检验组间异构体使用比例变化（DTU）
+count_mat <- round(as.matrix(counts(d)[, -c(1, 2)]))
+dxd <- DEXSeqDataSet(
+  countData = count_mat,
+  sampleData = samps,
+  design = ~ sample + exon + condition:exon,
+  featureID = counts(d)$feature_id,
+  groupID   = counts(d)$gene_id
+)
+dxd <- estimateSizeFactors(dxd)
+dxd <- estimateDispersions(dxd, quiet = TRUE)
+dxd <- testForDEU(dxd, reducedModel = ~ sample + exon)
+dxr <- DEXSeqResults(dxd, independentFiltering = FALSE)
+
+# 4) stageR 两阶段统计控制：先基因级筛选 (Screening)，再转录本级确认 (Confirmation)
+pScreen <- perGeneQValue(dxr)
+pScreen[is.na(pScreen)] <- 1
+
+tx_pvals <- dxr$pvalue
+tx_pvals[is.na(tx_pvals)] <- 1
+pConfirmation <- matrix(tx_pvals, ncol = 1)
+rownames(pConfirmation) <- dxr$featureID
+tx2gene <- as.data.frame(dxr[, c("featureID", "groupID")])
+
+stageRObj <- stageRTx(
+  pScreen = pScreen,
+  pConfirmation = pConfirmation,
+  pScreenAdjusted = TRUE,
+  tx2gene = tx2gene
+)
+stageRObj <- stageWiseAdjustment(stageRObj, method = "dtu", alpha = 0.05)
+dtu_padj  <- getAdjustedPValues(stageRObj, order = FALSE, onlySignificantGenes = TRUE)
+head(dtu_padj)
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| `skera split` 拆分效率低、平均每条 HiFi 阵列远少于 `8–16` 条片段 | 串联引物文件与试剂盒规格（8-mer vs 16-mer Kinnex）不匹配，或湿实验连接效率不足 | 核对 `mas_adapters.fasta` 版本并查看 `skera` 报告中的阵列长度分布直方图 |
+| 长读长 `Cell Barcode` 召回率偏低（`< 40%`） | `10x` 细胞白名单链向未取反向互补，或未与同源短读长真实细胞白名单配对 | 校验读段里 `CB` 相对 `poly(A)` 尾的位置与方向，将白名单替换为同批次短读 `Cell Ranger` 过滤后条码列表 |
+| `DEXSeq` 计算耗时过长甚至内存溢出 | 未经 `dmFilter` 过滤掉海量低计数转录本与仅含单一异构体的基因 | 严格先执行 `DRIMSeq::dmFilter`（要求异构体占比 `≥ 0.1` 且基因至少保留 `2` 个异构体），可缩减 `> 70%` 冗余计算 |
+| `stageRTx` 报错 ID 不匹配或输出大面积 `NA` | `dxr$pvalue` 含未收敛产生的 `NA`，或传入的转录本名误用了 `DEXSeq` 拼接后的 `gene:tx` 行名 | 将 `NA` p 值置为 `1`；始终用 `dxr$featureID`（而非 `rownames(dxr)`）构建 `pConfirmation` 与 `tx2gene` 映射 |
+
+---
+
 ## 关联关键词卡
 
 * [串联单细胞长读长MAS_IsoSeq与Kinnex扩增](../关键词库/全长异构体与表观转录/串联单细胞长读长MAS_IsoSeq与Kinnex扩增.md)

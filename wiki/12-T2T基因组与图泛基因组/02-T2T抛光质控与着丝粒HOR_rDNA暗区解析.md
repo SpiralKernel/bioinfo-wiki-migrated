@@ -72,6 +72,51 @@ $$\text{QV} = -10 \log_{10}(P_{\text{error}})$$
 
 ---
 
+## 五、T2T 组装质控（`Merqury / Flagger / Inspector`）与着丝粒评估实战工作流模板
+
+```bash
+# 1. Merqury 无参考单碱基 QV 与 k-mer 完整性评估（基于高精 HiFi 读段，k=21）
+meryl k=21 count output hifi.meryl hifi_reads.fastq.gz
+merqury.sh hifi.meryl sample.hap1.fa sample.hap2.fa merqury_out
+# 查看 merqury_out.qv（目标 QV >= 50）与 merqury_out.completeness.stats
+
+# 2. Inspector：基于 HiFi 回帖快速定位小尺度组装错配与结构断链
+inspector.py -c sample.hap1.fa -r hifi_reads.fastq.gz \
+  -o inspector_hap1 --datatype hifi -t 16
+
+# 3. Winnowmap + Flagger：双单倍型合并回帖，检测 Collapsed（塌陷）与 False Duplication（假重复）
+cat sample.hap1.fa sample.hap2.fa > sample.diploid.fa
+meryl count k=15 output merylDB sample.diploid.fa
+meryl print greater-than distinct=0.9998 merylDB > repetitive_k15.txt
+winnowmap -W repetitive_k15.txt -ax map-pb --eqx -Y -L -t 32 \
+  sample.diploid.fa hifi_reads.fastq.gz \
+  | samtools sort -@ 8 -o hifi_to_diploid.bam
+samtools index hifi_to_diploid.bam
+
+# Flagger 核心两步：提取覆盖度分布并拟合隐马尔可夫混合物模型（Haploid / Collapsed / Duplicated / Error）
+bam2cov --bam hifi_to_diploid.bam --output hifi.cov.gz --threads 16
+hmm_flagger --input hifi.cov.gz --outputDir flagger_out --threads 16
+
+# 4. 着丝粒高阶重复 HOR 一致性热图（ModDotPlot 极速版 / StainedGlass 流程）
+# 4a. ModDotPlot（StainedGlass 同团队新一代极速 CLI，直接渲染高同质着丝粒自一致热图）
+moddotplot static -f chrX_centromere.fa -o moddotplot_chrX -id 85 -k 21
+# 4b. 植物/非模式物种端粒与着丝粒候选区综合定位（quarTeT 示例）
+# python3 quartet.py CentroMiner -i sample.hap1.fa -t 16 -p sample_cen
+```
+
+---
+
+## 六、T2T 抛光质控与着丝粒暗区常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **跑完 `Illumina Pilon` 抛光后 `Merqury QV` 反降或多拷贝基因出现移码** | 短读长在 `rDNA / HOR / SD` 多拷贝区跨拷贝错配，篡改了 `HiFi` 原本正确的单倍型共识碱基 | 立即废弃粗暴二代全基因组抛光；仅在确有同聚物需求时使用经 $k$-mer 门控的精准抛光（如 `Merfin` 过滤或 `NextPolish2` 单拷贝校验） |
+| **`Merqury QV ≥ 55` 但 `Flagger` 报 `Collapsed` 占比异常飙升** | 碱基字母虽准，但重复区两份以上拷贝被组装图叠压成 1 份，导致回帖深度飙升至 `≥ 2× D_hap` | 切勿只看 `QV` 报喜；结合 `Flagger` 输出 BED 区间与 `ONT UL` 跨区深度分布定位塌陷位点，检查组装参数或局部手工解缠 |
+| **`Winnowmap / Flagger` 误将大片着丝粒判为 `Error` 或覆盖全塌** | 构建重复 $k$-mer 列表时阈值过严，或比对漏加 `--eqx -Y` 及未将两套单倍型合并为 `diploid.fa` 同帖 | 必须将 `hap1 + hap2` 合并作为共同参考同帖，避免另一单倍型读段被迫错帖到唯一单倍型上造成假 `2×` 覆盖 |
+| **`ModDotPlot / StainedGlass` 着丝粒热图中央出现尖锐垂直断带或色块错位** | 提示核心 `HOR` 内部存在真实大片段倒位、年轻插入，或人工强行脚手架拼接造成的组装断点 | 叠加 `ONT Ultra-Long` 单分子跨越读段覆盖与 `Flagger` 状态交叉验证：有连续长读段跨越则为真实结构变异，否则为组装拼接错误 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

@@ -47,9 +47,106 @@ updated: "2026-12-19"
 |---|---|---|---|
 | **1. `PacBio Iso-Seq` / `Kinnex` (`HiFi`)** | 单分子一致 **`Q20–Q30+`**（`> 99.9%`），极低 Indel | **精确捕获单碱基微剪接边界、体细胞点突变连锁（Phased Isoform）**与融合结构零错位 | 必须经历反转录 cDNA 与 PCR（偏短片段、存在 RT 模板切换与 PCR 重复失真、丢掉原生 `RNA` 修饰） |
 | **2. `ONT PCR-cDNA` / `Direct cDNA`** | 约 **`Q14–Q20`**（存在轻微 Indel 误差，对准参考需配高质量剪接对齐 `minimap2 -ax splice`） | 成本极低、单张 `PromethION` 芯片可跑出数千万级海量全长计数 | 依然经过反转录（有 `Intrapriming` 与 `RT-switching` 伪影）；`Direct cDNA` 无需 PCR 但需极高微克级纯 mRNA 起始量 |
-| **3. `ONT Direct RNA (DRS, RNA004)`** | 如今 `RNA004` 化学体系已跃升至 `Q17–Q20` 水平 | **全宇宙唯一零反转录、零扩增！直接穿孔读取原始单分子 mRNA**：彻底免疫 `RT` 与 `PCR` 偏倚、直接称出真实物理 `poly(A)` 长度，且原汁原味保留 **`m6A / ψ` 碱基表观修饰电流**！ | 对输入总 RNA/mRNA 纯度与完整性要求高（微克级，新试剂盒逐步下探纳克级）；由于测序马达蛋白从 `3'` 端拽入并受微弱读断限制，极少部分极长转录本仍会出现 `5'` 端缓慢衰减截断 |
+| **3. `ONT Direct RNA (DRS, RNA004)`** | 如今 `RNA004` 化学体系已跃升至 `Q17–Q20` 水平 | **直接穿孔读取原生单分子 RNA、全程零 PCR 扩增**：标准 `SQK-RNA004` 建库通常仍会执行一步**可选/推荐的反转录合成互补 cDNA 链以解开 RNA 二级结构**，但**真正穿过纳米孔被测序读取的是原生 RNA 单链而非 cDNA**，因此极大免于 cDNA 扩增与 RT 模板切换假象，直接称出真实物理 `poly(A)` 长度，且原汁原味保留 **`m6A / ψ` 碱基表观修饰电流**！ | 对输入总 RNA/mRNA 纯度与完整性要求高（微克级，新试剂盒逐步下探纳克级）；由于测序马达蛋白从 `3'` 端拽入并受微弱读断限制，极少部分极长转录本仍会出现 `5'` 端缓慢衰减截断 |
 
 ![PacBio IsoSeq HiFi高精度定剪接 vs ONT PCR cDNA高定量 vs ONT Direct RNA直接读取修饰与polyA长度对比](assets/17-01-pacbio-hifi-vs-ont-drs-cdna.svg)
+
+---
+
+## 四、实战工作流模板：PacBio Iso-Seq 上游清洗与 Intrapriming 审计
+
+### 1. `lima` 去引物 $\to$ `isoseq refine` 提纯 `FLNC` $\to$ `minimap2` 剪接比对
+
+```bash
+# 1) lima --isoseq 切除 5'/3' 扩增引物，仅保留双端完整的全长读段 (FL)
+# 注意：primers.fasta 中 3' 引物方向需与官方 Iso-Seq 建库模板一致；
+# 输出按引物对自动命名为 fl.<5p_name>--<3p_name>.bam
+lima hifi_reads.bam primers.fasta fl.bam \
+  --isoseq --peek-guess --num-threads 16
+
+# 2) isoseq refine 强制校验 poly(A) 尾并剔除双分子人工嵌合体，产出 FLNC
+# （旧版 Iso-Seq v3 命令为 isoseq3 refine；v4 起统一为 isoseq refine）
+isoseq refine fl.NEB_5p--NEB_3p.bam primers.fasta flnc.bam \
+  --require-polya --num-threads 16
+
+# 3) 转 FASTQ 并以高质量剪接模式比对参考基因组
+# -ax splice:hq 面向 PacBio HiFi；-uf 利用 FLNC 已知的 5'->3' 链向锁定规范剪接链
+samtools fastq -@ 8 flnc.bam > flnc.fastq
+minimap2 -ax splice:hq -uf --secondary=no -C5 -O6,24 -B4 -t 16 \
+  GRCh38.primary_assembly.genome.fa flnc.fastq \
+  | samtools sort -@ 8 -o flnc.sorted.bam
+samtools index flnc.sorted.bam
+```
+
+> **ONT 对应提示**：若处理 `ONT PCR-cDNA`，需先经 `pychopper` 识别引物并将读段全部翻转至 `5'→3'` 正义链后再加 `-uf`；若是 `ONT Direct RNA (DRS)`，分子天然为 `3'→5'` 穿孔并由碱基识别器转为 `5'→3'` 正义链，推荐使用 `minimap2 -ax splice -uf -k14`。
+
+### 2. 筛除 `Intrapriming` 假位点：检查 3' 下游 20 bp 基因组 `%A`（Python / `pysam`）
+
+```python
+#!/usr/bin/env python3
+"""扫描长读长比对 3' 终止位点 (TES) 下游 20 bp 基因组序列，标记潜在 Intrapriming 读段。"""
+import pysam
+
+BAM_PATH = "flnc.sorted.bam"
+FASTA_PATH = "GRCh38.primary_assembly.genome.fa"
+WINDOW = 20
+PCT_A_CUTOFF = 0.60   # 下游 20 bp 基因组 %A >= 60% 判为高危内引发
+RUN_A_CUTOFF = 6      # 或下游窗口内出现 >= 6 nt 连续纯基因组 A 滑串
+
+COMP = str.maketrans("ACGTNacgtn", "TGCANtgcan")
+
+def revcomp(seq: str) -> str:
+    return seq.translate(COMP)[::-1]
+
+fasta = pysam.FastaFile(FASTA_PATH)
+chrom_lens = dict(zip(fasta.references, fasta.lengths))
+
+total, flagged = 0, 0
+with pysam.AlignmentFile(BAM_PATH, "rb") as bam:
+    for read in bam.fetch(until_eof=True):
+        if read.is_unmapped or read.is_secondary or read.is_supplementary:
+            continue
+        chrom = read.reference_name
+        clen = chrom_lens.get(chrom, 0)
+        if clen == 0:
+            continue
+
+        # 严格按链向提取转录本 3' 下游 20 bp 基因组序列：
+        # 正链 TES 在 reference_end，取 [end, end + 20)
+        # 负链 TES 在 reference_start，取 [start - 20, start) 并取反向互补！
+        if not read.is_reverse:
+            start = read.reference_end
+            end = min(clen, start + WINDOW)
+            downstream = fasta.fetch(chrom, start, end).upper()
+        else:
+            end = read.reference_start
+            start = max(0, end - WINDOW)
+            downstream = revcomp(fasta.fetch(chrom, start, end)).upper()
+
+        if len(downstream) < WINDOW:
+            continue
+
+        total += 1
+        pct_a = downstream.count("A") / len(downstream)
+        is_intrapriming = (pct_a >= PCT_A_CUTOFF) or ("A" * RUN_A_CUTOFF in downstream)
+        if is_intrapriming:
+            flagged += 1
+
+print(f"Checked primary alignments: {total}, Intrapriming-flagged: {flagged} ({flagged / max(total, 1):.2%})")
+```
+
+> 若偏好命令行流，也可先将每条读段的 3' 端写入带链向的 `BED6`，再用 `bedtools flank -s -l 0 -r 20 -i tes.bed -g chrom.sizes | bedtools getfasta -s -fi GRCh38.fa -bed - -tab` 批量提取下游 20 bp（`-s` 参数自动处理负链反向互补）。
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| `lima` 过滤后有效全长读段比例极低（`< 30%`） | `primers.fasta` 序列方向写反、遗漏 `--isoseq` 参数，或实际建库未采用 TSO+Oligo-dT 完整双端引物 | 核对 5'/3' 引物序列方向与试剂盒模板；查看 `*.lima.counts` 与 `*.lima.summary` 确认哪一侧引物大量缺失 |
+| `minimap2` 比对后非规范剪接接头暴增、正负链混乱 | 对未做方向翻转的 `ONT PCR-cDNA` 误加了 `-uf`，或对已完成 `refine` 的 `FLNC` 漏加 `-uf` | `FLNC` 与 `ONT DRS` 务必加 `-uf`；`ONT PCR-cDNA` 必须先经 `pychopper` 转正链向再启用 `-uf` |
+| 负链基因的 `Intrapriming` 筛查几乎全部漏报 | 提取负链 3' 下游 `[start-20, start)` 后直接统计了参考正链的 `A`，忘记取反向互补（对应正链实为富 `T`） | Python 显式调用 `revcomp()`，或 `bedtools flank / getfasta` 务必同时带 `-s` 链特异性参数 |
+| `ONT DRS` 读段严重偏短、长转录本 5' 端覆盖骤降 | 起始总 RNA 降解（RIN 偏低），或建库跳过互补 cDNA 链合成导致强二级结构阻塞纳米孔 | 严格控质 RNA 完整性（建议 `RIN ≥ 8`），并保留官方推荐的逆转录解链步骤（仅辅助解构，穿孔读取仍为原生 RNA 单链） |
 
 ---
 

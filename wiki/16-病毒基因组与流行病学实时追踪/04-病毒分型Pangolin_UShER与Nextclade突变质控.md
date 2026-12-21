@@ -51,6 +51,87 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 `Nextclade` 批量质控门禁 + `Pangolin (UShER)` 谱系分型与大规模全球树实时置位
+
+```bash
+# 1. 拉取官方最新病原体参考数据集（支持 sars-cov-2、flu_h3n2_ha、mpox、rsv_a 等）
+nextclade dataset get --name 'sars-cov-2' --output-dir data/sars-cov-2
+
+# 2. Nextclade 批量密码子对齐、进化枝归属与四维质控（缺失/私有突变/移码/提前终止）
+nextclade run \
+  --input-dataset data/sars-cov-2 \
+  --output-tsv results/nextclade.tsv \
+  --output-fasta results/nextclade.aligned.fasta \
+  --jobs 8 \
+  consensus_batch.fasta
+
+# 3. 更新 Pangolin 命名数据并以 UShER 最大简约置树模式执行高速分型
+pangolin --update-data
+pangolin consensus_batch.fasta \
+  --analysis-mode usher \
+  --threads 8 \
+  --outfile results/pangolin_lineage_report.csv
+
+# 4. （可选）直接调用 UShER 将新样本 VCF 置入千万级全球 MAT 树并导出最近邻局部子树用于溯源
+# usher -i public-latest.all.masked.pb.gz -v query_samples.vcf -o updated.pb -d usher_subtree_out/
+```
+
+### 4.2 Python 实战：批量解析 `Nextclade + Pangolin` 质控门禁并甄别真重组断点 vs 扩增子马赛克污染
+
+```python
+import pandas as pd
+
+def gatekeep_nextclade_pangolin(nextclade_tsv: str, pangolin_csv: str,
+                                max_missing_n: int = 1500, max_private_mut: int = 15):
+    """合并 Nextclade 与 Pangolin 报告，自动分级放行并标出移码、高私有突变及疑似重组体。"""
+    nc = pd.read_csv(nextclade_tsv, sep="\t")
+    pg = pd.read_csv(pangolin_csv)
+    df = nc.merge(pg[["taxon", "lineage", "conflict", "scorpio_call", "qc_status"]],
+                  left_on="seqName", right_on="taxon", how="left")
+
+    # 汇总核心硬性放行门禁（兼容 Nextclade v3 字段名）
+    n_col = "missing" if "missing" in df.columns else "qc.missingData.totalMissing"
+    priv_col = "privateNucMutations.totalPrivateSubstitutions"
+    fs_col = "frameShifts"
+
+    df["has_frameshift"] = df[fs_col].fillna("").astype(str).str.strip().ne("")
+    df["is_recombinant_lineage"] = df["lineage"].astype(str).str.startswith("X")
+    df["pass_surveillance_qc"] = (
+        df["qc.overallStatus"].isin(["good", "mediocre"])
+        & (df[n_col].fillna(99999) <= max_missing_n)
+        & (df[priv_col].fillna(999) <= max_private_mut)
+        & (~df["has_frameshift"])
+    )
+
+    # 重点复核队列：分型冲突（conflict > 0.2）、疑似重组体（X*）或私有突变暴增
+    review_mask = (
+        df["is_recombinant_lineage"]
+        | (df["conflict"].fillna(0) > 0.2)
+        | (df[priv_col].fillna(0) > max_private_mut)
+    )
+    cols = ["seqName", "clade", "lineage", "conflict", "qc.overallStatus",
+            n_col, priv_col, "has_frameshift", "pass_surveillance_qc"]
+    return df[cols], df.loc[review_mask, cols]
+
+# 实用提示：对 review_mask 中的疑似重组体，切勿仅凭共识 FASTA 下结论，
+# 须用原始 BAM 核对前半段与后半段亲本特征位点的 ALT_FREQ 是否均接近 95%–100% 且仅存在 1–2 个干净物理断点。
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| `Nextclade` 报大量 `frameShifts`（移码），且全部集中在连续 5–8 个相同碱基（如 `AAAAA`）处 | 常见于 `ONT` 纳米孔早/旧版化学模型或低深度同聚物（Homopolymer）算多/算少 `1 bp` | 升级至 `Dorado SUP` 模型与 `Medaka` 适配版本抛光；对疑似移码位点回到 BAM 核对正反链 Indel 支持比例，严禁把未核实的移码共识直接上传公共库 |
+| `Pangolin` 输出大量 `Unassigned` 或 `conflict` 极高，但样本覆盖度超过 `98%` | 本地 `pangolin-data` 版本过期（不认识最新分化出的亚支），或样本存在跨分支混合污染导致互相矛盾的诊断 SNP 共存 | 先执行 `pangolin --update-data` 并同步更新 `nextclade dataset`；若仍高冲突，核查样本 BAM 内是否存在大面积 `30%–70%` 杂合双峰（混样/共感染特征） |
+| 同一批样本突然密集冒出“新型 `X*` 重组株”，且断点位置恰好每隔 `~400 bp` 反复切换 | 实验室高载量两株交叉污染或共感染样本在 `ARTIC` 扩增时按各扩增子效率微差交替胜出，拼出“马赛克假重组体” | 逐位点检查断点两侧亲本特征突变的原始读段频率；真重组株断点清晰且全长接近纯合（`> 95%`），混样污染则遍布杂合双峰，须剔除重测 |
+| `Nextclade` 出现大量 `reversion`（返祖私有突变），导致质控直接判 `bad` | `ARTIC` 建库未执行 `ivar trim`（或引物 BED 错配）导致旧参考合成引物碱基把当前流行株的共有突变洗白回了早期参考株碱基 | 立即回查上游 `ivar trim` 日志与引物版本，核对返祖突变坐标是否正好落入引物区间，重切引物并重跑 `ivar consensus` |
+
+---
+
 ## 关联关键词卡
 
 * [病毒动态命名Pangolin与UShER最大简约置树](../关键词库/病毒基因组与流行病/病毒动态命名Pangolin与UShER最大简约置树.md)

@@ -54,6 +54,120 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：双稳态滞后环扫描与 `FIM / Profile Likelihood` 可辨识性诊断
+
+### 1. Toggle Switch 稳态分岔与滞后环（`scipy.integrate.solve_ivp` 延续扫描）
+
+```python
+import numpy as np
+from scipy.integrate import solve_ivp
+
+def toggle_rhs(t, y, alpha1, alpha2=15.0, K=15.0, n=2.0, gamma=0.25):
+    A, B = y
+    dA = alpha1 / (1.0 + (B / K) ** n) - gamma * A
+    dB = alpha2 / (1.0 + (A / K) ** n) - gamma * B
+    return [dA, dB]
+
+def continuation_sweep(alpha_grid, y0):
+    """沿控制参数 alpha1 依次延续积分至稳态，捕捉鞍结分岔形成的滞后环。"""
+    y_curr = np.array(y0, dtype=float)
+    steady_A = []
+    for a1 in alpha_grid:
+        sol = solve_ivp(toggle_rhs, (0, 200), y_curr, args=(a1,), rtol=1e-9, atol=1e-11)
+        y_curr = sol.y[:, -1]
+        steady_A.append(y_curr[0])
+    return np.array(steady_A)
+
+alphas_up   = np.linspace(5.0, 30.0, 26)
+alphas_down = alphas_up[::-1]
+
+branch_low_to_high = continuation_sweep(alphas_up,   y0=[1.0, 55.0])  # 从低 A 态正向升温扫描
+branch_high_to_low = continuation_sweep(alphas_down, y0=[100.0, 2.0])[::-1]  # 从高 A 态反向降温扫描
+
+bistable_mask = np.abs(branch_high_to_low - branch_low_to_high) > 5.0
+print("Bistable hysteresis window (alpha1):", alphas_up[bistable_mask][[0, -1]])
+```
+
+### 2. 有限差分局部灵敏度、`FIM` 特征值谱与剖面似然诊断“拟合极好却不可辨识”
+
+```python
+import numpy as np
+from scipy.integrate import solve_ivp
+from scipy.optimize import least_squares
+
+# 构造未定标相对荧光模型：dP/dt = k_prod - k_deg * P, 观测 y(t) = s * P(t)
+# 代数本质上 s 与 k_prod 仅以乘积 (s * k_prod) 决定输出，天然存在结构不可辨识！
+t_obs = np.linspace(0.5, 10.0, 15)
+sigma = 0.05
+true_theta = np.array([2.5, 1.2, 0.45])  # [s, k_prod, k_deg]
+
+def simulate_obs(theta, t_eval=t_obs):
+    s, k_prod, k_deg = theta
+    sol = solve_ivp(
+        lambda t, y: [k_prod - k_deg * y[0]],
+        (0.0, t_eval[-1]), [0.0], t_eval=t_eval, rtol=1e-10, atol=1e-12
+    )
+    return s * sol.y[0]
+
+rng = np.random.default_rng(7)
+y_data = simulate_obs(true_theta) + rng.normal(0.0, sigma, size=t_obs.size)
+
+# 1) 非线性最小二乘拟合（对数参数化确保参数严格为正）
+def residuals(log_theta):
+    return (simulate_obs(np.exp(log_theta)) - y_data) / sigma
+
+fit = least_squares(residuals, x0=np.log([1.0, 1.0, 0.5]))
+theta_hat = np.exp(fit.x)
+chi2_min = float(np.sum(fit.fun ** 2))
+print(f"Best fit chi2 = {chi2_min:.2f} (dof = {len(t_obs)-3}) | theta_hat = {np.round(theta_hat, 4)}")
+
+# 2) 中心有限差分计算对数参数局部灵敏度矩阵 J 与费雪信息矩阵 FIM = J^T J / sigma^2
+eps = 1e-5
+J = np.zeros((t_obs.size, 3))
+for j in range(3):
+    step = np.zeros(3); step[j] = eps
+    y_plus  = simulate_obs(np.exp(fit.x + step))
+    y_minus = simulate_obs(np.exp(fit.x - step))
+    J[:, j] = (y_plus - y_minus) / (2.0 * eps)
+
+FIM = (J.T @ J) / (sigma ** 2)
+eigvals = np.linalg.eigvalsh(FIM)
+print("FIM eigenvalues (min -> max):", eigvals)
+print(f"Condition ratio lambda_min / lambda_max = {eigvals[0] / eigvals[-1]:.2e} (趋零即结构不可辨识/极端 Sloppy)")
+
+# 3) 剖面似然 (Profile Likelihood)：固定目标参数，重优化其余参数，与 95% 阈值 chi2(df=1, 0.95)=3.84 对比
+def profile_likelihood(param_idx, grid_vals):
+    dchi2 = []
+    free_idx = [i for i in range(3) if i != param_idx]
+    for val in grid_vals:
+        def sub_res(log_free):
+            full = np.empty(3)
+            full[param_idx] = np.log(val)
+            full[free_idx] = log_free
+            return residuals(full)
+        sub_fit = least_squares(sub_res, x0=fit.x[free_idx])
+        dchi2.append(float(np.sum(sub_fit.fun ** 2)) - chi2_min)
+    return np.array(dchi2)
+
+pl_kdeg  = profile_likelihood(2, np.linspace(0.30, 0.65, 9))   # 严格可辨识：呈 U 形两侧冲破 3.84
+pl_kprod = profile_likelihood(1, np.geomspace(0.2, 20.0, 9))   # 结构不可辨识：跨越两数量级 Δχ² 恒≈0！
+print("Profile Δχ² for k_deg  (U-shaped, crosses 3.84):", np.round(pl_kdeg, 2))
+print("Profile Δχ² for k_prod (Flat ≈ 0, non-identifiable):", np.round(pl_kprod, 4))
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| 曲线拟合优度极高（$R^2 > 0.99$），但每次换初值得到的参数相差数个数量级 | 存在结构不可辨识（如缩放因子 $s$ 与合成速率 $k_{\text{prod}}$ 乘积共线）或强 `Sloppiness` 谷底 | 计算 `FIM` 特征值谱与剖面似然；对共线组合重参数化（如合并为 $v_{\text{eff}} = s \cdot k_{\text{prod}}$），或补充绝对定量标定实验 |
+| 有限差分计算 `FIM` 出现虚假负特征值或秩判断波动 | `solve_ivp` 积分容差过松，数值噪声淹没了微小差分步长 $\epsilon$ | 将 `solve_ivp` 容差收紧至 `rtol=1e-10, atol=1e-12`，改用对数尺度中心差分（`eps ≈ 1e-5`）并校验步长稳定性 |
+| 剖面似然一侧封口、另一侧延展发散且始终低于 `3.84` 阈值线 | 典型**实际不可辨识**：数据未覆盖快速上升/衰减瞬态窗口或观测信噪比不足 | 依据 `FIM` 灵敏度时间曲线在信息量峰值窗口加密采样，或引入基因过表达/小分子抑制正交扰动数据联合拟合 |
+| 仅凭单点最优参数外推新剂量响应与实验趋势相反 | 忽略了松弛方向上的参数退化，单组点估计在未约束方向发生预测漂移 | 改用系综建模（保留所有满足 $\Delta\chi^2 \le \chi^2_{p,0.95}$ 的多起点参数集或 MCMC 后验）输出 95% 预测置信包络带 |
+
+---
+
 ## 关联关键词卡
 
 * [系统模型Sloppy参数敏感度FIM跨数量级特征值谱](../关键词库/系统生物学与代谢建模/系统模型Sloppy参数敏感度FIM跨数量级特征值谱.md)

@@ -168,7 +168,8 @@ gcta64 --mlma-loco \
   --thread-num 8 \
   --out results/gwas_gcta_loco
 
-# 2b. （可选路线）若希望复用事先用不同位点集/参数计算好的总 GRM 与各单染色体 GRM，须显式逐染色体扣除：
+# 2b. （可选路线）若需复用预先构建的总 GRM 做逐染色体扣除（而非由 --mlma-loco 从 --bfile 现算），可用 --mlma-subtract-grm；
+#     严格前提：各单染色体 GRM 必须是总 GRM 的精确对应染色体位点子集，且与总 GRM 保持完全一致的样本顺序、等位频率口径与标准化参数：
 #     gcta64 --mlma --bfile results/cohort.qc --grm cohort_grm_all --mlma-subtract-grm cohort_grm_chr1 --chr 1 ...
 
 # --- 路线 B：中小队列精确单性状 LMM（GEMMA：默认每 SNP 精确重估方差；另有需配注释的 -loco 选项，本模板示未开 LOCO 经典流程） ---

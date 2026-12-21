@@ -54,6 +54,54 @@ updated: "2026-12-19"
 
 ---
 
+## 四、`Hi-C` 接触矩阵构建、`ICE` 均衡与 `A/B` 区室定号实战工作流模板
+
+```bash
+# 1. Hi-C 专用 BWA-MEM 参数（-S 跳过配对抢救，-P 独立配对，-5 优先 5' 端主比对，-M 标次级比对）
+#    经管道直连 pairtools 四连击：parse -> sort -> dedup -> split
+bwa mem -SP5M -t 16 hg38.fa hic_R1.fq.gz hic_R2.fq.gz \
+  | pairtools parse --min-mapq 40 --walks-policy 5unique \
+      --max-inter-align-gap 30 --chroms-path hg38.chrom.sizes --nproc-in 4 --nproc-out 4 \
+  | pairtools sort --nproc 8 \
+  | pairtools dedup --mark-dups --output-stats sample.dedup.stats --nproc-in 4 --nproc-out 4 \
+  | pairtools split --output-pairs sample.nodups.pairs.gz --output-sam sample.nodups.bam
+
+# 检查 cis 顺式占比（健康文库通常 cis > 60%–75%）与 PCR 重复率
+grep -E "^(total|total_nodups|cis|trans|cis_20kb\+)" sample.dedup.stats
+
+# 2. Cooler 构建 10 kb 稀疏矩阵 -> ICE 均衡 -> 多分辨率 .mcool 金字塔
+cooler cload pairs -c1 2 -p1 3 -c2 4 -p2 5 \
+  hg38.chrom.sizes:10000 sample.nodups.pairs.gz sample.10kb.cool
+cooler balance -p 16 sample.10kb.cool
+
+cooler zoomify --balance -p 16 \
+  -r 10000,25000,100000,500000 \
+  -o sample.mcool sample.10kb.cool
+
+# 3. 制备 100 kb GC 含量轨（或基因密度轨），用 cooltools eigs-cis 强制定向 A/B 区室符号（E1 > 0 恒为 A）
+cooltools genome binnify hg38.chrom.sizes 100000 > bins_100kb.bed
+cooltools genome gc bins_100kb.bed hg38.fa > gc_100kb.tsv
+
+cooltools eigs-cis \
+  --phasing-track gc_100kb.tsv::GC \
+  -o sample_ab_100kb \
+  sample.mcool::resolutions/100000
+# 输出 sample_ab_100kb.cis.vecs.tsv，其中 E1 即经 GC 定号锁定正负的 A/B 区室特征值
+```
+
+---
+
+## 五、`Hi-C` 矩阵构建、`ICE` 均衡与 `A/B` 区室常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`cis` 接触比例 `< 50%`、`trans` 跨染色体连接泛滥** | 交联不充分或连接步骤发生大量细胞间随机非特异互连，导致文库充满背景噪声 | 核查 `sample.dedup.stats` 中 `cis` 与 `cis_20kb+` 有效长距顺式占比；若 `trans > 50%` 表明建库失败，严禁强行下探高分辨环 |
+| **某条染色体在对照 vs 处理组间报出“整条染色体 `A↔B` 彻底翻转”** | 特征向量分解存在 $\pm \mathbf{v}_1$ 符号自由度，两组独立分解在该染色体恰好正负号相反 | 必须通过 `cooltools eigs-cis --phasing-track` 绑定 GC 含量、基因密度或 `H3K27ac` 强制锁死 `E1 > 0` 为 A 区室 |
+| **`cooler balance` 迭代不收敛，或大面积 bin 均衡权重变为 `NaN`** | 测序深度过浅导致所选分辨率下矩阵过于稀疏，或低可比对性重复区占比过高 | 调粗分辨率（如先从 `25 kb / 50 kb` 试起）并检查 `mad_max` / `min_nnz` 稀疏过滤门槛，勿在低深文库硬拉 `1–5 kb` 矩阵 |
+| **长距嵌合连接捕获量极低、近距离自连比例暴涨** | 误用普通 WGS `bwa mem` 默认配对策略强行拉近配对，或未过滤 `< 1–2 kb` Dangling ends / Self-circles | 严格使用 `bwa mem -SP5M` 配合 `pairtools parse`，并在统计有效 `cis` 对时剔除近距未切自连伪信号 |
+
+---
+
 ## 关联关键词卡
 
 * [HiC接触矩阵格式Cooler与Juicer平衡](../关键词库/表观与三维染色质/HiC接触矩阵格式Cooler与Juicer平衡.md)

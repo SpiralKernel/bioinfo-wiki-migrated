@@ -57,6 +57,98 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板：`Ribo-seq` 上游 3-nt 周期性质控与 `DESeq2` $\Delta\text{TE}$ 交互建模
+
+### 1. 去接头 $\to$ 剥除 rRNA/tRNA $\to$ `STAR` 端到端比对 $\to$ `RiboCode` 周期性与 uORF 鉴定
+
+```bash
+# 1) cutadapt 切除 3' 接头并严格限定足迹长度 20-35 nt（--trimmed-only 剔除无接头污染）
+cutadapt -a AGATCGGAAGAGCACACGTCT \
+  --trimmed-only -m 20 -M 35 -q 20 -j 8 \
+  -o rpf_trimmed.fq.gz rpf_raw.fq.gz
+
+# 2) bowtie2 去除 rRNA / tRNA / snRNA / snoRNA 污染，仅保留未比对上的干净足迹 (--un-gz)
+bowtie2 -p 8 -L 20 --un-gz rpf_clean.fq.gz \
+  -x rRNA_tRNA_contaminants_idx \
+  -U rpf_trimmed.fq.gz -S /dev/null
+
+# 3) STAR 基因组 + 转录组同步比对
+# 关键：--alignEndsType EndToEnd 禁止软裁剪，防止 5' 端随机裁剪破坏 P-site 相位偏移！
+STAR --runThreadN 16 \
+  --genomeDir star_index \
+  --readFilesIn rpf_clean.fq.gz \
+  --readFilesCommand zcat \
+  --outFilterMismatchNmax 2 \
+  --outFilterMultimapNmax 20 \
+  --alignEndsType EndToEnd \
+  --outSAMtype BAM SortedByCoordinate \
+  --quantMode TranscriptomeSAM GeneCounts \
+  --outFileNamePrefix rpf_
+
+# 4) RiboCode 构建注释、校准分长度 P-site offset 并按 3-nt 周期性鉴定 CDS / uORF / smORF
+prepare_transcripts -g gencode.v44.annotation.gtf -f GRCh38.fa -o ribocode_annot
+metaplots -a ribocode_annot -r rpf_Aligned.toTranscriptome.out.bam -o rpf_meta
+RiboCode -a ribocode_annot -c rpf_meta_pre_config.txt -l no -g -o ribocode_orfs
+```
+
+### 2. R 实战：`DESeq2` 交互模型 `~ assay + condition + assay:condition` 精准检验 $\Delta\text{TE}$
+
+```r
+library(DESeq2)
+
+# 1) 读入严格按 CDS 区域统计的配对计数矩阵（列：RNA-seq 与 Ribo-seq 全部样本）
+# 关键：RNA-seq 与 Ribo-seq 必须使用相同的 CDS 特征计数，避免 UTR/APA 长度变化混入 TE！
+cds_counts <- read.delim("matched_cds_counts.tsv", row.names = 1, check.names = FALSE)
+
+colData <- data.frame(
+  row.names = colnames(cds_counts),
+  assay     = factor(c("RNA", "RNA", "RNA", "RNA", "RNA", "RNA",
+                       "Ribo", "Ribo", "Ribo", "Ribo", "Ribo", "Ribo"),
+                     levels = c("RNA", "Ribo")),
+  condition = factor(rep(c("ctrl", "ctrl", "ctrl", "trt", "trt", "trt"), 2),
+                     levels = c("ctrl", "trt"))
+)
+
+# 2) 构建联合交互广义线性模型：交互项 assay:condition 直接刻画 Δlog2(TE)
+dds <- DESeqDataSetFromMatrix(
+  countData = cds_counts,
+  colData   = colData,
+  design    = ~ assay + condition + assay:condition
+)
+# 过滤极低计数基因（消除低分母方差爆发）
+dds <- dds[rowSums(counts(dds) >= 10) >= 3, ]
+dds <- DESeq(dds)
+
+# 3) 提取交互项结果：log2FoldChange 即 (log2 RPF_trt/ctrl) - (log2 RNA_trt/ctrl) = Δlog2(TE)
+res_dte <- results(dds, name = "assayRibo.conditiontrt", alpha = 0.05)
+
+# 4) 同步提取纯转录变化 (RNA) 与纯核糖体占据变化 (RPF)，区分“真实 TE 调控”与“翻译缓冲”
+res_rna <- results(dds, contrast = c("condition", "trt", "ctrl"))
+res_rpf <- results(dds, contrast = list(c("condition_trt_vs_ctrl", "assayRibo.conditiontrt")))
+
+te_table <- data.frame(
+  gene        = rownames(res_dte),
+  log2FC_RNA  = res_rna$log2FoldChange,
+  log2FC_RPF  = res_rpf$log2FoldChange,
+  delta_log2TE = res_dte$log2FoldChange,
+  padj_TE     = res_dte$padj
+)
+head(te_table[order(te_table$padj_TE), ])
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| 去除 rRNA 后剩余可用读段不足 `10%` | Ribo-seq 文库 rRNA 污染极高（常达 `70%–90%`），或核酸酶过度消化导致足迹过短 | 检查 `cutadapt` 长度分布直方图；确认去污索引已纳入 rRNA/tRNA/snoRNA，并在湿实验优化 rRNA 去除探针与测序深度 |
+| 足迹长度主峰在 `28–30 nt` 但完全无 `3-nt` 周期性（三框均约 `33%`） | `STAR` 未设 `--alignEndsType EndToEnd` 导致 5' 端软裁剪移相，或裂解液发生非核糖体 RNA 降解 | 强制开启 `EndToEnd` 比对并分长度检查 `metaplots`；若依然平坦无周期性，提示文库质量不合格不可用于微肽发掘 |
+| `DESeq2` 交互模型报出大量低表达假阳性 $\Delta\text{TE}$ | 计数时 `RNA-seq` 误计入了 `5'/3' UTR` 而 `Ribo-seq` 仅覆盖 `CDS`，或未过滤低丰度基因 | 用 `featureCounts -t CDS` 统一两套测序的计数区域，且剔除在起始/终止密码子附近易受药物停滞扭曲的边缘区与低计数基因 |
+| 候选 `uORF` 与主 `CDS` 交叠、难以断定是否为独立翻译 | 核糖体扫描粘附或主框起始峰溢出被误判为 `uORF` | 要求 `RiboCode / ORFquant` 在非重叠区段呈现显著 `Frame 0` 周期性，并优先辅以 `Harringtonine / LTM` 起始锁峰验证 |
+
+---
+
 ## 关联关键词卡
 
 * [核糖体足迹RiboSeq三核苷酸周期性与P位点偏移](../关键词库/全长异构体与表观转录/核糖体足迹RiboSeq三核苷酸周期性与P位点偏移.md)

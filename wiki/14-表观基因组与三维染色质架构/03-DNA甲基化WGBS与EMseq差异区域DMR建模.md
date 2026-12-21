@@ -55,6 +55,79 @@ updated: "2026-12-19"
 
 ---
 
+## 四、`WGBS / EM-seq` 比对提取与 `DSS` 差异甲基化区域实战工作流模板
+
+```bash
+# 1. 三字母参考比对（bwa-meth 高速生产流；参考基因组须事先并入未甲基化 chrLambda 序列）
+bwameth.py index hg38_plus_lambda.fa
+bwameth.py --threads 16 --reference hg38_plus_lambda.fa \
+  sample_R1.trimmed.fq.gz sample_R2.trimmed.fq.gz \
+  | samtools sort -@ 8 -o sample.sorted.bam
+
+# （等价经典备选：Bismark 流程）
+# bismark --genome hg38_bismark_dir/ -1 sample_R1.fq.gz -2 sample_R2.fq.gz --parallel 4
+# deduplicate_bismark -p --bam sample_R1_bismark_bt2_pe.bam
+
+# 2. 去 PCR 重复 + 检查 M-bias 端头偏倚 + MethylDackel 合并正反链提取 CpG 甲基化计数
+picard MarkDuplicates I=sample.sorted.bam O=sample.dedup.bam \
+  M=sample.dup_metrics.txt REMOVE_DUPLICATES=true
+samtools index sample.dedup.bam
+
+# 先评估 5'/3' 端头甲基化偏倚，再按建议裁剪端头（示例 --OT/--OB 裁去双端各 5 bp）
+MethylDackel mbias hg38_plus_lambda.fa sample.dedup.bam sample_mbias
+MethylDackel extract --mergeContext --minDepth 5 \
+  --OT 5,0,0,5 --OB 5,0,0,5 -@ 16 \
+  hg38_plus_lambda.fa sample.dedup.bam
+
+# 3. 审计 λ-DNA 转化率（生死红线：必须 >= 99%，否则整批样本虚高作废！）
+awk 'NR>1 && $1=="chrLambda" {m+=$5; u+=$6} END{printf "Lambda Conversion Rate = %.3f%%\n", 100*u/(m+u)}' \
+  sample.dedup_CpG.bedGraph
+```
+
+```r
+library(DSS)
+library(bsseq)
+
+# 4. 读入 MethylDackel 提取结果构造 DSS 标准 4 列输入 (chr, pos, N, X)
+read_md <- function(path) {
+  df <- read.table(path, skip = 1, header = FALSE,
+                   col.names = c("chr", "start", "end", "pct", "M", "U"))
+  df <- df[df$chr != "chrLambda", ]
+  data.frame(chr = df$chr, pos = df$start + 1L, N = df$M + df$U, X = df$M)
+}
+
+samples <- c("ctrl1", "ctrl2", "ctrl3", "trt1", "trt2", "trt3")
+dat_list <- lapply(paste0(samples, ".dedup_CpG.bedGraph"), read_md)
+BSobj <- makeBSseqData(dat_list, samples)
+
+# 5. Beta-Binomial 局部平滑差异位点检验（DMLtest）与区域合并（callDMR）
+dmlTest <- DMLtest(
+  BSobj,
+  group1 = c("ctrl1", "ctrl2", "ctrl3"),
+  group2 = c("trt1", "trt2", "trt3"),
+  smoothing = TRUE, smoothing.span = 500, ncores = 8
+)
+
+dmrs <- callDMR(
+  dmlTest, delta = 0.2, p.threshold = 1e-4,
+  minlen = 50, minCG = 3, dis.merge = 100
+)
+write.table(dmrs, "DSS_significant_DMRs.tsv", sep = "\t", quote = FALSE, row.names = FALSE)
+```
+
+---
+
+## 五、`WGBS / EM-seq` 比对与 `DMR` 建模常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **`chrLambda` 残余未转化率 `> 1%`（或体细胞 `CHH` 甲基化 `> 1%`）** | 亚硫酸盐反应不彻底或 `EM-seq` 中 `APOBEC3A` 脱氨效率偏低，未修饰 `C` 伪装成真 `5mC` | 核实建库转化试剂与样本纯度；转化率 `< 99%` 的样本全基因组甲基化率系统虚高，不得并入差异比较队列 |
+| **`M-bias` 曲线显示 `R1/R2` 前后 `5–10 bp` 甲基化率骤升或暴跌** | 建库末端补平（End-repair）引入含甲基化/未甲基化人工碱基，未裁剪即直接计入 CpG | 依据 `MethylDackel mbias` 推荐偏移量配置 `--OT` / `--OB`（或 `Bismark --ignore`）裁除畸变端头后再提取 |
+| **比对率跌至 `< 5%` 且错配率极高** | 误用常规四字母 `BWA-MEM` 或 `Bowtie2` 直接比对 `C→T` 转化后的读段 | 必须切换三字母甲基化专用比对器（`bwa-meth` 或 `Bismark`）并确保参考索引已同步完成三字母转换 |
+| **跑出数万个孤立显著 `DMR` 且跨生物学重复重现性极差** | 直接拿单 CpG 百分比跑 `t-test`，或将同组样本读段合并池化后跑 `Fisher/χ²` 忽略了组内生物离散度 | 改用 `DSS` / `bsseq` 等 Beta-Binomial 层次模型保留独立生物学重复，并联合 `delta ≥ 0.2` 与 `minCG ≥ 3` 过滤 |
+
+---
+
 ## 关联关键词卡
 
 * [WGBS亚硫酸盐降解偏倚与EMseq酶法转化](../关键词库/表观与三维染色质/WGBS亚硫酸盐降解偏倚与EMseq酶法转化.md)

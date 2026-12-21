@@ -42,20 +42,22 @@ updated: "2026-12-20"
 
 * **为什么不能看见某位点在实验室测出下降就直接给病人盖章 `ACMG PS3`（致病强证据）？**
   * 早期各实验室标准极端混乱，不同蛋白不同检测对“假阳性漏报”毫无定量底线。**ClinGen SVI 工作组（Brnich et al., *Genome Medicine* 2019）** 出台了不可逾越的硬性临床校准守则：
-  1. 任何 `DMS / MAVE` 图谱想进临床判读流水线，必须先在自己的高通量体系内盲测一批提前从 `ClinVar / gnomAD` 筛选出来的独立 **验证控制集合（Validation Controls）**——包含足量确认致病/可能致病（`P/LP`）与确认良性/可能良性（`B/LB`）基准变异（通常单侧至少 **`≥ 11–12` 个**以防止小样本估计偏差）；
+  1. 任何 `DMS / MAVE` 图谱想进临床判读流水线，必须先在自己的高通量体系内盲测一批提前从 `ClinVar / gnomAD` 筛选出来的独立 **验证控制集合（Validation Controls）**——包含足量确认致病/可能致病（`P/LP`）与确认良性/可能良性（`B/LB`）基准变异（按 ClinGen SVI 准则，在无更严谨统计分析时达到中等证据的基准要求为已知致病与良性对照**合计至少 `11` 个**；而要稳定支撑强证据 `Strong` 通常还需更大规模验证对照集）；
   2. 按实测图谱的“异常判别区间”和“正常判别区间”统计真实灵敏度与特异度，借助贝叶斯致病几率比公式（**`OddsPath`**）换算可承受的证据强度等级：
      * **`OddsPath > 18.7`** → 允许升级至最高级别 **`PS3_Strong`**；
      * **`4.3 < OddsPath ≤ 18.7`** → 仅允许降级付与 **`PS3_Moderate`**；
-     * **`2.1 < OddsPath ≤ 4.3`** → 仅可赋予 **`PS3_Supporting`**（而良性对应倒数边界 **`< 0.053` 为 `BS3_Strong`，`< 0.23` 为 `BS3_Supporting`**）！
+     * **`2.1 < OddsPath ≤ 4.3`** → 仅可赋予 **`PS3_Supporting`**；
+     * **`0.48 ≤ OddsPath ≤ 2.1`** → 归入不确定灰区 **`Indeterminate`**（不授予 `PS3` 或 `BS3`）；
+     * 良性证据 `BS3` 对应三档精确阈值：**`< 0.053` 为 `BS3_Strong`**、**`0.053 ≤ OddsPath < 0.23` 为 `BS3_Moderate`**、**`0.23 ≤ OddsPath < 0.48` 为 `BS3_Supporting`**！
   * 若一份高通量检测哪怕发了顶刊但连 `11` 个确认对照也没塞进去校验，临床准则只允许当个普通科学背景参考，**严禁赋予 `Strong` 临床权重**；且落在正负分布交界带上的模糊变异须明确划为灰区 **`Indeterminate`**，不授予 `PS3` 或 `BS3`。
 
 ---
 
 ## 四、数学推导：用贝叶斯公式从验证正负对照灵敏/特异度计算临床 `OddsPath`
 
-ClinGen SVI（Brnich et al., 2019）规定不得用未经独立校准的实验室分值裁决病人变异；必须利用预先确认的已知致病对照总数 $N_{\text{P}}$（其中被测定正确判为功能异常数 $N_{\text{P,abn}}$）及良性对照总数 $N_{\text{B}}$（被误判成异常的假阳数 $N_{\text{B,abn}}$）构造功能测定作为似然证据的贝叶斯转换。设验证集自身先验致病比例 $P_{\text{prior}} = \frac{N_{\text{P}}}{N_{\text{P}} + N_{\text{B}}}$，当新测某变异表现为**功能异常**时，其后验致病几率条件比例为 $P_{\text{post}} = \frac{N_{\text{P,abn}}}{N_{\text{P,abn}} + N_{\text{B,abn}}}$（实际计算若分母出现 $0$ 需按 `0.5` 或 `1` 保守加偏惩罚防除以零溢出），从而直接推导临床功能异常证据奇数比 **`OddsPath`**:
+ClinGen SVI（Brnich et al., 2019）规定不得用未经独立校准的实验室分值裁决病人变异；必须利用预先确认的已知致病对照总数 $N_{\text{P}}$（其中被测定正确判为功能异常数 $N_{\text{P,abn}}$）及良性对照总数 $N_{\text{B}}$（被误判成异常的假阳数 $N_{\text{B,abn}}$）构造功能测定作为似然证据的贝叶斯转换。设验证集自身先验致病比例 $P_{\text{prior}} = \frac{N_{\text{P}}}{N_{\text{P}} + N_{\text{B}}}$，当新测某变异表现为**功能异常**时，其后验致病几率条件比例为 $P_{\text{post}} = \frac{N_{\text{P,abn}}}{N_{\text{P,abn}} + N_{\text{B,abn}}}$（当零误判即 $N_{\text{B,abn}} = 0$ 时，按原论文保守惩罚规则假定存在 **`+1` 个误分类**，即令 $P_{\text{post}} = \frac{N_{\text{P,abn}}}{N_{\text{P,abn}} + 1}$ 防除以零溢出），从而直接推导临床功能异常证据奇数比 **`OddsPath`**:
 $$\text{OddsPath}_{\text{abn}} = \frac{P_{\text{post}} \cdot (1 - P_{\text{prior}})}{(1 - P_{\text{post}}) \cdot P_{\text{prior}}}$$
-**具体实算例题**：若某高质量 `BRCA1 SGE` 检测内置了 $20$ 个金标准致病突变（`19` 个判为异常，`1` 个落入灰区）与 $20$ 个金标准良性突变（`0` 个误判为异常，为保稳健分子取保守修正）：由于未发现假阳性误伤且敏感度高达 `95%`，代入公式得出 **$\text{OddsPath} > 18.7$**，即正式获准临床付与最强标准 **`PS3_Strong`**；反之如果良性误判率飙到 `15%`，$\text{OddsPath}$ 跌回 `5–10`，则只能降格授予 **`PS3_Moderate`**！
+**具体实算例题**：若某高质量 `BRCA1 SGE` 检测内置了 $20$ 个金标准致病突变（`19` 个判为异常，`1` 个落入灰区）与 $20$ 个金标准良性突变（`0` 个误判为异常，按原论文 `+1` 个假定误分类做保守修正得 $P_{\text{post}} = 19/20 = 0.95$）：由于未发现假阳性误伤且敏感度高达 `95%`，代入公式得出 **$\text{OddsPath} = 19.0 > 18.7$**，即正式获准临床付与最强标准 **`PS3_Strong`**；反之如果良性误判率飙到 `15%`（`3/20` 误判），$\text{OddsPath}$ 跌至 `6.33`，则只能降格授予 **`PS3_Moderate`**！
 
 ---
 
@@ -65,20 +67,29 @@ $$\text{OddsPath}_{\text{abn}} = \frac{P_{\text{post}} \cdot (1 - P_{\text{prior
 {
   "name": "BRCA1_SGE_Replicates",
   "output directory": "./enrich2_out",
-  "conditions": {
-    "Selection": {
-      "Replicate_1": [
-        {"name": "Rep1_T0", "timepoint": 0, "fastq": "rep1_t0.fq.gz"},
-        {"name": "Rep1_T3", "timepoint": 3, "fastq": "rep1_t3.fq.gz"},
-        {"name": "Rep1_T6", "timepoint": 6, "fastq": "rep1_t6.fq.gz"}
-      ],
-      "Replicate_2": [
-        {"name": "Rep2_T0", "timepoint": 0, "fastq": "rep2_t0.fq.gz"},
-        {"name": "Rep2_T3", "timepoint": 3, "fastq": "rep2_t3.fq.gz"},
-        {"name": "Rep2_T6", "timepoint": 6, "fastq": "rep2_t6.fq.gz"}
+  "conditions": [
+    {
+      "name": "Selection",
+      "selections": [
+        {
+          "name": "Replicate_1",
+          "libraries": [
+            {"name": "Rep1_T0", "timepoint": 0, "fastq": {"filename": "rep1_t0.fq.gz"}},
+            {"name": "Rep1_T3", "timepoint": 3, "fastq": {"filename": "rep1_t3.fq.gz"}},
+            {"name": "Rep1_T6", "timepoint": 6, "fastq": {"filename": "rep1_t6.fq.gz"}}
+          ]
+        },
+        {
+          "name": "Replicate_2",
+          "libraries": [
+            {"name": "Rep2_T0", "timepoint": 0, "fastq": {"filename": "rep2_t0.fq.gz"}},
+            {"name": "Rep2_T3", "timepoint": 3, "fastq": {"filename": "rep2_t3.fq.gz"}},
+            {"name": "Rep2_T6", "timepoint": 6, "fastq": {"filename": "rep2_t6.fq.gz"}}
+          ]
+        }
       ]
     }
-  },
+  ],
   "scoring method": "WLS",
   "log base": 2,
   "wt sequence": "ATGGATTTATCTGCTCTTCGCGTT..."
@@ -89,14 +100,14 @@ $$\text{OddsPath}_{\text{abn}} = \frac{P_{\text{post}} \cdot (1 - P_{\text{prior
 # 根据 ClinGen SVI Brnich 2019 公式评估异常区间 OddsPath 与 ACMG PS3 等级
 def compute_oddspath(n_path, n_path_abn, n_ben, n_ben_abn):
     p_prior = n_path / (n_path + n_ben)
-    # 若零误判 (n_ben_abn == 0)，采用 SVI 保守修正至少保留 1/(n_ben+1) 下限思路估算
-    denom = n_path_abn + max(n_ben_abn, 0.5)
-    p_post = n_path_abn / denom
+    # 若零误判 (n_ben_abn == 0)，按 Brnich et al. 2019 原法采用 +1 个假定误分类保守惩罚防除以零溢出
+    n_ben_abn_adj = 1 if n_ben_abn == 0 else n_ben_abn
+    p_post = n_path_abn / (n_path_abn + n_ben_abn_adj)
     odds = (p_post * (1 - p_prior)) / ((1 - p_post) * p_prior)
     level = "PS3_Strong" if odds > 18.7 else ("PS3_Moderate" if odds > 4.3 else ("PS3_Supporting" if odds > 2.1 else "Indeterminate"))
     return round(odds, 2), level
 
-print(compute_oddspath(n_path=20, n_path_abn=19, n_ben=20, n_ben_abn=0))
+print(compute_oddspath(n_path=20, n_path_abn=19, n_ben=20, n_ben_abn=0))  # (19.0, 'PS3_Strong')
 ```
 
 ---

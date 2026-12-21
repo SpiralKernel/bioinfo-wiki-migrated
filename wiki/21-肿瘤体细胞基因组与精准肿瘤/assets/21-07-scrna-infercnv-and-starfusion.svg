@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc" data-model="{&quot;chapter&quot;:&quot;21-07-scrna-infercnv-and-starfusion.svg&quot;,&quot;table_rows&quot;:4}">
+  <title id="title">肿瘤单细胞克隆拷贝数（InferCNV / CopyKAT）与临床靶向 RNA 融合（STAR-Fusion / Arriba）</title>
+  <desc id="desc">从单细胞转录组滑动窗口中分离真实恶性非整倍体克隆与正常二倍体微环境；通过桥接裂隙与编码阅读框校验严查假融合假阳性。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">肿瘤单细胞克隆拷贝数（InferCNV / CopyKAT）与临床靶向 RNA 融合（STAR-Fusion / Arriba）</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">从单细胞转录组滑动窗口中分离真实恶性非整倍体克隆与正常二倍体微环境；通过桥接裂隙与编码阅读框校验严查假融合假阳性</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">单细胞肿瘤非整倍体与亚克隆树重建</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">按染色体物理位置滑窗平滑基因表达（InferCNV / CopyKAT / Numbat 等位整合）</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床 RNA-seq 靶向基因融合检测闭环</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">依托跨断口 Split Reads 与 Spanning Pairs 提取有药物靶向潜力的阅读框一致融合</text>
+  <rect x="78" y="270" width="678" height="58" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="164.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">关键软件</text>
+  <text id="t10" x="369.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">底层分辨信号</text>
+  <text id="t11" x="622.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">实战核心防坑底线</text>
+  <rect x="78" y="332" width="678" height="58" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="164.0" y="365.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">InferCNV / CopyKAT</text>
+  <text id="t13" x="369.0" y="357.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">100 基因沿染色体物理滑窗平均表</text>
+  <text id="t14" x="369.0" y="374.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">达偏移</text>
+  <text id="t15" x="622.0" y="358.0" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">纯高表达基因簇（如 MHC、核糖体集群）会</text>
+  <text id="t16" x="622.0" y="372.4" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">被错算成假扩增！必配正常参考细胞</text>
+  <rect x="78" y="394" width="678" height="58" rx="5" fill="#FAFCFC" id="g28" />
+  <text id="t17" x="164.0" y="427.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Numbat (推荐升级)</text>
+  <text id="t18" x="369.0" y="419.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">联合单细胞 RNA 深度偏移与外部</text>
+  <text id="t19" x="369.0" y="436.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">定相种系杂合 SNP 等位 (BAF)</text>
+  <text id="t20" x="622.0" y="419.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">可精准捕获拷贝中性 LOH 与二倍体癌</text>
+  <text id="t21" x="622.0" y="436.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">株中的真单臂克隆丢失！</text>
+  <rect x="78" y="456" width="678" height="58" rx="5" fill="#E8F3F0" id="g34" />
+  <text id="t22" x="164.0" y="489.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">STAR-Fusion / Arriba</text>
+  <text id="t23" x="369.0" y="481.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">提取软剪切嵌合比对序列，联合</text>
+  <text id="t24" x="369.0" y="498.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">CTAT/Arriba 过滤基线假融合库</text>
+  <text id="t25" x="622.0" y="481.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">严格过滤通读转录本（Read-through</text>
+  <text id="t26" x="622.0" y="498.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">）及高度相似核糖体/假基因错配</text>
+  <rect x="78" y="518" width="678" height="58" rx="5" fill="#FAFCFC" id="g40" />
+  <text id="t27" x="164.0" y="551.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">阅读框与域保留审计</text>
+  <text id="t28" x="369.0" y="543.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">检验断点处是否维持 In-frame</text>
+  <text id="t29" x="369.0" y="560.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">蛋白框且保留激酶催化活性结构域</text>
+  <text id="t30" x="622.0" y="543.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">断在催化区上游丢掉激酶域的“倒置废</text>
+  <text id="t31" x="622.0" y="560.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">融合”不具备 TKI 用药指征！</text>
+  <rect x="78" y="596" width="678" height="198" rx="12" fill="#EBF1F7" id="g46" />
+  <text id="t32" x="98" y="628" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么在单细胞恶性细胞鉴定时“仅看 InferCNV 表达式偏移”常在免疫浸润瘤区失灵？</text>
+  <text id="t33" x="98" y="656" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 正常基质细胞或受刺激激活的巨噬/浆细胞在个别基因区域（例如 chr6 HLA 簇或免</text>
+  <text id="t34" x="98" y="682" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">疫球蛋白位点）同样爆出局部极高表达带；</text>
+  <text id="t35" x="98" y="708" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 结合明确非肿瘤细胞群作稳健基线参考，并优先采用整合了 BAF 等位频率的</text>
+  <text id="t36" x="98" y="734" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">**Numbat**（Gao et al., *Nat Biotechnol* 2023），方可实锤亚克隆系统演化分</text>
+  <text id="t37" x="98" y="760" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">支！</text>
+  <rect x="842" y="270" width="678" height="224" rx="12" fill="#E8F3F0" id="g53" />
+  <text id="t38" x="862" y="302" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床诊断 RNA 融合基因报出前必过的四道质量红线</text>
+  <text id="t39" x="862" y="330" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 必须剔除邻近同向低距离伴随基因的正常生理通读转录（</text>
+  <text id="t40" x="862" y="356" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Conjoined/Read-through）；</text>
+  <text id="t41" x="862" y="382" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 核实断点两端至少各有一定数量高定位唯一 Spanning Pairs + Split Reads，且确</text>
+  <text id="t42" x="862" y="408" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">认融合产物为 **In-frame** 并完整保留蛋白功能驱动域（如 *ALK / RET / NTRK*</text>
+  <text id="t43" x="862" y="434" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">激酶区）！</text>
+  <rect x="1051.0" y="505.0" width="260" height="30" rx="8" fill="#BE6F60" id="g60" />
+  <text id="t44" x="1181" y="525.25" fill="#FFFFFF" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">严格防假阳与防泄漏闭环</text>
+  <rect x="842" y="550" width="678" height="244" rx="12" fill="#F6F0E3" id="g62" />
+  <text id="t45" x="862" y="582" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨专题联动与审计底线</text>
+  <text id="t46" x="862" y="610" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 实验设计（专题 00）：严守生物学独立重复单位与批次回避；</text>
+  <text id="t47" x="862" y="636" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 防泄漏校验：特征筛选、超参调优与参考基准一律留于折外执行；</text>
+  <text id="t48" x="862" y="662" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 正交验证：模型候选项须经物理机理或独立正交实验复核落地。</text>
+  <line x1="48" y1="832" x2="1552" y2="832" stroke="#DFE7EC" stroke-width="1.5" id="g67" />
+  <text id="t49" x="54" y="866" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Patel et al., Science 2014 (InferCNV); Gao et al., Nat Biotechnol 2023 (Numbat); Uhrig et al., Genome Res 2021 (Arriba).</text>
+</svg>

@@ -51,6 +51,100 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 双技术重复 `iVar` 交集校验 & `LoFreq` 泊松–二项高敏 `iSNV` 检测
+
+```bash
+# 路线 A：PrimalSeq / iVar 双独立 RT-PCR 技术重复（Rep1 & Rep2）交集防 PCR Jackpot 伪影
+for rep in rep1 rep2; do
+  samtools mpileup -aa -A -d 0 -B -Q 0 --reference ref/MN908947.3.fa ${rep}.trimmed.sorted.bam | \
+    ivar variants -p ${rep}.isnv -q 20 -t 0.03 -m 100 -r ref/MN908947.3.fa
+done
+
+# 仅保留在两次独立建库重复中 100% 同时检出（-t 1.0）的高可信 iSNV
+ivar filtervariants -t 1.0 -p sample.concordant_isnv rep1.isnv.tsv rep2.isnv.tsv
+
+# 路线 B：LoFreq 质量感知泊松-二项模型 + 链偏倚精确检验（适合高深度无偏/超敏低频分析）
+lofreq viterbi -f ref/MN908947.3.fa rep1.trimmed.sorted.bam | samtools sort -@ 4 -o rep1.viterbi.bam
+lofreq indelqual --dindel -f ref/MN908947.3.fa -o rep1.indelqual.bam rep1.viterbi.bam
+samtools index rep1.indelqual.bam
+
+lofreq call-parallel --pp-threads 8 --call-indels \
+  -f ref/MN908947.3.fa -o rep1.lofreq.raw.vcf rep1.indelqual.bam
+
+# 强制覆盖深度 >= 100x、显著链偏倚过滤（FDR < 0.01 剔除）与最小频率 1%
+lofreq filter -i rep1.lofreq.raw.vcf -o rep1.lofreq.flt.vcf \
+  --cov-min 100 --af-min 0.01 --sb-alpha 0.01 --sb-mtc fdr
+```
+
+### 4.2 Python 实战：基于供体–受体共享 `iSNV` 频率的 Beta-Binomial 传播瓶颈（$N_b$）极大似然估计
+
+```python
+import numpy as np
+from scipy.stats import binom, beta
+
+def estimate_bottleneck_beta_binomial(donor_freqs: np.ndarray, recipient_freqs: np.ndarray,
+                                      var_threshold: float = 0.03, nb_max: int = 200):
+    """
+    复现 Sobel Leonard et al. (J Virol 2017) 精确 Beta-Binomial 传播瓶颈大小 Nb 极大似然估计：
+      - donor_freqs     : 供体宿主体内检出的 iSNV 频率数组（0 < p_i < 1）
+      - recipient_freqs : 对应位点在受体内测得的同碱基频率（未检出/低于阈值记 0 或 < var_threshold）
+      - 原理：若瓶颈大小为 Nb，进入受体的变异粒子数 k ~ Binomial(Nb, p_i)；
+              给定 0 < k < Nb 时，受体扩增后的观测频率服从 Beta(k, Nb - k)。
+    """
+    nb_grid = np.arange(1, nb_max + 1)
+    log_liks = np.zeros_like(nb_grid, dtype=float)
+
+    for idx, nb in enumerate(nb_grid):
+        ll = 0.0
+        ks = np.arange(1, nb)  # 中间态 1 .. Nb-1
+        for p, q in zip(donor_freqs, recipient_freqs):
+            if q < var_threshold:
+                # 变异在受体丢失或低于检测阈值 T：P(k=0) + sum_{k=1}^{Nb-1} P(k) * BetaCDF(T; k, Nb-k)
+                prob = binom.pmf(0, nb, p)
+                if nb > 1:
+                    prob += np.sum(binom.pmf(ks, nb, p) * beta.cdf(var_threshold, ks, nb - ks))
+            elif q >= 1.0 - var_threshold:
+                # 变异在受体固定：P(k=Nb) + sum_{k=1}^{Nb-1} P(k) * BetaSF(1-T; k, Nb-k)
+                prob = binom.pmf(nb, nb, p)
+                if nb > 1:
+                    prob += np.sum(binom.pmf(ks, nb, p) * beta.sf(1.0 - var_threshold, ks, nb - ks))
+            else:
+                # 变异在受体呈多态共存：sum_{k=1}^{Nb-1} P(k) * BetaPDF(q; k, Nb-k)
+                prob = np.sum(binom.pmf(ks, nb, p) * beta.pdf(q, ks, nb - ks)) if nb > 1 else 1e-300
+            ll += np.log(max(float(prob), 1e-300))
+        log_liks[idx] = ll
+
+    best_idx = int(np.argmax(log_liks))
+    nb_mle = int(nb_grid[best_idx])
+    # 基于似然比 χ²(1) 截断（ΔLL <= 1.92）给出 95% 置信区间
+    ci_mask = log_liks >= (log_liks[best_idx] - 1.92)
+    return {
+        "Nb_MLE": nb_mle,
+        "Nb_95CI": (int(nb_grid[ci_mask][0]), int(nb_grid[ci_mask][-1])),
+        "max_logLik": round(float(log_liks[best_idx]), 2),
+    }
+
+# 示例演练：呼吸道飞沫传播常见的极窄瓶颈（多数供体低频 iSNV 在受体归零，少数高频随机固定或留存）
+# donor = np.array([0.05, 0.08, 0.12, 0.18, 0.35, 0.42])
+# recip = np.array([0.00, 0.00, 0.00, 0.00, 0.00, 0.99])
+# print(estimate_bottleneck_beta_binomial(donor, recip, var_threshold=0.03))
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| 样本报出上百个 `1%–5%` 的低频 `iSNV`，但两次技术重复的重叠率不足 `10%` | 样本初始病毒载量过低（`Ct > 28–30`）导致严重 PCR 瓶颈放大（Jackpot Effect），或将未剪引物/末端低质碱基放进了统计 | 仅对 `Ct ≤ 25` 且覆盖深度 `≥ 100×–400×` 的样本开展定量 `iSNV` 分析；坚持双独立 RT-PCR 重复并用 `ivar filtervariants -t 1.0` 取严格交集 |
+| 同一批不同患者的低频表里竟然全部反复出现完全相同的 3–5 个 `3%–8%` 位点 | 极可能是系统性平台测序上下文误差（如 Illumina GGC 错读、同聚物滑脱）、引物错配漏切或批次间微量交叉污染，而非真实趋同进化 | 核查这些共有低频位点的正反链分布（`ALT_RV` / `DP4`）、是否位于扩增子引物重叠边界及 `NTC` 是否有同位点信号；高危系统噪声位点应列入掩蔽黑名单 |
+| 传播瓶颈 `Nb_MLE` 算出高达几十上百，与呼吸道病毒常见极窄瓶颈（`Nb ≈ 1–3`）严重背离 | 供体与受体共享了相同的实验室系统性伪 `iSNV`（误被当成共同传代变异），或实为共同暴露于同一源头而非直接供受体传播 | 先用双重复 + 链偏倚 + 引物边界过滤彻底清污假 `iSNV`，并核对流行病学接触史；重新估算时测试不同频率阈值（`3%` vs `5%`）下的 `Nb` 稳健性 |
+| 单一患者样本中突然出现 `20+` 个频率高度齐整（全在 `30%–40%` 附近）的亚共识突变 | 并非突发超高突变率，而是两株不同进化谱系的同时“共感染（Co-infection）”或混管交叉污染 | 检查这些位点是否精确对应两个已知流行谱系的特征突变谱，并用双端或长读长物理单分子验证单倍型连锁（Phased Co-occurrence），排查实验端是否混管 |
+
+---
+
 ## 关联关键词卡
 
 * [病毒准种与iVar低频iSNV百分之三阈值](../关键词库/病毒基因组与流行病/病毒准种与iVar低频iSNV百分之三阈值.md)

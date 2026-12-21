@@ -54,6 +54,102 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 磷酸化位点定位概率计算：`DIA-NN`（`--peptidoforms`）与 `PTMProphet` CLI
+
+```bash
+# 路线 A：DIA 磷酸化蛋白组（DIA-NN 启用 UniMod:21 磷酸化 + --peptidoforms 输出 PTM.Site.Confidence）
+diann \
+  --dir mzml_phospho/ \
+  --fasta ref/uniprot_human_reviewed_cRAP.fasta \
+  --fasta-search --predictor --gen-spec-lib \
+  --var-mod UniMod:21,79.966331,STY \
+  --var-mod UniMod:35,15.994915,M \
+  --var-mods 2 \
+  --peptidoforms \
+  --reanalyse --matrices \
+  --qvalue 0.01 \
+  --mass-acc 15 --mass-acc-ms1 15 \
+  --out results_phospho/report.tsv --threads 16
+
+# 路线 B：DDA 磷酸化蛋白组（MSFragger + PeptideProphet 后串联 TPP PTMProphet 计算定位概率）
+# 如需实测全局 FLR，可在探针评估轮额外把诱饵残基 A 加入定位测试（STY + A）估算误落比例
+PTMProphetParser \
+  STY:79.966331,M:15.994915 \
+  MINPROB=0.5 EM=1 KEEPOLD \
+  interact.pep.xml interact.ptm.pep.xml
+```
+
+### 4.2 Python 实战：`Class I` 过滤与配对总蛋白丰度的比值/线性残差校正（防止母蛋白上涨伪装成激酶激活）
+
+```python
+import numpy as np
+import pandas as pd
+import statsmodels.api as sm
+
+def normalize_ptm_by_total_proteome(ptm_df: pd.DataFrame, prot_df: pd.DataFrame,
+                                    loc_prob_col: str = "PTM.Site.Confidence",
+                                    min_loc_prob: float = 0.75):
+    """
+    输入：
+      ptm_df  : 含 ['Site_ID', 'Protein_ID', loc_prob_col, 'log2FC_PTM'] 的修饰位点差异表
+      prot_df : 含 ['Protein_ID', 'log2FC_TotalProt'] 的同批次配对全蛋白组差异表
+    输出：
+      1) 直接相减法（比值占有率变化）: log2FC_PTM_ratio_adj = log2FC_PTM - log2FC_TotalProt
+      2) OLS 线性残差法（应对富集效率/动态范围微偏斜）: resid = log2FC_PTM - (a + b * log2FC_TotalProt)
+      3) 自动标记“底物堆积假阳性（Substrate-driven）”与“真实催化调控（Stoichiometry-driven）”
+    """
+    # 1. 仅保留 Class I 高置信定位位点（P >= 0.75）
+    class1 = ptm_df.loc[ptm_df[loc_prob_col] >= min_loc_prob].copy()
+    merged = class1.merge(prot_df[["Protein_ID", "log2FC_TotalProt"]], on="Protein_ID", how="inner")
+
+    # 2. 化学计量比值校正（经典 Δlog2FC 相减）
+    merged["log2FC_PTM_ratio_adj"] = merged["log2FC_PTM"] - merged["log2FC_TotalProt"]
+
+    # 3. 线性残差校正（OLS 回归去除全局总蛋白斜率牵连）
+    X = sm.add_constant(merged["log2FC_TotalProt"])
+    ols_fit = sm.OLS(merged["log2FC_PTM"], X).fit()
+    merged["log2FC_PTM_resid_adj"] = ols_fit.resid
+
+    # 4. 生物学归类：原始变化 >= 1 但校正后回落 < 0.5 -> 警惕纯母蛋白表达量变化假象
+    def classify_site(row):
+        raw_up = abs(row["log2FC_PTM"]) >= 1.0
+        adj_up = abs(row["log2FC_PTM_ratio_adj"]) >= 1.0
+        if raw_up and not adj_up and abs(row["log2FC_TotalProt"]) >= 0.8:
+            return "Substrate_driven_artifact"
+        if adj_up:
+            return "True_PTM_occupancy_shift"
+        return "Unchanged_or_minor"
+
+    merged["Regulation_Class"] = merged.apply(classify_site, axis=1)
+    return merged, {"ols_slope": round(float(ols_fit.params["log2FC_TotalProt"]), 3), "ols_r2": round(float(ols_fit.rsquared), 3)}
+
+# 示例演练（验证母蛋白涨 4 倍导致假阳性磷酸化上调被准确剥离）：
+# ptm_demo = pd.DataFrame({
+#     "Site_ID": ["P1_S240", "P2_T118", "P3_S88"],
+#     "Protein_ID": ["P1", "P2", "P3"],
+#     "PTM.Site.Confidence": [0.96, 0.91, 0.42],
+#     "log2FC_PTM": [2.05, 0.60, 1.80],
+# })
+# prot_demo = pd.DataFrame({"Protein_ID": ["P1", "P2", "P3"], "log2FC_TotalProt": [2.00, -1.00, 0.10]})
+# res_df, fit_info = normalize_ptm_by_total_proteome(ptm_demo, prot_demo)
+# # 结果：P1_S240 -> Substrate_driven_artifact；P2_T118（总蛋白降半而修饰反升，校正后 +1.60）-> True_PTM_occupancy_shift；P3_S88 因 P=0.42 < 0.75 被过滤
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| 上游激酶富集（`KSEA`）结果与 Western Blot 磷酸化抗体验证完全对不上 | 直接拿未经总蛋白丰度校正的原始磷酸化差异表跑 `KSEA`，把底物转录暴涨误当激酶活化 | 对长时处理（`> 1 h`）或疾病队列务必以 `normalize_ptm_by_total_proteome` 扣除配对总蛋白 `log2FC`，再以校正值输入 `KSEA` |
+| 点突变验证某显著磷酸化位点 `S240A` 却毫无表型变化 | 该位点定位概率低于 `0.75`（属于 `Class II/III` 模糊定位），真实修饰其实挂在相邻的 `T241` 或 `S242` 上 | 回溯检查 `PTM.Site.Confidence` / `PTMProphet` 概率及位点确定性 `b/y` 碎片峰；任何功能点突变设计仅限 `Class I (P ≥ 0.75)` 且经全局 `FLR ≤ 1%–5%` 复核的位点 |
+| `DIA-NN` 磷酸化检索报大量位点但全蛋白匹配率低、母蛋白表里找不到对应蛋白 | 磷酸化富集样本浓缩了极低丰度信号转导蛋白，未富集全蛋白组因动态范围限制未能测到同一母蛋白 | 将位点分为“有配对母蛋白校正组”与“仅富集组检出组”分开汇报；对无总蛋白读数的低丰度关键靶点切忌直接推断占有率，须用总蛋白+磷酸化双抗体 WB 补验 |
+| 富集样品中磷酸化肽段占比不足 `40%`（正常 `TiO2/IMAC` 应 `> 80%`） | 上样前未彻底脱盐、洗脱液酸性残余或裂解液中大量高丰度酸性非磷酸化肽竞争吸附 | 统计报告中含 `UniMod:21` 肽段占总鉴定肽段比例作为质控红线；若 `< 50%` 说明湿实验富集失效，应优化 `TiO2/Fe-IMAC` 上样缓冲液（如添加乙醇酸/DHB 竞争剂）后重做 |
+
+---
+
 ## 关联关键词卡
 
 * [磷酸化定位概率0_75与Ascore_ptmRS](../关键词库/质谱蛋白与代谢组/磷酸化定位概率0_75与Ascore_ptmRS.md)

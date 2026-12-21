@@ -1,18 +1,18 @@
 ---
 title: "12. T2T 基因组与图泛基因组 · 专题导航"
 topic: "12-T2T基因组与图泛基因组"
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 
 # 专题十二：T2T 基因组与图泛基因组
 
-本专题在基础比对与组装（专题六）、结构变异初探（专题一）之上，全面迈入无间隙端粒到端粒（Telomere-to-Telomere, **T2T**）与非线性图泛基因组（**Pangenome Graph**）前沿技术体系，沿着“**超长混合组装定相（`Verkko / hifiasm --ul` + `Switch vs Hamming`）→ 抛光反致错陷阱与着丝粒 `HOR / rDNA` 暗区（`Merqury QV / Flagger / StainedGlass / tidk`）→ 原生 `5mC / 6mA` 修饰直读与 `Fiber-seq`（`Dorado MM/ML / modkit`）→ 图泛基因组构建（`Minigraph-Cactus` vs `PGGB`）→ 图比对、`PanGenie` 无比对分型与 `PAV / Heaps` 防假缺失 → 跨参考坐标 `LiftOver` 陷阱与 `SV-eQTL / 图 GWAS`**”推进，共 **6 篇核心长文**、**18 张关键词卡片**与 **18 张出版级 SVG 配图**。
+本专题在基础比对与组装（专题六）、结构变异初探（专题一）之上，全面迈入无间隙端粒到端粒（Telomere-to-Telomere, **T2T**）与非线性图泛基因组（**Pangenome Graph**）前沿技术体系，沿着“**超长混合组装定相（`Verkko / hifiasm --ul` + `Switch vs Hamming`）→ 抛光反致错陷阱与着丝粒 `HOR / rDNA` 暗区（`Merqury QV / Flagger / StainedGlass / tidk`）→ 原生 `5mC / 6mA` 修饰直读与 `Fiber-seq`（`Dorado MM/ML / modkit`）→ 图泛基因组构建（`Minigraph-Cactus` vs `PGGB`）→ 图比对、`PanGenie` 无比对分型与 `PAV / Heaps` 防假缺失 → 跨参考坐标 `LiftOver` 陷阱与 `SV-eQTL / 图 GWAS` → 多倍体定相、`SubPhaser` 亚基因组拆解与 `Merqury` 多重峰质控**”推进，共 **7 篇核心长文**、**18 张关键词卡片**与 **18 张出版级 SVG 配图**。
 
 > **前序基座与跨专题衔接**：常规测序 `HiFi / ONT` 物理原理见 [专题一第 02 篇](../01-测序技术与基因组变异/02-三代单分子长读长测序原理.md)；`SV / CNV` 常规调用与左对齐见 [专题一第 05/07 篇](../01-测序技术与基因组变异/05-结构变异CNV与PAV.md)；`BWT / FM-index` 与常规组装评价指标 `N50 / BUSCO` 见 [专题六第 02 篇](../06-序列比对组装与分子演化/02-索引结构BWT与从头基因组组装评估.md)。
 
 ---
 
-## 长文阅读主线（6 篇）
+## 长文阅读主线（7 篇）
 
 | 序号 | 篇目 | 核心解决的问题 | 状态 |
 |---:|---|---|---|
@@ -22,6 +22,7 @@ updated: "2026-12-19"
 | 04 | [图泛基因组构建：`Minigraph-Cactus` vs `PGGB` 与图拓扑](04-图泛基因组构建MinigraphCactus与PGGB拓扑.md) | 单参考“参考偏倚”丢弃非参考序列；`GFA`（`S/L/W/P`）与 `rGFA` 稳定性；**`Minigraph-Cactus`（参考锚定无环 DAG）vs `PGGB`（`wfmash+seqwish+smoothxg` 无偏全比对有环图）** 权衡与 `odgi/vg` 处理 | **已完成（3 张配图）** |
 | 05 | [泛基因组图比对、复杂变异 `PanGenie` 分型与 `PAV` 统计](05-泛基因组图比对基因分型PanGenie与PAV统计.md) | `vg giraffe` 与 `GraphAligner` 图映射；**`PanGenie` 单倍型 k-mer 短读长分型**突破重复区；`Heaps` 定律（开放 `γ > 0` vs 闭合 `γ < 0`）与 **`Liftoff` 破除“基因漏注释假 PAV”谬误** | **已完成（3 张配图）** |
 | 06 | [T2T 参考迁移 `LiftOver` 陷阱与 `SV-eQTL / 图 GWAS` 闭环](06-T2T参考迁移LiftOver陷阱与SV_eQTL图GWAS.md) | `GRCh38 ↔ CHM13` 与作物品种跨版本 `UCSC liftOver / Liftoff` 分裂与倒位风险、严禁盲搬汇总统计；`SV-eQTL` 与图泛基因组捕获缺失遗传力及完整 T2T 审计清单 | **已完成（3 张配图）** |
+| 07 | [多倍体基因组定相、亚基因组拆解与 `Merqury` 质控实战](07-多倍体基因组定相亚基因组拆解与Merqury质控实战.md) | 同源 vs 异源多倍体组装塌陷机制；**`hifiasm --n-hap` + Hi-C** 多倍体定相与 `--hom-cov` 锚定；**`SubPhaser`** 借亚基因组特异重复 `k-mer` 无先验拆解异源亚基因组；**`Merqury`** `QV` 算例与 `1x/2x/3x/4x` 多重峰拷贝谱审计 | **已完成（独立长文）** |
 
 ---
 

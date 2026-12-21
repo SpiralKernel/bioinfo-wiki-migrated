@@ -1,18 +1,18 @@
 ---
 title: "14. 表观基因组学与三维染色质架构 · 专题导航"
 topic: "14-表观基因组与三维染色质架构"
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 
 # 专题十四：表观基因组学与三维染色质架构
 
-本专题补齐**从一维染色质开放、组蛋白/DNA 修饰到三维折叠构象乃至单细胞表观**的完整干湿全链路，围绕“**`ATAC-seq` Tn5 偏移与 `ENCODE` 质控 → `CUT&Tag / CUT&RUN` 稀疏信号与大肠杆菌 `Spike-in` → `WGBS` 酸降解 vs `EM-seq` 酶法保护与 `DMR` 检验 → `Hi-C` 矩阵均衡、`ICE` 与 `A/B` 区室定号 → `TAD` 绝缘、收敛 `CTCF` 环与 `ABC` 增强子模型 → 单细胞 `scATAC-seq` `LSI / SnapATAC2 / AMULET` 去双胞**”展开，共 **6 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
+本专题补齐**从一维染色质开放、组蛋白/DNA 修饰到三维折叠构象乃至单细胞表观**的完整干湿全链路，围绕“**`ATAC-seq` Tn5 偏移与 `ENCODE` 质控 → `CUT&Tag / CUT&RUN` 稀疏信号与大肠杆菌 `Spike-in` → `WGBS` 酸降解 vs `EM-seq` 酶法保护与 `DMR` 检验 → `Hi-C` 矩阵均衡、`ICE` 与 `A/B` 区室定号 → `TAD` 绝缘、收敛 `CTCF` 环与 `ABC` 增强子模型 → 单细胞 `scATAC-seq` `LSI / SnapATAC2 / AMULET` 去双胞 → 组蛋白密码 `ChromHMM`、Polycomb 二价域与 `DiffBind / Pseudobulk` 差异定量**”展开，共 **7 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
 
 > **跨专题衔接**：长读长直接甲基化 `Dorado MM/ML` 与 `Fiber-seq` 见[专题十二第 03 篇](../12-T2T基因组与图泛基因组/03-长读长原生表观修饰5mC_6mA与FiberSeq解码.md)；空间与 `RNA/ATAC WNN` 整合见[专题十第 04 篇](../10-空间组学与单细胞多模态整合/04-单细胞多组学联合表征WNN与RNA_ATAC模态桥接.md)；常规表观矩阵标准化边界见[专题四第 05 篇](../04-转录组与多组学定量/05-表观基因组与蛋白代谢微生物组定量.md)。
 
 ---
 
-## 长文阅读主线（6 篇）
+## 长文阅读主线（7 篇）
 
 | 序号 | 篇目 | 核心解决的问题 | 状态 |
 |---:|---|---|---|
@@ -22,6 +22,7 @@ updated: "2026-12-19"
 | 04 | [三维基因组 `Hi-C` 矩阵构建、`ICE` 均衡与 `A/B` 区室](04-三维基因组HiC矩阵构建ICE均衡与AB区室.md) | `Hi-C` / `Micro-C` 实验拓扑与顺/反式接触质控；**`Juicer (.hic)` vs `Cooler (.cool/.mcool)`**、接触幂律衰减 $P(s)$ 与 **`ICE / KR` 矩阵迭代均衡**；特征向量 **`PC1` 联合基因密度/H3K27ac 定号消除 `A/B` 符号反转错觉** | **已完成（3 张配图）** |
 | 05 | [`TAD` 边界绝缘、染色质环 `Loop` 与增强子 `ABC` 模型](05-TAD边界绝缘分数染色质环Loop与增强子ABC模型.md) | `100 kb–2 Mb` **`TAD`** 与 **`Insulation Score`** 局部极小值划界；反向 **收敛 `CTCF` 基序**与 `Cohesin` 环挤出机制；`10–300 kb` **`Loop` 检测（`HiCCUPS` vs CPU 友好 `Mustache`）**；**`ABC` 模型**（活性 × 接触）连接非编码 SNP 与远端靶基因 | **已完成（3 张配图）** |
 | 06 | [单细胞 `scATAC-seq` 稀疏 `LSI` 降维与多组学桥接](06-单细胞scATACseq矩阵稀疏性LSI降维与多组学桥接.md) | 二值超稀疏峰值矩阵剖析：**`TF-IDF` + `LSI`（必须核查并剔除高度关联测序深度的 `LSI_1`！）**；**`ArchR`（Iterative LSI）vs `SnapATAC2`（Jaccard 谱嵌入百万缩放）**；**`AMULET`** 凭单倍体位点超 2 片段捕获专有双胞体及基因活性评分 | **已完成（3 张配图）** |
+| 07 | [组蛋白密码、`ChromHMM`、Polycomb 二价域与差异结合定量](07-组蛋白密码ChromHMM_Polycomb二价域与差异结合定量.md) | 六大组蛋白修饰组合与 **`ChromHMM`** 多元 HMM 分割；**`PRC1/PRC2` 二价染色质域（`H3K4me3 + H3K27me3`）** 真共占 vs 细胞异质性假象鉴别；**`DiffBind / csaw + edgeR`** 内标差异结合定量与 **`scATAC-seq` 供体 Pseudobulk** 防伪重复 | **已完成（独立长文）** |
 
 ---
 

@@ -58,6 +58,144 @@ updated: "2026-12-19"
 
 ---
 
+## 四、实战工作流模板
+
+### 4.1 质心化转换 + R `xcms`（`CentWave` / `Obiwarp` / `PeakDensity` / `fillChromPeaks`）与 `CAMERA` 加合物注释
+
+```bash
+# 1. 非靶向液质原始文件转质心化 mzML（正/负离子模式建议拆目录独立处理，勿混在一个 XCMS 对象里）
+msconvert raw_pos/*.raw --mzML --zlib --filter "peakPicking vendor msLevel=1-" -o mzml_pos/
+```
+
+```r
+library(MSnbase)
+library(xcms)
+library(CAMERA)
+
+# 1. 读取正离子模式 mzML 与样本元数据（包含 sample_name, sample_group, injection_order）
+pheno <- read.csv("metadata/samples_pos.csv", stringsAsFactors = FALSE)
+raw_data <- readMSData(files = file.path("mzml_pos", pheno$file_name),
+                       pdata = new("NAnnotatedDataFrame", pheno),
+                       mode = "onDisk")
+
+# 2. CentWave 小波峰检测（Orbitrap 典型 ppm=5~10；Q-TOF 典型 ppm=15~25）
+cwp <- CentWaveParam(
+  ppm = 10,
+  peakwidth = c(5, 30),      # 液相色谱峰宽范围（秒），须按实测标准品半峰宽标定
+  snthresh = 6,
+  prefilter = c(3, 1000),
+  noise = 500,
+  integrate = 2
+)
+xdata <- findChromPeaks(raw_data, param = cwp)
+
+# 3. Obiwarp 非线性保留时间对齐 + PeakDensity 跨样本特征聚并 + 缺峰原始积分回填
+xdata <- adjustRtime(xdata, param = ObiwarpParam(binSize = 0.6))
+pdp <- PeakDensityParam(
+  sampleGroups = pheno$sample_group,
+  minFraction = 0.5,         # 至少在某分组 50% 样本中检出
+  bw = 5,                    # 保留时间带宽（秒）
+  binSize = 0.015
+)
+xdata <- groupChromPeaks(xdata, param = pdp)
+xdata <- fillChromPeaks(xdata, param = ChromPeakAreaParam())
+
+# 4. CAMERA 同位素与 ESI 加合物聚类去冗余（按共洗脱 RT + 峰形相关性合并伪特征）
+xset <- as(xdata, "xcmsSet")
+xsa <- xsAnnotate(xset)
+xsaF <- groupFWHM(xsa, perfwhm = 0.6)
+xsaI <- findIsotopes(xsaF, ppm = 10, mzabs = 0.01, maxcharge = 3)
+xsaC <- groupCorr(xsaI, cor_eic_th = 0.75)
+xsaFA <- findAdducts(xsaC, polarity = "positive", ppm = 10, mzabs = 0.01)
+
+peak_table <- getPeaklist(xsaFA)
+write.csv(peak_table, "results/xcms_camera_features_pos.csv", row.names = FALSE)
+```
+
+### 4.2 Python 实战：`Pooled QC` 序列漂移校正（`QC-RLSC` / `LOESS`）、`RSD` 滤波与加合物/同位素冗余核查
+
+```python
+import numpy as np
+import pandas as pd
+from statsmodels.nonparametric.smoothers_lowess import lowess
+
+def qc_rlsc_loess_correct(int_mat: pd.DataFrame, meta: pd.DataFrame,
+                          rsd_cutoff: float = 0.30, blank_ratio: float = 3.0):
+    """
+    int_mat : rows = features, cols = sample_id
+    meta    : columns = ['sample_id', 'sample_type' ('Sample'/'QC'/'Blank'), 'injection_order']
+    执行：(1) Blank 背景比过滤；(2) 基于 Pooled QC 进样顺序的 LOESS (QC-RLSC) 漂移校正；
+         (3) 校正后 QC RSD <= 30% 硬门禁筛选。（大队列多非线性交互时可替换为 SERRF 随机森林模型）
+    """
+    meta = meta.sort_values("injection_order").reset_index(drop=True)
+    qc_meta = meta.loc[meta["sample_type"] == "QC"]
+    smp_meta = meta.loc[meta["sample_type"] == "Sample"]
+    blk_meta = meta.loc[meta["sample_type"] == "Blank"]
+
+    # 1. 去空白背景：样本中位数须 >= blank_ratio * Blank 中位数
+    if len(blk_meta) > 0:
+        smp_med = int_mat[smp_meta["sample_id"]].median(axis=1)
+        blk_med = int_mat[blk_meta["sample_id"]].median(axis=1).replace(0, np.nan)
+        keep_blk = blk_med.isna() | ((smp_med / blk_med) >= blank_ratio)
+        mat = int_mat.loc[keep_blk].copy()
+    else:
+        mat = int_mat.copy()
+
+    # 2. 逐特征拟合 Pooled QC 随进样顺序的 LOESS 漂移曲线并回调所有样本
+    all_orders = meta["injection_order"].to_numpy(dtype=float)
+    qc_orders = qc_meta["injection_order"].to_numpy(dtype=float)
+    corrected = pd.DataFrame(index=mat.index, columns=meta["sample_id"], dtype=float)
+
+    for feat, row in mat.iterrows():
+        qc_vals = row[qc_meta["sample_id"]].to_numpy(dtype=float)
+        valid = np.isfinite(qc_vals) & (qc_vals > 0)
+        if valid.sum() < 4:
+            continue
+        # LOWESS 平滑拟合 QC 漂移基线并在全部进样次序插值
+        smooth = lowess(qc_vals[valid], qc_orders[valid], frac=0.6, return_sorted=True)
+        trend_all = np.interp(all_orders, smooth[:, 0], smooth[:, 1])
+        qc_median = np.median(qc_vals[valid])
+        raw_all = row[meta["sample_id"]].to_numpy(dtype=float)
+        corrected.loc[feat] = raw_all / np.maximum(trend_all, 1e-9) * qc_median
+
+    # 3. 校正后重算 Pooled QC 的 RSD = SD / Mean 并按阈值过滤
+    qc_corr = corrected[qc_meta["sample_id"]]
+    qc_rsd = qc_corr.std(axis=1) / qc_corr.mean(axis=1)
+    passed = corrected.loc[qc_rsd <= rsd_cutoff].copy()
+    return passed, qc_rsd
+
+def flag_adduct_isotope_pairs(feat_meta: pd.DataFrame, intensity_df: pd.DataFrame,
+                              rt_tol_sec: float = 3.0, ppm_tol: float = 10.0, min_r: float = 0.85):
+    """快速审计特征表中残留的 13C 同位素（+1.00335 Da）与 Na/H 加合对（+21.98194 Da）。"""
+    shifts = {"13C_isotope": 1.003355, "Na_vs_H_adduct": 21.981943, "NH4_vs_H_adduct": 17.026549}
+    df = feat_meta.sort_values("rt_sec").reset_index(drop=True)
+    pairs = []
+    for i in range(len(df)):
+        for j in range(i + 1, len(df)):
+            if df.loc[j, "rt_sec"] - df.loc[i, "rt_sec"] > rt_tol_sec:
+                break
+            dmz = abs(df.loc[j, "mz"] - df.loc[i, "mz"])
+            for label, target_dmz in shifts.items():
+                if abs(dmz - target_dmz) / max(df.loc[i, "mz"], 100.0) * 1e6 <= ppm_tol:
+                    r = intensity_df.loc[df.loc[i, "feature_id"]].corr(intensity_df.loc[df.loc[j, "feature_id"]])
+                    if r >= min_r:
+                        pairs.append((df.loc[i, "feature_id"], df.loc[j, "feature_id"], label, round(float(r), 3)))
+    return pd.DataFrame(pairs, columns=["feat_a", "feat_b", "relation", "pearson_r"])
+```
+
+---
+
+## 五、常见排障自查表
+
+| 典型故障现象 | 高概率底层根因 | 立即核查与工程修复动作 |
+|---|---|---|
+| `XCMS` 提取出 `50,000+` 特征，且大量显著差异峰之间仅差 `1.0034 Da` 或 `21.9819 Da` | 未做 `CAMERA` / `RAMClustR` 加合物与同位素去冗余，同一代谢物被拆成十余个衍生特征重复参与多重检验 | 运行 `CAMERA` 或 `flag_adduct_isotope_pairs` 聚并同源组分，每个 `pcgroup` 仅保留主代表离子峰（如 `[M+H]+`）进入下游统计与通路富集 |
+| `Pooled QC` 在 `PCA` 图上并未聚成紧凑一点，而是拖成长条带状横穿全图 | 连续多日跑机出现严重离子源污染漂移，或实验设计把对照/疾病组整块连续进样导致漂移与分组完全共线 | 先运行 `qc_rlsc_loess_correct`（或 `SERRF`）检查校正后 `QC` 聚类收敛度及 `QC RSD ≤ 30%` 留存率；若未随机打乱进样顺序造成共线，需评估重测而非强行过拟合拉平 |
+| `Obiwarp` 保留时间对齐报错或对齐后大量真实色谱峰严重劈裂成两个独立特征 | 不同色谱柱批次或异常空针（Blank/洗柱针）混入参考对齐曲线，或 `PeakDensityParam(bw)` 过窄/过宽 | 先用提取离子流图（`EIC`）检查内标/代表峰实测 `RT` 偏移幅度，剔除损坏坏针后仅以稳定 `QC` 或正常样本引导 `Obiwarp`，将 `bw` 调整为 `RT` 波动幅度的 `1.5–2×` |
+| 校正后特征表超过半数变量 `QC RSD > 30%`，有效代谢物损失惨重 | 混标 `Pooled QC` 制备后在进样盘内反复冻融或降解、前序 `5–10` 针柱平衡针未剔除，或 `CentWave` 的 `peakwidth` / `noise` 参数与仪器脱节 | 核查前 5 针平衡 `QC` 是否误纳入统计；检查内标峰强是否随时间单调衰减（提示样品盘温度失控降解）；基于实测标准品峰宽重新标定 `peakwidth` 与 `ppm` |
+
+---
+
 ## 关联关键词卡
 
 * [代谢组XCMS_centWave与MZmine峰提取](../关键词库/质谱蛋白与代谢组/代谢组XCMS_centWave与MZmine峰提取.md)

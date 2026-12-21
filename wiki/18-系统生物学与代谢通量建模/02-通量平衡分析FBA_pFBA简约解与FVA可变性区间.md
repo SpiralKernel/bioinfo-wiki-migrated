@@ -46,9 +46,77 @@ updated: "2026-12-19"
 
 * **数学机制**：在固定 $v_{\text{biomass}} \ge \gamma Z^*$ 的最优近邻子空间内，遍历每一条反应 $j \in \{1 \dots n\}$ 依次单独求解两次线性规划：先求它的最小值 $v_j^{\min}$、再求最大值 $v_j^{\max}$。
 * **实战诊断价值三分类**：
-  1. **`v_min > 0` 且区间极窄（`[v_min ≈ v_max]`）**：**刚性必需反应（Essential Bottleneck）**——哪怕其它所有酶想办法绕路，该反应少一分都会导致无法达成既定生长目标，是极高确定性抗菌或抗肿瘤代谢靶点！
-  2. **`v_min = 0` 且 `v_max > 0`**：**完全可替代冗余旁路（Flexible / Alternative Pathway）**——代表细胞存在可切换的平行路径或同工反应备用方案。
+  1. **允许通量区间 `[v_min, v_max]` 严格不包含零（即正向 `v_min > 0`，或可逆反应呈全负区间 `v_max < 0`），尤其当区间极窄（`v_min ≈ v_max`）时**：**刚性必需反应（Essential Bottleneck）**——必需性的核心标准在于区间严格不含零，不仅正向 `v_min > 0` 属于必需，**可逆反应若出现全负区间 `v_max < 0` 同样代表反向通量刚性必需（不可关闭）**；哪怕其它所有酶想办法绕路，该反应一旦停摆都会导致无法达成既定生长目标，是极高确定性抗菌或抗肿瘤代谢靶点！
+  2. **区间包含零且存在非零变化（如 `v_min = 0` 且 `v_max > 0`，或可逆反应 `v_min < 0` 且 `v_max = 0`）**：**完全可替代冗余旁路（Flexible / Alternative Pathway）**——代表细胞存在可切换的平行路径或同工反应备用方案。
   3. **出现正负跨度极端巨大（如 `[-1000, +1000]`）**：往往报警网络里面潜藏着 **未加 `loopless = True` 约束的闭合可逆无效内环（Internal Loops）**，提醒你需要做去环清洗（`loopless_fva`）后再做定量解释！
+
+---
+
+## 四、实战工作流模板：`COBRApy` 完整 `FBA / pFBA / Loopless FVA` 骨架
+
+以下代码基于 `COBRApy` 内置大肠杆菌核心模型 `textbook`（可直接离线运行；处理自有模型时替换为 `cobra.io.read_sbml_model("your_model.xml")` 并确认生物质目标反应 ID）：
+
+```python
+import cobra
+from cobra.io import load_model
+from cobra.flux_analysis import pfba, flux_variability_analysis
+
+# 1) 加载模型并明确求解器与生物质目标反应 ID
+model = load_model("textbook")  # 内置 e_coli_core 模型（95 条反应）
+model.solver = "glpk"
+biomass_id = "Biomass_Ecoli_core"
+
+# 2) 标准 FBA：求解最大生物质生长速率（务必检查 status == "optimal"）
+fba_sol = model.optimize(raise_error=True)
+assert fba_sol.status == "optimal"
+wt_growth = fba_sol.objective_value
+print(f"[FBA]  Max growth = {wt_growth:.4f} h^-1 | PFK = {fba_sol.fluxes['PFK']:.4f}")
+
+# 3) 简约通量平衡分析 pFBA：在保持最优生长下最小化全网绝对通量和 sum(|v_i|)
+# 注意：pfba_sol.objective_value 是最小化的总通量和，而非生长速率！生长率应从 fluxes[biomass_id] 读取
+pfba_sol = pfba(model)
+print(
+    f"[pFBA] Growth = {pfba_sol.fluxes[biomass_id]:.4f} h^-1 | "
+    f"Total |v| = {pfba_sol.objective_value:.2f} | PFK = {pfba_sol.fluxes['PFK']:.4f}"
+)
+
+# 4) 去环通量变异性分析 FVA（维持 >= 95% 最优生长率，阻断闭合无效内环）
+# 提示：COBRApy >= 0.30 推荐 loopless="fastSNP"（布尔 loopless=True 仍兼容但会给弃用提示）
+fva_df = flux_variability_analysis(
+    model,
+    fraction_of_optimum=0.95,
+    loopless=True,
+    processes=1,
+)
+fva_df["span"] = fva_df["maximum"] - fva_df["minimum"]
+
+# 5) 严格按区间排除零（正反向均纳入）识别刚性必需瓶颈 vs 冗余旁路 vs 封阻反应
+TOL = 1e-6
+forward_essential = fva_df[fva_df["minimum"] > TOL]
+reverse_essential = fva_df[fva_df["maximum"] < -TOL]
+all_essential     = fva_df[(fva_df["minimum"] > TOL) | (fva_df["maximum"] < -TOL)]
+rigid_bottlenecks = all_essential[all_essential["span"] < 0.5]
+flexible_alt      = fva_df[(fva_df["minimum"] <= TOL) & (fva_df["maximum"] >= -TOL) & (fva_df["span"] > TOL)]
+blocked_rxns      = fva_df[(fva_df["minimum"].abs() <= TOL) & (fva_df["maximum"].abs() <= TOL)]
+
+print(
+    f"[FVA @95%] Essential total={len(all_essential)} "
+    f"(forward={len(forward_essential)}, reverse={len(reverse_essential)}) | "
+    f"Rigid bottlenecks={len(rigid_bottlenecks)} | Flexible={len(flexible_alt)} | Blocked={len(blocked_rxns)}"
+)
+print(all_essential[["minimum", "maximum", "span"]].head(10))
+```
+
+---
+
+## 五、常见排障自查表
+
+| 异常现象 | 根因定位 | 排查与修正动作 |
+|---|---|---|
+| `pfba(model).objective_value` 高达数百，与 `FBA` 生长率相差悬殊 | `pFBA` 第二阶段目标为最小化全网绝对通量总和 $\sum\|v_i\|$，而非生物质通量 | 始终从 `pfba_sol.fluxes[biomass_id]` 读取生长率，将 `pfba_sol.objective_value` 仅解释为总酶耗代理指标 |
+| `FVA` 输出大量 `[-1000, +1000]` 巨幅震荡区间 | 未开启 `loopless` 去环导致闭合热力学无效内环自由空转，或 `fraction_of_optimum` 设得过低 | 启用 `loopless=True`（COBRApy ≥ 0.30 用 `loopless="fastSNP"`）复算，并结合业务场景设定 `0.90–0.99` 最优比例 |
+| 仅按 `minimum > 1e-6` 筛选必需反应，遗漏了糖酵解/转运中的关键可逆酶 | 忽略了全负区间（`maximum < -1e-6`）对应的**反向刚性必需反应** | 同时判定 `(minimum > 1e-6) | (maximum < -1e-6)`，将正、反两类区间严格不含零的反应一并纳入必需瓶颈清单 |
+| 同一模型在 `GLPK` 与 `HiGHS / Gurobi` 下 `FBA` 内部途径通量完全不同 | 线性规划存在最优简并多解平台，不同求解器落在了平台的不同顶点 | 禁止汇报裸 `FBA` 单解；改用 `pFBA` 作为简约参考流，并以 `FVA` 最小–最大区间呈现真实通量不确定性 |
 
 ---
 

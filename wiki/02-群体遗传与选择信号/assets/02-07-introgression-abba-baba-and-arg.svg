@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc" data-model="{&quot;chapter&quot;:&quot;02-07-introgression-abba-baba-and-arg.svg&quot;,&quot;table_rows&quot;:4}">
+  <title id="title">基因流与局部祖源：ABBA-BABA（D/f4）拆解渐渗 vs ILS，ARG 还原谱系树序列</title>
+  <desc id="desc">面对混合种群与跨物种杂交，D统计校验不对称等位共享排除不完全谱系分选，RFMix与tsinfer/Relate重建局部祖源片段与祖先重组图。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因流与局部祖源：ABBA-BABA（D/f4）拆解渐渗 vs ILS，ARG 还原谱系树序列</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">面对混合种群与跨物种杂交，D统计校验不对称等位共享排除不完全谱系分选，RFMix与tsinfer/Relate重建局部祖源片段与祖先重组图</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ABBA-BABA 检验与局部祖源片段追踪</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">区分真基因流（D≠0）与祖先对称不完全谱系分选（ILS）</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">祖先重组图（ARG）与树序列压缩存储</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">沿着染色体重组断点追踪局部边际树与近期等位年龄</text>
+  <rect x="78" y="270" width="678" height="58" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="164.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心统计与算法</text>
+  <text id="t10" x="369.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">检验目标</text>
+  <text id="t11" x="622.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">常见失真与红线</text>
+  <rect x="78" y="332" width="678" height="58" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="164.0" y="365.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Patterson D / f4</text>
+  <text id="t13" x="369.0" y="365.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">检验 (((P1,P2),P3),O) 基因流</text>
+  <text id="t14" x="622.0" y="357.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">须用 Block Jackknife 校正 LD 自相</text>
+  <text id="t15" x="622.0" y="374.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">关</text>
+  <rect x="78" y="394" width="678" height="58" rx="5" fill="#FAFCFC" id="g27" />
+  <text id="t16" x="164.0" y="427.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">qpAdm / f4-ratio</text>
+  <text id="t17" x="369.0" y="427.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">定量多亲本混合祖源比例</text>
+  <text id="t18" x="622.0" y="419.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">须严格选定对称外群列表（Right</text>
+  <text id="t19" x="622.0" y="436.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Pops）</text>
+  <rect x="78" y="456" width="678" height="58" rx="5" fill="#E8F3F0" id="g32" />
+  <text id="t20" x="164.0" y="489.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">RFMix / FLARE</text>
+  <text id="t21" x="369.0" y="489.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">推断逐单倍型局部祖源轨道</text>
+  <text id="t22" x="622.0" y="489.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">强依赖高质量无混交单倍型参考面板</text>
+  <rect x="78" y="518" width="678" height="58" rx="5" fill="#FAFCFC" id="g36" />
+  <text id="t23" x="164.0" y="551.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">tsinfer / Relate</text>
+  <text id="t24" x="369.0" y="551.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全群体逐位点重建树序列 ARG</text>
+  <text id="t25" x="622.0" y="551.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">需低开关错定相与准确重组率图谱</text>
+  <rect x="78" y="596" width="678" height="198" rx="12" fill="#EBF1F7" id="g40" />
+  <text id="t26" x="98" y="628" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么不能直接用 FST 判定基因流？</text>
+  <text id="t27" x="98" y="656" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. FST 与绝对分化 dXY 均受群体历史有效大小 Ne 与背景选择挤压影响；</text>
+  <text id="t28" x="98" y="682" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 不完全谱系分选（ILS）会让 ABBA 与 BABA 出现数量大致相等，仅真基因流制造统</text>
+  <text id="t29" x="98" y="708" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">计显著偏斜（|Z| &gt; 3）。</text>
+  <rect x="842" y="270" width="678" height="224" rx="12" fill="#E8F3F0" id="g45" />
+  <text id="t30" x="862" y="302" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">ARG 树序列（Tree Sequence）实战红利</text>
+  <text id="t31" x="862" y="330" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 用局部联合谱系边缘长度取代粗糙滑窗位点计数，数倍放大近期正向选择与 Ne(t)</text>
+  <text id="t32" x="862" y="356" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">估计精度；</text>
+  <text id="t33" x="862" y="382" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 极大幅度压缩十万级个体全基因组存储，直接对接 tskit 计算局部遗传多样性与共</text>
+  <text id="t34" x="862" y="408" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">祖先时间。</text>
+  <rect x="1051.0" y="505.0" width="260" height="30" rx="8" fill="#BE6F60" id="g51" />
+  <text id="t35" x="1181" y="525.25" fill="#FFFFFF" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">严格防假阳与防泄漏闭环</text>
+  <rect x="842" y="550" width="678" height="244" rx="12" fill="#F6F0E3" id="g53" />
+  <text id="t36" x="862" y="582" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨专题联动与审计底线</text>
+  <text id="t37" x="862" y="610" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 实验设计（专题 00）：严守生物学独立重复单位与批次回避；</text>
+  <text id="t38" x="862" y="636" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 防泄漏校验：特征筛选、超参调优与参考基准一律留于折外执行；</text>
+  <text id="t39" x="862" y="662" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 正交验证：模型候选项须经物理机理或独立正交实验复核落地。</text>
+  <line x1="48" y1="832" x2="1552" y2="832" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t40" x="54" y="866" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Green et al., Science 2010; Durand et al., MBE 2011; Kelleher et al., Nat Genet 2019 (tsinfer).</text>
+</svg>

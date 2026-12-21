@@ -59,9 +59,11 @@ updated: "2026-12-20"
 ## 五、实战代码流程：`OptiType / arcasHLA` 精准分型与 `LOHHLA` 逃逸检测
 
 ```bash
-# 1. OptiType：使用正常对照 WES 双端 FASTQ 先经过 Razers3 过滤捕获 HLA 读段后跑 ILP 分型
+# 1. OptiType：使用正常对照 WES 双端 FASTQ 先经 Razers3 过滤捕获 HLA 读段，转回 FASTQ 后跑 ILP 分型
 razers3 -i 95 -m 1 -dr 0 -o normal_hla_R1.bam hla_reference_dna.fasta normal_R1.fq.gz
 razers3 -i 95 -m 1 -dr 0 -o normal_hla_R2.bam hla_reference_dna.fasta normal_R2.fq.gz
+samtools bam2fq normal_hla_R1.bam > normal_hla_R1.fq
+samtools bam2fq normal_hla_R2.bam > normal_hla_R2.fq
 OptiTypePipeline.py -i normal_hla_R1.fq normal_hla_R2.fq --dna -v -o optitype_out/
 
 # 2. arcasHLA：从肿瘤配对 RNA-seq BAM 极速抽提并核查 Class I + II 等位是否仍正常转录表达

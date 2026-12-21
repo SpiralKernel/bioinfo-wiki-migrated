@@ -1,6 +1,6 @@
 ---
 title: "现代生物信息学 Wiki（通用知识库）"
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 
 # 现代生物信息学 Wiki
@@ -15,26 +15,26 @@ updated: "2026-12-19"
 |---|---|---|
 | **[00-公共基座](00-公共基座/README.md)** | 坐标/格式/图与同源映射、文本流与稀疏存储、统计功效/RRM反应规范/极偏斜校正、容器/HPC/GPU管线与防泄漏 | **已完成（18 篇）** |
 | **[01-测序技术与基因组变异](01-测序技术与基因组变异/README.md)** | 一二三代测序原理、建库与质控、SNV/Indel、SV/CNV/PAV、STR/TE、VCF 后处理与注释 | **已完成（7 / 7 篇）** |
-| **[02-群体遗传与选择信号](02-群体遗传与选择信号/README.md)** | 等位频率、HWE、漂变与多样性、LD 衰减、PCA/祖源、$F_{ST}$/ROH、选择扫描与群体历史 | **已完成（6 / 6 篇）** |
-| **[03-GWAS 与 Post-GWAS](03-GWAS与Post-GWAS/README.md)** | 剂量与 RINT、LMM/LOCO、FarmCPU/BLINK、二分类 Firth/SPA、SKAT、COJO/SuSiE、coloc/SMR/TWAS、MAGMA/LDSC/PRS | **已完成（6 / 6 篇）** |
-| **[04-转录组与多组学定量](04-转录组与多组学定量/README.md)** | Bulk RNA-seq 标准化与对比、scRNA-seq 质控聚类与 Pseudobulk/Milo、表观/蛋白/代谢/微生物组定量与 MOFA2/DIABLO 整合 | **已完成（6 / 6 篇）** |
-| **[05-基因组预测与数量遗传](05-基因组预测与数量遗传/README.md)** | 育种值分解与 REML、系谱 BLUP、GBLUP≡RR-BLUP、单步 ssGBLUP、贝叶斯/RKHS、多性状/G×E/LR/OCS | **已完成（6 / 6 篇）** |
+| **[02-群体遗传与选择信号](02-群体遗传与选择信号/README.md)** | 等位频率、HWE、漂变与多样性、LD 衰减、PCA/祖源、$F_{ST}$/ROH、选择扫描、群体历史与基因流/ARG | **已完成（7 / 7 篇）** |
+| **[03-GWAS 与 Post-GWAS](03-GWAS与Post-GWAS/README.md)** | 剂量与 RINT、LMM/LOCO、FarmCPU/BLINK、二分类 Firth/SPA、SKAT、COJO/SuSiE、coloc/SMR/TWAS、MAGMA/S-LDSC/跨祖源 PRS | **已完成（7 / 7 篇）** |
+| **[04-转录组与多组学定量](04-转录组与多组学定量/README.md)** | Bulk RNA-seq 标准化与对比、scRNA-seq 质控聚类与 Pseudobulk/Milo、表观/蛋白/代谢/微生物组定量、MOFA2/DIABLO 整合与 DTU/剪接实战 | **已完成（7 / 7 篇）** |
+| **[05-基因组预测与数量遗传](05-基因组预测与数量遗传/README.md)** | 育种值分解与 REML、系谱 BLUP、GBLUP≡RR-BLUP、单步 ssGBLUP、贝叶斯/RKHS、多性状/OCS 与多环境 G×E/FA/跨品系预测 | **已完成（7 / 7 篇）** |
 | **[06-序列比对组装与分子演化](06-序列比对组装与分子演化/README.md)** | NW/SW 与 HMMER、BWT/FM-index/HiFi 组装质控、软屏蔽与 BRAKER3、共线性与 WGD、IQ-TREE/ASTRAL、dN/dS 与 CAFE5 | **已完成（6 / 6 篇）** |
 | **[07-转录调控网络剪接与因果推断](07-转录调控网络剪接与因果推断/README.md)** | WGCNA、rMATS 剪接与 WASP ASE、PWM/TOBIAS 足迹、miRNA/ceRNA 计量比、SCENIC+/GRN 与孟德尔随机化 MR | **已完成（6 / 6 篇）** |
-| **[08-蛋白质结构预测与功能设计](08-蛋白质结构预测与功能设计/README.md)** | 拉氏构象与 TM-score、AF2/AF3 pLDDT/PAE/ipTM、ESM/Foldseek 3Di、对接 PoseBusters、MD PBC/FEP 与设计闭环 | **已完成（6 / 6 篇）** |
-| **[09-宏基因组与微生物组全流程](09-宏基因组与微生物组全流程/README.md)** | 扩增子 DADA2 ASV、去宿主与 Kraken2/MetaPhlAn4、MAGs 分箱与 CheckM2/dRep、HUMAnN3/ARGs、StrainPhlAn/inStrain 与 QMP 绝对定量 | **已完成（6 / 6 篇）** |
+| **[08-蛋白质结构预测与功能设计](08-蛋白质结构预测与功能设计/README.md)** | 拉氏构象与 TM-score、AF2/AF3 pLDDT/PAE/ipTM、ESM/Foldseek 3Di、对接 PoseBusters、MD PBC/FEP、设计闭环与扩散生成/ddG | **已完成（7 / 7 篇）** |
+| **[09-宏基因组与微生物组全流程](09-宏基因组与微生物组全流程/README.md)** | 扩增子 DADA2 ASV、去宿主与 Kraken2/MetaPhlAn4、MAGs 分箱与 CheckM2/dRep、HUMAnN3/ARGs、StrainPhlAn/inStrain、QMP 与噬菌体/宿主预测 | **已完成（7 / 7 篇）** |
 | **[10-空间组学与单细胞多模态整合](10-空间组学与单细胞多模态整合/README.md)** | Visium HD/Xenium 与 RCTD/cell2location、Baysor 分割与 Squidpy 统计、SPARK-X/BayesSpace/PASTE、WNN/totalVI/GLUE、COMMOT/MISTy、IMC/MALDI/SpatialData | **已完成（6 / 6 篇）** |
-| **[11-生物基础模型与 Transformer 应用](11-生物基础模型与Transformer应用/README.md)** | 序列分词与 RoPE/LoRA、Enformer/Borzoi 与个人 eQTL 符号反转、SpliceAI/RiNALMo、scGPT/Geneformer 现实基准、ESM3/UNI/SELFIES、防泄漏与可解释边界 | **已完成（6 / 6 篇）** |
-| **[12-T2T 基因组与图泛基因组](12-T2T基因组与图泛基因组/README.md)** | Verkko/hifiasm --ul 与分相误差、Merqury QV/Flagger 与着丝粒 HOR、Dorado MM/ML 与 Fiber-seq、Minigraph-Cactus/PGGB、PanGenie/Liftoff、LiftOver 与图 GWAS | **已完成（6 / 6 篇）** |
+| **[11-生物基础模型与 Transformer 应用](11-生物基础模型与Transformer应用/README.md)** | 序列分词与 RoPE/LoRA、Enformer/Borzoi 与个人 eQTL 符号反转、SpliceAI/RiNALMo、scGPT/Geneformer 现实基准、ESM3/UNI/SELFIES、防泄漏与 LoRA/QLoRA 微调 | **已完成（7 / 7 篇）** |
+| **[12-T2T 基因组与图泛基因组](12-T2T基因组与图泛基因组/README.md)** | Verkko/hifiasm --ul 与分相误差、Merqury QV/Flagger 与着丝粒 HOR、Dorado MM/ML 与 Fiber-seq、Minigraph-Cactus/PGGB、PanGenie/Liftoff、LiftOver 与多倍体定相/亚基因组 | **已完成（7 / 7 篇）** |
 | **[13-蛋鸡遗传育种与生信实战（附属专题）](13-蛋鸡遗传育种与生信实战/README.md)** | 鸡微染色体/`ZW` 不完全补偿、`1×` 填补与图泛 `ALVE`、`100` 周 `RRM`/致死扫描/`IGE`/`THI`、四系 `BOA`/`BLUPF90/OptiSel`、有核红细胞/`FLHS`/`ANP32A` | **已完成（15 / 15 篇）** |
-| **[14-表观基因组与三维染色质架构](14-表观基因组与三维染色质架构/README.md)** | `ATAC` `Tn5` `+4/-5` 与 `ENCODE` 质控、`CUT&Tag` 与 `E. coli` 内标、`WGBS` vs `EM-seq` 与 `DSS`、`Hi-C` `ICE` 与 `A/B` 定号、`TAD`/收敛 `CTCF`/`ABC`、`scATAC` `LSI`/`SnapATAC2`/`AMULET` | **已完成（6 / 6 篇）** |
-| **[15-质谱蛋白组与非靶向代谢组全流程](15-质谱蛋白组与非靶向代谢组全流程/README.md)** | `DDA` vs `DIA`、`MSFragger` 开放检索与 `DIA-NN`、目标诱饵膨胀与 `Razor` 规则、`MaxLFQ`/`SPS-MS3` 压缩、磷酸化 `0.75/FLR` 与母蛋白归一、`XCMS/CAMERA/Pooled QC`、`MSI 1-4`/`GNPS FBMN`/`SIRIUS/CANOPUS` | **已完成（6 / 6 篇）** |
-| **[16-病毒基因组与流行病学实时追踪](16-病毒基因组与流行病学实时追踪/README.md)** | `rnaviralSPAdes / coronaSPAdes` `HMM` 组装、`ARTIC` `ivar trim` 与 `-m 10 -n N` 脱落掩蔽、`iVar 3%` 与 `LoFreq` `iSNV`、`Pangolin / UShER` 与 `Nextclade`、`Nextstrain / TreeTime` 与 `BEAST 2`、`8` 节段重配与污水 `Freyja` 解卷积 | **已完成（6 / 6 篇）** |
-| **[17-全长异构体与表观转录组](17-全长异构体与表观转录组/README.md)** | `Iso-Seq lima/refine` 与内引发 `%A` 陷阱、`SQANTI3` `FSM/ISM/NIC/NNC` 与 `RT-Switching`、`IsoQuant / MAS-ISO-seq Kinnex`、异构体切换、`APA` `DaPars/QAPA/AAUAAA`、`m6Anet` 单分子计量与 `Ribo-seq` `3-nt` 周期/`TE` 交互模型 | **已完成（6 / 6 篇）** |
+| **[14-表观基因组与三维染色质架构](14-表观基因组与三维染色质架构/README.md)** | `ATAC` `Tn5` `+4/-5` 与 `ENCODE` 质控、`CUT&Tag` 与 `E. coli` 内标、`WGBS` vs `EM-seq` 与 `DSS`、`Hi-C` `ICE` 与 `A/B` 定号、`TAD`/收敛 `CTCF`/`ABC`、`scATAC` `LSI`/`AMULET`、`ChromHMM`/二价域与差异结合 | **已完成（7 / 7 篇）** |
+| **[15-质谱蛋白组与非靶向代谢组全流程](15-质谱蛋白组与非靶向代谢组全流程/README.md)** | `DDA` vs `DIA`、`MSFragger` 开放检索与 `DIA-NN`、目标诱饵膨胀与 `Razor` 规则、`MaxLFQ`/`SPS-MS3` 压缩、磷酸化 `0.75/FLR` 与母蛋白归一、`XCMS/CAMERA/Pooled QC`、`MSI 1-4`/`SIRIUS` 与单细胞蛋白组/脂质组 | **已完成（7 / 7 篇）** |
+| **[16-病毒基因组与流行病学实时追踪](16-病毒基因组与流行病学实时追踪/README.md)** | `rnaviralSPAdes / coronaSPAdes` `HMM` 组装、`ARTIC` `ivar trim` 与 `-m 10 -n N` 脱落掩蔽、`iVar 3%` 与 `LoFreq` `iSNV`、`Pangolin / UShER` 与 `Nextclade`、`Nextstrain / TreeTime` 与 `BEAST 2`、重配/污水 `Freyja` 与耐药/溢出/ONT 实时分型 | **已完成（7 / 7 篇）** |
+| **[17-全长异构体与表观转录组](17-全长异构体与表观转录组/README.md)** | `Iso-Seq lima/refine` 与内引发 `%A` 陷阱、`SQANTI3` `FSM/ISM/NIC/NNC` 与 `RT-Switching`、`IsoQuant / Kinnex`、`APA` `DaPars/QAPA/AAUAAA`、`m6Anet`/`Dorado`、`Ribo-seq` `TE` 与 `A-to-I` 编辑/`circRNA` | **已完成（7 / 7 篇）** |
 | **[18-系统生物学与代谢通量建模](18-系统生物学与代谢通量建模/README.md)** | `CarveMe / GPR` 与 `MEMOTE` 守恒/`EGC` 审计、`COBRApy` `FBA / pFBA / FVA` 简并与瓶颈、`OptKnock` 与无目标通量采样、`13C-MFA` 与 `EMU` 分解、`Tellurium / Antimony / COMBINE` 与 `Sloppy` 参数可辨识性 | **已完成（6 / 6 篇）** |
-| **[19-免疫信息学与适应性免疫组库](19-免疫信息学与适应性免疫组库/README.md)** | `OptiType / arcasHLA` `4-digit` 与 `LOHHLA` 免疫逃逸、`MiXCR / TRUST4` 与 `AIRR`、`Immcantation Change-O` `SHM` 与 `Dandelion`、`NetMHCpan-4.1` `EL %Rank` 与 `DAI`、`GLIPH2 / TCRdist` 与未见表位墙、肿瘤新抗原五关筛选 | **已完成（6 / 6 篇）** |
+| **[19-免疫信息学与适应性免疫组库](19-免疫信息学与适应性免疫组库/README.md)** | `OptiType / arcasHLA` `4-digit` 与 `LOHHLA` 免疫逃逸、`MiXCR / TRUST4` 与 `AIRR`、`Immcantation Change-O` `SHM` 与 `Dandelion`、`NetMHCpan-4.1` `EL %Rank`、`GLIPH2 / TCRdist`、肿瘤新抗原与 TME 解卷积/空间免疫生态 | **已完成（7 / 7 篇）** |
 | **[20-CRISPR 功能筛选与 Perturb-seq](20-CRISPR功能筛选与PerturbSeq/README.md)** | `KO / CRISPRi / CRISPRa` 与 `500× / Gini < 0.2`、`MAGeCK RRA/MLE` 与 `BAGEL2`、`CNV` `DSB` 毒性与 `CRISPRcleanR / Chronos`、`CROP-seq / Mixscape / SCEPTRE`、`DMS Enrich2` 与 `ACMG OddsPath`、碱基先导 `Sensor` 文库 | **已完成（6 / 6 篇）** |
-| **[21-肿瘤体细胞基因组与精准肿瘤](21-肿瘤体细胞基因组与精准肿瘤/README.md)** | `Mutect2 PoN` 与 `FFPE / 8-oxoG F1R2` 偏倚、`ASCAT / PURPLE` 纯度倍性与 `PyClone-VI CCF`、`COSMIC SBS/DBS/ID` 与 `SigProfiler`、`ShatterSeek Chromothripsis` 与 `ecDNA AmpliconArchitect`、`TMB / MSIsensor / HRD / HRDetect`、`cfDNA` 片段组/`Duplex UMI`/`ichorCNA` | **已完成（6 / 6 篇）** |
+| **[21-肿瘤体细胞基因组与精准肿瘤](21-肿瘤体细胞基因组与精准肿瘤/README.md)** | `Mutect2 PoN` 与 `FFPE` 偏倚、`ASCAT/PURPLE` 与 `PyClone-VI CCF`、`COSMIC/SigProfiler`、`Chromothripsis/ecDNA`、`TMB/MSI/HRD`、`cfDNA Duplex UMI/ichorCNA`、单细胞克隆 `InferCNV/Numbat` 与临床 RNA 融合/`PGx` | **已完成（8 / 8 篇）** |
 | **[关键词库](关键词库/README.md)** | 测序原理、仪器厂商、数据格式、变异概念、群体遗传、GWAS、多组学、基因组预测、序列与演化、调控与因果、结构与设计、宏基因组、空间与多模态、生物大模型、T2T 与泛基因组、蛋鸡遗传育种、表观与 3D 染色质、质谱蛋白与代谢组、病毒流行病学、全长与表观转录、系统生物与代谢建模、免疫信息学与组库、CRISPR 功能筛选与扰动、肿瘤体细胞与精准肿瘤及统计工程词卡 | **持续扩展（441 张完成）** |
 
 ---
@@ -61,6 +61,7 @@ updated: "2026-12-19"
 * [x] [04. 群体分化、亲缘关系与近交衰退：$F_{ST}$、$d_{XY}$、IBD 与 ROH](02-群体遗传与选择信号/04-群体分化亲缘关系与近交ROH.md)
 * [x] [05. 自然选择信号扫描（上）：频谱检验与群体分化类方法](02-群体遗传与选择信号/05-自然选择信号扫描-频谱与分化篇.md)
 * [x] [06. 自然选择信号扫描（下）：单倍型延伸与群体历史推断](02-群体遗传与选择信号/06-单倍型选择扫描与群体历史推断.md)
+* [x] [07. 基因流、渐渗、局部祖源与祖先重组图（ARG）](02-群体遗传与选择信号/07-基因流渐渗局部祖源与祖先重组图ARG.md)
 
 ---
 
@@ -72,6 +73,7 @@ updated: "2026-12-19"
 * [x] [04. 条件独立分解与贝叶斯精细定位（COJO 与 SuSiE）](03-GWAS与Post-GWAS/04-条件独立分解与贝叶斯精细定位SuSiE.md)
 * [x] [05. 分子 QTL、贝叶斯共定位（coloc）与 SMR / TWAS 整合](03-GWAS与Post-GWAS/05-分子QTL共定位SMR与TWAS机制整合.md)
 * [x] [06. 候选靶基因映射、基因集富集、LDSC 与多基因风险评分](03-GWAS与Post-GWAS/06-候选靶基因映射通路富集LDSC与多基因风险评分.md)
+* [x] [07. 分层遗传力（S-LDSC）与跨祖源多基因风险评分（PRS）](03-GWAS与Post-GWAS/07-分层遗传力SLDSC与跨祖源多基因风险评分PRS.md)
 
 ---
 
@@ -83,6 +85,7 @@ updated: "2026-12-19"
 * [x] [04. 单细胞注释、伪批量差异表达与轨迹 / 丰度检验](04-转录组与多组学定量/04-单细胞注释伪批量差异与轨迹丰度.md)
 * [x] [05. 表观（ATAC/ChIP/甲基化）、蛋白、代谢与微生物组定量边界](04-转录组与多组学定量/05-表观基因组与蛋白代谢微生物组定量.md)
 * [x] [06. 跨组学整合、潜变量因子模型与实验验证闭环](04-转录组与多组学定量/06-跨组学整合潜变量模型与验证闭环.md)
+* [x] [07. 差异转录本使用（DTU）与可变剪接定量实战](04-转录组与多组学定量/07-差异转录本使用DTU与可变剪接定量实战.md)
 
 ---
 
@@ -94,6 +97,7 @@ updated: "2026-12-19"
 * [x] [04. 单步法 ssGBLUP：未测序个体与系谱–基因组 H 融合](05-基因组预测与数量遗传/04-单步法ssGBLUP与H矩阵融合.md)
 * [x] [05. 贝叶斯字母表（BayesA/B/Cπ/R）与核方法 RKHS](05-基因组预测与数量遗传/05-贝叶斯字母表与核方法RKHS.md)
 * [x] [06. 多性状评估、G×E 交互、育种验证与最优贡献选择（OCS）](05-基因组预测与数量遗传/06-多性状育种GxE防泄漏验证与OCS.md)
+* [x] [07. 多环境 G×E、反应规范与跨品系基因组预测](05-基因组预测与数量遗传/07-多环境GxE反应规范与跨品系基因组预测.md)
 
 ---
 
@@ -127,6 +131,7 @@ updated: "2026-12-19"
 * [x] [04. 分子对接原理、打分函数与结合亲和力陷阱](08-蛋白质结构预测与功能设计/04-分子对接原理打分函数与结合亲和力陷阱.md)
 * [x] [05. 分子动力学模拟 MD 核心原理与轨迹稳定分析](08-蛋白质结构预测与功能设计/05-分子动力学模拟MD核心原理与轨迹稳定分析.md)
 * [x] [06. 理性蛋白功能设计与突变效应评估闭环](08-蛋白质结构预测与功能设计/06-理性蛋白功能设计与突变效应评估闭环.md)
+* [x] [07. 扩散生成模型 `RFdiffusion / ProteinMPNN` 与突变稳定性 $\Delta\Delta G$](08-蛋白质结构预测与功能设计/07-扩散生成模型RFDiffusion_ProteinMPNN与突变稳定性ddG.md)
 
 ---
 
@@ -138,6 +143,7 @@ updated: "2026-12-19"
 * [x] [04. 功能谱定量 HUMAnN3、基因目录与耐药毒力挖掘](09-宏基因组与微生物组全流程/04-功能谱定量HUMAnN3基因目录与耐药毒力挖掘.md)
 * [x] [05. 菌株级解析 StrainPhlAn 与宏基因组纵向因果设计](09-宏基因组与微生物组全流程/05-菌株级解析StrainPhlAn与宏基因组纵向因果设计.md)
 * [x] [06. 微生物组实验设计：绝对定量内参、去污染与稳健整合](09-宏基因组与微生物组全流程/06-微生物组实验设计绝对定量内参去污染与稳健整合.md)
+* [x] [07. 病毒组噬菌体挖掘：`geNomad / VirSorter2`、`CheckV` 与 `iPHoP` 宿主预测](09-宏基因组与微生物组全流程/07-病毒组噬菌体挖掘VirSorter2_CheckV与宿主预测.md)
 
 ---
 
@@ -160,6 +166,7 @@ updated: "2026-12-19"
 * [x] [04. 单细胞基础模型（scFM）解剖与现实基准：`Geneformer` 与 `scGPT`](11-生物基础模型与Transformer应用/04-单细胞基础模型scGPT与Geneformer零样本基准真相.md)
 * [x] [05. 跨模态生物大模型：分子图–蛋白交互、病理图像与 `ESM3`](11-生物基础模型与Transformer应用/05-跨模态生物大模型分子图病理图像与ESM3对齐.md)
 * [x] [06. 生物大模型防泄漏评测、可解释性陷阱与湿实验闭环](11-生物基础模型与Transformer应用/06-生物大模型防泄漏评测可解释性陷阱与湿实验闭环.md)
+* [x] [07. 生物大模型参数高效微调：`LoRA / QLoRA` 与防泄漏迁移实战](11-生物基础模型与Transformer应用/07-生物大模型微调LoRA_QLoRA与参数高效迁移实战.md)
 
 ---
 
@@ -171,6 +178,7 @@ updated: "2026-12-19"
 * [x] [04. 图泛基因组构建：`Minigraph-Cactus` vs `PGGB` 与图拓扑](12-T2T基因组与图泛基因组/04-图泛基因组构建MinigraphCactus与PGGB拓扑.md)
 * [x] [05. 泛基因组图比对、复杂变异 `PanGenie` 分型与 `PAV` 统计](12-T2T基因组与图泛基因组/05-泛基因组图比对基因分型PanGenie与PAV统计.md)
 * [x] [06. T2T 参考迁移 `LiftOver` 陷阱与 `SV-eQTL / 图 GWAS` 闭环](12-T2T基因组与图泛基因组/06-T2T参考迁移LiftOver陷阱与SV_eQTL图GWAS.md)
+* [x] [07. 多倍体基因组定相、亚基因组拆解与 `Merqury` 质控实战](12-T2T基因组与图泛基因组/07-多倍体基因组定相亚基因组拆解与Merqury质控实战.md)
 
 ---
 
@@ -208,6 +216,7 @@ updated: "2026-12-19"
 * [x] [04. 三维基因组 `Hi-C` 矩阵构建、`ICE` 均衡与 `A/B` 区室](14-表观基因组与三维染色质架构/04-三维基因组HiC矩阵构建ICE均衡与AB区室.md)
 * [x] [05. `TAD` 边界绝缘、染色质环 `Loop` 与增强子 `ABC` 模型](14-表观基因组与三维染色质架构/05-TAD边界绝缘分数染色质环Loop与增强子ABC模型.md)
 * [x] [06. 单细胞 `scATAC-seq` 稀疏 `LSI` 降维与多组学桥接](14-表观基因组与三维染色质架构/06-单细胞scATACseq矩阵稀疏性LSI降维与多组学桥接.md)
+* [x] [07. 组蛋白密码 `ChromHMM`、Polycomb 二价域与差异结合定量](14-表观基因组与三维染色质架构/07-组蛋白密码ChromHMM_Polycomb二价域与差异结合定量.md)
 
 ---
 
@@ -219,6 +228,7 @@ updated: "2026-12-19"
 * [x] [04. 修饰蛋白组：`PTM` 位点定位概率、`FLR` 与母蛋白背景校正](15-质谱蛋白组与非靶向代谢组全流程/04-修饰蛋白组PTM位点定位概率FLR与差异表达边界.md)
 * [x] [05. 非靶向代谢组：`XCMS / MZmine` 峰提取、加合物去冗余与 `QC` 校正](15-质谱蛋白组与非靶向代谢组全流程/05-非靶向代谢组XCMS与MZmine峰提取加合物去冗余.md)
 * [x] [06. 代谢物 `MSI` 四级置信、`GNPS FBMN` 网络与 `SIRIUS` 破译](15-质谱蛋白组与非靶向代谢组全流程/06-代谢物MSI四级置信标准GNPS分子网络与SIRIUS解析.md)
+* [x] [07. 单细胞蛋白组 `SCP` 与脂质组学 `MS-DIAL` 注释实战](15-质谱蛋白组与非靶向代谢组全流程/07-单细胞蛋白组SCP与脂质组学MS_DIAL注释实战.md)
 
 ---
 
@@ -230,6 +240,7 @@ updated: "2026-12-19"
 * [x] [04. 病毒动态分型 `Pangolin / UShER` 与 `Nextclade` 突变质控](16-病毒基因组与流行病学实时追踪/04-病毒分型Pangolin_UShER与Nextclade突变质控.md)
 * [x] [05. 实时演化追踪：`Nextstrain / TreeTime` 与 `BEAST 2` 动力学](16-病毒基因组与流行病学实时追踪/05-实时演化Nextstrain_Augur_TreeTime与分子钟及BEAST2.md)
 * [x] [06. 分节段病毒重配追踪与污水混样 `Freyja` 谱系解卷积](16-病毒基因组与流行病学实时追踪/06-分节段病毒重配追踪与污水混样Freyja谱系解卷积.md)
+* [x] [07. 病毒耐药突变监测、人兽溢出溯源与 `ONT` 实时分型](16-病毒基因组与流行病学实时追踪/07-病毒耐药突变监测人兽溢出溯源与ONT实时分型.md)
 
 ---
 
@@ -241,6 +252,7 @@ updated: "2026-12-19"
 * [x] [04. 可变多聚腺苷酸化（`APA`）与 `3'` UTR 长度动力学](17-全长异构体与表观转录组/04-可变多聚腺苷酸化APA与3端UTR长度动力学算法.md)
 * [x] [05. 表观转录组：`MeRIP-seq` 偏倚与 `Nanopore m6Anet` 单分子](17-全长异构体与表观转录组/05-表观转录组MeRIPseq峰调用与Nanopore直接RNA_m6A单分子.md)
 * [x] [06. 核糖体足迹测序 `Ribo-seq`、翻译效率与 `uORF` 挖掘](17-全长异构体与表观转录组/06-核糖体足迹测序RiboSeq_TE翻译效率与uORF微肽挖掘.md)
+* [x] [07. `A-to-I` RNA 编辑检测与环状 RNA（`circRNA`）全流程](17-全长异构体与表观转录组/07-RNA编辑A_to_I检测与环状RNA_circRNA全流程.md)
 
 ---
 
@@ -263,6 +275,7 @@ updated: "2026-12-19"
 * [x] [04. `pMHC` 递呈预测：`NetMHCpan-4.1` `EL %Rank` 与新抗原排序](19-免疫信息学与适应性免疫组库/04-pMHC递呈NetMHCpan41_EL百分位秩与新抗原排序.md)
 * [x] [05. `TCR` 特异性聚类 `GLIPH2` 与 `TCRdist` 及未见表位墙](19-免疫信息学与适应性免疫组库/05-TCR特异性聚类GLIPH2与TCRdist及未见表位墙.md)
 * [x] [06. 肿瘤新抗原疫苗筛选全流程与“未表达突变”假阳性](19-免疫信息学与适应性免疫组库/06-肿瘤新抗原疫苗筛选全流程与未表达突变假阳性.md)
+* [x] [07. 肿瘤免疫微环境解卷积与空间免疫生态分析](19-免疫信息学与适应性免疫组库/07-肿瘤免疫微环境解卷积与空间免疫生态分析.md)
 
 ---
 
@@ -285,6 +298,8 @@ updated: "2026-12-19"
 * [x] [04. 基因组灾难事件：`Chromothripsis` 与环状 `ecDNA` 解析](21-肿瘤体细胞基因组与精准肿瘤/04-基因组灾难事件Chromothripsis与环状ecDNA解析.md)
 * [x] [05. 临床分子标志物：`TMB`、`MSI` 与 `HRD` 基因疤痕及 `HRDetect`](21-肿瘤体细胞基因组与精准肿瘤/05-临床肿瘤免疫标志物TMB_MSI与HRD临床基因疤痕.md)
 * [x] [06. 液体活检：`cfDNA / ctDNA` 双链 `UMI` 与 `ichorCNA`](21-肿瘤体细胞基因组与精准肿瘤/06-液体活检cfDNA_ctDNA双链UMI与ichorCNA低深监测.md)
+* [x] [07. 单细胞肿瘤克隆推断：`InferCNV / CopyKAT / Numbat` 与拷贝数异质性](21-肿瘤体细胞基因组与精准肿瘤/07-单细胞肿瘤克隆推断InferCNV_CopyKAT与拷贝数异质性.md)
+* [x] [08. 临床 RNA 融合基因检测（`Arriba / STAR-Fusion`）与药物基因组学（`PGx`）](21-肿瘤体细胞基因组与精准肿瘤/08-临床RNA融合基因检测Arriba_STARFusion与药物基因组学PGx.md)
 
 ---
 

@@ -60,6 +60,51 @@ odgi stats -i pggb_out/*.og -S
 
 ---
 
+## 四、泛基因组图构建与 `vg stats / odgi` 拓扑质控实战工作流模板
+
+```bash
+# 1. Minigraph-Cactus：制备单倍型清单（PanSN 命名：样本.单倍型 路径）并构建 DAG 泛基因组图
+cat <<'EOF' > samples.seqfile
+CHM13	/data/refs/T2T_CHM13v2.0.chr20.fa.gz
+HG002.1	/data/haps/HG002.hap1.chr20.fa.gz
+HG002.2	/data/haps/HG002.hap2.chr20.fa.gz
+HG005.1	/data/haps/HG005.hap1.chr20.fa.gz
+HG005.2	/data/haps/HG005.hap2.chr20.fa.gz
+EOF
+
+cactus-pangenome ./js_chr20 ./samples.seqfile \
+  --outDir ./mc_chr20 --outName hprc_chr20 \
+  --reference CHM13 \
+  --vcf --giraffe --gfa --gbz --odgi --maxCores 32
+
+# 2. vg stats：审计压缩图（GBZ）节点数、边数、总序列长度与弱连通组件
+vg stats -z -l -N -E ./mc_chr20/hprc_chr20.gbz
+
+# 3. PGGB 全对全无参考建图（按染色体分群输入，-n 等于输入单倍型总数）
+bgzip -@ 8 -c all_chr20_haplotypes.fa > all_chr20_haplotypes.fa.gz
+samtools faidx all_chr20_haplotypes.fa.gz
+pggb -i all_chr20_haplotypes.fa.gz -o pggb_chr20 \
+  -n 10 -p 98 -s 10000 -t 32
+
+# 4. odgi 拓扑整理、路径完备性统计与 1D 线性结构可视化（核查断裂孤岛与毛球纠缠）
+odgi sort -i pggb_chr20/*.final.og -o pggb_chr20/chr20.sorted.og -p Ygs -t 16
+odgi stats -i pggb_chr20/chr20.sorted.og -S -W > pggb_chr20/graph_stats.tsv
+odgi viz -i pggb_chr20/chr20.sorted.og -o pggb_chr20/chr20_1d_topology.png -x 2000 -y 500
+```
+
+---
+
+## 五、图泛基因组构建与拓扑梳理常见排障自查表
+
+| 异常表现 | 底层原因剖析 | 排查与纠正举措 |
+|---|---|---|
+| **全基因组直接喂给 `PGGB` 引发内存爆仓或局部拧成“毛球”** | 近端着丝粒短臂 `rDNA` 与高同质 `HOR` 跨染色体互相缠结，导致大量高重入自环组合爆炸 | 建图前先按同源染色体分群（如 `wfmash` 社区划分），并单独剥离或屏蔽超高同质着丝粒阵列后再分染色体建图 |
+| **下游 `vg giraffe` / `GBWT` 建索引失败或缺失单倍型信息** | 输入 `GFA` 仅含 `S / L` 节点与边，缺失记录各单倍型轨迹的 `W`（Walk）或 `P`（Path）行 | 使用 `odgi stats -P` 或 `grep -m 5 "^[WP]"` 确认图内嵌有完整单倍型路径，优先使用带 `--gbz` 的官方流程导出 |
+| **`PGGB` 产出的有环图直接跑传统线性投影或旧版工具报错** | `PGGB` 原生保留倒位环路与多拷贝回环，不满足部分工具隐含的有向无环图（DAG）假设 | 面向群体短读长 `vg giraffe` 与线性坐标投射主干优先选 `Minigraph-Cactus`；如需分析 `PGGB` 局部倒位环请改用 `odgi` 生态工具 |
+| **`cactus-pangenome` 导出 VCF 单倍型折叠错乱或参考坐标缺失** | `samples.seqfile` 中双单倍型命名未遵循 `Sample.1 / Sample.2` 规范，或主参考未排在首位 | 规范命名并在 `--reference` 中显式指定主参考坐标骨架；运行后用 `vg stats` 与 `bcftools stats` 交叉核对样本单倍型数 |
+
+---
+
 ## 延伸阅读与参考文献
 
 * **本篇新增关键词卡片**：

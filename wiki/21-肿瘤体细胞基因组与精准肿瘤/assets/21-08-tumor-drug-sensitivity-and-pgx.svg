@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc" data-model="{&quot;chapter&quot;:&quot;21-08-tumor-drug-sensitivity-and-pgx.svg&quot;,&quot;table_rows&quot;:4}">
+  <title id="title">肿瘤药物敏感性多组学整合（GDSC / DepMap PRISM）与临床药物基因组学（PGx / PharmCAT）</title>
+  <desc id="desc">规避药敏曲线 IC50 拟合在未杀灭平台期的荒谬外推，转向稳健 AAC/AUC；构建从种系星号等位基因（Star Alleles）到 CPIC 用药指南的精准给药防线。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
+    </marker>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D7E1E9" />
+      <stop offset="45%" stop-color="#F1F5F7" />
+      <stop offset="100%" stop-color="#B1C2D0" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
+      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF" id="g1" />
+  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
+  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">肿瘤药物敏感性多组学整合（GDSC / DepMap PRISM）与临床药物基因组学（PGx / PharmCAT）</text>
+  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">规避药敏曲线 IC50 拟合在未杀灭平台期的荒谬外推，转向稳健 AAC/AUC；构建从种系星号等位基因（Star Alleles）到 CPIC 用药指南的精准给药防线</text>
+  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
+  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
+  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
+  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
+  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
+  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床前细胞系药敏数据与稳健量化指标</text>
+  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">抛弃外推超界限 IC50，选用梯形剂量曲线下面积 AUC/AAC 与同基因对照归一化</text>
+  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
+  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
+  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
+  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
+  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床种系药物基因组学（PGx）与 CPIC 指导</text>
+  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨高同源 CYP2D6/DPYD/TPMT 定相呼出星号等位基因表型，防止化疗致命毒性</text>
+  <rect x="78" y="270" width="678" height="58" rx="5" fill="#EBF1F7" id="g18" />
+  <text id="t9" x="164.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">研究领域与工具</text>
+  <text id="t10" x="369.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">核心算法与数据标准</text>
+  <text id="t11" x="622.0" y="304.1" fill="#527DA6" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">高危科研与临床陷阱</text>
+  <rect x="78" y="332" width="678" height="58" rx="5" fill="#E8F3F0" id="g22" />
+  <text id="t12" x="164.0" y="357.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GDSC / PRISM</text>
+  <text id="t13" x="164.0" y="374.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">/PharmacoGx</text>
+  <text id="t14" x="369.0" y="357.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">跨剂量生长抑制曲线与标准化 AUC</text>
+  <text id="t15" x="369.0" y="374.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">/ GR_50</text>
+  <text id="t16" x="622.0" y="357.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">细胞分裂周期快慢本身混杂传统抑制指</text>
+  <text id="t17" x="622.0" y="374.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">标！高增殖率易呈现通用虚敏</text>
+  <rect x="78" y="394" width="678" height="58" rx="5" fill="#FAFCFC" id="g29" />
+  <text id="t18" x="164.0" y="427.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GR metrics (Hafner)</text>
+  <text id="t19" x="369.0" y="419.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">控制不同癌细胞株本身倍增时间差</text>
+  <text id="t20" x="369.0" y="436.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">异的归一化生长率指标</text>
+  <text id="t21" x="622.0" y="419.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">跨不同原代/慢分裂系比较绝对药敏时</text>
+  <text id="t22" x="622.0" y="436.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">不可直接使用原始 IC50</text>
+  <rect x="78" y="456" width="678" height="58" rx="5" fill="#E8F3F0" id="g35" />
+  <text id="t23" x="164.0" y="489.76" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PharmCAT / PyPGx</text>
+  <text id="t24" x="369.0" y="482.0" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">从 WGS/芯片 VCF 解析星号等位基因型</text>
+  <text id="t25" x="369.0" y="496.4" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">（如 *1/*3A）并映射代谢表型</text>
+  <text id="t26" x="622.0" y="481.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">芯片/低覆盖 WES 会漏掉 CYP2D6 基</text>
+  <text id="t27" x="622.0" y="498.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">因拷贝扩增或 CYP2D7 假基因转换！</text>
+  <rect x="78" y="518" width="678" height="58" rx="5" fill="#FAFCFC" id="g41" />
+  <text id="t28" x="164.0" y="543.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">OncoKB / CIViC 证据</text>
+  <text id="t29" x="164.0" y="560.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">链</text>
+  <text id="t30" x="369.0" y="543.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">联合体细胞靶点（Level 1–4）与</text>
+  <text id="t31" x="369.0" y="560.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">种系 PGx 安全警戒标签</text>
+  <text id="t32" x="622.0" y="543.5" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">禁止把临床前细胞系“多药联用 IC50</text>
+  <text id="t33" x="622.0" y="560.3" fill="#25384B" font-size="14" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">协同指数”直接等价为人体临床获益</text>
+  <rect x="78" y="596" width="678" height="198" rx="12" fill="#EBF1F7" id="g48" />
+  <text id="t34" x="98" y="628" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么同一套药在细胞系上算出的 IC50 往往不可靠甚至自相矛盾？</text>
+  <text id="t35" x="98" y="656" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 如果某株耐药细胞在最高测试浓度 `10 µM` 仍只死了 25%，某些软件竟会线性外</text>
+  <text id="t36" x="98" y="682" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">推算出一个虚空天价 `IC50 = 500 µM`！</text>
+  <text id="t37" x="98" y="708" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 其次细胞分裂越快 72 小时累积细胞数基数越大（导致传统存活率假性下降更快），</text>
+  <text id="t38" x="98" y="734" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">引入 **AUC / GR50** 并结合第 20 篇 `DepMap Chronos` 基因依赖度联合锚定才是</text>
+  <text id="t39" x="98" y="760" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">稳健方案！</text>
+  <rect x="842" y="270" width="678" height="224" rx="12" fill="#E8F3F0" id="g55" />
+  <text id="t40" x="862" y="302" fill="#287F80" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">临床肿瘤精准用药不可遗漏的两面：杀瘤疗效靶点（Somatic）vs 保命毒性开关（Germline PGx）</text>
+  <text id="t41" x="862" y="330" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. *DPYD*（氟尿嘧啶/卡培他滨致命骨髓抑制与腹泻）与 *UGT1A1*（伊立替康严重中</text>
+  <text id="t42" x="862" y="356" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">性粒缺）等种系代谢缺陷若在肿瘤配对流程中被一律作为“正常多态过滤丢弃”，将直</text>
+  <text id="t43" x="862" y="382" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">接危及患者生命！</text>
+  <text id="t44" x="862" y="408" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 精准肿瘤生信流程必须保留正常对照血的 PGx 星号等位解析分支（如 `PharmCAT</text>
+  <text id="t45" x="862" y="434" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">/ Cyrius`）联合输出临床决策报告。</text>
+  <rect x="1051.0" y="505.0" width="260" height="30" rx="8" fill="#BE6F60" id="g62" />
+  <text id="t46" x="1181" y="525.25" fill="#FFFFFF" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">严格防假阳与防泄漏闭环</text>
+  <rect x="842" y="550" width="678" height="244" rx="12" fill="#F6F0E3" id="g64" />
+  <text id="t47" x="862" y="582" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">跨专题联动与审计底线</text>
+  <text id="t48" x="862" y="610" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 实验设计（专题 00）：严守生物学独立重复单位与批次回避；</text>
+  <text id="t49" x="862" y="636" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 防泄漏校验：特征筛选、超参调优与参考基准一律留于折外执行；</text>
+  <text id="t50" x="862" y="662" fill="#25384B" font-size="16" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 正交验证：模型候选项须经物理机理或独立正交实验复核落地。</text>
+  <line x1="48" y1="832" x2="1552" y2="832" stroke="#DFE7EC" stroke-width="1.5" id="g69" />
+  <text id="t51" x="54" y="866" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hafner et al., Nat Methods 2016 (GR metrics); Corsello et al., Nat Cancer 2020 (PRISM); Sangkuhl et al., Clin Pharmacol Ther 2020 (PharmCAT).</text>
+</svg>
