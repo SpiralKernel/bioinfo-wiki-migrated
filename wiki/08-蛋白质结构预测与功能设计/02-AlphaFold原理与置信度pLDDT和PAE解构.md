@@ -1,18 +1,18 @@
 ---
-title: "02. AlphaFold 原理与置信度 pLDDT 和 PAE 解构"
+title: "怎样理解 AlphaFold 的局部置信度和相对位置误差"
 topic: "08-蛋白质结构预测与功能设计"
 order: 2
 depth: "Evoformer/AF3 扩散、pLDDT 区间、PAE 域块与 ipTM 界面评估"
 prerequisites: ["01. 蛋白质序列结构基础与同源建模原则", "双序列与多序列比对及远缘同源检索"]
-updated: "2026-12-17"
+updated: "2026-12-30"
+aliases: ["AlphaFold 原理与置信度 pLDDT 和 PAE 解构"]
 ---
 
-# 02. `AlphaFold` 原理与置信度 `pLDDT` 和 `PAE` 解构
+# 怎样理解 AlphaFold 的局部置信度和相对位置误差
 
-> **本篇定位**：自从 **`AlphaFold2 / AlphaFold3`（及开源极速版 `ColabFold`）** 问世，生物学家几乎不再需要手动折腾几十步同源拼接，随手粘贴一条序列就能得到原子级 3D 结构。然而新的学术灾难也随之暴发——**“把 `< 50 pLDDT` 的无序橙色飘带当成真实物理螺旋拿去做对接”、“看到整蛋白 `pTM = 0.85` 就宣布两个蛋白稳稳结合在一起，却完全没看 `ipTM = 0.25`”、“只读单一默认模型忽略多构象交替动态”**！本篇彻底拆解 `AF2/AF3` 内部几何机制与四大置信度指标的精确物理意义。
-> **读完你将能**：① 看懂 `AF2`（**`Evoformer` 共演化 MSA 与残基对表征协同更新 + `IPA` 几何结构模块**）与 `AF3`（**`Pairformer` 轻量 MSA + 全原子扩散模型 Diffusion 涵盖小分子/核酸/离子**）核心差异；② 精准解码 **`pLDDT` 4 级色带**、**`PAE` $N\times N$ 块状热图**（域内 `<2 Å` vs 域间 `>25 Å` 柔性铰链绝对禁测跨距！）；③ 亲手算 **`0.8 × ipTM + 0.2 × pTM`**（识别 `pTM=0.85, ipTM=0.25 => 0.37` 的经典假复合物陷阱）并了解 **MSA 下采样（`AF-Cluster`）** 探索构象异质性边界。
+> 一张结构预测图上，两块区域各自的置信度都很高，它们之间的相对位置却可能很不确定。局部形状和整体排布是两个不同的问题。
 
----
+pLDDT 描述局部结构的预测置信度。PAE 描述以某处为参照时，另一处位置的预期误差。它们都是模型给出的估计，不能当作实验测得的误差。
 
 ## 1. 从序列共演化到三维扩散：`AF2 (Evoformer)` 与 `AF3 (Diffusion)` 架构跃迁
 
@@ -30,6 +30,8 @@ updated: "2026-12-17"
 ---
 
 ## 2. 置信度铁律：逐残基 **`pLDDT`** 与残基对误差矩阵 **`PAE`**
+
+**置信度和正确率有什么区别？** 一个区域的 pLDDT 为 90，不能读成“有 90% 的概率整条结构正确”，也不代表 90% 的功能判断可靠。参见 [EMBL-EBI 关于局部置信度的说明](https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/)。
 
 拿到预测模型 `.cif/.pdb` 与伴随 `.json` 后，**绝不能只盯着彩色卡通图看美感**，必须联合审查两张标尺（详参 [置信度 pLDDT 区间与 PAE 相对误差矩阵](../关键词库/结构与设计/置信度pLDDT区间与PAE相对误差矩阵.md)）：
 

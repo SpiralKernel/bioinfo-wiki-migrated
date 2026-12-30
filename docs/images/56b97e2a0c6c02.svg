@@ -41,33 +41,31 @@
   <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在染色体内源外显子直接改写所有 SNV，连带剪切隐匿缺陷全盘抓获！</text>
   <rect x="78" y="266" width="678" height="252" rx="12" fill="#EBF1F7" id="g18" />
   <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两代饱和诱变核心机制（MaveDB 高通量变异图谱库）</text>
-  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. **外源 cDNA `NNK / NNS` / 三联体芯片合成库**：对每位点穷举其余 19 氨基酸 + 终止</text>
-  <text id="t11" x="98" y="360" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   密码子；经一次全长配对定位 `Subassembly` 绑定短条形码，后续筛选专测条形码降本</text>
-  <text id="t12" x="98" y="394" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
-  <text id="t13" x="98" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. **内源饱和编辑 `SGE`（CRISPR + ssODN HDR 池）**：直接修改体内基因组原生外显</text>
-  <text id="t14" x="98" y="462" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">子，</text>
-  <text id="t15" x="98" y="496" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   完胜外源 cDNA——完整捕获影响 mRNA **剪接效率与 NMD** 的同义/内含子旁突变！</text>
-  <rect x="78" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g26" />
-  <text id="t16" x="98" y="570" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不可或缺的双内置锚定标准线（Calibration Anchors）</text>
-  <text id="t17" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **同义突变集群（Synonymous Variants）**：氨基酸序列一字不改，提供最</text>
-  <text id="t18" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">真实可靠的中性背景基线；</text>
-  <text id="t19" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **无义早停集群（Nonsense / Stop-gained）**：天然剥夺全部催化功能，</text>
-  <text id="t20" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">锁定“全丧失功能底线”！</text>
-  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g32" />
-  <text id="t21" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两大主流表型读出通道适用场景对照</text>
-  <rect x="872" y="332" width="618" height="54" rx="7" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g34" />
-  <text id="t22" x="888" y="355" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 生长竞争 / 药物抗性时间轴挑选</text>
-  <text id="t23" x="888" y="376" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">适合必需存活或致死通路（如 BRCA1 SGE）；连取 T0→T3→T6 追踪斜率</text>
-  <rect x="872" y="402" width="618" height="54" rx="7" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g37" />
-  <text id="t24" x="888" y="425" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 流式荧光蛋白稳定性分选 (VAMP-seq)</text>
-  <text id="t25" x="888" y="446" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">针对非生长型蛋白，凭 GFP/抗体强度分入 4–6 Bins 测序推算稳定性分</text>
-  <rect x="872" y="472" width="618" height="54" rx="7" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g40" />
-  <text id="t26" x="888" y="495" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 噬菌体/酵母双杂交表面展示结合</text>
-  <text id="t27" x="888" y="516" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高通量绘制蛋白–配体或抗体–抗原结合界面立体亲和力热点分布地图</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g43" />
-  <text id="t28" x="862" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕“单密码子多突”同义噪音干扰</text>
-  <text id="t29" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 如果文库混合了双突变（Double Mutants）却没有从条形码阶段物理清洗剥离</text>
-  <text id="t30" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，下游评估单点错义分值会被邻座致命突变拉塌！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
-  <text id="t31" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Findlay et al., Nature 2018 (BRCA1 SGE); MaveDB standard anchors (Synonymous vs Nonsense).</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 外源 cDNA NNK / NNS / 三联体芯片合成库：对每位点穷举其余 19 氨基酸 + 终止</text>
+  <text id="t11" x="98" y="377" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   密码子；经一次全长配对定位 Subassembly 绑定短条形码，后续筛选专测条形码降本；</text>
+  <text id="t12" x="98" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 内源饱和编辑 SGE（CRISPR + ssODN HDR 池）：直接修改体内基因组原生外显子，</text>
+  <text id="t13" x="98" y="479" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   完胜外源 cDNA——完整捕获影响 mRNA 剪接效率与 NMD 的同义/内含子旁突变！</text>
+  <rect x="78" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g24" />
+  <text id="t14" x="98" y="570" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">不可或缺的双内置锚定标准线（Calibration Anchors）</text>
+  <text id="t15" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 同义突变集群（Synonymous Variants）：氨基酸序列一字不改，提供最真实</text>
+  <text id="t16" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">可靠的中性背景基线；</text>
+  <text id="t17" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 无义早停集群（Nonsense / Stop-gained）：天然剥夺全部催化功能，锁定“</text>
+  <text id="t18" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">全丧失功能底线”！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g30" />
+  <text id="t19" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">两大主流表型读出通道适用场景对照</text>
+  <rect x="872" y="332" width="618" height="54" rx="7" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g32" />
+  <text id="t20" x="888" y="355" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">1. 生长竞争 / 药物抗性时间轴挑选</text>
+  <text id="t21" x="888" y="376" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">适合必需存活或致死通路（如 BRCA1 SGE）；连取 T0→T3→T6 追踪斜率</text>
+  <rect x="872" y="402" width="618" height="54" rx="7" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g35" />
+  <text id="t22" x="888" y="425" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">2. 流式荧光蛋白稳定性分选 (VAMP-seq)</text>
+  <text id="t23" x="888" y="446" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">针对非生长型蛋白，凭 GFP/抗体强度分入 4–6 Bins 测序推算稳定性分</text>
+  <rect x="872" y="472" width="618" height="54" rx="7" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g38" />
+  <text id="t24" x="888" y="495" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">3. 噬菌体/酵母双杂交表面展示结合</text>
+  <text id="t25" x="888" y="516" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高通量绘制蛋白–配体或抗体–抗原结合界面立体亲和力热点分布地图</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g41" />
+  <text id="t26" x="862" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕“单密码子多突”同义噪音干扰</text>
+  <text id="t27" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 如果文库混合了双突变（Double Mutants）却没有从条形码阶段物理清洗剥离</text>
+  <text id="t28" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">，下游评估单点错义分值会被邻座致命突变拉塌！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g45" />
+  <text id="t29" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Findlay et al., Nature 2018 (BRCA1 SGE); MaveDB standard anchors (Synonymous vs Nonsense).</text>
 </svg>

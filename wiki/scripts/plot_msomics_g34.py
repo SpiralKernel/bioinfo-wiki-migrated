@@ -36,7 +36,7 @@ def maxlfq_delayed():
          ('MaxLFQ (Cox 2014)：先配对求比、再延迟定标', '仅取交集肽中位数比，最后统一求解各运行全局缩放因子'))
 
     smart_card(s, 78, 266, 678, 286, SKY, 'Step 1–2：样本 i vs j 只靠共同检出肽中位数比重构轮廓', (), BLUE)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2, 3], [0, 2, 4], 3.3, 4.4, '高可信共享肽段对比', 'log2 强度比', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 2, 4], 3.3, 4.4, '高可信共享肽段对比', 'log2 强度比', xmin=0)
     for x0, val, lbl, fill in [
         (0.55, 2.05, 'P1:+2.05', TEAL),
         (1.30, 1.98, 'P2:+1.98', BLUE),
@@ -82,7 +82,7 @@ def tmt_compression():
          ('硬件破局：SPS-MS3（McAlister 等 2014）', '同步挑选多条干净 MS2 骨架子离子送进 MS3 干净定量'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, '定量幻觉：10 : 1 真实差异如何被 MS2 共分离压扁成 2.5 : 1？', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2, 3], [0, 6, 12], 3.3, 13.0, 'TMT 采集模式比较', '差异倍数 FC', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 6, 12], 3.3, 13.0, 'TMT 采集模式比较', '差异倍数 FC', xmin=0)
     for x0, val, fill, lbl in [
         (0.65, 9.8, BLUE, '真实: 10.0×'),
         (1.65, 2.5, CORAL, 'MS2: 2.5×(压缩)'),
@@ -185,7 +185,7 @@ def ptm_075_vs_flr():
                 '  之前务必回查原始二级质谱碎片峰图并慎选无争议的绝对 Class I 核心位点！'), TEAL)
 
     smart_card(s, 842, 266, 678, 286, ROSE, '超大队列单纯死守 P ≥ 0.75 依然偏松（藏 5%–15% 错位）', (), CORAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 8, 16], 2.5, 16.5, '位点过滤规则', '错位率 FLR (%)', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 8, 16], 2.5, 16.5, '位点过滤规则', '错位率 FLR (%)', xmin=0)
     for x0, val, fill, lbl in [(0.7, 11.5, CORAL, '裸卡 p≥0.75 (5–15%)'), (1.7, 1.0, TEAL, '诱饵定标 1% FLR')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -222,7 +222,7 @@ def ptm_vs_total_protein():
                 color=CORAL, highlights=(0, 3), font_size=13)
 
     smart_card(s, 842, 266, 678, 286, SAND, '实验分样与标准数学校正工作流（MSstatsPTM 模型）', (), GOLD_INK)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 2, 4], 2.5, 4.8, '情景 A（仅母蛋白涨4倍）度量比较', '处理 / 对照 FC', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 2, 4], 2.5, 4.8, '情景 A（仅母蛋白涨4倍）度量比较', '处理 / 对照 FC', xmin=0)
     for x0, val, fill, lbl in [(0.55, 4.0, CORAL, '裸PTM: 4.0×'), (1.30, 4.0, BLUE, '母蛋白: 4.0×'), (2.05, 1.0, TEAL, '校正后: 1.0×')]:
         bx = xp(x0) - 26
         by = yp(val)
@@ -259,7 +259,7 @@ def phospho_motif_ksea():
                 color=TEAL, highlights=(0, 1), font_size=14)
 
     smart_card(s, 842, 266, 678, 286, MINT, 'KSEA（激酶–底物富集分析）统计学核心判别直觉', (), TEAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [-3, 0, 3, 6], 2.5, 6.2, '下游底物群体均值方向', 'KSEA Z-score', xmin=0, ymin=-3)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [-3, 0, 3, 6], 2.5, 6.2, '下游底物群体均值方向', 'KSEA Z-score', xmin=0, ymin=-3)
     s.line(xp(0), yp(0), xp(2.5), yp(0), MUTED, 1.2)
     for x0, val, fill, lbl in [(0.55, 3.8, CORAL, 'mTOR (+3.4)'), (1.30, 0.3, MUTED, '背景 (~0)'), (2.05, -2.0, BLUE, 'GSK3β (-1.5)')]:
         y_base = yp(0)

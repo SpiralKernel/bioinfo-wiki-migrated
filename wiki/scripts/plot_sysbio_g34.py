@@ -36,7 +36,7 @@ def single_double_ko():
          ('必需基因依赖培养基边界与 Gap-filling 填补审计红线', '营养富集 LB vs 限糖基培养基差异巨大；严禁凭空硬填跨物种假反应'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, 'COBRApy 虚拟敲除生长比预测（WT vs ΔA vs ΔB vs ΔAΔB）', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2, 3], [0, 60, 120], 3.5, 138, '基因敲除扰动组别', '相对野生型生长率 %', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 60, 120], 3.5, 138, '基因敲除扰动组别', '相对野生型生长率 %', xmin=0)
     for x0, val, fill, lbl in [(0.5, 100, BLUE, 'WT: 100%'), (1.3, 94, TEAL, 'ΔA: 94%'), (2.1, 92, TEAL, 'ΔB: 92%'), (2.9, 0, CORAL, 'ΔAΔB: 0% (SL!)')]:
         bx = xp(x0) - 24
         by = yp(val)
@@ -204,7 +204,7 @@ def antoniewicz_emu():
          ('Antoniewicz（2007）EMU 框架：只算必算之原子子集', '反向追踪图谱＋按尺寸 Size 解耦，将方程总数暴力压缩几个数量级'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, '方程变量数量级断崖式压缩（中心碳加脂肪酸网络示意）', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2, 3], [0, 4, 8], 3.3, 9.2, '建模数学表征体系', '方程维数数量级 log10(N)', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 4, 8], 3.3, 9.2, '建模数学表征体系', '方程维数数量级 log10(N)', xmin=0)
     for x0, val, fill, lbl in [
         (0.55, 5.2, CORAL, 'Full Isotopomer ~10⁵'),
         (1.55, 2.3, GOLD_INK, 'Cumomer ~10³'),

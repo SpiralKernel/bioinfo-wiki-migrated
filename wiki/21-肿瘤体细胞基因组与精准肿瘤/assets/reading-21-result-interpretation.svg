@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;layers&quot;:[&quot;observation&quot;,&quot;interpretation&quot;,&quot;clinical evidence&quot;]}">
+  <title id="title">读到一条融合报告，先分清三个问题</title>
+  <desc id="desc">依次区分样本中观测到的 RNA 信号、对分子产物的推断和需要独立临床证据的解释。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">读到一条融合报告，先分清三个问题</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">证据解读</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <rect id="g7" x="52" y="146" width="212" height="79" rx="12" fill="#E4EDF4" />
+  <text id="g8" x="158" y="194.6" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">检测到什么</text>
+  <text id="g9" x="313" y="172" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">样本中有支持连接的 RNA 读段</text>
+  <text id="g10" x="313" y="218" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">先看报告记录的证据和不确定性。</text>
+  <rect id="g11" x="52" y="271" width="212" height="79" rx="12" fill="#E4EDF4" />
+  <text id="g12" x="158" y="319.6" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">可能产生什么</text>
+  <text id="g13" x="313" y="297" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">是否形成稳定转录本或蛋白</text>
+  <text id="g14" x="313" y="343" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">从 RNA 信号不能直接推断蛋白功能。</text>
+  <rect id="g15" x="52" y="396" width="212" height="79" rx="12" fill="#F7E6E6" />
+  <text id="g16" x="158" y="444.6" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">能说明什么</text>
+  <text id="g17" x="313" y="422" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">该情境下有无相应临床证据</text>
+  <text id="g18" x="313" y="468" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">还要核对疾病背景、检测范围和证据级别。</text>
+  <line id="g19" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g20" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">检出、功能和临床解释需要各自的证据。不能从候选融合直接推出用药结论。</text>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;notations&quot;:[&quot;PC 34:1&quot;,&quot;PC 16:0_18:1&quot;,&quot;PC 16:0/18:1&quot;,&quot;PC 16:0/18:1(9Z)&quot;]}">
+  <title id="title">一个脂质名称能读出多少信息？</title>
+  <desc id="desc">从总碳数与不饱和度，到链组成、位置及双键细节。下划线表示两条链的顺序还没有确定。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">一个脂质名称能读出多少信息？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">命名示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <rect id="g7" x="50" y="151" width="371" height="68" rx="12" fill="#E4EDF4" />
+  <text id="g8" x="235.5" y="195.15" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">PC 34:1</text>
+  <text id="g9" x="466" y="195" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="400">以二酰基为例，共 34 个碳、1 个双键</text>
+  <rect id="g10" x="50" y="239" width="371" height="68" rx="12" fill="#F7E6E6" />
+  <text id="g11" x="235.5" y="283.15" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">PC 16:0_18:1</text>
+  <text id="g12" x="466" y="283" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="400">两条链组成已知，位置仍未确定</text>
+  <rect id="g13" x="50" y="327" width="371" height="68" rx="12" fill="#F7E6E6" />
+  <text id="g14" x="235.5" y="371.15" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">PC 16:0/18:1</text>
+  <text id="g15" x="466" y="371" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="400">已能区分两条链在骨架上的位置</text>
+  <rect id="g16" x="50" y="415" width="371" height="68" rx="12" fill="#E4EDF4" />
+  <text id="g17" x="235.5" y="459.15" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">PC 16:0/18:1(9Z)</text>
+  <text id="g18" x="466" y="459" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="400">还知道双键在第 9 位，构型为 Z</text>
+  <line id="g19" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g20" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">下划线与斜杠表达的证据层级不同。只写能够得到证据支持的结构细节。</text>
+</svg>

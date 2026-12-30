@@ -80,25 +80,19 @@
   <text id="t29" x="947" y="422.2857142857143" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0.8</text>
   <line x1="962" y1="363.2571428571428" x2="1382" y2="363.2571428571428" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
   <text id="t30" x="947" y="369.2571428571428" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1.12</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g59" />
-  <text id="t31" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g61" />
-  <text id="t32" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g63" />
-  <text id="t33" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g65" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g66" />
-  <text id="t34" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">筛选质控评估分类结果</text>
-  <rect x="1045.6" y="393.0857142857143" width="68" height="72.91428571428571" rx="4" fill="#287F80" opacity="0.88" id="g68" />
-  <text id="t35" x="1079.6" y="385.0857142857143" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">优秀合格: AUC ≥ 0.90–0.95</text>
-  <rect x="1213.6" y="436.1714285714286" width="68" height="29.828571428571422" rx="4" fill="#BE6F60" opacity="0.88" id="g70" />
-  <text id="t36" x="1247.6" y="428.1714285714286" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">严重失败: AUC &lt; 0.75 禁发!</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g72" />
-  <text id="t37" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">药物阳性富集筛查（Positive Selection）怎么做同理体检？</text>
-  <text id="t38" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 无法用枯竭 ROC-AUC！阳性药筛看：已知耐药阳性控制对照位点是否在极短时</text>
-  <text id="t39" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">间内突围、</text>
-  <text id="t40" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  以及药物半致死 IC90 杀伤下其余 99% 中性/NTC 基因是否如期清退，同时严</text>
-  <text id="t41" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">格核查 T0 覆盖度。</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g78" />
-  <text id="t42" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hart et al. (CEG2 vs NEG1 precision-recall / ROC-AUC benchmark &gt;= 0.90 for fitness screen validity).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g59" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g60" />
+  <text id="t31" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">筛选质控评估分类结果</text>
+  <rect x="1045.6" y="393.0857142857143" width="68" height="72.91428571428571" rx="4" fill="#287F80" opacity="0.88" id="g62" />
+  <text id="t32" x="1079.6" y="385.0857142857143" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">优秀合格: AUC ≥ 0.90–0.95</text>
+  <rect x="1213.6" y="436.1714285714286" width="68" height="29.828571428571422" rx="4" fill="#BE6F60" opacity="0.88" id="g64" />
+  <text id="t33" x="1247.6" y="428.1714285714286" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">严重失败: AUC &lt; 0.75 禁发!</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g66" />
+  <text id="t34" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">药物阳性富集筛查（Positive Selection）怎么做同理体检？</text>
+  <text id="t35" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 无法用枯竭 ROC-AUC！阳性药筛看：已知耐药阳性控制对照位点是否在极短时</text>
+  <text id="t36" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">间内突围、</text>
+  <text id="t37" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  以及药物半致死 IC90 杀伤下其余 99% 中性/NTC 基因是否如期清退，同时严</text>
+  <text id="t38" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">格核查 T0 覆盖度。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g72" />
+  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hart et al. (CEG2 vs NEG1 precision-recall / ROC-AUC benchmark &gt;= 0.90 for fitness screen validity).</text>
 </svg>

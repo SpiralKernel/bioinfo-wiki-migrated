@@ -36,7 +36,7 @@ def tmb_calibration():
          ('临床级标准化 TMB（≥ 1.0–1.5 Mb）必须死守四关校准', '扣已知 COSMIC 热点偏差 + 严除 FFPE F1R2 + PoN/gnomAD 抑私有种系污染'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, '同一肿瘤样本（真 WES TMB = 8 mut/Mb，实属阴性）在不同 Panel 的失真对比', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 12, 22], 2.5, 24, '测序靶区与口径方案', '测算表观 TMB (mut/Mb)', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 12, 22], 2.5, 24, '测序靶区与口径方案', '测算表观 TMB (mut/Mb)', xmin=0)
     s.line(xp(1.2), yp(10), xp(2.5), yp(10), GOLD_INK, 1.8, dash='5 4')
     for x0, val, fill, lbl in [(0.7, 8.0, TEAL, '标准 WES (~34 Mb): 8.0 真实'), (1.7, 13.8, CORAL, '未校小Panel(含热点): 13.8 误超10!')]:
         bx = xp(x0) - 34
@@ -49,12 +49,12 @@ def tmb_calibration():
                 '• 拿这种专门挑出来突变密集的区段当成全外显子无偏平均背景，算出的 TMB 天然就比 WES 虚高出一截，必须按规范剔除驱动热点并对标 WES 曲线标定！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, MINT, '国际 Friends of Cancer Research / FDA TMB 标准化最低硬标准',
-               ('1. 有效高质量编码区靶向长度至少 **`≥ 1.0–1.5 Mb`**（低于 0.5–0.8 Mb 泊松抽样不具备定量意义）；',
+               ('1. 有效高质量编码区靶向长度至少 ≥ 1.0–1.5 Mb（低于 0.5–0.8 Mb 泊松抽样不具备定量意义）；',
                 '2. 明确统一是否纳入同义突变（某些主流 Panel 如 FoundationOneCDx 采用特定“包含部分同义突变但去热点+去胚系预测”之专用口径）；',
-                '3. 若是 **`FFPE` 且缺配对正常血** 的孤本，极易将几颗未洗干净的 `C>T` 损伤和私有 SNP 计入分子假过 `10`！'), TEAL)
+                '3. 若是 FFPE 且缺配对正常血 的孤本，极易将几颗未洗干净的 C>T 损伤和私有 SNP 计入分子假过 10！'), TEAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, '联动警告：高 TMB 但若发生 HLA LOH 或 B2M 失活怎么办？',
-               ('• 计算 TMB-H 指征时不可忘记前章专题十九（免疫信息学）：哪怕高达 25 mut/Mb，如果肿瘤已双侧失去 `B2M` 抗原递呈，单抗疗效照样大打折扣！',), MUTED)
+               ('• 计算 TMB-H 指征时不可忘记前章专题十九（免疫信息学）：哪怕高达 25 mut/Mb，如果肿瘤已双侧失去 B2M 抗原递呈，单抗疗效照样大打折扣！',), MUTED)
 
     s.foot('FDA KEYNOTE-158 (>= 10 mut/Mb); Merino et al. (Friends of Cancer Research TMB Harmonization >= 1.0-1.5 Mb).')
     return s.save(dict(
@@ -72,7 +72,7 @@ def msisensor_dmmr():
          ('稳定 MSS vs 错配失灵 MSI-H 微卫星直方图差异', '正常组织稳锁单峰长度；dMMR 癌组织重复链滑脱向两翼分散拉宽！'),
          ('MSIsensor（Niu 2014）位点筛选核心边界', '优选 10–25 bp 侧翼完整跨通位点，回避 >30 bp 短读极易发滑移噪的巨长串'))
 
-    smart_card(s, 78, 266, 678, 286, SKY, '典型 `[A]16` 微卫星位点在正常血 vs dMMR 肿瘤中的读段重复长度直方图', (), BLUE)
+    smart_card(s, 78, 266, 678, 286, SKY, '典型 [A]16 微卫星位点在正常血 vs dMMR 肿瘤中的读段重复长度直方图', (), BLUE)
     xp, yp = axes(s, 178, 350, 245, 116, [10, 14, 18], [0, 50, 100], 20, 112, '微卫星重复单元实测长度 (bp)', '读段占比 %', xmin=9)
     mss = [(13, 4), (15, 18), (16, 94), (17, 14), (18, 2)]
     msi = [(11, 22), (12, 46), (13, 58), (14, 48), (15, 34), (16, 38)]
@@ -83,11 +83,11 @@ def msisensor_dmmr():
 
     smart_card(s, 78, 572, 678, 224, MINT, 'MSIsensor（Niu et al., Bioinformatics 2014）统计判定逻辑',
                ('• 逐位点使用 Pearson 卡方检验比较 Tumor vs Normal 的长度向量分布，统计满足显著偏离的不稳定位点百分比；',
-                '• 经典 WES 口径常取 **`> 3.5%`**, 大 Panel / MSIsensor-pro 多按校准基准设 **`≥ 10%–20%`** 为 **`MSI-H`**！'), TEAL)
+                '• 经典 WES 口径常取 > 3.5%, 大 Panel / MSIsensor-pro 多按校准基准设 ≥ 10%–20% 为 MSI-H！'), TEAL)
 
     smart_card(s, 842, 266, 678, 252, SAND, 'Panel 设计中 MSIsensor-pro 无配对单样本校准前提条件',
-               ('• 用 `MSIsensor-pro` 跑无配对正常对照的纯肿瘤单样时，必须拿同样建库工艺的 ≥ 20 例已知 MSS 正常样建好基准基线期望表；',
-                '• 并且目标靶向 Panel 内部务必专门设计塞入足量 **`≥ 50–100` 个覆盖稳定的 `10–25 bp` 微卫星座**方具统计稳定性！'), GOLD_INK)
+               ('• 用 MSIsensor-pro 跑无配对正常对照的纯肿瘤单样时，必须拿同样建库工艺的 ≥ 20 例已知 MSS 正常样建好基准基线期望表；',
+                '• 并且目标靶向 Panel 内部务必专门设计塞入足量 ≥ 50–100 个覆盖稳定的 10–25 bp 微卫星座方具统计稳定性！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, ROSE, '短读长跨越超长单碱基均聚串（> 25–30 bp）伪影警报',
                ('• 普通 150 bp 测序遇到长达 > 30 bp 的纯 A 串时不仅 PCR 链自身高度打滑造假峰，而且两端侧翼序列常落到串联外面无法定量计数长度！',), CORAL)
@@ -120,15 +120,15 @@ def hrd_hrdetect():
         s.text(124, y0 + 42, desc, 11, INK)
 
     smart_card(s, 78, 572, 678, 224, SKY, 'HRDetect（Davies et al., Nat Med 2017）全基因组六特征 LASSO 模型',
-               ('• 强强融合 **`SBS3`、`SBS8`、`微同源介导缺失 ID 比例`、`RS3 / RS5` 重排特征与 `HRD-LOH`**；',
-                '• 当概率跨过 `≥ 0.7` 阈值时几乎全数揪出连同外显子测序漏网的隐形 `BRCA1/2` 表观沉默缺陷！'), BLUE)
+               ('• 强强融合 SBS3、SBS8、微同源介导缺失 ID 比例、RS3 / RS5 重排特征与 HRD-LOH；',
+                '• 当概率跨过 ≥ 0.7 阈值时几乎全数揪出连同外显子测序漏网的隐形 BRCA1/2 表观沉默缺陷！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, ROSE, '为什么商业靶向小 Panel 无法照搬运行原汁原味 HRDetect？',
-               ('• `HRDetect` 权重最高的前几大核心引擎极度依赖 **全基因组成千例微同源小缺失 (`ID`) 与全染色体间重排特征 (`RS3/RS5`)**；',
+               ('• HRDetect 权重最高的前几大核心引擎极度依赖 全基因组成千例微同源小缺失 (ID) 与全染色体间重排特征 (RS3/RS5)；',
                 '• 一张仅测一两个 Mb 的捕获 Panel 既凑不出几个真微同源缺失，也几乎看不全内含子间重排断点！'), CORAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, '历史伤疤不会自己愈合的耐药大坑：BRCA 回复突变（Reversion Mutation）',
-               ('• 在经受铂类或 PARPi 长期洗礼后，癌细胞可新发生二次内部移码修复 `BRCA` 阅读框恢复功能；此时病人去年在 DNA 留下的 **`HRD ≥ 42`** 大疤痕纹丝不动依然阳性，临床却早已彻彻底底耐药失效！',), MUTED)
+               ('• 在经受铂类或 PARPi 长期洗礼后，癌细胞可新发生二次内部移码修复 BRCA 阅读框恢复功能；此时病人去年在 DNA 留下的 HRD ≥ 42 大疤痕纹丝不动依然阳性，临床却早已彻彻底底耐药失效！',), MUTED)
 
     s.foot('Davies et al., Nat Med 2017 (HRDetect >= 0.7); MyChoice HRD scar score = LOH + TAI + LST >= 42.')
     return s.save(dict(
@@ -157,16 +157,16 @@ def cfdna_fragmentomics():
     key(s, 455, 418, '正常凋亡主峰 (167bp)', MUTED)
 
     smart_card(s, 78, 572, 678, 224, MINT, '为何肿瘤释放的 ctDNA 比正常白细胞短了 ~20 bp 且呈 10 bp 振荡？',
-               ('• 正常核小体核心（`~147 bp`）外紧锁 `~20 bp` H1 接头蛋白 = 经典的 `167 bp` 尖峰；',
-                '• 肿瘤染色质疏松脱落 H1 连接臂被核酸酶从裸露大螺旋一侧顺 10 bp 螺距修剪至 **`~135–150 bp`**！'), TEAL)
+               ('• 正常核小体核心（~147 bp）外紧锁 ~20 bp H1 接头蛋白 = 经典的 167 bp 尖峰；',
+                '• 肿瘤染色质疏松脱落 H1 连接臂被核酸酶从裸露大螺旋一侧顺 10 bp 螺距修剪至 ~135–150 bp！'), TEAL)
 
     smart_card(s, 842, 266, 678, 252, ROSE, '致命误诊防范：克隆性造血 CHIP 假冒复发转移！',
-               ('• 临床统计：在 `> 60–70` 岁健康人群中高达 10%–20% 存在外周正常白细胞携带良性扩增突变；',
-                '• 除 **`DNMT3A / TET2 / ASXL1`** 外，竟然极高频出现跟所有实体瘤共享的 **`TP53 / KRAS`** 体细胞突变！',
-                '• 不配对测 **同一离心管的底层白细胞层 (Buffy Coat `WBCs`)**，根本无法把血液自生假阳性剔出去！'), CORAL)
+               ('• 临床统计：在 > 60–70 岁健康人群中高达 10%–20% 存在外周正常白细胞携带良性扩增突变；',
+                '• 除 DNMT3A / TET2 / ASXL1 外，竟然极高频出现跟所有实体瘤共享的 TP53 / KRAS 体细胞突变！',
+                '• 不配对测 同一离心管的底层白细胞层 (Buffy Coat WBCs)，根本无法把血液自生假阳性剔出去！'), CORAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, '组织与血浆联测时的采血管防细胞破裂规范',
-               ('• 若普通 EDTA 采血管静置超 `4 小时` 未离心，大批活白细胞会在管内溶血放出海量基因组碎 DNA，瞬间将极罕见的 ctDNA 信号彻底稀释归零（必用 `Streck` 保存管或即时双离心）！',), MUTED)
+               ('• 若普通 EDTA 采血管静置超 4 小时 未离心，大批活白细胞会在管内溶血放出海量基因组碎 DNA，瞬间将极罕见的 ctDNA 信号彻底稀释归零（必用 Streck 保存管或即时双离心）！',), MUTED)
 
     s.foot('Cristiano et al., Nature 2019 (DELFI ctDNA 135-150 bp vs 167 bp); Razavi et al., Nat Med 2019 (Matched WBCs eliminate CHIP).')
     return s.save(dict(
@@ -180,13 +180,13 @@ def cfdna_fragmentomics():
 def duplex_umi():
     s = CancerSVG('21-06-duplex-umi-error-suppression-ultralow-vaf.svg',
                   'Duplex UMI（Schmitt 2012）双链一致性纠错：测序背景误差压跌破 10⁻⁵–10⁻⁶',
-                  '普通深测底噪~0.1%-0.5%埋掉术后MRD；单链SSCS清洗不了单链C>T或8-oxoG体外创伤；Duplex强制互补α与β正反两条原始模板链交叉验真降误差至<10^-5', 920)
+                  '普通深测底噪~0.1%-0.5%埋掉术后MRD；单链SSCS清洗不了单链C>T或8-oxoG体外创伤；Duplex强制互补α与β正反两条原始模板链交叉验真降误差至<10⁻⁵', 920)
     pair(s, 678,
          ('为何单链 UMI (SSCS) 在极低频 < 0.1% MRD 仍翻车？', '若建库前该条单链已遭 C>T 脱氨，扩出整族家族都对齐假突变！'),
          ('Duplex Consensus (DCS) 跨双螺旋两条链交叉锁死', '唯有原正反互补双链均检出同一改变方予以放行，把伪错压破 < 10⁻⁵–10⁻⁶'))
 
     smart_card(s, 78, 266, 678, 286, MINT, '三代纠错体系的物理错误率本底阶梯对比（Per-Base Error Rate Log10）', (), TEAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 8.0], 2.5, 8.6, '测序共识去噪纠错层级', '抑制伪错数量级 (-log10 错误率)', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 8.0], 2.5, 8.6, '测序共识去噪纠错层级', '抑制伪错数量级 (-log10 错误率)', xmin=0)
     for x0, val, fill, lbl in [(0.6, 2.7, CORAL, '常规测序: ~10⁻³ (0.2%)'), (1.35, 4.0, GOLD_INK, '单链 SSCS: ~10⁻⁴'), (2.05, 6.0, TEAL, '双链 Duplex: <10⁻⁵–10⁻⁶!')]:
         bx = xp(x0) - 24
         by = yp(val)
@@ -194,17 +194,17 @@ def duplex_umi():
         center(s, xp(x0), by - 8, lbl, 10, fill, 700)
 
     smart_card(s, 78, 572, 678, 224, SKY, 'Duplex UMI（Schmitt et al., PNAS 2012）精巧非对称 Y 接头原理',
-               ('• 一枚物理双链 DNA 两侧连结非对称随机标签 $(\\alpha, \\beta)$：顺正链测读携带头部 $\\alpha$ 与尾部 $\\beta$，',
-                '  而其互补反链在 PCR 后读出恰好呈反转配对之 $(\\beta, \\alpha)$ 标记组合；',
-                '• 要求两组 **独立正反方向链家族同时各自拥有 ≥ 2–3 条子代一致支持该变异**方算通过验证！'), BLUE)
+               ('• 一枚物理双链 DNA 两侧连结非对称随机标签 (α, β)：顺正链测读携带头部 α 与尾部 β，',
+                '  而其互补反链在 PCR 后读出恰好呈反转配对之 (β, α) 标记组合；',
+                '• 要求两组 独立正反方向链家族同时各自拥有 ≥ 2–3 条子代一致支持该变异方算通过验证！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, SAND, '术后微残 MRD 追踪极速策略：Tumor-informed 个性化捕获面板',
                ('• 虽然全外显子跑 Duplex Sequencing 极贵（因每个双链家庭需消耗几万倍冗余测序开销），',
-                '• 临床常预先拿病人切下来的原发瘤组织定出 **20–50 个主干高 `CCF` 体细胞突变**，',
-                '• 量身定制超小面板做极限高深度 Duplex 追踪，得以稳定检测低至 **`0.01% (10⁻⁴) VAF`** 的微弱复发先兆！'), GOLD_INK)
+                '• 临床常预先拿病人切下来的原发瘤组织定出 20–50 个主干高 CCF 体细胞突变，',
+                '• 量身定制超小面板做极限高深度 Duplex 追踪，得以稳定检测低至 0.01% (10⁻⁴) VAF 的微弱复发先兆！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, PALE, '谨防“Duplex Family 坍塌率”过低损耗灵敏度',
-               ('• 若提取血浆游离总量仅 `5 ng` 而测序原始冗余没跟上，大部分分子仅测通了半边（只捡到正链没捡到互补反链，无法组成完整 Duplex），造成极多原始 DNA 模板白白弃置浪费！',), MUTED)
+               ('• 若提取血浆游离总量仅 5 ng 而测序原始冗余没跟上，大部分分子仅测通了半边（只捡到正链没捡到互补反链，无法组成完整 Duplex），造成极多原始 DNA 模板白白弃置浪费！',), MUTED)
 
     s.foot('Schmitt et al., PNAS 2012 (Duplex Sequencing DCS < 1e-5 to 1e-6); Abbosh / Signatera Tumor-informed MRD.')
     return s.save(dict(
@@ -233,15 +233,15 @@ def ichorcna_mrd():
     key(s, 455, 418, '< 3% 基线箱方差限', CORAL)
 
     smart_card(s, 78, 572, 678, 224, MINT, 'ichorCNA 算法两步核心拆解（Adalsteinsson et al., Nat Commun 2017）',
-               ('1. 划出全基因组约 2,500 个 **`1 Mb`** 大窗计算覆盖计数并用 **`LOESS`** 洗掉 GC / Mappability 偏倚；',
-                '2. 运行联合多状态隐马尔可夫模型（`HMM`）同时拟合血浆全局 **`Tumor Fraction (TFx)`** 与区段整型拷贝数态！'), TEAL)
+               ('1. 划出全基因组约 2,500 个 1 Mb 大窗计算覆盖计数并用 LOESS 洗掉 GC / Mappability 偏倚；',
+                '2. 运行联合多状态隐马尔可夫模型（HMM）同时拟合血浆全局 Tumor Fraction (TFx) 与区段整型拷贝数态！'), TEAL)
 
     smart_card(s, 842, 266, 678, 252, SAND, '中晚期患者动态监控组合拳（ULP-WGS 筛选 → 深度 WES 分型）',
                ('• 当转移性前列腺癌/乳腺癌患者穿刺组织取不到或无法确定该不该花几万元送全外显子液检时：',
-                '• 先花极其低廉的费用扫一次 **`0.1× ichorCNA`**，凡实测 **`TFx ≥ 5%–10%`** 的血浆即可直接拿去做深测外显子精准还原纯度倍性！'), GOLD_INK)
+                '• 先花极其低廉的费用扫一次 0.1× ichorCNA，凡实测 TFx ≥ 5%–10% 的血浆即可直接拿去做深测外显子精准还原纯度倍性！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, ROSE, '慎防拿 0.1× 去强测早癌术后微小残留（< 0.5% TFx）导致假阴误判',
-               ('• 对于极低负荷如 0.1% ctDNA 的术后复发早筛患者，大窗口拷贝变动完全淹没在 0.1× 随机背景杂音里；必须改由个性化 `Duplex UMI` 面板追捕点突变！',), CORAL)
+               ('• 对于极低负荷如 0.1% ctDNA 的术后复发早筛患者，大窗口拷贝变动完全淹没在 0.1× 随机背景杂音里；必须改由个性化 Duplex UMI 面板追捕点突变！',), CORAL)
 
     s.foot('Adalsteinsson et al., Nat Commun 2017 (ichorCNA 0.1x ULP-WGS HMM, reliable LOD ~ 3% tumor fraction).')
     return s.save(dict(

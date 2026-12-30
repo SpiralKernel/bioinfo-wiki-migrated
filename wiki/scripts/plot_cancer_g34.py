@@ -46,15 +46,15 @@ def cosmic_96():
         s.text(124, y0 + 44, desc, 11, INK)
 
     smart_card(s, 78, 572, 678, 224, MINT, '为什么必需按“嘧啶中心（C / T）”折叠互逆互补链？',
-               ('• 一枚 `G>A` 突变其实恰好等价于在互补反链上的 `C>T` 突变；若不分主链折叠归并，就会平白分裂出双倍冗余且依赖参考方向人为的虚假 192 维度，丢失物理反应统一性！',), TEAL)
+               ('• 一枚 G>A 突变其实恰好等价于在互补反链上的 C>T 突变；若不分主链折叠归并，就会平白分裂出双倍冗余且依赖参考方向人为的虚假 192 维度，丢失物理反应统一性！',), TEAL)
 
     smart_card(s, 842, 266, 678, 252, SAND, '全外显子 WES vs 全基因组 WGS 计数矩阵归一矫正 (Opportunities)',
-               ('• 人类基因组外显子编码区的 `GC` 比例（尤其 `CpG` 密度）显著高于非编码内含子；',
-                '• 当把在全外显子面板提取到的 `SBS-96` 计数值跟基于 WGS 算好的 COSMIC 标准',
-                '  谱对齐比较时，必须除以两者对应三核苷酸频次机会比例做 **Trinucleotide Normalization**！'), GOLD_INK)
+               ('• 人类基因组外显子编码区的 GC 比例（尤其 CpG 密度）显著高于非编码内含子；',
+                '• 当把在全外显子面板提取到的 SBS-96 计数值跟基于 WGS 算好的 COSMIC 标准',
+                '  谱对齐比较时，必须除以两者对应三核苷酸频次机会比例做 Trinucleotide Normalization！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, PALE, '警惕混杂测序伪影（COSMIC Sequencing Artifacts）',
-               ('• COSMIC 数据库专门列出了已知属于纯生信/制样假阳特征的清单（例如 `SBS27, 43, 45..60`），在解析结果出现时须优先按测序污染剔除汇报！',), MUTED)
+               ('• COSMIC 数据库专门列出了已知属于纯生信/制样假阳特征的清单（例如 SBS27, 43, 45..60），在解析结果出现时须优先按测序污染剔除汇报！',), MUTED)
 
     s.foot('Alexandrov et al., Nature 2020 (PCAWG / COSMIC v3 96 SBS, 78 DBS, 83 ID framework).')
     return s.save(dict(
@@ -74,7 +74,7 @@ def sigprofiler_nmf():
          ('临床单样高危陷阱：无正则全库 Refitting 塞进伪病因！', '拿 40 个突变强拟合 60+ 特征库常给室内白血病凑出烟草与晒伤！'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, '仅 50 个突变的样本做“无约束全库拟合” vs “癌种白名单稀疏校准”对比', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 7, 15], 2.5, 16.8, 'Refitting 正则化策略比较', '误塞进的无关假特征个数', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 7, 15], 2.5, 16.8, 'Refitting 正则化策略比较', '误塞进的无关假特征个数', xmin=0)
     for x0, val, fill, lbl in [(0.7, 11, CORAL, '全COSMIC 60+盲拟: ~11个假因!'), (1.7, 2, TEAL, '先验白名单+稀疏剪枝: ~2个真因')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -82,18 +82,18 @@ def sigprofiler_nmf():
         center(s, xp(x0), by - 8, lbl, 10, fill, 700)
 
     smart_card(s, 78, 572, 678, 224, SKY, 'SigProfilerExtractor（Islam et al., Cell Genomics 2022）核心算法',
-               ('1. 将队列样本 96 通道矩阵 $V$ 执行多随机种子泊松重抽样稳定 `NMF` 拆解为 $W \\times H$；',
-                '2. 在稳定性（Silhouette ≥ 0.80）与重建余弦相似度之间选择最优因子个数 $K$；',
+               ('1. 将队列样本 96 通道矩阵 V 执行多随机种子泊松重抽样稳定 NMF 拆解为 W × H；',
+                '2. 在稳定性（Silhouette ≥ 0.80）与重建余弦相似度之间选择最优因子个数 K；',
                 '3. 按器官组织谱匹配拆解已知参考组合（Decomposition），识别新发现机制特征！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, MINT, '单病人/小样本合法开展特征分配（Refitting）四条铁律',
-               ('• ① 使用 **`SigProfilerAssignment`** 并只喂入当前癌种权威目录曾确认存在的先验子集；',
-                '• ② 对边际解释增量不足 `0.01–0.02` 余弦贡献的微弱杂碎分量做正则稀疏回剪；',
-                '• ③ 严格设置贡献阈值（`Exposure > 5%–10%`）及总突变量入门门槛（至少数十至上百突变）；',
-                '• ④ 始终公开重构余弦相似度（Cosine Similarity），不达 `≥ 0.85` 勿强行贴病因标签！'), TEAL)
+               ('• ① 使用 SigProfilerAssignment 并只喂入当前癌种权威目录曾确认存在的先验子集；',
+                '• ② 对边际解释增量不足 0.01–0.02 余弦贡献的微弱杂碎分量做正则稀疏回剪；',
+                '• ③ 严格设置贡献阈值（Exposure > 5%–10%）及总突变量入门门槛（至少数十至上百突变）；',
+                '• ④ 始终公开重构余弦相似度（Cosine Similarity），不达 ≥ 0.85 勿强行贴病因标签！'), TEAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, 'Panel 靶向测序（仅 1–2 Mb）通常只够查超突变与基础特征',
-               ('• 只有十几颗突变的常规 Panel 毫无意义强拆 SBS 比例——除非该病人处于 `> 20 mut/Mb` 的错配失灵 `dMMR`、紫外线或 `POLE` 超突变态！',), MUTED)
+               ('• 只有十几颗突变的常规 Panel 毫无意义强拆 SBS 比例——除非该病人处于 > 20 mut/Mb 的错配失灵 dMMR、紫外线或 POLE 超突变态！',), MUTED)
 
     s.foot('Islam et al., Cell Genomics 2022 (SigProfilerExtractor); SigProfilerAssignment sparse tissue priors.')
     return s.save(dict(
@@ -122,16 +122,16 @@ def endo_vs_exo_sigs():
         s.text(124, y0 + 42, desc, 11, INK)
 
     smart_card(s, 78, 572, 678, 224, ROSE, '超突变引擎对决：POLE 外切酶失活（SBS10）vs 错配修复 dMMR（ID1/2）',
-               ('• **`POLE` 校对结构域热点突变（`P286R / V411L`, `SBS10a/b`）**：全外显子突变量轻易轰破 `100–400 mut/Mb`；',
-                '• **`dMMR / MSI-H`（`SBS6/15/21/26/44` 配均聚滑移 `ID1/ID2`）**：不仅飙高 SNV，更喷出成千个强免疫移码新抗原！'), CORAL)
+               ('• POLE 校对结构域热点突变（P286R / V411L, SBS10a/b）：全外显子突变量轻易轰破 100–400 mut/Mb；',
+                '• dMMR / MSI-H（SBS6/15/21/26/44 配均聚滑移 ID1/ID2）：不仅飙高 SNV，更喷出成千个强免疫移码新抗原！'), CORAL)
 
     smart_card(s, 842, 266, 678, 252, SAND, '外源环境化学物理暴露在原发灶不明癌症（CUP）中的溯源妙用',
                ('• 临床上经常遇上已浑身转移但找不到原发脏器的不明癌症患者：',
-                '• 若体细胞谱检出强烈 **UV `SBS7 + DBS1 (CC>TT)`** → 指向隐匿黑色素瘤/皮肤鳞癌转移；',
-                '• 若呈强 **`SBS4` (`C>A`)** → 吸烟肺癌概率骤增；强烈 **`SBS22` (`T>A`)** → 马兜铃酸泌尿上皮溯源！'), GOLD_INK)
+                '• 若体细胞谱检出强烈 UV SBS7 + DBS1 (CC>TT) → 指向隐匿黑色素瘤/皮肤鳞癌转移；',
+                '• 若呈强 SBS4 (C>A) → 吸烟肺癌概率骤增；强烈 SBS22 (T>A) → 马兜铃酸泌尿上皮溯源！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, MINT, '演化先后排序妙招：分 Clonal 主干 vs Subclonal 分支分开算特征！',
-               ('• 把患者全基因组按 `PyClone-VI` 拆成主克隆（早期）与亚克隆（晚期）各自跑特征：常见早期仅含衰老与吸烟 `SBS4`，而停药/化疗后长出的晚期分支骤然跳出耐药铂类特征 `DBS5 / SBS31`！',), TEAL)
+               ('• 把患者全基因组按 PyClone-VI 拆成主克隆（早期）与亚克隆（晚期）各自跑特征：常见早期仅含衰老与吸烟 SBS4，而停药/化疗后长出的晚期分支骤然跳出耐药铂类特征 DBS5 / SBS31！',), TEAL)
 
     s.foot('Alexandrov et al., Nature 2020 (COSMIC signatures for BRCAness, APOBEC Kataegis, POLE, dMMR, and CUP origin).')
     return s.save(dict(
@@ -159,15 +159,15 @@ def chromothripsis_shatterseek():
 
     smart_card(s, 78, 572, 678, 224, SKY, 'ShatterSeek（Cortés-Ciriano et al., Nat Genet 2020）四大硬核判定尺度',
                ('1. 结构重排断点在染色体局部极显著空间簇聚（Clustering of breakpoints）；',
-                '2. 相邻节段严格在仅 **2 个拷贝态间高频来回振荡 ≥ 7–10 次**（交错保留杂合性与 LOH）；',
-                '3. 粘回连边四种方向（`H2H / T2T / H2T / T2H`）经检验严格均衡各占 **~25%**（随机粘合铁证）！'), BLUE)
+                '2. 相邻节段严格在仅 2 个拷贝态间高频来回振荡 ≥ 7–10 次（交错保留杂合性与 LOH）；',
+                '3. 粘回连边四种方向（H2H / T2T / H2T / T2H）经检验严格均衡各占 ~25%（随机粘合铁证）！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, MINT, '为什么传统肿瘤微阵或短读全外显子 WES 几乎看不到 Chromothripsis？',
                ('• 碎裂产生的大量断裂断点几乎全落在内含子及大片基因间非编码区（WES 完全无探针覆盖）；',
-                '• 若只靠单点拷数图而不联结配对全基因组 **`SV` 连接边拓扑方向检验**，很难证明那几个跳跃格子来自一次瞬间碎裂还是无关随机删失！'), TEAL)
+                '• 若只靠单点拷数图而不联结配对全基因组 SV 连接边拓扑方向检验，很难证明那几个跳跃格子来自一次瞬间碎裂还是无关随机删失！'), TEAL)
 
     smart_card(s, 842, 538, 678, 258, SAND, 'Chromothripsis 的惊人演化催化结果：催生闭合 ecDNA',
-               ('• 很多微核里未被全拼回主染色体的游离碎裂片段干脆就地首尾吻合关成小圆环——直接诞生了高拷贝扩增的 `ecDNA` 原癌驱动炸弹！',), GOLD_INK)
+               ('• 很多微核里未被全拼回主染色体的游离碎裂片段干脆就地首尾吻合关成小圆环——直接诞生了高拷贝扩增的 ecDNA 原癌驱动炸弹！',), GOLD_INK)
 
     s.foot('Cortes-Ciriano et al., Nat Genetics 2020 (ShatterSeek criteria over 2,658 PCAWG whole cancer genomes).')
     return s.save(dict(
@@ -187,7 +187,7 @@ def ecdna_amplicon():
          ('AmpliconArchitect：拷贝图分辨 HSR vs 闭合环', '构建拷贝数感知断点图搜寻高流闭环路径，并借 HiFi / Hi-C 确证闭环'))
 
     smart_card(s, 78, 266, 678, 286, SAND, '有丝分裂偏斜动力学：为何 ecDNA 肿瘤对靶向治疗产生闪电级耐药？', (), GOLD_INK)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 90, 195], 2.5, 215, '肿瘤原癌基因（EGFR / MYC）细胞拷贝分布', '单癌细胞最高癌基因拷贝数', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 90, 195], 2.5, 215, '肿瘤原癌基因（EGFR / MYC）细胞拷贝分布', '单癌细胞最高癌基因拷贝数', xmin=0)
     for x0, val, fill, lbl in [(0.7, 18, BLUE, '染色体整合 HSR (均一低变)'), (1.7, 150, CORAL, '游离 ecDNA (>100-500!极速耐药)')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -195,14 +195,14 @@ def ecdna_amplicon():
         center(s, xp(x0), by - 8, lbl, 10, fill, 700)
 
     smart_card(s, 78, 572, 678, 224, SKY, 'AmpliconArchitect（Deshpande et al., Nat Commun 2019）构图机制',
-               ('1. 抓取拷贝数突然飙升 `CN > 4.5` 的扩增种子区段及全组跨端异常配对读段；',
-                '2. 构建 **`Copy-Number-Aware Breakpoint Graph`**（同时约束流守恒与绝对深度权值）；',
-                '3. 若能在高深区间内搜寻出头尾闭合的自循环流路径且跨接高可信 `split reads`，判定为 **Circular (`ecDNA`)**！'), BLUE)
+               ('1. 抓取拷贝数突然飙升 CN > 4.5 的扩增种子区段及全组跨端异常配对读段；',
+                '2. 构建 Copy-Number-Aware Breakpoint Graph（同时约束流守恒与绝对深度权值）；',
+                '3. 若能在高深区间内搜寻出头尾闭合的自循环流路径且跨接高可信 split reads，判定为 Circular (ecDNA)！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, MINT, 'ecDNA 除高拷贝数之外的第二个杀手锏：开放染色质与增强子劫持',
-               ('• 游离环形微结构缺乏正常染色体高阶紧缩包装，致使全环高度核小体开放（`ATAC` 超高信号）；',
-                '• 更常把原本毫不相干的超级增强子与癌基因拼到同一闭环里互相 **顺式劫持（Enhancer Hijacking）**，',
-                '  甚至几颗独立 `ecDNA` 抱团形成转录中枢 Hub，使单拷贝基因转录产量同步翻几倍！'), TEAL)
+               ('• 游离环形微结构缺乏正常染色体高阶紧缩包装，致使全环高度核小体开放（ATAC 超高信号）；',
+                '• 更常把原本毫不相干的超级增强子与癌基因拼到同一闭环里互相 顺式劫持（Enhancer Hijacking），',
+                '  甚至几颗独立 ecDNA 抱团形成转录中枢 Hub，使单拷贝基因转录产量同步翻几倍！'), TEAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, '单分子长读长（CoRAL）与 Hi-C 如何为短读断点图一锤定音？',
                ('• 对重排极其碎杂或含重复散落的短读环，引入 PacBio HiFi 长读长单一分子通读嵌合接缝，并用 Hi-C 查看整个核内广域反式接触分布加以确证！',), MUTED)
@@ -231,16 +231,16 @@ def bfb_rearrangements():
     key(s, 455, 418, '间隔常 <20 kb 掉头!', CORAL)
 
     smart_card(s, 78, 572, 678, 224, ROSE, '为什么端粒损耗常一步步把癌细胞推入 BFB → ecDNA 恶性演进？',
-               ('• 每次分裂拉断双着丝粒桥都把末端邻近癌基因（如 `CCND1 / ERBB2`）反向加倍一轮；',
-                '• 当剧烈不稳定的长级联桥体发生二次破碎断落环化后，整串增幅区域就常进化蜕变为极难压制的游离 `ecDNA`！'), CORAL)
+               ('• 每次分裂拉断双着丝粒桥都把末端邻近癌基因（如 CCND1 / ERBB2）反向加倍一轮；',
+                '• 当剧烈不稳定的长级联桥体发生二次破碎断落环化后，整串增幅区域就常进化蜕变为极难压制的游离 ecDNA！'), CORAL)
 
     smart_card(s, 842, 266, 678, 252, MINT, '三大复杂扩增拓扑快速生信分类速查卡（AmpliconClassifier）',
-               ('• **`Chromothripsis`**：严格 2 态振荡 + 4 向均等 25% + 交错保持杂合 LOH；',
-                '• **`BFB`**：单侧楼梯级数递减 + 阶梯交界密集 **`< 20 kb Fold-back Inversions`**；',
-                '• **`ecDNA`**：闭合多高流环形图谱 + 极高离散度（拷贝动辄飙超百份且常跨染色体融合）！'), TEAL)
+               ('• Chromothripsis：严格 2 态振荡 + 4 向均等 25% + 交错保持杂合 LOH；',
+                '• BFB：单侧楼梯级数递减 + 阶梯交界密集 < 20 kb Fold-back Inversions；',
+                '• ecDNA：闭合多高流环形图谱 + 极高离散度（拷贝动辄飙超百份且常跨染色体融合）！'), TEAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, '结构重排分析硬件配置底线（WES 禁区提示）',
-               ('• 研究体细胞复杂结构灾变、融合扩增与染色体碎裂时，必须做 **`≥ 30–60×` 配对 WGS**（切忌用 WES 强拼 SV 断点），且条件允许时联加三代长读长消除重复区暗角！',), MUTED)
+               ('• 研究体细胞复杂结构灾变、融合扩增与染色体碎裂时，必须做 ≥ 30–60× 配对 WGS（切忌用 WES 强拼 SV 断点），且条件允许时联加三代长读长消除重复区暗角！',), MUTED)
 
     s.foot('Luebeck et al., Nat Genet 2023 (AmpliconClassifier); Zakov et al. (BFB Fold-back inversions <20 kb).')
     return s.save(dict(

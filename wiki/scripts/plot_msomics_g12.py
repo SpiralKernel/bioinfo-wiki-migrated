@@ -181,7 +181,7 @@ def fdr_inflation():
                 '   DIA-NN 全局蛋白 q-value ≤ 0.01，彻底摁死单肽幽灵假蛋白！'), CORAL)
 
     smart_card(s, 842, 266, 678, 286, SAND, '算数推演：10,000 条 1% FDR PSM 如何在蛋白层放大 10 倍？', (), GOLD_INK)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 6, 12], 2.5, 12, '控制层级对比', '真实 FDR (%)', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 6, 12], 2.5, 12, '控制层级对比', '真实 FDR (%)', xmin=0)
     for x0, pct, fill, lbl in [(0.65, 1.0, TEAL, 'PSM层: 1.0%'), (1.75, 9.1, CORAL, '未控蛋白: 9.1%')]:
         bx = xp(x0) - 36
         by = yp(pct)

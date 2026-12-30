@@ -1,7 +1,7 @@
 ---
 title: "临床 RNA 融合基因检测 Arriba / STAR-Fusion 与药物基因组学 PGx"
 topic: "21-肿瘤体细胞基因组与精准肿瘤"
-updated: "2026-12-21"
+updated: "2026-12-30"
 ---
 
 # `08｜临床 RNA 融合基因检测`：`Arriba / STAR-Fusion` 与药物基因组学 `PGx`
@@ -25,6 +25,10 @@ updated: "2026-12-21"
 ---
 
 ## 二、临床可靶向性终审：阅读框（`In-frame`）与激酶结构域保留
+
+![从 RNA 检出证据到功能和临床解释需要分别判断](assets/reading-21-result-interpretation.svg)
+
+*先读第一行的观察事实，再检查报告对另外两个问题提供了什么依据。候选融合、蛋白功能与临床意义应分别说明。*
 
 > [!CAUTION]
 > **检出“融合名称” $\neq$ 可以开靶向药！**

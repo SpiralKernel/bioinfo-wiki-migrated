@@ -74,24 +74,18 @@
   <text id="t29" x="947" y="423.6666666666667" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">15</text>
   <line x1="962" y1="369.3333333333333" x2="1382" y2="369.3333333333333" stroke="#DFE7EC" stroke-width="1.5" id="g51" />
   <text id="t30" x="947" y="375.3333333333333" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g53" />
-  <text id="t31" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g55" />
-  <text id="t32" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g57" />
-  <text id="t33" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g59" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g60" />
-  <text id="t34" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">测序方案比较</text>
-  <rect x="1045.6" y="462.77777777777777" width="68" height="3.2222222222222285" rx="4" fill="#596B79" opacity="0.88" id="g62" />
-  <text id="t35" x="1079.6" y="454.77777777777777" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">传统单分子: 1×</text>
-  <rect x="1213.6" y="395.1111111111111" width="68" height="70.88888888888891" rx="4" fill="#527DA6" opacity="0.88" id="g64" />
-  <text id="t36" x="1247.6" y="387.1111111111111" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Kinnex / MAS: 12–32×</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g66" />
-  <text id="t37" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕串联环节的假连接与低效率片段偏差</text>
-  <text id="t38" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 确保 skera 严格设定匹配接头评分阈值；若因标签残留污染未能完整切开的二</text>
-  <text id="t39" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">联体</text>
-  <text id="t40" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  读段，后续必须由 isoseq refine 与 SQANTI3 再次排查剔除假融合！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g71" />
-  <text id="t41" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Al'Khafaji et al., Nat Biotechnol 2023 (MAS-ISO-seq / PacBio Kinnex, 8-16x concatenation, 12-32x gain).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g53" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g54" />
+  <text id="t31" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">测序方案比较</text>
+  <rect x="1045.6" y="462.77777777777777" width="68" height="3.2222222222222285" rx="4" fill="#596B79" opacity="0.88" id="g56" />
+  <text id="t32" x="1079.6" y="454.77777777777777" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">传统单分子: 1×</text>
+  <rect x="1213.6" y="395.1111111111111" width="68" height="70.88888888888891" rx="4" fill="#527DA6" opacity="0.88" id="g58" />
+  <text id="t33" x="1247.6" y="387.1111111111111" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">Kinnex / MAS: 12–32×</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g60" />
+  <text id="t34" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕串联环节的假连接与低效率片段偏差</text>
+  <text id="t35" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 确保 skera 严格设定匹配接头评分阈值；若因标签残留污染未能完整切开的二</text>
+  <text id="t36" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">联体</text>
+  <text id="t37" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  读段，后续必须由 isoseq refine 与 SQANTI3 再次排查剔除假融合！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g65" />
+  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Al'Khafaji et al., Nat Biotechnol 2023 (MAS-ISO-seq / PacBio Kinnex, 8-16x concatenation, 12-32x gain).</text>
 </svg>

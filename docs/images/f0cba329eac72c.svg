@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;region_fraction&quot;:[0.1,0.4],&quot;counts&quot;:[[80,20],[20,80]],&quot;observed&quot;:[0.16,0.34]}">
+  <title id="title">样本来自哪里，会改变汇总比例</title>
+  <desc id="desc">仅用抽象的甲乙两类记录说明抽样构成。两地的组内比例始终是 10% 和 40%，改变两地抽样数后总体比例从 16% 变成 34%。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">样本来自哪里，会改变汇总比例</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="378" y="165" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">甲地记录中 10% 符合条件</text>
+  <text id="g8" x="825" y="165" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="700">乙地记录中 40% 符合条件</text>
+  <text id="g9" x="50" y="252" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">第一次</text>
+  <rect id="g10" x="180" y="204" width="504" height="78" rx="0" fill="#3F607E" />
+  <text id="g11" x="432" y="253" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="25" font-weight="700">甲 80</text>
+  <rect id="g12" x="684" y="204" width="126" height="78" rx="0" fill="#9C3844" />
+  <text id="g13" x="747" y="253" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="25" font-weight="700">乙 20</text>
+  <text id="g14" x="940" y="253" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="33" font-weight="700">16%</text>
+  <text id="g15" x="178" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">符合条件的记录共 8 + 8 = 16 条（共 100 条）</text>
+  <text id="g16" x="50" y="397" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">第二次</text>
+  <rect id="g17" x="180" y="349" width="126" height="78" rx="0" fill="#3F607E" />
+  <text id="g18" x="243" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="25" font-weight="700">甲 20</text>
+  <rect id="g19" x="306" y="349" width="504" height="78" rx="0" fill="#9C3844" />
+  <text id="g20" x="558" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="25" font-weight="700">乙 80</text>
+  <text id="g21" x="940" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="33" font-weight="700">34%</text>
+  <text id="g22" x="178" y="464" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">符合条件的记录共 2 + 32 = 34 条（共 100 条）</text>
+  <line id="g23" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g24" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">两地各自的比例都没变。样本汇总比例会受采样构成影响，不能直接外推到总体。</text>
+</svg>

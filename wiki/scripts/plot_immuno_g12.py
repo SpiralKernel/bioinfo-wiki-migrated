@@ -93,7 +93,7 @@ def lohhla_escape():
                 '  代入肿瘤纯度/倍性校正后判定单侧拷贝归零（亚克隆后期高频进化发生）！'), BLUE)
 
     smart_card(s, 842, 266, 678, 286, SAND, 'NSCLC 非小细胞肺癌真实队列 HLA Class I LOH 发生比例', (), GOLD_INK)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 30, 80], 2.5, 92, '肺癌 HLA 拷贝状态', '队列患者占比 %', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 30, 80], 2.5, 92, '肺癌 HLA 拷贝状态', '队列患者占比 %', xmin=0)
     for x0, val, fill, lbl in [(0.7, 40, CORAL, 'HLA LOH 缺失逃逸: ~40%'), (1.7, 60, TEAL, '完整保留双亲等位: ~60%')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -211,7 +211,7 @@ def trust4_bulk():
                 '  CDR3，还能完整拼全供下游做分子进化与超突变评估的全长 V 区！'), TEAL)
 
     smart_card(s, 842, 266, 678, 286, ROSE, '慎防误解：Bulk RNA-seq 检出克隆数高度耦合“T 细胞总浸润丰度”！', (), CORAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 45, 95], 2.5, 108, '肿瘤队列免疫表型类型', 'TRUST4 灵敏度/克隆数', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 45, 95], 2.5, 108, '肿瘤队列免疫表型类型', 'TRUST4 灵敏度/克隆数', xmin=0)
     for x0, val, fill, lbl in [(0.7, 74, BLUE, '热肿瘤 高TME+浆细胞'), (1.7, 12, CORAL, '冷肿瘤 极稀疏T细胞')]:
         bx = xp(x0) - 34
         by = yp(val)

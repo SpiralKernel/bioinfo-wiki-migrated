@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;pairs&quot;:[[4,2],[2,4]],&quot;total&quot;:8}">
+  <title id="title">总信号相同，细胞组成能否确定？</title>
+  <desc id="desc">教学示例中，4 个细胞各贡献 2 个单位，与 2 个细胞各贡献 4 个单位的总和都为 8 个单位。只观察一个总数无法区分两种情形。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">总信号相同，细胞组成能否确定？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="55" y="168" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">每个圆圈代表一个贡献信号的细胞，数字是它的贡献。</text>
+  <text id="g8" x="58" y="276" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">情况 A</text>
+  <rect id="g9" x="208" y="230" width="74" height="74" rx="37" fill="#3F607E" />
+  <text id="g10" x="245" y="277" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="28" font-weight="700">2</text>
+  <rect id="g11" x="313" y="230" width="74" height="74" rx="37" fill="#3F607E" />
+  <text id="g12" x="350" y="277" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="28" font-weight="700">2</text>
+  <rect id="g13" x="418" y="230" width="74" height="74" rx="37" fill="#3F607E" />
+  <text id="g14" x="455" y="277" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="28" font-weight="700">2</text>
+  <rect id="g15" x="523" y="230" width="74" height="74" rx="37" fill="#3F607E" />
+  <text id="g16" x="560" y="277" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="28" font-weight="700">2</text>
+  <text id="g17" x="702" y="277" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="28" font-weight="700">4 × 2 = 8 个单位</text>
+  <text id="g18" x="58" y="417" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">情况 B</text>
+  <rect id="g19" x="208" y="371" width="74" height="74" rx="37" fill="#9C3844" />
+  <text id="g20" x="245" y="418" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="28" font-weight="700">4</text>
+  <rect id="g21" x="313" y="371" width="74" height="74" rx="37" fill="#9C3844" />
+  <text id="g22" x="350" y="418" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="28" font-weight="700">4</text>
+  <text id="g23" x="702" y="418" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="28" font-weight="700">2 × 4 = 8 个单位</text>
+  <line id="g24" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g25" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">同一总量可能来自更多细胞，也可能来自更强的单细胞信号。单个总数不足以区分。</text>
+</svg>

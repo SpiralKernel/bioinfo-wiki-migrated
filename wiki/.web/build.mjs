@@ -146,6 +146,7 @@ function build(){
       const aliases=Array.isArray(meta.aliases)?meta.aliases.map(String):[];
       const summary=plain(meta.summary||src.split('\n').find(l=>l.length>20&&!l.startsWith('#'))||'').replace(/^(本篇定位|核心定位|本章定位)\s*[：:]\s*/,'').slice(0,230);
       const row={id,group,title,category,aliases,summary,updated:meta.updated||'',order:index+1};
+      if(!term&&meta.start===true)row.start=true;
       items.push(row);routes.set(file,'read/'+id);input.set(id,{file,src});
       search[id]=plain(src).toLowerCase();
     }
@@ -202,7 +203,7 @@ if(process.argv.includes('--dev')){
   http.createServer((req,res)=>{
     res.setHeader('Cache-Control','no-cache');
     if(req.url==='/__version')return send(res,200,String(version));
-    const url=req.url.split('?')[0],file=path.resolve(out,'.'+(url==='/'?'/index.html':url));
+    const url=req.url.split('?')[0],file=path.resolve(out,'.'+(url.endsWith('/')?url+'index.html':url));
     if(!file.startsWith(out+path.sep)||!fs.statSync(file,{throwIfNoEntry:false})?.isFile()||fs.realpathSync(file)!==file)return send(res,404,'Not found');
     res.setHeader('Content-Type',mime[path.extname(file)]||'text/plain');
     if(file.endsWith('/index.html'))return send(res,200,read(file).replace('<body>','<body data-dev="'+version+'">'));

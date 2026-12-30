@@ -36,14 +36,14 @@ def dms_design():
          ('内源饱和基因组编辑 SGE（Findlay, Nature 2018）', '在染色体内源外显子直接改写所有 SNV，连带剪切隐匿缺陷全盘抓获！'))
 
     smart_card(s, 78, 266, 678, 252, SKY, '两代饱和诱变核心机制（MaveDB 高通量变异图谱库）',
-               ('1. **外源 cDNA `NNK / NNS` / 三联体芯片合成库**：对每位点穷举其余 19 氨基酸 + 终止',
-                '   密码子；经一次全长配对定位 `Subassembly` 绑定短条形码，后续筛选专测条形码降本；',
-                '2. **内源饱和编辑 `SGE`（CRISPR + ssODN HDR 池）**：直接修改体内基因组原生外显子，',
-                '   完胜外源 cDNA——完整捕获影响 mRNA **剪接效率与 NMD** 的同义/内含子旁突变！'), BLUE)
+               ('1. 外源 cDNA NNK / NNS / 三联体芯片合成库：对每位点穷举其余 19 氨基酸 + 终止',
+                '   密码子；经一次全长配对定位 Subassembly 绑定短条形码，后续筛选专测条形码降本；',
+                '2. 内源饱和编辑 SGE（CRISPR + ssODN HDR 池）：直接修改体内基因组原生外显子，',
+                '   完胜外源 cDNA——完整捕获影响 mRNA 剪接效率与 NMD 的同义/内含子旁突变！'), BLUE)
 
     smart_card(s, 78, 538, 678, 258, MINT, '不可或缺的双内置锚定标准线（Calibration Anchors）',
-               ('• **同义突变集群（Synonymous Variants）**：氨基酸序列一字不改，提供最真实可靠的中性背景基线；',
-                '• **无义早停集群（Nonsense / Stop-gained）**：天然剥夺全部催化功能，锁定“全丧失功能底线”！'), TEAL)
+               ('• 同义突变集群（Synonymous Variants）：氨基酸序列一字不改，提供最真实可靠的中性背景基线；',
+                '• 无义早停集群（Nonsense / Stop-gained）：天然剥夺全部催化功能，锁定“全丧失功能底线”！'), TEAL)
 
     smart_card(s, 842, 266, 678, 286, SAND, '两大主流表型读出通道适用场景对照', (), GOLD_INK)
     for y0, fill, col, title, desc in [
@@ -84,17 +84,17 @@ def enrich2_wls_re():
     key(s, 455, 418, '低计数波动噪点 (轻权)', CORAL)
 
     smart_card(s, 78, 572, 678, 224, MINT, 'Enrich2（Rubin et al., Genome Biol 2017）两层黄金数学拆解',
-               ('• **层一（单个重复内部多时间点 WLS）**：按各时间点计数倒数估算泊松采样方差',
-                '  $\\sigma^2 \\approx 1/(c_{v,t}+0.5) + 1/(c_{WT,t}+0.5) + \\dots$，以逆方差加权拟合斜率 $\\hat{\\beta}$；',
-                '• **层二（跨独立重复 Meta 随机效应）**：用 DerSimonian–Laird 兼顾组间异质性 $\\tau^2$！'), TEAL)
+               ('• 层一（单个重复内部多时间点 WLS）：按各时间点计数倒数估算泊松采样方差',
+                '  σ² ≈ 1/(c_{v,t}+0.5) + 1/(c_{WT,t}+0.5) + \\dots，以逆方差加权拟合斜率 \\hat{β}；',
+                '• 层二（跨独立重复 Meta 随机效应）：用 DerSimonian–Laird 兼顾组间异质性 \\tau^2！'), TEAL)
 
     smart_card(s, 842, 266, 678, 252, SAND, 'FACS 分箱流式筛选（Sort-seq / VAMP-seq）为何同样依赖 Enrich2？',
                ('• 流式细胞分选后得到各区间 Bins 读数，利用野生型为基准校正每个格门比例后即可',
-                '  等价算出精确加权均值表型分及精确标准误 `SE`；',
+                '  等价算出精确加权均值表型分及精确标准误 SE；',
                 '• 千万避免拿未校准、缺乏标准误估计的纯原始排名分直接丢进临床门槛判定！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, PALE, '零计数偏移（+0.5 Pseudocount）与极小深度剔除',
-               ('• 尽管公式自带 `+0.5` 平滑防真零崩溃，若起始点 `T0` 本身不足 `15–20 reads`，仍应在分析前强行清出高噪声低可靠名单！',), MUTED)
+               ('• 尽管公式自带 +0.5 平滑防真零崩溃，若起始点 T0 本身不足 15–20 reads，仍应在分析前强行清出高噪声低可靠名单！',), MUTED)
 
     s.foot('Rubin et al., Genome Biology 2017 (Enrich2: Poisson WLS time-course slope & DerSimonian-Laird random effects).')
     return s.save(dict(
@@ -113,7 +113,7 @@ def acmg_oddspath():
          ('Brnich et al. (2019) 贝叶斯 OddsPath 临床转换铁律', '依验证集中致病 vs 良性对照真实灵敏度/特异度严格赋予 Supporting/Moderate/Strong'))
 
     smart_card(s, 78, 266, 678, 286, SAND, 'ClinGen SVI ACMG 功能证据分级 OddsPath 阈值阶梯图', (), GOLD_INK)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 18, 36], 2.5, 40, '功能测定验证性能分级', '致病奇数比 OddsPath', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 18, 36], 2.5, 40, '功能测定验证性能分级', '致病奇数比 OddsPath', xmin=0)
     for x0, val, fill, lbl in [(0.7, 3.2, BLUE, 'Supporting (>2.1)'), (1.35, 11.0, GOLD_INK, 'Moderate (>4.3)'), (2.0, 24.0, CORAL, 'PS3 Strong (>18.7)')]:
         bx = xp(x0) - 24
         by = yp(val)
@@ -121,17 +121,17 @@ def acmg_oddspath():
         center(s, xp(x0), by - 8, lbl, 10, fill, 700)
 
     smart_card(s, 78, 572, 678, 224, SKY, 'OddsPath 数学合规要求（Validation Controls 独立准则）',
-               ('• 验证金标准集合必须**提前独立于门槛设定**由 ClinVar 高置信致病（P/LP）与人群',
-                '  高频率良性（B/LB）变异构成（每侧通常至少 **`≥ 11–12` 个**以缩小极小样本波动）；',
-                '• 对应良性方向（**`BS3`**）：`OddsPath < 0.053` → `BS3_Strong`，`< 0.23` → `BS3_Supporting`！'), BLUE)
+               ('• 验证金标准集合必须提前独立于门槛设定由 ClinVar 高置信致病（P/LP）与人群',
+                '  高频率良性（B/LB）变异构成（每侧通常至少 ≥ 11–12 个以缩小极小样本波动）；',
+                '• 对应良性方向（BS3）：OddsPath < 0.053 → BS3_Strong，< 0.23 → BS3_Supporting！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, ROSE, '为什么必须显式保留“不确定灰区（Indeterminate）”？',
                ('• 许多中间效应错义变异（Hypomorphic variants）恰巧落在同义中性分布与完全无义失活',
                 '  分布交叉重叠的正中间；强行二分法一刀切会让错误临床定级风险翻倍；',
-                '• 规范临床图谱须划出明确灰区（不触发 `PS3` 也不赋予 `BS3`）留待其他遗传学证据定夺！'), CORAL)
+                '• 规范临床图谱须划出明确灰区（不触发 PS3 也不赋予 BS3）留待其他遗传学证据定夺！'), CORAL)
 
     smart_card(s, 842, 538, 678, 258, MINT, '同义/剪接位点外溢验证边界',
-               ('• 当使用纯 cDNA ORF 体系验证临床位点发现正常得分时，请千万核实该突变位点是否紧挨外显子端头——cDNA 版看不出它其实破坏剪接，不可轻易授予 `BS3`！',), TEAL)
+               ('• 当使用纯 cDNA ORF 体系验证临床位点发现正常得分时，请千万核实该突变位点是否紧挨外显子端头——cDNA 版看不出它其实破坏剪接，不可轻易授予 BS3！',), TEAL)
 
     s.foot('Brnich et al., Genome Med 2019 (ClinGen SVI functional evidence PS3/BS3 OddsPath calibration thresholds).')
     return s.save(dict(
@@ -169,11 +169,11 @@ def base_editing_bystander():
                 '• 引入识别 NGN 或近任意 NNN PAM 的 SpCas9-NG / SpRY，使可评估编码变体一举跨过 60%–80%！'), TEAL)
 
     smart_card(s, 842, 266, 678, 252, SAND, '分离功能（Separation-of-Function, SOF）与耐药扫描独特价值',
-               ('• 全基因组 KO 把整个蛋白切没了；唯有碱基编辑 tiling 文库能在如 `BRCA1 / 53BP1`',
+               ('• 全基因组 KO 把整个蛋白切没了；唯有碱基编辑 tiling 文库能在如 BRCA1 / 53BP1',
                 '  或激酶域内精密扫出“不破坏表达却专毁某一相互作用接口或阻断靶向药结合”的精确单点（SOF/GOF）！'), GOLD_INK)
 
     smart_card(s, 842, 538, 678, 258, PALE, '文库必备特殊阴性对照：同义突变组 + 经典剪接位点阳性对照',
-               ('• 除了传统 NTC，碱基筛选池必加几百条已知破坏必需基因剪接供/受体位点 `Splice-site` 的真阳性 sgRNA 校准窗口真实工作活性！',), MUTED)
+               ('• 除了传统 NTC，碱基筛选池必加几百条已知破坏必需基因剪接供/受体位点 Splice-site 的真阳性 sgRNA 校准窗口真实工作活性！',), MUTED)
 
     s.foot('Hanna et al., Cell 2021 & Cuella-Martin et al., Cell 2021 (Pooled BE screens, 4-8 nt window & bystander flags).')
     return s.save(dict(
@@ -201,17 +201,17 @@ def prime_pegrna_design():
         s.rect(x0, 344, w, 66, fill, r=7, stroke=col, stroke_width=2)
         center(s, x0 + w / 2, 372, t1, 11, col, 700)
         center(s, x0 + w / 2, 394, t2, 10, INK)
-    s.text(104, 456, '• 在 RTT 内额外塞进一颗不影响氨基酸编码的 **沉默 PAM 屏蔽突变（Silent PAM-blocking）**，编辑完立刻锁死不再被二切或回修！', 11, INK)
-    s.text(104, 496, '• 联用 **PEmax + MLH1dn (PE4/PE5)** 临时抑制细胞内错配修复，将颠换编辑率成倍抬高！', 12, TEAL, weight=700)
+    s.text(104, 456, '• 在 RTT 内额外塞进一颗不影响氨基酸编码的 沉默 PAM 屏蔽突变（Silent PAM-blocking），编辑完立刻锁死不再被二切或回修！', 11, INK)
+    s.text(104, 496, '• 联用 PEmax + MLH1dn (PE4/PE5) 临时抑制细胞内错配修复，将颠换编辑率成倍抬高！', 12, TEAL, weight=700)
 
     smart_card(s, 78, 572, 678, 224, ROSE, 'oligo 长链合成（130–160 nt）高发截断伪影与 PRIDICT 打分',
-               ('• 因为比常规 20 nt 文库长出很多，芯片寡核苷酸合成极易发生 `3′-end` 缺失或发卡交叉杂交；',
+               ('• 因为比常规 20 nt 文库长出很多，芯片寡核苷酸合成极易发生 3′-end 缺失或发卡交叉杂交；',
                 '• 文库质控必须用足够长双端读段通读全长 pegRNA 至 PBS 末梢核实截断错率，',
-                '  并用深度学习工具 **PRIDICT / DeepPE** 预先按 PBS/RTT GC 及结构优选候选构造！'), CORAL)
+                '  并用深度学习工具 PRIDICT / DeepPE 预先按 PBS/RTT GC 及结构优选候选构造！'), CORAL)
 
     smart_card(s, 842, 266, 678, 252, SKY, '极高灵活性带来的巨大文库组合探索需求',
                ('• 哪怕仅改 1 个单碱基错义位点，往往也可围绕邻近 PAM 搭配不同长度的 PBS (11, 13, 15 nt)',
-                '  与 RTT (12, 16, 20 nt) 生成 **3–6 套候选 pegRNA** 并配合顺式传感器择优防哑弹！'), BLUE)
+                '  与 RTT (12, 16, 20 nt) 生成 3–6 套候选 pegRNA 并配合顺式传感器择优防哑弹！'), BLUE)
 
     smart_card(s, 842, 538, 678, 258, PALE, '为何长插删筛查需要格外小心 RTT 模板长度？',
                ('• 过长 > 35–40 nt 的 RTT 模板效率断崖跌落且极易折成内部茎环锁死逆转录酶；单次常规高通量混合筛选以精准 SNV 及 ≤ 15 bp 短插入/缺失最稳。',), MUTED)
@@ -241,15 +241,15 @@ def cis_sensor_qc():
         s.rect(x0, 344, w, 66, fill, r=7, stroke=col, stroke_width=2)
         center(s, x0 + w / 2, 372, t1, 12, col, 700)
         center(s, x0 + w / 2, 394, t2, 11, INK)
-    s.text(106, 456, '• 测序统计得：如 向导#142 实测在哨兵处达到 `68% 精确点突变` + `12% 旁观`；而向导#143 仅 `0.8%` 哑弹！', 12, INK, weight=700)
-    s.text(106, 496, '• 凡哨兵编辑效率未越过基线门槛（如 `< 5%–10%`）者果断移出阴性列表标为 Undetermined！', 12, CORAL, weight=700)
+    s.text(106, 456, '• 测序统计得：如 向导#142 实测在哨兵处达到 68% 精确点突变 + 12% 旁观；而向导#143 仅 0.8% 哑弹！', 12, INK, weight=700)
+    s.text(106, 496, '• 凡哨兵编辑效率未越过基线门槛（如 < 5%–10%）者果断移出阴性列表标为 Undetermined！', 12, CORAL, weight=700)
 
     smart_card(s, 78, 572, 678, 224, ROSE, '为什么常规筛选不可用简单均值替代，而需要实测旁观产物分解？',
-               ('• 即使实测有 `50%` 编辑发生，如果传感器测序显示其中 **`40%` 全是切出随机移码 Indel 或邻位无义旁观者**、',
-                '  仅有 `10%` 是目标单碱基替换，那么该位点的阳性生长衰减表型很可能完全归功于副产物污染！'), CORAL)
+               ('• 即使实测有 50% 编辑发生，如果传感器测序显示其中 40% 全是切出随机移码 Indel 或邻位无义旁观者、',
+                '  仅有 10% 是目标单碱基替换，那么该位点的阳性生长衰减表型很可能完全归功于副产物污染！'), CORAL)
 
     smart_card(s, 842, 266, 678, 286, SKY, '按传感器实测编辑率（<10% vs ≥50%）剔除哑弹后 VUS 召回敏感度对比', (), BLUE)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 50, 96], 2.5, 108, '下游生信过滤策略', '已知真致病突变召回率 %', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 50, 96], 2.5, 108, '下游生信过滤策略', '已知真致病突变召回率 %', xmin=0)
     for x0, val, fill, lbl in [(0.7, 34, CORAL, '不过滤混杂全跑: ~34%'), (1.7, 78, TEAL, '按Sensor>=10%清洗: ~78%!')]:
         bx = xp(x0) - 34
         by = yp(val)

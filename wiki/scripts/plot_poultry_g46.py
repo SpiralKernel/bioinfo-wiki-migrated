@@ -8,6 +8,10 @@ import sys
 sys.dont_write_bytecode = True
 
 from plot_poultry_g13 import OUT, PoultrySVG
+from plot_reading import (
+    legendre_rrm_100w,
+    egg_quality_keel_bone,
+)
 from plot_spatial_g12 import audit, smart_card, smart_table
 from plot_struct_g34 import (
     BLUE, CORAL, GOLD_INK, INK, MINT, MUTED, PALE, ROSE,
@@ -49,46 +53,6 @@ def liver_ovary_vldlr():
     return s.save(dict(
         endocrine_axis=['Hypothalamus-Pituitary', 'Liver (VTG1/2/3, APOVLDLII)', 'Oocyte (chrZ VLDLR)'],
         mutant_model='Restricted Ovulator (ro) on chrZ VLDLR',
-    ))
-
-
-def legendre_rrm_100w():
-    s = PoultrySVG('13-04-100week-legendre-rrm-curve.svg',
-                   '迈向 100 周龄 500 枚蛋：Legendre 多项式随机回归模型（RRM）拆解持久力',
-                   '单一总产蛋数掩盖 70–100 周后期衰退差异；2–3 阶 Legendre 多项式可分离基线高度 φ0 与衰老持久力斜率 φ1', 920)
-    pair(s, 678,
-         ('相同 EN500 总数背后两条截然相反的产蛋生命轨迹', '早产早衰型（红虚线） vs 稳健高持久力型（青实线）'),
-         ('2–4 阶正交 Legendre 随机回归 RRM 建模规范', '把周龄归一化至 t ∈ [-1, 1] 并严禁给死淘个体补零'))
-
-    smart_card(s, 78, 266, 678, 286, SKY, '20–100 周龄商业蛋鸡产蛋率（Hen-Day Rate）走势对比', (), BLUE)
-    xp, yp = axes(s, 178, 348, 460, 114, [20, 40, 60, 80, 100], [0, 50, 100], 105, 108, '鸡群周龄 (Weeks)', '产蛋率 (%)', xmin=16)
-    xs = [20, 26, 35, 50, 65, 80, 90, 100]
-    fast_drop = [25, 96, 95, 89, 78, 63, 52, 42]
-    persistent = [20, 94, 95, 93, 90, 86, 84, 81]
-    s.poly([(xp(w), yp(y)) for w, y in zip(xs, persistent)], TEAL, 3.2)
-    s.poly([(xp(w), yp(y)) for w, y in zip(xs, fast_drop)], CORAL, 2.8, stroke_dasharray='8 5')
-    key(s, 238, yp(26), '持久型（100周仍 >80%）', TEAL)
-    key(s, 238, yp(10), '早衰型（后期断崖跌破 50%）', CORAL)
-
-    smart_card(s, 78, 568, 678, 120, MINT, '为什么单一总产蛋数 EN 指标在 100 周龄时代已失效？',
-               ('在 60 周以前二者累加枚数几乎接近，但把镜头拉长到第 70–100 周，持久型母鸡能多产数十枚高质量好蛋！',), TEAL)
-    smart_card(s, 78, 702, 678, 112, PALE, '标准目标',
-               ('现代商业育种追求无强制换羽下 100 周龄累计入舍产蛋 500 枚以上且后期蛋壳稳健。',), MUTED)
-
-    smart_card(s, 842, 266, 678, 184, SKY, 'Legendre 正交多项式随机回归核心拆分（2–3 阶最优）',
-               ('将周龄标准化为 t ∈ [−1, 1]：',
-                '• φ₀(t) 截距项遗传值：直接定量全产蛋周期均值高峰水平；',
-                '• φ₁(t) 一阶斜率遗传值：直接度量后期衰老快慢（即核心“产蛋持久力 Persistency”）！'), BLUE)
-    smart_card(s, 842, 468, 678, 166, SAND, '防边缘过拟合 Runge 振荡陷阱',
-               ('切忌盲目塞入 5 阶以上高阶多项式：由于 95–100 周末段留存鸡少，高阶项会在最末端引发方差估计失真飙高！',), GOLD_INK)
-    smart_card(s, 842, 652, 678, 162, ROSE, '死淘截尾母鸡数据清洗死律：绝对禁止后续周次填 0！',
-               ('第 65 周因机械意外淘汰的母鸡，66–100 周必须记作缺失 NA 纳入 RRM；强行填 0 会把意外混成极差产蛋遗传！',), CORAL)
-
-    s.foot('现代蛋鸡长产蛋目标：100 周龄（700 日龄）500+ 枚；RRM 一般使用 2–4 阶 Legendre 正交多项式。')
-    return s.save(dict(
-        target_weeks=100, target_days=700, target_eggs_gt=500,
-        legendre_orders=[2, 4],
-        components=['phi_0 level', 'phi_1 persistency slope'],
     ))
 
 
@@ -196,41 +160,6 @@ def eggshell_calcification():
         calcification_hours=[18, 20],
         daily_calcium_g=2.0,
         key_genes=['OC116 (MEPE)', 'OC17', 'OCX32', 'CALB1', 'ATP2B1', 'CA2'],
-    ))
-
-
-def egg_quality_keel_bone():
-    s = PoultrySVG('13-06-egg-quality-and-keel-bone-tradeoff.svg',
-                   '蛋品质多性状权衡：哈氏单位、蛋重负相关与龙骨骨钙代谢平衡',
-                   '后期蛋重剧增往往通过几何体积稀释蛋壳厚度；长期透支髓质骨与皮质骨更会触发福利平养下高达半数的龙骨骨折', 920)
-    pair(s, 678,
-         ('哈氏单位（HU）计算模型与蛋重–蛋壳负遗传相关陷阱', '贮蛋日龄/温度剧烈干扰 HU；不控后期蛋重会稀释破壳强度'),
-         ('100 周龄高产蛋鸡骨钙平衡底线：护住龙骨（Keel Bone）', '髓质骨掏空引发皮质骨脆断，协同 CT/BMD 实现骨–壳双保'))
-
-    smart_card(s, 78, 266, 678, 184, SKY, '哈氏单位（Haugh Unit）公式与混杂红线',
-               ('HU = 100 · log₁₀(H − 1.7 · W^0.37 + 7.57)   [H: 浓蛋白高度 mm, W: 蛋重 g]',
-                '警觉陷阱：鲜蛋放冷库 vs 常温放置每多 2–3 天，浓蛋白迅速稀释崩塌！',
-                '做遗传力与 GWAS 必将“贮藏小时数与鸡龄周次”纳入强固定效应，否则残差方差掩盖真多基因信号。'), BLUE)
-    smart_card(s, 78, 468, 678, 174, ROSE, '几何魔咒：晚期蛋重（EW）与蛋壳厚度/强度的遗传负相关',
-               ('后期蛋鸡体积几何扩张按半径 r³ 增长，但子宫钙腺分泌极限已锁死按面积 r² 摊薄；',
-                '若多性状选择指数不压住 60–100 周龄过大蛋重上限，仅选蛋重必在几代后把蛋壳越选越薄！'), CORAL)
-    smart_card(s, 78, 660, 678, 154, PALE, '协变量协同建模',
-               ('分析产蛋后期蛋壳强度的遗传背景时，务必把同期蛋重 EW 作为协变量或多性状联合拟合剥离物理摊薄假象。',), MUTED)
-
-    smart_card(s, 842, 266, 678, 184, SAND, '夜间禁食与“髓质骨 → 皮质骨”掏空危局',
-               ('鸡蛋最关键的快速钙化在鸡舍熄灯夜间发生（肠道停食），蛋鸡只能临时拆解',
-                '长骨内部专为产蛋预存的髓质骨（Medullary Bone）填补血钙缺口；若长年负钙平衡便开始腐蚀结构皮质骨！'), GOLD_INK)
-    smart_card(s, 842, 468, 678, 174, ROSE, '动物福利转向散养（Cage-Free）下的严峻挑战：龙骨骨折',
-               ('离开小笼进入栖架平养鸡舍后，高产脆骨母鸡在栖架起飞落地时频繁撞击，导致高达 30%–60% 鸡群罹患',
-                '龙骨骨折/畸变（Keel Bone Fracture），剧痛直接打垮后期采食量与产蛋持久力。'), CORAL)
-    smart_card(s, 842, 660, 678, 154, MINT, '现代协同选育正解：CT / X 光骨密度（BMD）+ 壳质联合指数',
-               ('纳入胫骨/龙骨密度表型，筛选肠道日间储钙效率高、且不动摇皮质骨架构即可产出硬壳的高效基因型。',), TEAL)
-
-    s.foot('HU = 100*log10(H - 1.7*W^0.37 + 7.57); 福利养殖下龙骨健康已与后期破壳率并列核心育种指数。')
-    return s.save(dict(
-        haugh_unit_formula='100 * log10(H - 1.7 * W^0.37 + 7.57)',
-        daily_calcium_g=2.0,
-        tradeoffs=['EW vs shell thickness', 'late egg output vs keel bone BMD'],
     ))
 
 

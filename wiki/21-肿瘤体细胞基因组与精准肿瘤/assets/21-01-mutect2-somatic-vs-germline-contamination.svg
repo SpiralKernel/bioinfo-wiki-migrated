@@ -75,10 +75,10 @@
   <text id="t27" x="98" y="762" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">gnomAD 假点！</text>
   <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g52" />
   <text id="t28" x="862" y="298" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Mutect2（Cibulskis et al., Nat Biotechnol 2013）核心双指标</text>
-  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **TLOD**（Tumor Log-Odds）：支持肿瘤体细胞存在真实可变等位基因（相</text>
-  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对纯粹测序报错）的对数优势比；</text>
-  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **NLOD**：证明匹配正常白细胞确实不带种系多态的信心分（需谨防重度循环</text>
-  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">瘤血 `TiN` 污染正常血！）。</text>
+  <text id="t29" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• TLOD（Tumor Log-Odds）：支持肿瘤体细胞存在真实可变等位基因（相对纯粹</text>
+  <text id="t30" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">测序报错）的对数优势比；</text>
+  <text id="t31" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• NLOD：证明匹配正常白细胞确实不带种系多态的信心分（需谨防重度循环瘤血</text>
+  <text id="t32" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">TiN 污染正常血！）。</text>
   <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g58" />
   <text id="t33" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">深层肿瘤“Normal 血混入微量 Tumor” (TiN) 反杀陷阱</text>
   <text id="t34" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 在白血病或超高负荷晚癌患者中，正常对照外周血往往掺进几颗真肿瘤突变读</text>

@@ -8,6 +8,13 @@ import sys
 sys.dont_write_bytecode = True
 
 from plot_poultry_g13 import OUT, PoultrySVG
+from plot_reading import (
+    recessive_lethal_depletion,
+    ige_feather_pecking,
+    heat_stress_thi,
+    blupf90_hiblup_pipeline,
+    optisel_and_qtldb,
+)
 from plot_spatial_g12 import audit, smart_card, smart_table
 from plot_struct_g34 import (
     BLUE, CORAL, GOLD_INK, INK, MINT, MUTED, PALE, ROSE,
@@ -84,46 +91,6 @@ def alve_insertion_catalog():
     ))
 
 
-def recessive_lethal_depletion():
-    s = PoultrySVG('13-12-recessive-lethal-homozygote-depletion.svg',
-                   '蛋鸡隐性胚胎致死单倍型扫除：无需剖检死胚的纯合子缺失扫描法',
-                   '在数万活鸡基因型库中检索高频存在（p≥2%）却实测纯合活鸡数 O(H/H) = 0 的区段，配种端直接避开携手直提孵化率', 920)
-    pair(s, 678,
-         ('Fritz / Derks 纯合子缺失扫描（Homozygote Depletion）', '从活鸡高密 SNP 中按期望数 E(H/H) vs 实测数 0 揪出胚胎致死'),
-         ('为什么高产蛋鸡纯系长期藏着高频致死单倍型？', '连锁拖带/平衡多效性使载体看似高产；只需选配避开即可零损解救'))
-
-    smart_card(s, 78, 266, 678, 286, ROSE, '单倍型 H（频率 5%）在携带亲本相配（N=200 后代）中的纯合缺失', (), CORAL)
-    xp, yp = axes(s, 196, 348, 440, 114, (), [0, 25, 50], 3, 60, '', '载体婚配后代 H/H 个体数', xmin=0)
-    s.rect(xp(0.8) - 44, yp(50), 88, yp(0) - yp(50), BLUE, r=4)
-    center(s, xp(0.8), yp(50) - 10, '期望 E = 50 (25%)', 15, BLUE, 700)
-    center(s, xp(0.8), yp(0) + 22, '孟德尔分离期望', 15, INK, 700)
-    s.rect(xp(2.2) - 44, yp(0) - 3, 88, 3, CORAL, r=2)
-    center(s, xp(2.2), yp(0) - 18, '实测 O = 0 (死胚淘汰)', 15, CORAL, 700)
-    center(s, xp(2.2), yp(0) + 22, '活鸡库实测纯合', 15, INK, 700)
-
-    smart_card(s, 78, 568, 678, 120, SAND, '统计学筛选阈值',
-               ('在几万只芯片/填补活鸡中，利用精确泊松/二项卡方检验筛选 E(H/H) ≥ 5–10 且 O(H/H) = 0 (或极端匮乏) 的单倍型窗！',), GOLD_INK)
-    smart_card(s, 78, 702, 678, 112, PALE, 'WGS 因果追根',
-               ('命中区段后对比载体系高深 WGS 即可迅速锁定隐匿在必需胚胎发育基因上的无义/移码或大缺失突变。',), MUTED)
-
-    smart_card(s, 842, 266, 678, 174, SKY, '为什么强人工选择没有把致死基因自己洗掉？',
-               ('1. 单纯显性高产关联（Pleiotropy）：某段杂合个体反而产蛋极高或开产早；',
-                '2. 强连锁拖带（Hitchhiking）：致死位点恰好死死绑在低重组着丝粒/核心 QTL 旁侧随选育升频！'), BLUE)
-    smart_card(s, 842, 458, 678, 174, MINT, '立竿见影产业止损：OptiSel / 选配软件“单倍型避配规则”',
-               ('完全不必因为某个公鸡是优良杂合携带者（H/+）就把高产基因一并杀掉淘汰！',
-                '只需软件强行禁配“公 H/+ × 母 H/+”组合，让载体只跟非载体（+/+）配，立刻 100% 根除 25% 胚胎致死！'), TEAL)
-    smart_card(s, 842, 650, 678, 164, PALE, '排查前提提醒',
-               ('切忌把单倍型定相失误或基因型芯片探针错读造成的假缺失误判成致死单倍型——先用高可靠三代/父子家系核清相位！',), MUTED)
-
-    s.foot('Fritz et al., PLoS Genet 2013; Derks et al. 将纯合子缺失扫描推广至商业蛋鸡纯系死胚率发掘与配种避害。')
-    return s.save(dict(
-        scan_method='homozygote_depletion',
-        carrier_mating_expected_hom_pct=25,
-        observed_live_hom=0,
-        mitigation='prohibit carrier x carrier matings',
-    ))
-
-
 def sst_and_inovo_sexing():
     s = PoultrySVG('13-12-sst-fertility-and-inovo-sexing.svg',
                    '繁殖持续力（SST 储精腺）与禁杀公雏前沿：孵前蛋内性别鉴定技术矩阵',
@@ -155,161 +122,6 @@ def sst_and_inovo_sexing():
     return s.save(dict(
         sst_sperm_storage_days=[10, 14],
         in_ovo_routes=['Day 9 allantoic estrone sulfate (E1S)', 'Day 11-14 VIS/NIR hyperspectral (400-1000 nm)'],
-    ))
-
-
-def ige_feather_pecking():
-    s = PoultrySVG('13-13-laying-hen-ige-feather-pecking.svg',
-                   '福利散养啄癖困局：Muir–Bijma 社会间接遗传效应（IGE）模型解析',
-                   '鸡群死亡率受自身抗啄（DGE）与同群 (n−1) 只同伴遗传攻击性（IGE）累加支配；σ_T² 随 (n−1)² 倍增，忽略 IGE 会错选霸凌鸡', 920)
-    pair(s, 678,
-         ('传统单鸡模型为何选出“伤害全群的凶狠冠军”？', '反社会啄癖鸡自己占料多下蛋，却害死一笼 5–10 只高产姐妹'),
-         ('Muir–Bijma 总可遗传方差分解公式', 'σ_T² = σ_AD² + 2(n−1)σ_ADS + (n−1)² σ_AS²：核心潜力全在同伴效应'))
-
-    smart_card(s, 78, 266, 678, 184, ROSE, '未断喙群养 / 散养的残酷现实：高产单鸡背后的群死淘陷阱',
-               ('在断喙禁令与福利平养（Cage-Free）推进下，严重拔羽啄癖与啄肛会拖垮整栋蛋鸡存活率！',
-                '若只用传统直接育种值 y_i = a_D,i + e_i 选择每只鸡自身产蛋，往往把抢食最凶、最喜欢狂啄弱鸡的母鸡当作“高产明星”留下种用！'), CORAL)
-    smart_card(s, 78, 468, 678, 174, SKY, 'Muir 群体选择试验突破',
-               ('将整个笼组/同群家系视为“选择基本单元”，同步淘汰引发同伴大批掉毛致死的高攻击性家庭，数代之内大幅压低群死淘率！',), BLUE)
-    smart_card(s, 78, 660, 678, 154, PALE, '数据记录要求',
-               ('入模绝对前提是精准登记每只鸡在哪一个多鸡笼或隔离围栏内与哪几只同伴一起生活。',), MUTED)
-
-    smart_card(s, 842, 266, 678, 206, MINT, 'Bijma 间接遗传效应（IGE）标准双效应动物模型',
-               ('对于群规模为 n 的群体中个体 i 的存活日或羽毛评分表型：',
-                '  y_i = Xb + a_D,i（自身直接遗传） + Σ_{j≠i} a_S,j（n−1 个同伴间接遗传 IGE） + e_i',
-                '总育种值进步看总可遗传方差：',
-                '  σ_T² = σ²(A_D) + 2(n − 1) σ(A_DS) + (n − 1)² σ²(A_S)'), TEAL)
-    smart_card(s, 842, 490, 678, 154, SAND, '警惕直接–间接负相关冲突（σ_ADS < 0）',
-               ('如果竞争抢食越强的鸡（高 a_D）越把同伴压抑致死（负 a_S），忽视交叉项会让选择产生零进度乃至越选群越惨！',), GOLD_INK)
-    smart_card(s, 842, 662, 678, 152, SKY, '基因组定位验证',
-               ('多篇蛋鸡 GWAS 已专门针对“同伴存活 IGE 育种值”筛出神经元多巴胺/五羟色胺等温和社交通路调控位点！',), BLUE)
-
-    s.foot('Muir (1996) 与 Bijma et al., Genetics 2007 奠基蛋鸡社交间接遗传效应理论，是无断喙散养育种必备数学底座。')
-    return s.save(dict(
-        authors=['William M. Muir', 'Piter Bijma'],
-        components=['Direct Genetic Effect (DGE)', 'Indirect Genetic Effect (IGE)'],
-        variance_amplification='(n - 1)^2 * sigma_AS^2',
-    ))
-
-
-def heat_stress_thi():
-    s = PoultrySVG('13-13-heat-stress-thi-reaction-norm.svg',
-                   '无汗腺蛋鸡热应激困局：呼吸性碱中毒软壳蛋与 THI 反应规范模型',
-                   '温湿指数 THI > 75 后鸡靠喘息排出过量 CO₂ 引爆呼吸性碱中毒，切断血浆 HCO₃⁻ 与钙供应；用 THI 斜率选耐热稳产系', 920)
-    pair(s, 678,
-         ('热天突发批量薄壳/无壳软蛋生理连锁链', '喘息 → CO₂ 狂丢 → 碱中毒 → HCO₃⁻ 暴跌与游离 Ca²⁺ 被白蛋白螯合'),
-         ('环境温湿指数 THI 反应规范（Reaction Norm）选育', '分解舒适区基准高产值（截距）vs 高热浪掉蛋缓急斜率（耐热力）'))
-
-    steps = [
-        (268, 126, SAND, GOLD_INK, '1. 环境触发：无汗腺蛋鸡 THI 突破 70–75 舒适上限',
-         ('全身覆羽且无汗腺散热，气温叠加高湿时只能张口急促喘息（Panting）加快肺部蒸发散失热量。',)),
-        (412, 126, ROSE, CORAL, '2. 生化塌方：呼吸性碱中毒（血液 CO₂ 排空、pH 升）',
-         ('肺通气过度排出海量二氧化碳打破酸碱平衡，不仅耗竭血液 HCO₃⁻，高 pH 更导致血钙紧密绑在蛋白上失效！',)),
-        (556, 126, ROSE, CORAL, '3. 壳腺断供：子宫碳酸钙原料骤断引爆批量软壳蛋',
-         ('叠加采食量减退双重夹击，当日及次日立刻表现为蛋壳厚度变薄、破蛋率倍增与产蛋滑坡。',)),
-        (698, 116, PALE, MUTED, '4. 伴生指标提示',
-         ('夏季高产蛋场监测应将鸡舍精确小时级 THI 与蛋重/壳厚日报并轨，严防拿热应激周次混算常规遗传力。',)),
-    ]
-    for top, h, fill, ink, title, lines in steps:
-        smart_card(s, 78, top, 678, h, fill, title, lines, ink)
-
-    smart_card(s, 842, 266, 678, 286, SKY, '反应规范（Reaction Norm）模型下蛋鸡耐热分化曲线', (), BLUE)
-    xp, yp = axes(s, 940, 348, 460, 114, [60, 70, 80], [0, 50, 100], 85, 108, '环境温湿指数 THI', '相对蛋壳强/产蛋 (%)', xmin=58)
-    ts = [60, 68, 73, 78, 83]
-    tolerant = [95, 95, 92, 87, 81]
-    sensitive = [96, 95, 86, 68, 48]
-    s.poly([(xp(t), yp(y)) for t, y in zip(ts, tolerant)], TEAL, 3.2)
-    s.poly([(xp(t), yp(y)) for t, y in zip(ts, sensitive)], CORAL, 2.8, stroke_dasharray='8 5')
-    key(s, 980, yp(26), '耐热稳产型（小抗逆负斜率）', TEAL)
-    key(s, 980, yp(10), '热敏崩溃型（THI>75 陡跌）', CORAL)
-
-    smart_card(s, 842, 568, 678, 246, MINT, 'THI 反应规范随机回归选育落地方案',
-               ('将每只母鸡记录期匹配实测 THI，把表型对标准化 THI_j 做一阶随机回归：',
-                '• 截距遗传值：保证常温适温环境下（THI ≈ 65）的基准超高产蛋性能；',
-                '• 热斜率遗传值：直接选拔遇高温高湿仅微降甚至稳产的抗热应激个体，联合 HSP70 / 微血管通路位点定向改良！'), TEAL)
-
-    s.foot('THI 超过 70–75 进入蛋鸡中重度热应激区；反应规范结合温度协变量实现常温高产与抗热稳产两全。')
-    return s.save(dict(
-        thi_threshold_range=[70, 75],
-        physiological_cascade=['no sweat glands', 'panting', 'respiratory alkalosis', 'low HCO3- and free Ca2+'],
-        model='THI reaction norm',
-    ))
-
-
-def blupf90_hiblup_pipeline():
-    s = PoultrySVG('13-14-blupf90-hiblup-layer-pipeline.svg',
-                   '蛋鸡商业评估计算流：PLINK 38 常染色体 → RENUMF90 RRM 与 HIBLUP APY',
-                   '忽略 --chr-set 38 会截断 30–38 微染色体；renumf90 随机回归漏设 pe 项导致 h² 虚高；二分类注意极端全同批次', 920)
-    pair(s, 678,
-         ('前端质控与格式对齐铁律（--chr-set 38 + 剥离 chrZ）', '切勿拿人类/牛默认染色体数把 chr29–38 全部丢进异常弃置堆'),
-         ('RENUMF90 / BLUPF90+ 与 HIBLUP 蛋鸡 RRM 核心参数模板', '加配 pe 永久环境、tunedG 2 校准及 >3 万样本启动 APY'))
-
-    steps = [
-        (268, 126, SKY, BLUE, 'Step 1：PLINK 常染色体清洗（必须显式 --chr-set 38）',
-         ('plink --bfile raw --chr-set 38 --chr 1-38 --geno 0.05 --maf 0.01 --hwe 1e-7 --make-bed',)),
-        (412, 126, MINT, TEAL, 'Step 2：性染色体 chrZ 单独核验 Sex Check 与半倍体分离',
-         ('依据 chrZ 覆盖深度 (0.5× vs 1.0×) 与芯片杂合度校验农场性别；non-PAR chrZ 单建 Z 协方差阵，不混入常染 HWE。',)),
-        (556, 126, SAND, GOLD_INK, 'Step 3：生成随周龄正则化的 Legendre 正交多项式协变量表',
-         ('把产蛋周次映射至 t ∈ [−1, 1]，生成 φ₀, φ₁, φ₂ 并为每条个体保留原始测定鸡舍-批次当代组标志。',)),
-        (698, 116, PALE, INK, 'Step 4：接驳 BLUPF90 / HIBLUP 实时求逆求解 GEBV',
-         ('核心分型数突破 2.5–3 万只时激活 APY（Algorithm for Proven and Young）大幅节省内存耗时。',)),
-    ]
-    for top, h, fill, ink, title, lines in steps:
-        smart_card(s, 78, top, 678, h, fill, title, lines, ink)
-
-    smart_table(s, (842, 1020, 1252, 1520), 270, 68,
-                ('关键配置项', '蛋鸡标准实战参数', '遗漏后果与排错对策'),
-                [('永久环境项 pe', 'RANDOM_REGRESSION 同加 pe', '漏加令同鸡纵产重复关联假变遗传，h² 虚高！'),
-                 ('G/A22 匹配调校', 'OPTION tunedG 2 + AlphaBeta 0.95 0.05', '防止近交历史不同导致 ssGBLUP 矩阵非正定'),
-                 ('稀疏加速求逆', 'OPTION use_yams / APY 核心集', '把十万系谱 × 万只分型评估压在分钟级收工'),
-                 ('阈值性状 0/1', 'THRGIBBS 防某组全 0 或全 1', '合并极小全同当代组排除 Extreme Category 错')],
-                color=TEAL, highlights=(0, 1), font_size=15)
-
-    smart_card(s, 842, 608, 678, 206, ROSE, '最高发低级事故自检：PLINK 默认参数暗中吞掉微染色体',
-               ('PLINK 默认按照人类 22 对常染色体运转——只要忘了敲 --chr-set 38，chr23–38 共 16 条极具价值的微/点染色体',
-                '基因型会在无声或报错截断中被悄悄砍光，令后续微染色体高重组区间 GBLUP 与 GWAS 颗粒无收！'), CORAL)
-
-    s.foot('蛋鸡基因型务必锁死 --chr-set 38；BLUPF90 跑纵向下蛋 RRM 强制对齐加性与永久环境两路多项式阶数。')
-    return s.save(dict(
-        plink_chr_set=38,
-        blupf90_options=['OPTIONAL pe', 'tunedG 2', 'AlphaBeta 0.95 0.05', 'use_yams'],
-        common_pitfalls=['missing --chr-set 38', 'missing pe in RRM', 'Extreme Category Problem'],
-    ))
-
-
-def optisel_and_qtldb():
-    s = PoultrySVG('13-14-optisel-ocs-and-qtldb-annotation.svg',
-                   '从 GEBV 到配种清单：OptiSel 最优贡献选配与 ChickenQTLdb/VEP 注释流',
-                   'OptiSel 依托 G 阵锁定纯系 ΔF ≤ 0.5% 并避开同胞及致死携带者；发现显著峰须经版本核对落入 ChickenQTLdb/OMIA/VEP', 920)
-    pair(s, 678,
-         ('育种工程落盘最后一步：OptiSel / AlphaMate 选配清单', '综合产蛋+壳质+RFI 指数下最大化 ΔG，同时硬锁 ΔF 与全同胞避配'),
-         ('蛋鸡关联位点功能注释三件套（QTLdb / OMIA / VEP）', '防止拿 Galgal5 旧物理坐标瞎猜“全新首次发现产蛋 QTL”'))
-
-    smart_card(s, 78, 266, 678, 174, MINT, '第一步：构建蛋鸡多性状商业综合选择指数（Index）',
-               ('例如 Index = 0.45·GEBV(φ₀) + 0.25·GEBV(φ₁) + 0.15·GEBV(ESS) − 0.15·GEBV(RFI)，',
-                '确保早期选出的公鸡既保高峰与 100 周持久，又护蛋壳与省料高效！'), TEAL)
-    smart_card(s, 78, 458, 678, 174, SKY, '第二步：OptiSel / AlphaMate 基因组贡献约束求解',
-               ('写入基因组关系阵 G，设定纯系单代近交增量上限 ΔF ≤ 0.5%、限定顶尖公鸡最大人工授精配母鸡上限（如 ≤20 羽），',
-                '求出既保遗传进展又防寡头垄断的每只种鸡最佳后代配额向量 c。'), BLUE)
-    smart_card(s, 78, 650, 678, 164, SAND, '第三步：最小近交配偶分配（+ 隐性致死单倍型禁用）',
-               ('禁止全/半同胞互配，并在配对矩阵中把双携带第 12 篇隐性胚胎致死单倍型的公母配对权重设为禁止（∞惩罚）！',), GOLD_INK)
-
-    smart_table(s, (842, 1008, 1244, 1520), 270, 68,
-                ('蛋鸡注释仓库', '核心数据内容', '版本对齐与生信使用规矩'),
-                [('Chicken QTLdb', '数万条已报道产蛋/品质/抗病 QTL', '务必先把历史 Galgal5 坐标转至 GRCg7b 再查重'),
-                 ('OMIA (Gallus)', '经典孟德尔遗传性状与致病基因表', '核实 FMO3/VLDLR/SLCO1B3/K/S 官方标准名'),
-                 ('Ensembl VEP', 'GRCg7b 转录本影响与 SIFT 预测', '锁定本地离线版本号并筛除微染色体假重叠剪接')],
-                color=BLUE, highlights=(0, 2), font_size=15)
-
-    smart_card(s, 842, 588, 678, 226, ROSE, '科研审稿常见惨败：拿未转版本的 GRCg7b 区间比照老 GRCg6a 文献',
-               ('由于微染色体及 chr16、chr4 坐标跨版本经过多次翻转重锚，拿未做 liftOver 统一的基因组坐标比对文献 QTL 库',
-                '会把老早就报道过十次的产蛋核心区误吹成“空白新位点”——查重前全库务必锁定同一参考坐标系！',), CORAL)
-
-    s.foot('Animal QTLdb (ChickenQTLdb)、OMIA 与 Ensembl VEP 构成鸡遗传定位标准注释与文献查重工具链。')
-    return s.save(dict(
-        mating_tools=['OptiSel', 'AlphaMate'],
-        max_delta_f_pct=0.5,
-        annotation_dbs=['Chicken QTLdb', 'OMIA', 'Ensembl VEP (GRCg7b)'],
     ))
 
 

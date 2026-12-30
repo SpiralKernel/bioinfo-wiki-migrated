@@ -1,10 +1,15 @@
-# 命令行高效文本流与区间运算：`grep/awk/jq`、`samtools/bcftools` 与 `bedtools`
-
-> **本篇定位**：生信日常处理的原始数据（`FASTQ / SAM / VCF / GTF / BED`）动辄数十 GB，盲目用 Python `pandas` 或 R `read.table` 全量读入内存不仅慢如蜗牛，更容易瞬间触发 OOM 杀死进程。本篇沉淀以 UNIX 管道流为核心的四大底层利器：安全稳健的 `grep / awk / jq` 文本抽取、`LC_ALL=C sort` 字符序陷阱、`samtools / bcftools` 流式零压缩管道，以及 `bedtools` 区间重叠阈值 `-f / -F / -r` 与 `-sorted` 内存革命。
->
-> **前置衔接**：关于 `0-based` 半开与 `1-based` 闭区间的坐标转化规则见[基因组坐标体系与注释解析](基因组坐标体系与注释解析.md)；`FLAG` 位运算与 `bgzip` 压缩机制见[高通量比对与变异格式全景](高通量比对与变异格式全景.md)。
-
 ---
+updated: "2026-12-30"
+aliases: ["命令行高效文本流与区间运算：grep/awk/jq、samtools/bcftools 与 bedtools"]
+---
+
+# 在命令行筛表格、排序和比较区间
+
+> 从注释表中取第九列，遇到一个含空格的基因名，后面的列就对不齐了。问题常出在程序把空格也当成了分隔符。处理大文件前，先拿几行带空格、空值和表头的记录试读，看看每一列被拆成了什么。
+
+一条命令的输出可以直接送给下一条命令，这种连接叫管道。过滤时要知道一行代表什么，比较区间时还要核对坐标规则和排序顺序。
+
+相关阅读　[基因组坐标与注释，为什么会差一个碱基？](基因组坐标体系与注释解析.md) · [读懂 SAM、BAM 和 VCF 的位置与标记](高通量比对与变异格式全景.md)
 
 ## 一、`awk / grep / jq` 实战安全守则：别让默认空白分割毁掉注释列
 
@@ -27,9 +32,9 @@
 
 ### 1. `sort` 排序的两大血泪坑
 
-- **Locale 区域设置陷阱（必须加 `LC_ALL=C`）**：在某些系统默认的 `en_US.UTF-8` 本地化规则下，文本排序会忽略标点符号或混排大小写，导致字典序结果既不同于二进制字节序、也不同于基因组浏览器期望序。跑 `sort` 务必显式声明 **`LC_ALL=C sort -k1,1 -k2,2n`**！
+- **排序规则会随语言环境改变。** 想复现按字节的字典序，可以显式写 `LC_ALL=C sort -k1,1 -k2,2n`。第一列按字符排，第二列按数字排。这样 `chr10` 会在 `chr2` 前面。
 - **文本字典序（`chr1, chr10, chr2`）vs 物理核型序（`chr1, chr2, ..., chr10`）**：
-  当使用 `bedtools intersect -sorted -g genome.txt` 流式运行加速时，**`a.bed`、`b.bed` 以及参考染色体大小表 `genome.txt` 的染色体先后顺序必须完全一致**！哪怕三者中有两个是按 `LC_ALL=C` 排（`chr10` 在 `chr2` 前）、另一个按自然版本/BAM 核型序 `sort -k1,1V` 排（`chr2` 在 `chr10` 前），`-sorted` 会立刻报错中断甚至静默错位漏掉交集！
+  使用 `bedtools intersect -sorted -g genome.txt` 时，两份区间文件里的染色体顺序要和 `genome.txt` 一致，同一条染色体内按起点递增。若参考表把 `chr2` 放在 `chr10` 前面，单纯按字典序排序就不符合这张表了。
 
 ### 2. `bedtools intersect` 的 `-f`、`-F` 与 `-r` 精确计算对比
 
@@ -45,7 +50,9 @@
 
 ### 3. 内存爆炸与流式革命（`O(|B|)` vs `O(1)`）
 
-常规不加 `-sorted` 运行 `bedtools intersect -a query.bed -b dbsnp_100M.bed` 时，程序会把整个 `b` 文件加载进红黑树常驻内存，百兆级 BED 就能轻易吃掉 **10–40 GB RAM**。一旦提前对齐排序序并开启 **`-sorted -g genome.sizes`**，`bedtools` 切换成双指针同步推进，**峰值内存骤降至常数级别 $O(1)$（通常不足几十 MB）**且速度提升数倍！
+`bedtools intersect -a query.bed -b dbsnp_100M.bed` 默认需要在内存里保存 B 文件的区间信息。B 很大时，可以把两份文件按一致的染色体顺序和起点排好，再用 `-sorted -g genome.sizes` 让程序沿坐标向前扫描。
+
+这种方法通常能节省内存。长区间大量重叠时，同时需要保留的区间仍可能很多，不能保证内存固定，也不宜承诺一定快几倍。可查 [bedtools intersect 的排序说明](https://bedtools.readthedocs.io/en/latest/content/tools/intersect.html)。
 
 ---
 

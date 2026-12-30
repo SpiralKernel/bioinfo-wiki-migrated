@@ -60,25 +60,19 @@
   <text id="t21" x="947" y="421.5652173913044" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">600</text>
   <line x1="962" y1="365.1304347826087" x2="1382" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
   <text id="t22" x="947" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">1200</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g39" />
-  <text id="t23" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g41" />
-  <text id="t24" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g43" />
-  <text id="t25" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g46" />
-  <text id="t26" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全断碳源与养分输入状态下检测</text>
-  <rect x="1045.6" y="466.0" width="68" height="4" rx="4" fill="#287F80" opacity="0.88" id="g48" />
-  <text id="t27" x="1079.6" y="458.0" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合格守恒模型: 0 (通过)</text>
-  <rect x="1213.6" y="388.6666666666667" width="68" height="77.33333333333331" rx="4" fill="#BE6F60" opacity="0.88" id="g50" />
-  <text id="t28" x="1247.6" y="380.6666666666667" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">含 EGC 漏水环: +1000 报废!</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g52" />
-  <text id="t29" x="862" y="604" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何早期大量发表过的 GEM 过不了 MEMOTE 的基本一致性检测？</text>
-  <text id="t30" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 过去把几百个跨库反应贴到一起时常默认全设成双向可逆 [-1000, +1000]，顺</text>
-  <text id="t31" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">便</text>
-  <text id="t32" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  凑成一条正反向转氨+脱氨同时绕圈把 NADH 变 ATP 的永动机，彻底毁掉定量真</text>
-  <text id="t33" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实性！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
-  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Lieven et al., Nat Biotechnol 2020 (MEMOTE: mass/charge balance, stoichiometric consistency &amp; EGC check).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t23" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">全断碳源与养分输入状态下检测</text>
+  <rect x="1045.6" y="466.0" width="68" height="4" rx="4" fill="#287F80" opacity="0.88" id="g42" />
+  <text id="t24" x="1079.6" y="458.0" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">合格守恒模型: 0 (通过)</text>
+  <rect x="1213.6" y="388.6666666666667" width="68" height="77.33333333333331" rx="4" fill="#BE6F60" opacity="0.88" id="g44" />
+  <text id="t25" x="1247.6" y="380.6666666666667" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">含 EGC 漏水环: +1000 报废!</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t26" x="862" y="604" fill="#596B79" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为何早期大量发表过的 GEM 过不了 MEMOTE 的基本一致性检测？</text>
+  <text id="t27" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 过去把几百个跨库反应贴到一起时常默认全设成双向可逆 [-1000, +1000]，顺</text>
+  <text id="t28" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">便</text>
+  <text id="t29" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  凑成一条正反向转氨+脱氨同时绕圈把 NADH 变 ATP 的永动机，彻底毁掉定量真</text>
+  <text id="t30" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">实性！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t31" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Lieven et al., Nat Biotechnol 2020 (MEMOTE: mass/charge balance, stoichiometric consistency &amp; EGC check).</text>
 </svg>

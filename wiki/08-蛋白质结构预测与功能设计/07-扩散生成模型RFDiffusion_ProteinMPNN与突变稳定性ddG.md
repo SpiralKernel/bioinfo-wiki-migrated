@@ -1,20 +1,26 @@
 ---
-title: "07. 扩散生成模型 RFdiffusion、ProteinMPNN 与突变稳定性 ΔΔG"
+title: "生成模型的预测一致性与稳定性证据"
 topic: "08-蛋白质结构预测与功能设计"
 order: 7
 depth: "SE(3) 骨架扩散、ProteinMPNN/LigandMPNN 温度权衡、scRMSD/pAE 漏斗与 ΔΔG 反对称性"
 prerequisites: ["02. AlphaFold 原理与置信度 pLDDT 和 PAE 解构", "06. 理性蛋白功能设计与突变效应评估闭环"]
-updated: "2026-12-21"
+updated: "2026-12-30"
+aliases: ["扩散生成模型 RFdiffusion、ProteinMPNN 与突变稳定性 ΔΔG"]
 ---
 
-# 07. 扩散生成模型 RFdiffusion、ProteinMPNN 与突变稳定性 ΔΔG
+# 生成模型的预测一致性与稳定性证据
 
-> **本篇定位**：[专题八第 06 篇](06-理性蛋白功能设计与突变效应评估闭环.md) 建立了蛋白改造与湿实验验证的全局闭环；本篇进一步把**生成式从头设计（De Novo Design）**与**点突变热力学稳定性定量（$\Delta\Delta G$）**拆解到数学与工程实现层级。真实项目中最常栽在三个细节：**误设 `RFdiffusion` 的 contig 链映射或漏锁功能基序、把 `ProteinMPNN` 采样温度 $T$ 调太高导致序列失去折叠自洽性、以及用缺乏反对称性约束的机器学习模型预测 $\Delta\Delta G$ 导致反向突变完全违背热力学第一定律！**
-> **读完你将能**：① 理解 `RFdiffusion` 在刚体群 $\mathrm{SE}(3)$ 上做骨架去噪扩散的几何直觉与三大任务模式；② 掌握 `ProteinMPNN / LigandMPNN` 的温度 $T$–恢复率–多样性权衡与计算过滤漏斗（`scRMSD < 2.0 Å`、`pLDDT > 80`、`pAE_interaction < 10`）；③ 运用正反突变反对称校验（$\Delta\Delta G_{A\to B} = -\Delta\Delta G_{B\to A}$）审计 `FoldX` 与 `ThermoMPNN` 预测可靠性。
+> 两个模型对同一对象给出了相近的预测，这能说明结果准确吗？如果两者使用了相似的训练材料，或依赖共同的假设，它们也可能以相似的方式出错。
 
----
+一致性看两个结果相差多远。准确性还需要可以独立核对的参照。下图用假设数字区分这两个概念。
+
+相关阅读　[蛋白质功能预测与突变效应的证据边界](06-理性蛋白功能设计与突变效应评估闭环.md)
 
 ## 1. $\mathrm{SE}(3)$ 等变骨架扩散模型：`RFdiffusion` 的几何直觉与三大模式
+
+![两个模型预测一致与独立证据之间的区别](assets/reading-08-agreement-evidence.svg)
+
+*这里的数字仅用来区分两个问题。预测之间的距离可以直接算，预测与实际观测之间的距离仍然未知。*
 
 传统分子坐标扩散在欧氏空间 $\mathbb{R}^{3N}$ 中逐原子加噪，极易破坏肽键键长与手性。**`RFdiffusion`**（Watson et al., 2023）沿用 `AlphaFold2` / `RoseTTAFold` 的**残基刚体帧（Residue Frame）**表示：把每个氨基酸主链的 `N–CA–C` 原子抽象为一个位于特种欧氏群 $T_i = (R_i, x_i) \in \mathrm{SE}(3)$ 的局部坐标系（$R_i \in \mathrm{SO}(3)$ 为三维旋转矩阵，$x_i \in \mathbb{R}^3$ 为 $\mathrm{C}_\alpha$ 平移坐标）。
 * **前向加噪**：在平移空间施加标准三维高斯扩散，在旋转流形 $\mathrm{SO}(3)$ 上施加布朗运动（IGSO(3) 分布），经 $T$ 步后骨架退化为均匀随机旋转的原子云；
@@ -32,6 +38,8 @@ updated: "2026-12-21"
 ---
 
 ## 2. 逆折叠 `ProteinMPNN / LigandMPNN` 与采样温度 $T$ 的权衡
+
+**相关很高也可能整体偏高。** 假设一组测量为 2、4、6，另一组为 7、9、11。两组的相关系数是 1，但每一对都相差 5。判断一致程度时，还应看差值的方向和大小。
 
 骨架确定后，需要通过**逆折叠（Inverse Folding）**为其填充氨基酸序列。**`ProteinMPNN`**（Dauparas et al., 2022）将骨架建模为 $k$ 近邻残基图（$k\text{-NN}$ 捕捉主链 `N/CA/C/O` 及虚拟 $\mathrm{C}_\beta$ 间距离），以随机解码顺序做自回归条件采样：
 $$

@@ -1,28 +1,26 @@
 ---
-title: "样本表审计与 R / Python 同流分析"
+title: "样本表核对与 R、Python 结果复核"
 topic: "00-公共基座"
 subtopic: "生信计算与工程规范"
 depth: "元数据契约与跨语言精确核对"
-updated: "2026-12-16"
+updated: "2026-12-30"
+aliases: ["样本表审计与 R / Python 同流分析"]
 ---
 
-# 样本表审计与 `R / Python` 同流分析
+# 样本表核对与 R、Python 结果复核
 
-> **本篇定位**：多少组学乌龙不是算错公式，而是上游 **`samplesheet` 多了个尾随空格、`0012` 被 Excel 吞成 `12`、计数矩阵列名没按表型表顺序重新索引、或者同一份样本拿 Python `np.std()` 与 R `sd()` 算出来不一样的数字**！本篇给出严谨的样本表审计契约与 `R / Python` 跨语言对照红线。
-> **读完你将能**：① 在读取任何组学矩阵前完成样本 ID 集合对齐、缺失语义区分（`NA` vs `0`）与 Excel 基因名变日期排查；② 避免 **`numpy.std(ddof=0)`（`1.1180`）vs R `sd()` / `pandas.std(ddof=1)`（`1.2910`）**、因子默认字母序基准、1 列索引降维等 5 大跨语言静默陷阱；③ 用同一个对齐核验脚本在 `R` 和 `Python` 中跑出完全一致的描述统计与均值差异验证。
+> 对同一列 1、2、3、4，R 的 sd 得到约 1.291，NumPy 的 std 默认得到约 1.118。两个程序算出的均值都对，标准差为什么不同？把公式写到最后一步，就能看见一个除以 3，另一个除以 4。
 
----
+跨语言核对时，先确认两张表选中了同一组样本，再看[标准差](../../关键词库/统计与实验设计/标准差与标准误.md)的分母和缺失值处理方式。如果一边把编号 001 读成了 1，从头对公式也找不到真正的差异。
 
-## 1. 样本元数据审计五条死规矩
+## 1. 检查样本表的五个问题
 
 在打开 `DESeq2`、`scanpy` 或 `BLUPF90` 前，先把样本清单（`metadata.tsv / samplesheet.csv`）通过五关审计（详参 [样本表审计与 R/Python 差异陷阱](../../关键词库/生信工程与数据库/样本表审计与R_Python差异陷阱.md)）：
-1. **显式锁定字符型 ID（禁止纯数字自动去前导零）**：诸如 `"0012"` 的样本编号在 `read_csv()` 或 Excel 中常被悄悄读成整数 `12`，导致和 FASTQ 文件名 `"0012_R1.fq.gz"` 对不上！读取时必须强制 **`dtype={"sample_id": str}`**（R 用 `colClasses` 或 `readr::cols(sample_id = col_character())`）。
-2. **拦截 Excel 自动日期化基因名与尾随不可见字符**：经典灾难如 **`MARCH1` / `SEPT2` / `DEC1`** 在 Excel 打开保存一次就会变成 `2026-03-01`（虽新版 HGNC 已改为 `MARCHF1`/`SEPTIN2`，老注释表仍遍地是坑！）；样本名里的首尾空格 `"S01 "`、大小写 `"ctrl"` vs `"Ctrl"` 与全角字符须在导入后立刻 `trimws()` / `.str.strip()` 并检验唯一性。
-3. **矩阵–元数据顺序严禁靠“肉眼觉得排好了”**：
-   * 常见灾难：计数矩阵第 1–3 列是 `S3, S1, S2`，元数据第 1–3 行却写了 `S1, S2, S3`，直接喂进把两者按位置硬拼的模型——**标签全错位、P 值依然能跑出来，神仙都难从报错里看出来！**
-   * **铁律**：`counts <- counts[, rownames(coldata), drop = FALSE]` 后再用 **`stopifnot(identical(colnames(counts), rownames(coldata)))`** 锁死！
-4. **`NA`（未测/未知）与 `0`（确实零表达或无拷贝）严格分离**：把 `0` 写成 `NA` 会白白丢样本，把未检测个体填成 `0`（例如单细胞某供体没捕获到某细胞类型）会直接把组均值腰斩制造假阳性！
-5. **保留不可变原始主表（Immutable Raw Manifest）**：任何剔除质控失败样本的操作，在主表加一列 `qc_pass` / `exclude_reason` 标注，不直接物理删改原始台账行。
+1. **编号是否原样保留？** `0012` 一旦当成整数读入，就变成了 `12`。导入时明确把编号读成文本，例如在 pandas 中写 `dtype={"sample_id": str}`，在 R 中指定字符列。
+2. **表格软件有没有改写内容？** 旧基因名如 `SEPT2` 可能被识别为日期。核对原始文本、前后空格和不可见字符，保留修改前后的对照。
+3. **矩阵列名能否和样本表一一对应？** 矩阵列为 `S3, S1, S2`，样本表行是 `S1, S2, S3`。先查重、核对集合，再按名字重排。R 中可以用 `counts <- counts[, rownames(coldata), drop = FALSE]`，随后检查 `identical(colnames(counts), rownames(coldata))`。
+4. **缺失和零分开了吗？** `NA` 表示未知或未测，观测到 0 条读段只表示这次没有计到。两者都不足以证明样本中绝对没有相应分子。
+5. **能否查回原始记录？** 原表只读。在工作副本里用 `qc_pass` 和 `exclude_reason` 记录哪些样本被排除以及理由。
 
 ---
 
@@ -32,11 +30,15 @@ updated: "2026-12-16"
 
 | 陷阱点 | `R` 默认行为 | `Python (NumPy / pandas / scipy)` 默认行为 | **精确后果举例与对齐写法** |
 |---|---|---|---|
-| **样本标准差自由度 `ddof`** | `sd(x)` / `var(x)` 默认 **`n - 1`（`ddof = 1`）** | **`numpy.std(x)` 默认 `n`（`ddof = 0`）**；而 `pandas` `.std()` 与 `scipy` 才各有不同（`pandas` 默认 `ddof = 1`，`scipy.stats.tstd` 默认 `1`）！ | 对 **`[1, 2, 3, 4]`**：R `sd` = **$\sqrt{5/3} \approx 1.2910$**（样本方差 `1.6667`，`ddof=1` 保方差无偏），NumPy 默认 `np.std` = **$\sqrt{5/4} \approx 1.1180$**（总体方差 `1.2500`）！用 NumPy 算样本 SD 必须明写 **`ddof=1`** |
+| **标准差用什么分母** | [R 的 sd](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/sd.html) 默认除以 `n − 1` 再开方 | [NumPy 的 std](https://numpy.org/doc/stable/reference/generated/numpy.std.html) 默认除以 `n`，pandas 的 Series.std 通常默认除以 `n − 1` | 对 1、2、3、4，分别得到 $\sqrt{5/3}\approx1.2910$（方差 1.6667）和 $\sqrt{5/4}\approx1.1180$（方差 1.2500）。核对 NumPy 的 `ddof` |
 | **坐标索引起点与切片** | **`1-based` 闭区间**（`x[1:3]` 取第 1、2、3 个元素） | **`0-based` 半开**（`x[0:3]` 取前 3 个，**不包含下标 3**） | 循环切基因组或重编号交界最易差 1 个位置 |
 | **分类变量参照基线** | `factor()` 按**字母表排序**定参考水平（如 `"Case"` 比 `"Control"` 字母靠前而反被当成对照！） | `statsmodels` / `patsy` `C(...)` 默认按排序或首次出现定基线 | 不显式指定 **`relevel(group, ref = "Control")`**（或 `C(group, Treatment("Control"))`），正负 `log2FC` **整组正反颠倒**！ |
 | **数据框/矩阵单列切片降维** | `mat[, idx]` 当 `length(idx)==1` 时会静默退化成无维度向量！ | `DataFrame[["col"]]` 保 2D，`df["col"]` 成 1D `Series`；NumPy 切一列成 1D | R 中取列/子集永远加 **`drop = FALSE`**，防单样品或单 SNP 脚本崩溃 |
 | **舍入四舍五入规则** | **`round(2.5) = 2`（IEC 60559 银行家四舍六入五成双）** | Python 内置 **`round(2.5) = 2`** 同属四舍六入五成双（而部分工具或手算常用五入） | 对比检验统计量看满高精度浮点而非过早取整 |
+
+![相同四个数用 3 或 4 作分母，得到两种标准差](../assets/reading-00-standard-deviation.svg)
+
+*均值和离均差平方和都一样。差别出在除以 4 还是 3。NumPy 的 std 指定 ddof=1 后，两边都得到约 1.2910。*
 
 ---
 

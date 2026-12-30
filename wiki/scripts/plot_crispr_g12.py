@@ -76,7 +76,7 @@ def coverage_gini_qc():
          ('全程 300–500× 代表度与 T0 Gini < 0.1–0.2 均匀基线', '8万文库每步至少维持 4千万细胞及 160-240 μg gDNA 投入扩增！'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, '泊松转导分布（MOI=0.3 vs MOI=1.0）：阳性感染细胞内的多发污染比例', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 25, 55], 2.5, 62, '慢病毒 MOI 设定比较', '阳性群双染及以上占比 %', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 25, 55], 2.5, 62, '慢病毒 MOI 设定比较', '阳性群双染及以上占比 %', xmin=0)
     for x0, val, fill, lbl in [(0.7, 14, TEAL, 'MOI=0.3: ~14% (总3.7%)'), (1.7, 41.8, CORAL, 'MOI=1.0: 41.8% 严重混乱!')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -85,14 +85,14 @@ def coverage_gini_qc():
 
     smart_card(s, 78, 572, 678, 224, SKY, '为什么不能在抽提 gDNA 做 PCR 时“省样品只取几微克”？',
                ('• 1 个人类二倍体细胞约含 6.6 pg DNA → 1,000,000 细胞约 6.6 μg gDNA；',
-                '• 覆盖 80,000 条文库 500× 需 4×10^7 细胞，即整整 **160–240 μg gDNA** 全投入建库！',
+                '• 覆盖 80,000 条文库 500× 需 4×10⁷ 细胞，即整整 160–240 μg gDNA 全投入建库！',
                 '• 只拿 5 μg 扩增相当于瞬间把覆盖率砍到 10×，随机零掉失与 PCR 假飙峰值直冲云霄！'), BLUE)
 
     smart_card(s, 842, 266, 678, 252, MINT, '质粒库与 T0 早期基线四大硬性均匀度 QC 线',
-               ('• 覆盖倍率（Representation）：最低 **≥ 300–500×** 每条 sgRNA 全程零妥协；',
-                '• 基尼系数（Gini Index）：**Gini < 0.1–0.2**（理想质粒 < 0.12，高则说明扩大失衡）；',
-                '• 丢包率（Zero-count sgRNAs）：**< 0.5%–1%**；',
-                '• 90th / 10th 百分位比值：**≤ 4–6 倍** 方能进入高置信筛选。'), TEAL)
+               ('• 覆盖倍率（Representation）：最低 ≥ 300–500× 每条 sgRNA 全程零妥协；',
+                '• 基尼系数（Gini Index）：Gini < 0.1–0.2（理想质粒 < 0.12，高则说明扩大失衡）；',
+                '• 丢包率（Zero-count sgRNAs）：< 0.5%–1%；',
+                '• 90th / 10th 百分位比值：≤ 4–6 倍 方能进入高置信筛选。'), TEAL)
 
     smart_card(s, 842, 538, 678, 258, PALE, '阳性选择 vs 阴性枯竭筛选对覆盖度容忍度差',
                ('• 极少数抗药生存的阳性富集筛选哪怕传代微紧也偶能抓出头部超级耐药基因；',
@@ -133,9 +133,9 @@ def azimuth_vs_cfd():
                 '• Doench CFD 经验矩阵精准拟合位置+碱基身份替换惩罚，剔除编基因外显子 CFD > 0.2。'), CORAL)
 
     smart_card(s, 842, 266, 678, 252, SKY, '阴性对照池的必要配置：NTC vs Intergenic Cutting Controls',
-               ('• 典型基因组文库须配置 500–1,000 条 **Non-targeting Controls (NTC)**（全库不匹配）；',
-                '• 但仅放 NTC 有缺陷！NTC 根本不造成任何 DNA 切断损伤；还必须掺入 **安全港或基因间区',
-                '  切割对照 (Intergenic Cutting Controls)**，用以刻画正常 2-copy DSB 修复自身的基线延迟！'), BLUE)
+               ('• 典型基因组文库须配置 500–1,000 条 Non-targeting Controls (NTC)（全库不匹配）；',
+                '• 但仅放 NTC 有缺陷！NTC 根本不造成任何 DNA 切断损伤；还必须掺入 安全港或基因间区',
+                '  切割对照 (Intergenic Cutting Controls)，用以刻画正常 2-copy DSB 修复自身的基线延迟！'), BLUE)
 
     smart_card(s, 842, 538, 678, 258, PALE, '新基因名别名与外显子注释同步清理',
                ('• 避免在多个常用人源文库里混用已过时 HUGO 符号导致基因合并漏位；建议按 Ensembl ID 归核！'), MUTED)
@@ -159,17 +159,17 @@ def mageck_rra():
 
     smart_card(s, 78, 266, 678, 252, SKY, 'MAGeCK 标准流水线三大核心算法步骤（Genome Biol 2014）',
                ('1. 中位数比例缩放（Median Ratio Normalization，与 DESeq 同源，抗少数超高富集峰扭曲）；',
-                '2. 负二项均值–方差平滑回归：全库共借信息 $\\log(\\sigma^2)$ vs $\\log(\\mu)$ 估算各向导离散度与 $p$ 值；',
-                '3. $\\alpha$-RRA（Modified Robust Rank Aggregation）：对全库各向导按 $p$ 值排名并设阈值 $\\alpha$（仅',
-                '   保留显著 $p \\le 0.25$ 截断内向导计算位置富集分 $\\rho$）置换定基因级 FDR。'), BLUE)
+                '2. 负二项均值–方差平滑回归：全库共借信息 log(σ²) vs log(μ) 估算各向导离散度与 p 值；',
+                '3. α-RRA（Modified Robust Rank Aggregation）：对全库各向导按 p 值排名并设阈值 α（仅',
+                '   保留显著 p ≤ 0.25 截断内向导计算位置富集分 ρ）置换定基因级 FDR。'), BLUE)
 
     smart_card(s, 78, 538, 678, 258, ROSE, 'α-RRA 是如何封杀“单条超级离群假阳性 sgRNA”的？',
-               ('• 设想某废基因 `Gene_Fake` 的 4 条 sgRNA 分别排在第 `1`、`35,000`、`42,000`、`60,000` 名；',
+               ('• 设想某废基因 Gene_Fake 的 4 条 sgRNA 分别排在第 1、35,000、42,000、60,000 名；',
                 '• 若只凭均值 log2FC 会被第 1 名脱靶爆款拖入前排；而 α-RRA 计算全部合格位点聚集概率',
-                '  时发现只有孤孤单单 1 条过了截断线，剩余 3 条沉底，其置换汇总 `FDR` 立刻跌出显著区！'), CORAL)
+                '  时发现只有孤孤单单 1 条过了截断线，剩余 3 条沉底，其置换汇总 FDR 立刻跌出显著区！'), CORAL)
 
     smart_card(s, 842, 266, 678, 286, MINT, '两类真伪靶点的 4 条独立 sgRNA 排名分布对比（总库 80,000 条）', (), TEAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 45, 95], 2.5, 108, '基因内部多向导一致性测试', '进前 10% 显著窗 sgRNA 比例 %', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 45, 95], 2.5, 108, '基因内部多向导一致性测试', '进前 10% 显著窗 sgRNA 比例 %', xmin=0)
     for x0, val, fill, lbl in [(0.7, 75, TEAL, '真靶点 Gene_True (3/4 一致!)'), (1.7, 25, CORAL, '脱靶伪阳 Gene_Fake (仅1/4孤线)')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -177,7 +177,7 @@ def mageck_rra():
         center(s, xp(x0), by - 8, lbl, 10, fill, 700)
 
     smart_card(s, 842, 572, 678, 224, SAND, '实操调参经验提醒',
-               ('• 当阳性筛选存活极严苛导致全库大半向导消失（Zero-inflated）时，使用 `--norm-method control`',
+               ('• 当阳性筛选存活极严苛导致全库大半向导消失（Zero-inflated）时，使用 --norm-method control',
                 '  强制专拿内置 1,000 条 NTC 阴性对照计算缩放因子，精准锁定稳健零尺度！'), GOLD_INK)
 
     s.foot('Li et al., Genome Biology 2014 (MAGeCK median normalization, NB mean-variance smoothing & alpha-RRA).')
@@ -198,13 +198,13 @@ def mageck_mle_vs_bagel2():
 
     smart_card(s, 78, 266, 678, 252, SKY, 'MAGeCK MLE（Li et al., 2015）多变量设计矩阵优势',
                ('• 写入截距基线（T0）+ 遗传背景（WT vs Mut）+ 处理交互（DMSO vs Drug）设计矩阵；',
-                '• 负二项 GLM 同时估计每基因在对应条件下净选择效应 **Beta (β)**（类比线性模型斜率）；',
-                '• **EM 算法隐变量**：同步拟合每条 sgRNA 自身概率效率 $p_i$，自动剥除失效哑弹向导污染！'), BLUE)
+                '• 负二项 GLM 同时估计每基因在对应条件下净选择效应 Beta (β)（类比线性模型斜率）；',
+                '• EM 算法隐变量：同步拟合每条 sgRNA 自身概率效率 p_i，自动剥除失效哑弹向导污染！'), BLUE)
 
     smart_card(s, 78, 538, 678, 258, MINT, 'BAGEL2（Kim & Hart, Genome Med 2021）有监督核心逻辑',
-               ('• 在极大规模先验数据积累的基础上定义真必备 **`CEG2` (684)** 与非必备 **`NEG1` (927)**；',
+               ('• 在极大规模先验数据积累的基础上定义真必备 CEG2 (684) 与非必备 NEG1 (927)；',
                 '• 对待测全样本计算每条 sgRNA 的折叠变化落入 CEG2 vs NEG1 密度分布的概率比，',
-                '  集成 **10-fold 交叉验证 + 多重靶点脱靶罚分** 输出直观可比 **`Bayes Factor (BF)`**。'), TEAL)
+                '  集成 10-fold 交叉验证 + 多重靶点脱靶罚分 输出直观可比 Bayes Factor (BF)。'), TEAL)
 
     smart_card(s, 842, 266, 678, 286, SAND, '三款主流计分引擎场景决策矩阵对比', (), GOLD_INK)
     for y0, fill, col, title, desc in [
@@ -217,7 +217,7 @@ def mageck_mle_vs_bagel2():
         s.text(888, y0 + 44, desc, 11, INK)
 
     smart_card(s, 842, 572, 678, 224, ROSE, '使用 MLE 绝不可踩的低基线噪声陷阱',
-               ('• 起始 T0 质粒/早期池内原本读数极低（如 `< 30 reads`）的 sgRNA，哪怕稍微丢失 5 条',
+               ('• 起始 T0 质粒/早期池内原本读数极低（如 < 30 reads）的 sgRNA，哪怕稍微丢失 5 条',
                 '  就足以把 GLM MLE 迭代梯度扯飞给出虚假巨额负 Beta；跑前必删极低计数线！'), CORAL)
 
     s.foot('Li et al., Genome Biol 2015 (MAGeCK MLE Beta); Kim & Hart, Genome Med 2021 (BAGEL2 Bayes Factor).')
@@ -251,7 +251,7 @@ def core_vs_nonessential_qc():
                 '  都拿不到（以为“这个细胞什么都不敏感”）；查一眼 CEG2/NEG1 ROC-AUC 立判技术死刑！'), BLUE)
 
     smart_card(s, 842, 266, 678, 286, SAND, '不同实验质控水平的 ROC-AUC 判定警戒线对比', (), GOLD_INK)
-    xp2, yp2 = axes(s, 962, 350, 420, 116, [0, 1, 2], [0.5, 0.80, 1.12], 2.5, 1.20, '筛选质控评估分类结果', 'CEG2/NEG1 ROC-AUC', xmin=0, ymin=0.5)
+    xp2, yp2 = axes(s, 962, 350, 420, 116, [], [0.5, 0.80, 1.12], 2.5, 1.20, '筛选质控评估分类结果', 'CEG2/NEG1 ROC-AUC', xmin=0, ymin=0.5)
     for x0, val, fill, lbl in [(0.7, 0.94, TEAL, '优秀合格: AUC ≥ 0.90–0.95'), (1.7, 0.68, CORAL, '严重失败: AUC < 0.75 禁发!')]:
         bx = xp2(x0) - 34
         by = yp2(val)

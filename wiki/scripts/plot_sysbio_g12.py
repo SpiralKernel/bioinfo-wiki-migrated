@@ -132,7 +132,7 @@ def memote_qc():
                ('• 检验 BiGG/KEGG/ChEBI/InChIKey 覆盖度与 CI/CD（GitHub Actions）自动评分报告。',), BLUE)
 
     smart_card(s, 842, 266, 678, 286, MINT, '断碳源测试：真模型（零产 ATP）vs 含 EGC 漏水坏模型', (), TEAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 600, 1200], 2.5, 1380, '全断碳源与养分输入状态下检测', 'ATP 空转生成速率', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 600, 1200], 2.5, 1380, '全断碳源与养分输入状态下检测', 'ATP 空转生成速率', xmin=0)
     for x0, val, fill, lbl in [(0.7, 0, TEAL, '合格守恒模型: 0 (通过)'), (1.7, 920, CORAL, '含 EGC 漏水环: +1000 报废!')]:
         bx = xp(x0) - 34
         by = yp(val)

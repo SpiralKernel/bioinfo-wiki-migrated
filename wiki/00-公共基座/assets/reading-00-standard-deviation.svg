@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;x&quot;:[1,2,3,4],&quot;sum_squared&quot;:5.0,&quot;population_sd&quot;:1.118033988749895,&quot;sample_sd&quot;:1.2909944487358056}">
+  <title id="title">同一列数，为什么标准差不同？</title>
+  <desc id="desc">1、2、3、4 的离均差平方和为 5。除以 4 再开方得 1.1180，除以 3 再开方得 1.2910。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一列数，为什么标准差不同？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <line id="g7" x1="138" y1="224" x2="944" y2="224" stroke="#CBD4DD" stroke-width="3" />
+  <circle id="g8" cx="180" cy="224" r="12" fill="#3F607E" />
+  <text id="g9" x="180" y="197" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="30" font-weight="700">1</text>
+  <circle id="g10" cx="420" cy="224" r="12" fill="#3F607E" />
+  <text id="g11" x="420" y="197" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="30" font-weight="700">2</text>
+  <circle id="g12" cx="660" cy="224" r="12" fill="#3F607E" />
+  <text id="g13" x="660" y="197" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="30" font-weight="700">3</text>
+  <circle id="g14" cx="900" cy="224" r="12" fill="#3F607E" />
+  <text id="g15" x="900" y="197" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="30" font-weight="700">4</text>
+  <line id="g16" x1="540" y1="201" x2="540" y2="251" stroke="#9C3844" stroke-width="4" />
+  <text id="g17" x="540" y="175" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">均值 2.5</text>
+  <text id="g18" x="540" y="298" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">离均差平方和   2.25 + 0.25 + 0.25 + 2.25 = 5</text>
+  <text id="g19" x="275" y="380" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">NumPy 默认</text>
+  <text id="g20" x="275" y="449" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="36" font-weight="700">√(5 / 4)  ≈  1.1180</text>
+  <text id="g21" x="805" y="380" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">R 的 sd 默认</text>
+  <text id="g22" x="805" y="449" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="36" font-weight="700">√(5 / 3)  ≈  1.2910</text>
+  <line id="g23" x1="540" y1="346" x2="540" y2="470" stroke="#CBD4DD" stroke-width="2" />
+  <line id="g24" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g25" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">比较前先核对分母。NumPy 的 std 设 ddof=1，就和 R 的 sd 一样除以 n − 1。</text>
+</svg>

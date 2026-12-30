@@ -116,7 +116,7 @@ def screpertoire_trajectory():
          ('STARTRAC 跨组织迁移与状态转换指数评估', '用外周血、癌旁与肿瘤配对 scVDJ 直接证明扩增克隆外周溯源'))
 
     smart_card(s, 78, 266, 678, 286, SKY, '单细胞克隆扩增与 T 细胞耗竭态关联（Hyperexpanded 克隆归宿）', (), BLUE)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2, 3], [0, 50, 100], 3.3, 112, '克隆扩增尺寸分级 (Clone Size)', '肿瘤内耗竭细胞占比 %', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 50, 100], 3.3, 112, '克隆扩增尺寸分级 (Clone Size)', '肿瘤内耗竭细胞占比 %', xmin=0)
     for x0, val, fill, lbl in [(0.55, 12, TEAL, 'Single (1)'), (1.30, 28, BLUE, 'Medium (5–20)'), (2.05, 58, GOLD_INK, 'Large (20–100)'), (2.80, 76, CORAL, 'Hyper (>100!)')]:
         bx = xp(x0) - 24
         by = yp(val)
@@ -200,7 +200,7 @@ def percentile_rank_bias():
          ('EL Percentile Rank 百分比秩：按自身背景池公平拉齐', 'Strong Binder ≤ 0.5%，Weak Binder ≤ 2.0% 跨全人 HLA 可比！'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, '同一水平真实呈递能力在不同 HLA 等位上测出的原始 IC50 悬殊对比', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 500, 1000], 2.5, 1150, 'HLA 等位背景差异示例', '原始 IC50 (nM)', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 500, 1000], 2.5, 1150, 'HLA 等位背景差异示例', '原始 IC50 (nM)', xmin=0)
     s.line(xp(0), yp(500), xp(2.5), yp(500), GOLD_INK, 2, dash='5 4')
     for x0, val, fill, lbl in [(0.7, 180, BLUE, 'HLA-A*02:01 真弱也180nM'), (1.7, 820, CORAL, '挑剔HLA真强也820nM(漏!)')]:
         bx = xp(x0) - 34

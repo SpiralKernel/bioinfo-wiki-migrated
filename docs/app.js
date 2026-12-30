@@ -80,6 +80,8 @@ function cards(){
     <div class="arrow">${ic('arrow-up-right')}</div></a>`).join('')
 }
 function home(){
+  const start=items.find(i=>i.start);
+  const intro=start?'<a class="intro-link" href="'+readUrl(start)+'" title="'+safe(start.title)+'">'+ic('book-open')+'入门导读</a>':'';
   main.innerHTML=`<div class="frame home">
     <section class="hero"><canvas data-coast aria-hidden="true"></canvas>
     <div class="hero-text"><div class="eyebrow">BIOINFORMATICS</div>
@@ -87,7 +89,7 @@ function home(){
     <div class="stats"><a href="#topics">${topics.length} 个专题</a><i></i>${items.length-terms.length} 篇文章<i></i><a href="#terms">${terms.length} 个词条</a><i></i><a href="#images">${images.length} 张插图</a></div>
     <button class="search-trigger" data-act="search">${ic('search')}<span>搜索文章、关键词或插图</span><kbd>${/Mac/.test(navigator.platform)?'⌘':'Ctrl'} K</kbd></button>
     </div></section>
-    <section id="topics"><div class="sectionbar"><h2>专题目录</h2>
+    <section id="topics"><div class="sectionbar"><div class="topic-heading"><h2>专题目录</h2>${intro}</div>
     <div class="switch" role="group" aria-label="专题视图">${button('grid','grid-2x2','网格视图')}${button('list','list','列表视图')}</div></div>
     <div class="cards">${cards()}</div></section></div>`;
   view(memory.view,false);Prints.draw(main)
@@ -184,13 +186,15 @@ function showFigure(idx,arr){
  stage.onpointerdown=e=>{if(zoom>1&&e.pointerType==='mouse'){start=[e.clientX,e.clientY,stage.scrollLeft,stage.scrollTop];stage.setPointerCapture(e.pointerId)}};
  stage.onpointermove=e=>{if(start){stage.scrollLeft=start[2]+start[0]-e.clientX;stage.scrollTop=start[3]+start[1]-e.clientY}};
  stage.onpointercancel=stage.onpointerup=()=>{start=null};
- img.ondblclick=()=>scale(zoom===1?2:1)
+ img.ondblclick=e=>scale(zoom===1?2:1,e)
 }
-function scale(n){
+function scale(n,event){
  const stage=$('.stage'),img=$('img',stage);
+ const r=stage.getBoundingClientRect(),x=event?event.clientX-r.left:stage.clientWidth/2,y=event?event.clientY-r.top:stage.clientHeight/2;
+ const fx=(stage.scrollLeft+x)/stage.scrollWidth,fy=(stage.scrollTop+y)/stage.scrollHeight;
  zoom=Math.max(1,Math.min(5,n));
  img.style.width=img.style.height=zoom*100+'%';img.style.cursor=zoom===1?'zoom-in':'grab';
- stage.scrollLeft=(stage.scrollWidth-stage.clientWidth)/2;stage.scrollTop=(stage.scrollHeight-stage.clientHeight)/2
+ stage.scrollLeft=stage.scrollWidth*fx-x;stage.scrollTop=stage.scrollHeight*fy-y
 }
 function turn(n){showFigure(slides[(slides.indexOf(activeSlide)+n+slides.length)%slides.length],slides)}
 function search(){
@@ -264,6 +268,42 @@ function jump(){
  const el=section&&document.getElementById(section);
  if(el)el.scrollIntoView();else scrollTo(0,0)
 }
+// Obsidian callouts remain ordinary quotes when read as plain Markdown.
+function readingNotes(prose){
+ const names={question:'想一想',example:'看例子',tip:'提示',caution:'注意',warning:'注意',note:'说明',important:'要点',info:'补充',abstract:'导读'};
+ for(const quote of $$('blockquote',prose)){
+   const first=quote.firstElementChild,node=first?.firstChild;
+   if(first?.tagName!=='P'||node?.nodeType!==Node.TEXT_NODE)continue;
+   const m=node.data.match(/^\[!(\w+)\]([-+]?)[ \t]*([^\n]*)\n?/);
+   const kind=m?.[1]?.toLowerCase();
+   if(!m||!Object.hasOwn(names,kind))continue;
+   node.deleteData(0,m[0].length);
+   if(!first.textContent.trim()&&!first.querySelector('img'))first.remove();
+   const heading=m[3].trim()||names[kind];
+   if(m[2]){
+     const panel=document.createElement('details'),summary=document.createElement('summary');
+     panel.open=m[2]==='+';panel.className='study-note';summary.textContent=heading;
+     quote.before(panel);panel.append(summary,...quote.childNodes);quote.remove();
+   }else{
+     const tag=document.createElement('b');tag.textContent=heading;tag.className='note-tag';
+     quote.dataset.note=kind;quote.prepend(tag)
+   }
+ }
+ for(const code of $$('.codebox',prose)){
+   const rows=$('code',code).textContent.trimEnd().split('\n').length;
+   if(rows<18||code.closest('details'))continue;
+   const panel=document.createElement('details'),summary=document.createElement('summary');
+   panel.className='long-code';
+   const name=$('div',code).firstChild?.textContent.trim()||'';
+   summary.textContent='查看'+(name?' '+({r:'R',python:'Python',bash:'Bash'}[name]||name)+' ':'')+'代码 · '+rows+' 行';
+   code.before(panel);panel.append(summary,code)
+ }
+ for(const table of $$('.tablewrap',prose)){
+   table.setAttribute('tabindex','0');
+   table.setAttribute('role','region');
+   table.setAttribute('aria-label','表格，超出宽度时可横向滚动');
+ }
+}
 async function reader(i,run){
  const isTerm=i.group==='terms',pos=memory.position[i.id]||0;
  const [page]=await Promise.all([getPage(i.id),loadScript('katex.min.js')]);if(run!==serial)return;
@@ -291,7 +331,8 @@ async function reader(i,run){
  Prints.draw(main);
  const prose=$('.prose');
  prose.style.fontSize=memory.sizes+'px';
- const lead=$('.prose > blockquote:first-child');
+ readingNotes(prose);
+ const lead=$('.prose > blockquote:first-child:not([data-note])');
  if(lead&&!isTerm&&lead.textContent.length>145){
    const details=document.createElement('details');details.innerHTML='<summary>章节导读</summary>';
    lead.before(details);details.append(lead)
@@ -299,7 +340,13 @@ async function reader(i,run){
  $$('.formula',prose).forEach(el=>katex.render(el.textContent,el,{displayMode:el.classList.contains('display'),strict:false,throwOnError:false}));
  $$('.prose img[data-zoom]').forEach(img=>{
    const b=document.createElement('button');b.className='plate';b.dataset.act='figure';b.dataset.fig=figIndex.get(img.getAttribute('src'));
-   b.setAttribute('aria-label','放大 '+img.alt);img.before(b);b.append(img)
+   b.setAttribute('aria-label','放大 '+img.alt);img.before(b);b.append(img);
+   const wrap=b.parentElement,cap=wrap?.nextElementSibling;
+   if(wrap?.tagName==='P'&&cap?.matches('p')&&cap.childNodes.length===1&&cap.firstElementChild?.tagName==='EM'){
+     const fig=document.createElement('figure'),desc=document.createElement('figcaption');
+     desc.append(...cap.firstElementChild.childNodes);wrap.before(fig);fig.append(b,desc);
+     cap.remove();if(!wrap.textContent.trim()&&!wrap.children.length)wrap.remove()
+   }
  });
  const diagrams=$$('.diagram',prose);
  if(diagrams.length){
@@ -355,7 +402,7 @@ const actions={
 // Use a clipped layer so touch feedback never alters the button label or icon.
 document.addEventListener('pointerdown',e=>{
  if(e.button!==0 || !e.isPrimary || !canMove())return;
- const host=e.target.closest('.back,.switch button,.search-trigger,.topic-card,.save,.readtools button,.suggest button');
+ const host=e.target.closest('.back,.intro-link,.switch button,.search-trigger,.topic-card,.save,.readtools button,.suggest button');
  if(!host)return;
  const box=host.getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top;
  const r=Math.hypot(Math.max(x,box.width-x),Math.max(y,box.height-y));

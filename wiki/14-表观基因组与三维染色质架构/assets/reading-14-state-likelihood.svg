@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;p&quot;:[[0.95,0.9,0.02,0.05],[0.85,0.02,0.8,0.03]],&quot;observed&quot;:[1,0,1,0],&quot;likelihood&quot;:[0.0018049999999999995,0.646408]}">
+  <title id="title">同一组信号，在哪种状态下更常见？</title>
+  <desc id="desc">观测为 1、0、1、0。对状态 A 和 B 分别计算四个因子的乘积。B 的发射概率更高。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一组信号，在哪种状态下更常见？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="56" y="178" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">观测</text>
+  <text id="g8" x="236" y="160" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">H3K4me3</text>
+  <rect id="g9" x="182" y="177" width="108" height="55" rx="12" fill="#E4EDF4" />
+  <text id="g10" x="236" y="213.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">1</text>
+  <text id="g11" x="395" y="160" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">H3K27ac</text>
+  <rect id="g12" x="341" y="177" width="108" height="55" rx="12" fill="#F1ECE4" />
+  <text id="g13" x="395" y="213.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">0</text>
+  <text id="g14" x="554" y="160" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">H3K27me3</text>
+  <rect id="g15" x="500" y="177" width="108" height="55" rx="12" fill="#E4EDF4" />
+  <text id="g16" x="554" y="213.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">1</text>
+  <text id="g17" x="713" y="160" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">H3K36me3</text>
+  <rect id="g18" x="659" y="177" width="108" height="55" rx="12" fill="#F1ECE4" />
+  <text id="g19" x="713" y="213.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">0</text>
+  <text id="g20" x="932" y="192" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="25" font-weight="700">乘积</text>
+  <text id="g21" x="53" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">状态 A</text>
+  <text id="g22" x="236" y="320" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">0.95</text>
+  <text id="g23" x="316" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">×</text>
+  <text id="g24" x="395" y="320" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">0.10</text>
+  <text id="g25" x="475" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">×</text>
+  <text id="g26" x="554" y="320" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">0.02</text>
+  <text id="g27" x="634" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">×</text>
+  <text id="g28" x="713" y="320" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">0.95</text>
+  <text id="g29" x="808" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">=</text>
+  <text id="g30" x="932" y="320" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">0.001805</text>
+  <text id="g31" x="53" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">状态 B</text>
+  <text id="g32" x="236" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">0.85</text>
+  <text id="g33" x="316" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">×</text>
+  <text id="g34" x="395" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">0.98</text>
+  <text id="g35" x="475" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">×</text>
+  <text id="g36" x="554" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">0.80</text>
+  <text id="g37" x="634" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">×</text>
+  <text id="g38" x="713" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">0.97</text>
+  <text id="g39" x="808" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">=</text>
+  <text id="g40" x="932" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">0.646408</text>
+  <text id="g41" x="540" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="25" font-weight="400">观测为 1 时取 p，观测为 0 时取 1 − p。</text>
+  <line id="g42" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g43" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">每行算的是给定状态下看到这组信号的概率。判断状态还要考虑相邻窗口。</text>
+</svg>

@@ -1,24 +1,24 @@
 ---
-title: "05. 基因调控网络推断 GRN 与单细胞 SCENIC 闭环"
+title: "如何读懂基因调控网络与 SCENIC 评分"
 topic: "07-转录调控网络剪接与因果推断"
 order: 5
 depth: "GENIE3/GRNBoost2、cisTarget 剪枝、SCENIC+ 与 AUPRC 评估"
 prerequisites: ["单细胞转录组（scRNA-seq）：质控、标准化与图聚类边界", "顺式调控模体 PWM 富集与染色质足迹分析"]
-updated: "2026-12-17"
+updated: "2026-12-30"
+aliases: ["基因调控网络推断 GRN 与单细胞 SCENIC 闭环"]
 ---
 
-# 05. 基因调控网络推断 `GRN` 与单细胞 `SCENIC` 闭环
+# 如何读懂基因调控网络与 SCENIC 评分
 
-> **本篇定位**：第 01 篇讲的 `WGCNA` 只敢说“这群基因总是抱团起落”，既分不清谁指使谁，也看不见启动子上到底有没有绑定结合位点；而在单细胞时代，研究者迫切想画出一张有向**基因调控网络（Gene Regulatory Network, `GRN`）**：究竟是哪一个核心转录因子（Master Regulator TF）在直接驱动这群效应基因，以及它在哪个细胞亚群里被真正激活？本篇打通从树模型非线性共表达回归（`GENIE3 / GRNBoost2`）、**顺式模体修剪（`cisTarget`）**与 **`AUCell` 单细胞活性打分**（`pySCENIC`），到 **`scRNA + scATAC` 增强子驱动三元组 `SCENIC+`** 及调控网络稀疏评测标准（`AUPRC` vs `AUROC`）的完整方法论。
-> **读完你将能**：① 看懂 **`pySCENIC`** 三步法如何用 `cisTarget` 基于 `NES > 3.0` 与前沿富集（Leading-edge）提取直属顺式候选靶标，从而构建有基序支撑的 **Regulon**；② 分辨离散 **`AUCell` 恢复曲线** 的教学含端点求和（**`11/15 = 0.7333` / `11/12 = 0.9167`**）与 **`pySCENIC 0.12.1 + ctxcore 0.2.0`**（`8/15 = 0.5333`）及 **R `AUCell`**（`8/9 = 0.8889`）真实代码口径差异，看懂为何排序能缓解（而非在有零值并列时完全免疫）测序深度差异；③ 理解 **`SCENIC+`（eRegulon）** 如何联合多组学增强子推断与独立 `CellOracle` 模拟，并分清稀疏 GRN 评测中 **`AUROC`、`AUPRC`、`Precision@k` 与 `Early Precision Ratio (EPR)`** 的核心差异。
+> 两个基因在一群细胞里总是同步升降，既可能是其中一个影响另一个，也可能是两者都随细胞状态改变。一张画有箭头的网络图，需要哪些证据才能支持箭头所表示的关系？
 
----
+先分清图上三样东西。节点代表基因，连线代表模型推测的关系，一组候选靶基因和相应的转录因子构成[调控子](../关键词库/调控与因果/SCENIC调控子Regulon与AUCell活性.md)。分数高低还要结合算法的定义来读。
 
 ## 1. 从共表达到有向调控网络：`GENIE3 / GRNBoost2` + `cisTarget` 剪枝
 
-单靠转录组做调控推断面临一个根本困境：如果 `TF-A` 激活中间因子 `TF-B`，`TF-B` 再激活 `Gene-C`，那么 `TF-A` 和 `Gene-C` 的表达相关性一样极高，纯表达回归算法根本无法区分**直接调控（Direct target）**和**间接级联/共下游副效应（Indirect target）**！
+假设转录因子 A 影响 B，B 又影响基因 C。即便 A 从不直接结合 C 的调控区域，A 和 C 的表达仍可能高度相关。另一个解释是 A 和 C 都响应同一个上游信号。这两种结构可能产生类似的相关图。
 
-**`SCENIC`（Single-Cell rEgulatory Network Inference and Clustering, Aibar et al., 2017）** 用优雅的三阶段“先撒网、再剪枝、后打分”破解了这一难题（详参 [基因调控网络 GRNBoost2 与 GENIE3](../关键词库/调控与因果/基因调控网络GRNBoost2与GENIE3.md) 与 [SCENIC 调控子 Regulon 与 AUCell 活性](../关键词库/调控与因果/SCENIC调控子Regulon与AUCell活性.md)）：
+[SCENIC 原论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5937676/)把[共表达关系](../关键词库/调控与因果/基因调控网络GRNBoost2与GENIE3.md)、序列模体信息和[调控子评分](../关键词库/调控与因果/SCENIC调控子Regulon与AUCell活性.md)结合起来，缩小候选关系的范围。下面三步产生的是有不同证据支持的预测，箭头本身不能证明直接结合或因果方向。
 
 1. **阶段一（`GRNBoost2 / GENIE3` 回归共表达模块初筛）**：
    * 把每个靶基因表达量 $y_g$ 看作目标，用随机森林（`GENIE3`）或梯度提升决策树（`GRNBoost2`——基于 Dask 并行提速数十倍、专治几万细胞单细胞大矩阵！）预测哪些转录因子（候选 TF 集合）的组合最能非线性解释 $y_g$；

@@ -66,24 +66,18 @@
   <text id="t25" x="947" y="434.17391304347825" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
   <line x1="962" y1="365.1304347826087" x2="1382" y2="365.1304347826087" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
   <text id="t26" x="947" y="371.1304347826087" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">80</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g45" />
-  <text id="t27" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g47" />
-  <text id="t28" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g49" />
-  <text id="t29" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g51" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g52" />
-  <text id="t30" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">肺癌 HLA 拷贝状态</text>
-  <rect x="1045.6" y="415.5652173913044" width="68" height="50.43478260869563" rx="4" fill="#BE6F60" opacity="0.88" id="g54" />
-  <text id="t31" x="1079.6" y="407.5652173913044" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">HLA LOH 缺失逃逸: ~40%</text>
-  <rect x="1213.6" y="390.3478260869565" width="68" height="75.6521739130435" rx="4" fill="#287F80" opacity="0.88" id="g56" />
-  <text id="t32" x="1247.6" y="382.3478260869565" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">完整保留双亲等位: ~60%</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g58" />
-  <text id="t33" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操联动建议：免疫治疗反应耐药核心生物标志物之一</text>
-  <text id="t34" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 临床计算“有效可递呈 TMB / 有效克隆新抗原数”时，务必剔除因对应等位已</text>
-  <text id="t35" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">被</text>
-  <text id="t36" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  LOHHLA 判失（以及 B2M 失活突变）而丧失物理呈递通道的全部候选表位！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
-  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">McGranahan et al., Cell 2017 (LOHHLA: allele-specific HLA Class I LOH in ~40% NSCLCs).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t27" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">肺癌 HLA 拷贝状态</text>
+  <rect x="1045.6" y="415.5652173913044" width="68" height="50.43478260869563" rx="4" fill="#BE6F60" opacity="0.88" id="g48" />
+  <text id="t28" x="1079.6" y="407.5652173913044" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">HLA LOH 缺失逃逸: ~40%</text>
+  <rect x="1213.6" y="390.3478260869565" width="68" height="75.6521739130435" rx="4" fill="#287F80" opacity="0.88" id="g50" />
+  <text id="t29" x="1247.6" y="382.3478260869565" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">完整保留双亲等位: ~60%</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g52" />
+  <text id="t30" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操联动建议：免疫治疗反应耐药核心生物标志物之一</text>
+  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 临床计算“有效可递呈 TMB / 有效克隆新抗原数”时，务必剔除因对应等位已</text>
+  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">被</text>
+  <text id="t33" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  LOHHLA 判失（以及 B2M 失活突变）而丧失物理呈递通道的全部候选表位！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">McGranahan et al., Cell 2017 (LOHHLA: allele-specific HLA Class I LOH in ~40% NSCLCs).</text>
 </svg>

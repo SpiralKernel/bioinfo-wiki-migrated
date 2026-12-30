@@ -50,14 +50,14 @@
   <rect x="446" y="344" width="274" height="66" rx="7" fill="#F6F0E3" stroke="#795B25" stroke-width="2" id="g26" />
   <text id="t14" x="583.0" y="372" fill="#795B25" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">In-cis Target Sensor (40–60 bp)</text>
   <text id="t15" x="583.0" y="394" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">直接双端测序算出实测 %Editing 与旁观谱!</text>
-  <text id="t16" x="106" y="456" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 测序统计得：如 向导#142 实测在哨兵处达到 `68% 精确点突变` + `12% 旁观`；而向导#143 仅 `0.8%` 哑弹！</text>
-  <text id="t17" x="106" y="496" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 凡哨兵编辑效率未越过基线门槛（如 `&lt; 5%–10%`）者果断移出阴性列表标为 Undetermined！</text>
+  <text id="t16" x="106" y="456" fill="#25384B" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 测序统计得：如 向导#142 实测在哨兵处达到 68% 精确点突变 + 12% 旁观；而向导#143 仅 0.8% 哑弹！</text>
+  <text id="t17" x="106" y="496" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">• 凡哨兵编辑效率未越过基线门槛（如 &lt; 5%–10%）者果断移出阴性列表标为 Undetermined！</text>
   <rect x="78" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g31" />
   <text id="t18" x="98" y="604" fill="#BE6F60" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么常规筛选不可用简单均值替代，而需要实测旁观产物分解？</text>
-  <text id="t19" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 即使实测有 `50%` 编辑发生，如果传感器测序显示其中 **`40%` 全是切出随</text>
-  <text id="t20" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">机移码 Indel 或邻位无义旁观者**、</text>
-  <text id="t21" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  仅有 `10%` 是目标单碱基替换，那么该位点的阳性生长衰减表型很可能完全归</text>
-  <text id="t22" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">功于副产物污染！</text>
+  <text id="t19" x="98" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 即使实测有 50% 编辑发生，如果传感器测序显示其中 40% 全是切出随机移码</text>
+  <text id="t20" x="98" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Indel 或邻位无义旁观者、</text>
+  <text id="t21" x="98" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  仅有 10% 是目标单碱基替换，那么该位点的阳性生长衰减表型很可能完全归功</text>
+  <text id="t22" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">于副产物污染！</text>
   <rect x="842" y="266" width="678" height="286" rx="12" fill="#EBF1F7" id="g37" />
   <text id="t23" x="862" y="298" fill="#527DA6" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">按传感器实测编辑率（&lt;10% vs ≥50%）剔除哑弹后 VUS 召回敏感度对比</text>
   <text id="t24" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">已知真致病突变召回率 %</text>
@@ -67,23 +67,17 @@
   <text id="t26" x="947" y="418.2962962962963" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
   <line x1="962" y1="362.8888888888889" x2="1382" y2="362.8888888888889" stroke="#DFE7EC" stroke-width="1.5" id="g44" />
   <text id="t27" x="947" y="368.8888888888889" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">96</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g46" />
-  <text id="t28" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g48" />
-  <text id="t29" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g50" />
-  <text id="t30" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g52" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g53" />
-  <text id="t31" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">下游生信过滤策略</text>
-  <rect x="1045.6" y="429.48148148148147" width="68" height="36.51851851851853" rx="4" fill="#BE6F60" opacity="0.88" id="g55" />
-  <text id="t32" x="1079.6" y="421.48148148148147" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">不过滤混杂全跑: ~34%</text>
-  <rect x="1213.6" y="382.22222222222223" width="68" height="83.77777777777777" rx="4" fill="#287F80" opacity="0.88" id="g57" />
-  <text id="t33" x="1247.6" y="374.22222222222223" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">按Sensor&gt;=10%清洗: ~78%!</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g59" />
-  <text id="t34" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">质粒传感器 vs 真正染色质开放度局限提示</text>
-  <text id="t35" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 须知：慢病毒随机整合入活跃染色质中的质粒传感器仅反映向导本身结合–催</text>
-  <text id="t36" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">化序列内在活性；极度紧锁异染色质内源靶点效率仍可能略低于哨兵实测值。</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
-  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Gould et al., Nat Biotechnol 2024 / Sanchez-Rivera labs (In-cis sensor libraries measure empirical editing &amp; purity).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g47" />
+  <text id="t28" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">下游生信过滤策略</text>
+  <rect x="1045.6" y="429.48148148148147" width="68" height="36.51851851851853" rx="4" fill="#BE6F60" opacity="0.88" id="g49" />
+  <text id="t29" x="1079.6" y="421.48148148148147" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">不过滤混杂全跑: ~34%</text>
+  <rect x="1213.6" y="382.22222222222223" width="68" height="83.77777777777777" rx="4" fill="#287F80" opacity="0.88" id="g51" />
+  <text id="t30" x="1247.6" y="374.22222222222223" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">按Sensor&gt;=10%清洗: ~78%!</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g53" />
+  <text id="t31" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">质粒传感器 vs 真正染色质开放度局限提示</text>
+  <text id="t32" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 须知：慢病毒随机整合入活跃染色质中的质粒传感器仅反映向导本身结合–催</text>
+  <text id="t33" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">化序列内在活性；极度紧锁异染色质内源靶点效率仍可能略低于哨兵实测值。</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g57" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Gould et al., Nat Biotechnol 2024 / Sanchez-Rivera labs (In-cis sensor libraries measure empirical editing &amp; purity).</text>
 </svg>

@@ -41,49 +41,42 @@
   <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">CROP-seq 低成本兼容全 3′ 常规流；Direct Capture 原生直抓环区提率除失配</text>
   <rect x="78" y="266" width="678" height="252" rx="12" fill="#EBF1F7" id="g18" />
   <text id="t9" x="98" y="298" fill="#527DA6" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CROP-seq（Datlinger et al., Nat Methods 2017）绝妙载体原理</text>
-  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 把 U6-sgRNA 整个小表达单元塞进慢病毒右末端 **3′ LTR** 内部区域；</text>
+  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 把 U6-sgRNA 整个小表达单元塞进慢病毒右末端 3′ LTR 内部区域；</text>
   <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 慢病毒逆转录整合进宿主 DNA 后，3′ LTR 连带着整个 sgRNA 自动复制粘贴</text>
   <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">到 5′ 端正常发卡转录；</text>
-  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 最绝妙的是：上游自身 **Pol II 抗性驱动启动子** 一路顺读穿过 3′ LTR，</text>
-  <text id="t14" x="98" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">产出了一条带完整 **poly(A) 尾**</text>
+  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 最绝妙的是：上游自身 Pol II 抗性驱动启动子 一路顺读穿过 3′ LTR，产出</text>
+  <text id="t14" x="98" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">了一条带完整 poly(A) 尾</text>
   <text id="t15" x="98" y="456" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">   且序列与目标 sgRNA 完全锁死的孪生长链，直接被普通单细胞 Oligo(dT) 顺</text>
   <text id="t16" x="98" y="482" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">便抓取！</text>
   <rect x="78" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g27" />
   <text id="t17" x="98" y="570" fill="#287F80" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Direct Capture（10x Feature Barcoding CS1 / CS2）直捕升级</text>
-  <text id="t18" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 直接往成熟 sgRNA 发卡环外缘嵌接一段 **22 nt Capture Sequence (`CS1`</text>
-  <text id="t19" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">)**；</text>
-  <text id="t20" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 液滴内的磁珠除标准 dT 外额外带有能精准杂交 `CS1` 的捕获引物，不需要绕</text>
-  <text id="t21" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">弯借长</text>
-  <text id="t22" x="98" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  Pol II 转录，既直接捕捉高纯原生 sgRNA 又完全避开了远端条形码重组失配陷</text>
-  <text id="t23" x="98" y="728" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">阱！</text>
-  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g35" />
-  <text id="t24" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么必须淘汰老派“远端编码长距离 Barcode + 混合制毒”？</text>
-  <text id="t25" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逆转录模板交换错配率 %</text>
-  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g38" />
-  <text id="t26" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
-  <line x1="962" y1="412.46153846153845" x2="1382" y2="412.46153846153845" stroke="#DFE7EC" stroke-width="1.5" id="g40" />
-  <text id="t27" x="947" y="418.46153846153845" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
-  <line x1="962" y1="358.9230769230769" x2="1382" y2="358.9230769230769" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
-  <text id="t28" x="947" y="364.9230769230769" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">60</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g44" />
-  <text id="t29" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g46" />
-  <text id="t30" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g48" />
-  <text id="t31" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g50" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g51" />
-  <text id="t32" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">载体包装条形码错配风险对比</text>
-  <rect x="1045.6" y="403.53846153846155" width="68" height="62.46153846153845" rx="4" fill="#BE6F60" opacity="0.88" id="g53" />
-  <text id="t33" x="1079.6" y="395.53846153846155" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">远端混合包装: 10–50%错配!</text>
-  <rect x="1213.6" y="464.2153846153846" width="68" height="1.7846153846153925" rx="4" fill="#287F80" opacity="0.88" id="g55" />
-  <text id="t34" x="1247.6" y="456.2153846153846" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CROP/Direct Capture: ~0%</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g57" />
-  <text id="t35" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低 MOI 细胞筛 vs 高 MOI 增强子微扰测序设计对照</text>
-  <text id="t36" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 编码基因全转录组 Perturb-seq 通常押 **低 MOI (0.1–0.3)** 保一细胞对</text>
-  <text id="t37" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">应单一清晰表型；</text>
-  <text id="t38" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 非编码增强子调控图谱筛查常用 **高 MOI (10–30 sgRNAs/细胞)** 加多重</text>
-  <text id="t39" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">回归降低单基因成本十倍！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g63" />
-  <text id="t40" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Datlinger et al., Nat Methods 2017 (CROP-seq 3-prime LTR); Hill et al. (Lentiviral template switching 10-50%).</text>
+  <text id="t18" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 直接往成熟 sgRNA 发卡环外缘嵌接一段 22 nt Capture Sequence (CS1)；</text>
+  <text id="t19" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 液滴内的磁珠除标准 dT 外额外带有能精准杂交 CS1 的捕获引物，不需要绕弯</text>
+  <text id="t20" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">借长</text>
+  <text id="t21" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  Pol II 转录，既直接捕捉高纯原生 sgRNA 又完全避开了远端条形码重组失配陷</text>
+  <text id="t22" x="98" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">阱！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F7ECE8" id="g34" />
+  <text id="t23" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么必须淘汰老派“远端编码长距离 Barcode + 混合制毒”？</text>
+  <text id="t24" x="962" y="324" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">逆转录模板交换错配率 %</text>
+  <line x1="962" y1="466.0" x2="1382" y2="466.0" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
+  <text id="t25" x="947" y="472.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">0</text>
+  <line x1="962" y1="412.46153846153845" x2="1382" y2="412.46153846153845" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
+  <text id="t26" x="947" y="418.46153846153845" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">30</text>
+  <line x1="962" y1="358.9230769230769" x2="1382" y2="358.9230769230769" stroke="#DFE7EC" stroke-width="1.5" id="g41" />
+  <text id="t27" x="947" y="364.9230769230769" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">60</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g43" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <text id="t28" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">载体包装条形码错配风险对比</text>
+  <rect x="1045.6" y="403.53846153846155" width="68" height="62.46153846153845" rx="4" fill="#BE6F60" opacity="0.88" id="g46" />
+  <text id="t29" x="1079.6" y="395.53846153846155" fill="#BE6F60" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">远端混合包装: 10–50%错配!</text>
+  <rect x="1213.6" y="464.2153846153846" width="68" height="1.7846153846153925" rx="4" fill="#287F80" opacity="0.88" id="g48" />
+  <text id="t30" x="1247.6" y="456.2153846153846" fill="#287F80" font-size="10" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">CROP/Direct Capture: ~0%</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g50" />
+  <text id="t31" x="862" y="604" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">低 MOI 细胞筛 vs 高 MOI 增强子微扰测序设计对照</text>
+  <text id="t32" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 编码基因全转录组 Perturb-seq 通常押 低 MOI (0.1–0.3) 保一细胞对应单</text>
+  <text id="t33" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">一清晰表型；</text>
+  <text id="t34" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 非编码增强子调控图谱筛查常用 高 MOI (10–30 sgRNAs/细胞) 加多重回归降</text>
+  <text id="t35" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">低单基因成本十倍！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g56" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Datlinger et al., Nat Methods 2017 (CROP-seq 3-prime LTR); Hill et al. (Lentiviral template switching 10-50%).</text>
 </svg>

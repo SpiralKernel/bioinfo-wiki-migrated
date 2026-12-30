@@ -53,7 +53,7 @@ def mas_isoseq_kinnex():
                 '  又让每个 ZMW 零模波导孔每小时吐出的有效信息量达到最高峰！'), MUTED)
 
     smart_card(s, 842, 266, 678, 286, MINT, '全长转录本有效通量增益对比（标准单细胞 vs MAS-ISO-seq）', (), TEAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 15, 30], 2.5, 36, '测序方案比较', '相对有效全长产出 (×)', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 15, 30], 2.5, 36, '测序方案比较', '相对有效全长产出 (×)', xmin=0)
     for x0, val, fill, lbl in [(0.7, 1.0, MUTED, '传统单分子: 1×'), (1.7, 22.0, BLUE, 'Kinnex / MAS: 12–32×')]:
         bx = xp(x0) - 34
         by = yp(val)
@@ -122,7 +122,7 @@ def isoform_switching():
          ('差异转录本使用率 DTU（IsoformSwitchAnalyzeR / satuRn）', '检验各亚型占比变动并映射至 Pfam 蛋白功能结构域丢失'))
 
     smart_card(s, 78, 266, 678, 286, ROSE, 'BCL2L1 (Bcl-x) 经典静默切换算例：总数同为 100 却走向细胞凋亡！', (), CORAL)
-    xp, yp = axes(s, 188, 350, 440, 116, [0, 1, 2], [0, 50, 100], 2.5, 115, '条件组与异构体组成', '分子计数', xmin=0)
+    xp, yp = axes(s, 188, 350, 440, 116, [], [0, 50, 100], 2.5, 115, '条件组与异构体组成', '分子计数', xmin=0)
     for x0, val, fill, lbl in [
         (0.45, 98, BLUE, 'Ctrl Bcl-xL:100'),
         (0.95, 2, TEAL, 'xS:0'),

@@ -1,17 +1,17 @@
 ---
-title: "环境隔离与 Snakemake 可复现工作流"
+title: "用 Snakemake 管理环境和任务依赖"
 topic: "00-公共基座"
 subtopic: "生信计算与工程规范"
 depth: "工程架构、环境锁定与调度排错"
-updated: "2026-12-16"
+updated: "2026-12-30"
+aliases: ["环境隔离与 Snakemake 可复现工作流"]
 ---
 
-# 环境隔离与 `Snakemake` 可复现工作流
+# 用 Snakemake 管理环境和任务依赖
 
-> **本篇定位**：写了一段只跑在“自己当下笔记本桌面”的 200 行零散 shell 脚本，过半年重跑结果变了、换集群报错缺包、第 47 个样本中途断电全得从第 1 个重跑——这是生物信息科研最浪费生命的内耗。本篇整理目录隔离、环境锁定（`Conda/renv/uv`）、安全集群批处理与 `Snakemake` 断点续跑规范。
-> **读完你将能**：① 搭建“原始只读 data + 环境锁文件 + 规则化产物 + 日志”四分隔离的项目树；② 编写严防未定义变量吞目录的安全 Bash 头部与 `Slurm` 脚本；③ 理解 **`Snakemake` 逆向目标依赖（DAG）、通配符 `{sample}`、`temp()` 与 `--rerun-incomplete` 断点续跑**，并写出能让人秒复现的报错信息。
+> 两份样本都做完了统计，后来发现 A 的输入文件需要更正。B 的结果能不能保留？汇总表要不要重算？把“每一步要用到哪些文件”画成箭头，顺着变动往下看，就能判断哪些结果受到了影响。
 
----
+软件版本解决的是“当时用什么算”，任务依赖解决的是“这个结果从哪里来”。只留下最后一张表，半年前的输入、参数和软件环境就很难还原。
 
 ## 1. 标准项目树与三大不可逆破坏防线
 
@@ -35,16 +35,21 @@ project_root/
 
 ## 2. `Snakemake` 有向无环图（DAG）思维与断点续跑机制
 
-传统 Bash 脚本按“时间顺序从上往下”死板执行；而 **`Snakemake` 从终端想要的结果反向推导（Pull-based DAG）**（详参 [环境隔离与 Snakemake 断点续跑](../../关键词库/生信工程与数据库/环境隔离与Snakemake断点续跑.md)）：
+可以把每条规则想成一条文件关系，输入是什么，能产生什么输出。[Snakemake](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html) 从希望得到的文件倒推需要的任务，再按依赖关系执行。箭头从输入指向使用它的步骤。详见[环境隔离与断点续跑](../../关键词库/生信工程与数据库/环境隔离与Snakemake断点续跑.md)。
+
+![输入 A 更新后，表 A 和总表需要重算，表 B 可以复用](../assets/reading-00-task-dependencies.svg)
+
+*先看哪些箭头从 A 出发。如果改的是两张表共同使用的统计规则，两条支路都可能需要更新。*
 
 ```mermaid
 flowchart LR
-  ALL["rule all<br/>声明最终想拿到的所有目标文件"] -.反向索取.-> QC["rule multiqc<br/>仅汇总显式传入的质控文件"]
-  IDX["rule bwa_index<br/>生成 .0123/.bwt.2bit.64 等索引"] --> AL["rule bwa_align<br/>产出 align/{sample}.bam"]
-  QC --> FP["rule fastp_trim<br/>产出 trimmed/{sample}_R1.fq.gz + json"]
-  QC --> FL["rule samtools_flagstat<br/>产出 align/{sample}.flagstat"]
-  FP --> AL
-  AL --> FL
+  IDX["参考索引"] --> AL["比对结果"]
+  FP["清理后的读段和质控报告"] --> AL
+  AL --> FL["比对统计"]
+  FP --> QC["汇总质控报告"]
+  FL --> QC
+  QC --> ALL["最终目标文件"]
+  AL --> ALL
 ```
 
 * **通配符与单方向约定**：`rule all` 列出全部样本的目标路径，中间规则只管把 `{sample}` 输入变成 `{sample}` 输出。**切勿在输入和输出里写完全无法互相确定的孤立通配符**！

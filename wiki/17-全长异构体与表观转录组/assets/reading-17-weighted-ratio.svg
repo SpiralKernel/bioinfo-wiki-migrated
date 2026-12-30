@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;counts&quot;:[[64000,4000000],[192000,12000000]],&quot;ratio&quot;:[0.016,0.016]}">
+  <title id="title">读数变为三倍，比例变了吗？</title>
+  <desc id="desc">样本一为 64000 除以 4000000，样本二为 192000 除以 12000000，两个比值都是百分之 1.60。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">读数变为三倍，比例变了吗？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="344" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">G 读数</text>
+  <text id="g8" x="675" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">A 与 G 总读数</text>
+  <text id="g9" x="956" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">比例</text>
+  <text id="g10" x="52" y="268" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">样本 1</text>
+  <text id="g11" x="344" y="269" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">64,000</text>
+  <text id="g12" x="495" y="269" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="28" font-weight="400">÷</text>
+  <text id="g13" x="675" y="269" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">4,000,000</text>
+  <text id="g14" x="840" y="269" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">=</text>
+  <text id="g15" x="956" y="269" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">1.60%</text>
+  <text id="g16" x="52" y="397" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">样本 2</text>
+  <text id="g17" x="344" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">192,000</text>
+  <text id="g18" x="495" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="28" font-weight="400">÷</text>
+  <text id="g19" x="675" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">12,000,000</text>
+  <text id="g20" x="840" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">=</text>
+  <text id="g21" x="956" y="398" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="29" font-weight="700">1.60%</text>
+  <line id="g22" x1="310" y1="289" x2="310" y2="342" stroke="#526477" stroke-width="3" />
+  <polygon id="g23" points="310,352 303,339 317,339" fill="#526477" />
+  <text id="g24" x="328" y="331" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">× 3</text>
+  <line id="g25" x1="641" y1="289" x2="641" y2="342" stroke="#526477" stroke-width="3" />
+  <polygon id="g26" points="641,352 634,339 648,339" fill="#526477" />
+  <text id="g27" x="659" y="331" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">× 3</text>
+  <text id="g28" x="540" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">在这里，两次计算的分子和分母同比例增长。</text>
+  <line id="g29" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g30" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">相同的加权比例可以对应不同的读数。换了覆盖区域或样本组成，仍要重新判断。</text>
+</svg>

@@ -260,7 +260,7 @@ def isoquant_bambu_flair():
                ('• align → correct → collapse → quantify 模块流；支持输入同源短读 SJ 纠偏边缘。',), GOLD_INK)
 
     smart_card(s, 842, 266, 678, 286, ROSE, 'LRGASP 评测定性边界：精确率（Precision）vs 假新发现爆炸', (), CORAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 60, 120], 2.5, 138, '长读长组装定量工具比较', '已知模型精确率 %', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 60, 120], 2.5, 138, '长读长组装定量工具比较', '已知模型精确率 %', xmin=0)
     for x0, val, fill, lbl in [(0.55, 88, BLUE, 'IsoQuant'), (1.30, 84, TEAL, 'Bambu(NDR调)'), (2.05, 36, GOLD_INK, '未滤波粗聚类')]:
         bx = xp(x0) - 28
         by = yp(val)

@@ -71,35 +71,32 @@ class ScientificChecks:
 
 
 def check_macro_micro(c, m):
-    c.equal('Chicken 2n=78 (~1.05 Gb), 38 autosome pairs, micro 5-15 cM/Mb',
-            [m['genome_gb'], m['diploid_2n'], m['autosome_pairs'], m['micro_recomb_cm_mb']],
-            [1.05, 78, 38, [5, 15]])
-    c.contains('labels', '2n=78', '1.05 Gb', '5–15+ cM/Mb', '50–65%')
-    c.contains('article', '1.05 Gb', '2n = 78', '1–3 cM/Mb', '5–15+ cM/Mb')
+    c.equal('Physical window in kilobases', m['kb'], 50)
+    c.close('Local rates × distance in Mb', m['cm'], [r*m['kb']/1000 for r in m['cm_per_mb']])
+    c.close('Distance examples', m['cm'], [.1, .5])
+    c.contains('labels', '50 kb', '0.1 cM', '0.5 cM')
+    c.contains('article', '38 对常染色体', '2n = 78', '50 kb', '遗传距离')
 
 
 def check_grcg7w_ggswu1(c, m):
-    c.equal('GGswu1 T2T recovered 6 missing dot chromosomes, GRCg7w lacks chrW',
-            [m['ggswu1_recovered_dot_chromosomes'], m['grcg7w_missing_chrW']],
-            [6, True])
-    c.contains('labels', 'GRCg7w', 'GRCg7b', 'GGswu1', 'chrW', 'Liftoff')
-    c.contains('article', 'GRCg7w', 'GRCg7b', 'GGswu1', 'chrW', 'Liftoff')
+    c.equal('Revision and W sequence', [m['w'],m['chrW']], ['GCF_016700215.2','NC_059535.1'])
+    c.equal('GGswu1 dot chromosomes', [m['dots'],m['newly_assembled']], [10,6])
+    for where in ('labels','article'):
+        c.contains(where, 'GRCg7b', 'GRCg7w', 'GGswu1', m['w'], m['chrW'], '6 条')
 
 
 def check_zw_dosage(c, m):
-    c.equal('Chicken ZZ/ZW M:F ~ 1.2-1.5x and female Z:A ~ 0.5-0.7',
-            [m['male_karyotype'], m['female_karyotype'], m['z_mf_ratio_range'], m['female_za_ratio']],
-            ['ZZ', 'ZW', [1.2, 1.5], [0.5, 0.7]])
-    c.contains('labels', '1.2–1.5×', '0.5–0.7', 'MHM', 'HINTW')
-    c.contains('article', '1.2–1.5', '0.5–0.7', 'MHM', 'HINTW', 'DMRT1')
+    c.close('Toy male / female ratios', m['ratios'], [2,1.25,1])
+    c.close('Ratios from expression values', m['ratios'], [x/y for x,y in zip(m['male'],m['female'])])
+    c.contains('labels', 'ZZ', 'ZW', '1.25', '部分补偿')
+    c.contains('article', 'M:F', 'Z:A', 'MHM', 'HINTW', 'DMRT1')
 
 
 def check_chrz_vcf(c, m):
-    c.equal('PLINK --chr-set 38, female chrZ depth 0.5x vs male 1.0x',
-            [m['plink_chr_set'], m['female_chrz_depth_ratio'], m['male_chrz_depth_ratio']],
-            [38, 0.5, 1.0])
-    c.contains('labels', '--chr-set 38', '-ploidy 1', '0.5×', '~ sex +')
-    c.contains('article', '--chr-set 38', '-ploidy 1', '0.5×', '~ sex + group')
+    c.equal('Unmeasured W distinct from zero', [r[2] for r in m['density']], [0,50,None])
+    c.close('Z density / autosomal density', m['ratios'], [r[1]/r[0] for r in m['density']])
+    c.contains('labels', 'Z / 常染色体','NA','0.52')
+    c.contains('article', '--chr-set 38', 'NA', '0.52', '~ sex + group')
 
 
 def check_domestication(c, m):
@@ -111,10 +108,11 @@ def check_domestication(c, m):
 
 
 def check_chips_imputation(c, m):
-    c.equal('Affymetrix 600K / Chinese 55K / 1x imputation >98%, pureline Ne 40-100',
-            [m['imputation_accuracy_pct'], m['pureline_ne_range']], [98, [40, 100]])
-    c.contains('labels', '600K', '55K', '98%', '40–100', 'DR2')
-    c.contains('article', '600K', '55K', '98%', '40–100', 'DR2')
+    c.equal('Class counts',m['counts'],[98,2])
+    c.equal('Overall and carrier agreement',
+            [sum(m['correct']) / sum(m['counts']), m['correct'][1]/m['counts'][1]], [.98,0])
+    c.contains('labels','AA','Aa','98 / 100','0 / 2')
+    c.contains('article', '600K','55K','98%','DR2','携带者')
 
 
 def check_vldlr_axis(c, m):
@@ -126,11 +124,13 @@ def check_vldlr_axis(c, m):
 
 
 def check_rrm_100w(c, m):
-    c.equal('100 weeks (700 days, 500+ eggs) and 2-4 order Legendre RRM',
-            [m['target_weeks'], m['target_days'], m['target_eggs_gt'], m['legendre_orders']],
-            [100, 700, 500, [2, 4]])
-    c.contains('labels', '100', '500', 'Legendre', 'RRM', '2–4')
-    c.contains('article', '100 周龄', '700 日龄', '500+', 'Legendre', 'RRM')
+    c.equal('Four equally long periods', [len(m['counts'][0]),len(m['counts'][1]),m['weeks_per_interval']], [4,4,20])
+    c.equal('Two totals', [sum(row) for row in m['counts']], [500,500])
+    c.equal('Declines from second to fourth', [row[1]-row[3] for row in m['counts']], [22,4])
+    c.check('No more eggs than days in any period',all(v<=7*m['weeks_per_interval'] for a in m['counts'] for v in a))
+    for where in ('labels','article'):
+        c.contains(where, '500','136','114','132','128')
+    c.contains('article', '100 周龄', '700 日龄', 'Legendre', 'RRM')
 
 
 def check_blue_egg_fmo3(c, m):
@@ -157,18 +157,17 @@ def check_eggshell_oc116(c, m):
 
 
 def check_quality_keel(c, m):
-    w, h = 60.0, 7.5
-    hu = 100 * math.log10(h - 1.7 * (w ** 0.37) + 7.57)
-    c.check('Haugh Unit formula positive numeric check', 75 < hu < 90, hu=round(hu, 2))
-    c.contains('labels', '1.7', '0.37', '7.57', 'Keel Bone Fracture')
-    c.contains('article', 'Haugh Unit', '0.37', '7.57', 'Keel Bone Fracture')
+    c.equal('Example mass and heights',[m['weight_g'],m['height_mm']],[60,[8,6]])
+    c.close('Haugh units', m['hu'], [100*math.log10(h-1.7*m['weight_g']**.37+7.57)
+                                     for h in m['height_mm']], abs_tol=.05)
+    c.contains('labels','60 g','89.4','76.6','12.8')
+    c.contains('article', 'Haugh Unit', '0.37','7.57','Keel Bone Fracture')
 
 
 def check_four_way_rpc(c, m):
-    c.equal('4-way cross (AxB)x(CxD) and typical r_pc range [0.55, 0.85]',
-            [m['rpc_typical_range'], len(m['causes_rpc_lt_1'])], [[0.55, 0.85], 3])
-    c.contains('labels', 'A×B', 'C×D', '0.55–0.85', 'G×E')
-    c.contains('article', 'A × B', 'C × D', '0.55–0.85', 'G×E')
+    c.equal('Four lines and two parental combinations', [m['lines'],m['parents']], [list('ABCD'),['AB','CD']])
+    c.contains('labels','AB','CD','商品代')
+    c.contains('article', 'A × B', 'C × D', '0.58', 'G×E', '37820407')
 
 
 def check_ccps_boa(c, m):
@@ -179,35 +178,34 @@ def check_ccps_boa(c, m):
 
 
 def check_rooster_ssgblup(c, m):
-    c.equal('Rooster maturity 20-24w vs 60-72w wait, accuracy +35-70%',
-            [m['rooster_maturity_weeks'], m['traditional_wait_weeks'], m['accuracy_boost_pct']],
-            [[20, 24], [60, 72], [35, 70]])
-    c.contains('labels', 'ssGBLUP', '20–24', '35%–70%', 'APY')
-    c.contains('article', 'ssGBLUP', '20–24', '35%–70%', 'APY')
+    c.equal('Shared parental expectation vs distinct example predictions',
+            [m['pedigree'], m['genomic'], m['pedagogical']], [[3, 3], [4, 2], True])
+    c.equal('Same mean in this teaching example', sum(m['pedigree']), sum(m['genomic']))
+    c.contains('labels', 'PBLUP', 'ssGBLUP', '预测育种值', '教学示例')
+    c.contains('article', 'ssGBLUP', 'PBLUP', '孟德尔抽样', 'APY')
 
 
 def check_rfi_ocs(c, m):
-    c.equal('Feed cost 60-70%, 3 RFI covariates, OCS max delta_F 0.5%',
-            [m['feed_cost_share_pct'], len(m['rfi_covariates']), m['max_delta_f_pct']],
-            [[60, 70], 3, 0.5])
-    c.contains('labels', '60%–70%', 'RFI', 'ΔBW', 'OCS', '0.5%')
-    c.contains('article', '60%–70%', 'RFI', '0.5%')
+    c.equal('RFI = observed minus expected intake',
+            [a-b for a, b in zip(m['observed'], m['expected'])], [-5, 2])
+    c.equal('RFI and units', [m['rfi'], m['unit']], [[-5, 2], 'g/day'])
+    c.contains('labels', '110', '115', '108', '-5 克/天', '+2 克/天', 'RFI')
+    c.contains('article', 'RFI', '110', '115', '108', '-5', '+2', 'OCS')
 
 
 def check_chickengtex_skew(c, m):
-    c.equal('ChickenGTEx 28 tissues, >7000 samples, ~2.97M cis-eQTLs',
-            [m['chickengtex']['tissues'], m['chickengtex']['rna_seq_samples'], m['chickengtex']['cis_eqtls_million']],
-            [28, 7000, 2.97])
-    c.contains('labels', 'ChickenGTEx', '28', '7,000', '297 万', 'APOVLDLII')
-    c.contains('article', 'ChickenGTEx', '28', '7,000', '297 万', 'APOVLDLII')
+    c.equal('Constant amount', [m['original_total'],m['target']], [1000000,2000])
+    c.close('Fraction of new total added',[1-m['original_total']/m['totals'][1]],[.4])
+    c.close('Units per million',m['tpm'], [m['target']/s*1_000_000 for s in m['totals']])
+    c.contains('labels','2,000','1,200','66.7 万')
+    c.contains('article','ChickenGTEx','7,015','28','2,971,719','297 万','APOVLDLII','1,200')
 
 
 def check_nucleated_rbc(c, m):
-    c.equal('Chicken nucleated RBC markers & snRNA affected',
-            [m['avian_nrbc_markers'], m['snrna_also_affected']],
-            [['HBA1', 'HBAD', 'HBE1', 'HBBA'], True])
-    c.contains('labels', 'HBA1', 'HBAD', 'ACK', 'SoupX', 'Ficoll')
-    c.contains('article', 'HBA1', 'HBAD', 'ACK', 'SoupX', 'Ficoll')
+    c.equal('Equal rows and totals',[[len(v),sum(v)] for v in m['counts']],[[10,20],[10,20]])
+    c.equal('Different distribution', [max(v) for v in m['counts']],[9,3])
+    c.contains('labels','总计 20','集中','分散')
+    c.contains('article','HBA1','HBAD','SoupX','环境 RNA','红系细胞')
 
 
 def check_chr16_mhc_alv(c, m):
@@ -240,12 +238,12 @@ def check_alve_catalog(c, m):
     c.contains('article', 'ALVE', 'EAV-HP', 'LTR', 'Split-reads', 'chrW')
 
 
-def check_recessive_lethal(c, m):
-    c.equal('Homozygote depletion carrier mating 25% expected vs 0 observed',
-            [m['scan_method'], m['carrier_mating_expected_hom_pct'], m['observed_live_hom']],
-            ['homozygote_depletion', 25, 0])
-    c.contains('labels', 'Homozygote Depletion', '25%', 'O = 0', 'OptiSel')
-    c.contains('article', 'Homozygote Depletion', '25%', 'O(H/H) = 0', 'Fritz')
+def check_recessive_lethal(c,m):
+    c.close('Copies / diploid count',[m['q']],[(m['het']+2*m['hom'])/(2*m['birds'])])
+    c.close('Expected homozygotes',[m['expected']],[m['birds']*m['q']**2])
+    c.equal('Carrier fraction and number observed', [(m['het']+m['hom'])/m['birds'],m['hom']], [.16,0])
+    c.contains('labels','16%','8%','12.8','0 只')
+    c.contains('article','Homozygote Depletion','25%','O(H/H) = 0','12.8','2.65','2.76')
 
 
 def check_sst_inovo(c, m):
@@ -255,32 +253,35 @@ def check_sst_inovo(c, m):
     c.contains('article', 'SST', '10–14+', 'E1S', '400–1000 nm')
 
 
-def check_ige_pecking(c, m):
-    c.equal('Muir-Bijma DGE + IGE variance amplification (n-1)^2',
-            [m['authors'], m['variance_amplification']], [['William M. Muir', 'Piter Bijma'], '(n - 1)^2 * sigma_AS^2'])
-    c.contains('labels', 'Muir', 'Bijma', 'DGE', 'IGE', '(n - 1)²')
-    c.contains('article', 'Muir', 'Bijma', 'DGE', 'IGE', '(n - 1)^2')
+def check_ige_pecking(c,m):
+    c.equal('One focal animal and group mates',[m['group'],m['others']],[6,5])
+    c.equal('Per-neighbour variance coefficient',m['variance_multiplier'],(m['group']-1)**2)
+    c.contains('labels','甲','5 位同伴','6 只鸡')
+    c.contains('article','Muir','Bijma','DGE','IGE','(n-1)^2','25')
 
 
-def check_heat_thi(c, m):
-    c.equal('Heat stress THI 70-75 respiratory alkalosis reaction norm',
-            [m['thi_threshold_range'], len(m['physiological_cascade'])], [[70, 75], 4])
-    c.contains('labels', '70–75', 'THI', 'CO₂', 'HCO₃⁻')
-    c.contains('article', '70–75', 'THI', 'CO}_2', 'HCO}_3')
+def check_heat_thi(c,m):
+    c.equal('Illustrative knot',m['threshold'],75)
+    for rate,slope in zip(m['rates'],m['slopes']):
+        c.close('Broken-stick reaction norm', rate, [rate[0]+max(0,x-m['threshold'])*slope for x in m['thi']])
+    c.equal('Toy intersection at 79', [r[m['thi'].index(79)] for r in m['rates']], [84,84])
+    c.contains('labels','75%','81%','84%','79')
+    c.contains('article','THI','79','84%','1.5h')
 
 
-def check_blupf90_hiblup(c, m):
-    c.equal('PLINK --chr-set 38, BLUPF90 options & RRM pe pitfall',
-            [m['plink_chr_set'], len(m['blupf90_options']), len(m['common_pitfalls'])], [38, 4, 3])
-    c.contains('labels', '--chr-set 38', 'pe', 'tunedG 2', 'APY')
-    c.contains('article', '--chr-set 38', 'pe', 'tunedG 2', 'APY')
+def check_blupf90_hiblup(c,m):
+    c.equal('Weekly observations and unique animals',[len(m['rows']),len(set(r[0] for r in m['rows']))],[3,2])
+    c.close('Eggs per observed day (%)',m['rates'],[100*r[2]/r[3] for r in m['rows']],abs_tol=.05)
+    c.contains('labels','鸡号','周龄','产蛋数','观察天数','系谱')
+    c.contains('article','--chr-set 38','永久环境','tunedG','APY','FILE_POS','85.7%')
 
 
-def check_optisel_qtldb(c, m):
-    c.equal('OptiSel max delta_F 0.5% & Chicken QTLdb / OMIA / Ensembl VEP',
-            [m['max_delta_f_pct'], m['annotation_dbs']], [0.5, ['Chicken QTLdb', 'OMIA', 'Ensembl VEP (GRCg7b)']])
-    c.contains('labels', 'OptiSel', '0.5%', 'Chicken QTLdb', 'OMIA', 'VEP')
-    c.contains('article', 'OptiSel', '0.5%', 'Chicken QTLdb', 'OMIA', 'VEP')
+def check_optisel_qtldb(c,m):
+    c.equal('Fixed mating shares', m['weights'],[.5,.5])
+    c.close('Mean offspring F', m['means'], [sum(m['weights'][i]*m['coancestry'][i][j^i] for i in (0,1)) for j in (0,1)])
+    c.close('Half-sib and unrelated pair examples',m['means'],[.0625,0])
+    c.contains('labels','0.125','6.25%','0%')
+    c.contains('article','optiSel','0.0625','Chicken QTLdb','OMIA','VEP')
 
 
 def check_flhs_multiomics(c, m):

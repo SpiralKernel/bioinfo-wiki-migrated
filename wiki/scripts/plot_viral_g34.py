@@ -93,7 +93,7 @@ def lofreq_model():
                ('• 对比正负链参考 vs 突变支持数，单侧极端聚堆假伪影经 Fisher 检验封杀！',), TEAL)
 
     smart_card(s, 842, 266, 678, 286, ROSE, '真实 iSNV vs 链偏倚伪影（DP4 双向分布实例对照）', (), CORAL)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 35, 70], 2.6, 78, '突变读段链方向分布对比', '支持读段数', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 35, 70], 2.6, 78, '突变读段链方向分布对比', '支持读段数', xmin=0)
     for x0, val, fill, lbl in [
         (0.45, 20, TEAL, '真正链:20'),
         (1.00, 19, BLUE, '真负链:19'),
@@ -221,7 +221,7 @@ def nextclade_qc():
                ('多属低质碱基错误硬取代（除极少数如允许无害功能丧失型截短的 ORF8 外）。',), MUTED)
 
     smart_card(s, 842, 266, 678, 286, SKY, 'QC 罚分裁定门槛与处理流决策树（Aksamentov 2021）', (), BLUE)
-    xp, yp = axes(s, 962, 350, 420, 116, [0, 1, 2], [0, 50, 100, 120], 2.5, 130, 'Nextclade 综合总罚分 (QC Score)', '代表样本评分', xmin=0)
+    xp, yp = axes(s, 962, 350, 420, 116, [], [0, 50, 100, 120], 2.5, 130, 'Nextclade 综合总罚分 (QC Score)', '代表样本评分', xmin=0)
     for x0, val, fill, lbl in [(0.55, 12, TEAL, 'good (0–29)'), (1.30, 62, GOLD_INK, 'mediocre (30–99)'), (2.05, 115, CORAL, 'bad (≥100 淘汰)')]:
         bx = xp(x0) - 30
         by = yp(val)

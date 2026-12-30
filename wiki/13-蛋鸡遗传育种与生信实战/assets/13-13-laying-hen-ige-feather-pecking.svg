@@ -1,73 +1,59 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc" data-model="{&quot;authors&quot;:[&quot;William M. Muir&quot;,&quot;Piter Bijma&quot;],&quot;components&quot;:[&quot;Direct Genetic Effect (DGE)&quot;,&quot;Indirect Genetic Effect (IGE)&quot;],&quot;variance_amplification&quot;:&quot;(n - 1)^2 * sigma_AS^2&quot;}">
-  <title id="title">福利散养啄癖困局：Muir–Bijma 社会间接遗传效应（IGE）模型解析</title>
-  <desc id="desc">鸡群死亡率受自身抗啄（DGE）与同群 (n−1) 只同伴遗传攻击性（IGE）累加支配；σ_T² 随 (n−1)² 倍增，忽略 IGE 会错选霸凌鸡。定量教学示例，非实测数据；所有文字保留为可编辑 SVG text。</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#596B79" />
-    </marker>
-    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#287F80" />
-    </marker>
-    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE6F60" />
-    </marker>
-    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0%" stop-color="#D7E1E9" />
-      <stop offset="45%" stop-color="#F1F5F7" />
-      <stop offset="100%" stop-color="#B1C2D0" />
-    </linearGradient>
-    <linearGradient id="light" x1="0" x2="0" y1="1" y2="0">
-      <stop offset="0%" stop-color="#76C9C0" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#76C9C0" stop-opacity="0" />
-    </linearGradient>
-  </defs>
-  <rect x="0" y="0" width="1600" height="920" rx="0" fill="#FFFFFF" id="g1" />
-  <rect x="48" y="37" width="5" height="63" rx="2" fill="#287F80" id="g2" />
-  <text id="t1" x="73" y="65" fill="#25384B" font-size="32" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">福利散养啄癖困局：Muir–Bijma 社会间接遗传效应（IGE）模型解析</text>
-  <text id="t2" x="74" y="103" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">鸡群死亡率受自身抗啄（DGE）与同群 (n−1) 只同伴遗传攻击性（IGE）累加支配；σ_T² 随 (n−1)² 倍增，忽略 IGE 会错选霸凌鸡</text>
-  <line x1="48" y1="128" x2="1552" y2="128" stroke="#DFE7EC" stroke-width="1.5" id="g5" />
-  <rect x="48" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g6" />
-  <rect x="48" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g7" />
-  <rect x="70" y="180" width="34" height="34" rx="9" fill="#25384B" id="g8" />
-  <text id="t3" x="87" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">A</text>
-  <text id="t4" x="120" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">传统单鸡模型为何选出“伤害全群的凶狠冠军”？</text>
-  <text id="t5" x="72" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">反社会啄癖鸡自己占料多下蛋，却害死一笼 5–10 只高产姐妹</text>
-  <rect x="812" y="162" width="740" height="678" rx="19" fill="#ECF1F3" id="g12" />
-  <rect x="812" y="158" width="740" height="678" rx="19" fill="#FAFCFC" stroke="#DFE7EC" id="g13" />
-  <rect x="834" y="180" width="34" height="34" rx="9" fill="#25384B" id="g14" />
-  <text id="t6" x="851" y="205" fill="white" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">B</text>
-  <text id="t7" x="884" y="205" fill="#25384B" font-size="23" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Muir–Bijma 总可遗传方差分解公式</text>
-  <text id="t8" x="836" y="240" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">σ_T² = σ_AD² + 2(n−1)σ_ADS + (n−1)² σ_AS²：核心潜力全在同伴效应</text>
-  <rect x="78" y="266" width="678" height="184" rx="12" fill="#F7ECE8" id="g18" />
-  <text id="t9" x="98" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">未断喙群养 / 散养的残酷现实：高产单鸡背后的群死淘陷阱</text>
-  <text id="t10" x="98" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">在断喙禁令与福利平养（Cage-Free）推进下，严重拔羽啄癖与啄肛会拖垮整栋</text>
-  <text id="t11" x="98" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">蛋鸡存活率！</text>
-  <text id="t12" x="98" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">若只用传统直接育种值 y_i = a_D,i + e_i 选择每只鸡自身产蛋，往往把抢食最凶</text>
-  <text id="t13" x="98" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">、最喜欢狂啄弱鸡的母鸡当作“高产明星”留下种用！</text>
-  <rect x="78" y="468" width="678" height="174" rx="12" fill="#EBF1F7" id="g24" />
-  <text id="t14" x="98" y="500" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Muir 群体选择试验突破</text>
-  <text id="t15" x="98" y="528" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">将整个笼组/同群家系视为“选择基本单元”，同步淘汰引发同伴大批掉毛致死的</text>
-  <text id="t16" x="98" y="554" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">高攻击性家庭，数代之内大幅压低群死淘率！</text>
-  <rect x="78" y="660" width="678" height="154" rx="12" fill="#F4F7F8" id="g28" />
-  <text id="t17" x="98" y="692" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">数据记录要求</text>
-  <text id="t18" x="98" y="720" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">入模绝对前提是精准登记每只鸡在哪一个多鸡笼或隔离围栏内与哪几只同伴一起</text>
-  <text id="t19" x="98" y="746" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">生活。</text>
-  <rect x="842" y="266" width="678" height="206" rx="12" fill="#E8F3F0" id="g32" />
-  <text id="t20" x="862" y="298" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Bijma 间接遗传效应（IGE）标准双效应动物模型</text>
-  <text id="t21" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">对于群规模为 n 的群体中个体 i 的存活日或羽毛评分表型：</text>
-  <text id="t22" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  y_i = Xb + a_D,i（自身直接遗传） + Σ_{j≠i} a_S,j（n−1 个同伴间接遗传</text>
-  <text id="t23" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">IGE） + e_i</text>
-  <text id="t24" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">总育种值进步看总可遗传方差：</text>
-  <text id="t25" x="862" y="430" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  σ_T² = σ²(A_D) + 2(n − 1) σ(A_DS) + (n − 1)² σ²(A_S)</text>
-  <rect x="842" y="490" width="678" height="154" rx="12" fill="#F6F0E3" id="g39" />
-  <text id="t26" x="862" y="522" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">警惕直接–间接负相关冲突（σ_ADS &lt; 0）</text>
-  <text id="t27" x="862" y="550" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">如果竞争抢食越强的鸡（高 a_D）越把同伴压抑致死（负 a_S），忽视交叉项会</text>
-  <text id="t28" x="862" y="576" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">让选择产生零进度乃至越选群越惨！</text>
-  <rect x="842" y="662" width="678" height="152" rx="12" fill="#EBF1F7" id="g43" />
-  <text id="t29" x="862" y="694" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">基因组定位验证</text>
-  <text id="t30" x="862" y="722" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">多篇蛋鸡 GWAS 已专门针对“同伴存活 IGE 育种值”筛出神经元多巴胺/五羟色</text>
-  <text id="t31" x="862" y="748" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">胺等温和社交通路调控位点！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
-  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Muir (1996) 与 Bijma et al., Genetics 2007 奠基蛋鸡社交间接遗传效应理论，是无断喙散养育种必备数学底座。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;group&quot;:6,&quot;others&quot;:5,&quot;variance_multiplier&quot;:25}">
+  <title id="title">一条观测记录与一只鸡的群体影响</title>
+  <desc id="desc">左侧其他五只鸡的影响汇集到甲，右侧甲的影响分散到其余五只，箭头表示模型中的影响方向。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">一条观测记录与一只鸡的群体影响</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">模型示意</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="277" y="164" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">谁影响甲的表现？</text>
+  <line id="g8" x1="277" y1="249" x2="277" y2="289" stroke="#3F607E" stroke-width="3" />
+  <polygon id="g9" points="277,300 269.3,285.7 284.7,285.7" fill="#3F607E" />
+  <rect id="g10" x="250" y="191" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g11" x="277" y="227" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">乙</text>
+  <line id="g12" x1="409.42" y1="308.56" x2="325.73" y2="327.8" stroke="#3F607E" stroke-width="3" />
+  <polygon id="g13" points="315.01,330.26 327.22,319.55 330.67,334.56" fill="#3F607E" />
+  <rect id="g14" x="412.63" y="274.61" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g15" x="439.63" y="310.61" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">丙</text>
+  <line id="g16" x1="355.3" y1="415.26" x2="312.82" y2="373.89" stroke="#3F607E" stroke-width="3" />
+  <polygon id="g17" points="304.94,366.21 320.56,370.67 309.81,381.7" fill="#3F607E" />
+  <rect id="g18" x="350.51" y="409.89" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g19" x="377.51" y="445.89" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">丁</text>
+  <line id="g20" x1="198.7" y1="415.26" x2="241.18" y2="373.89" stroke="#3F607E" stroke-width="3" />
+  <polygon id="g21" points="249.06,366.21 244.19,381.7 233.44,370.67" fill="#3F607E" />
+  <rect id="g22" x="149.49" y="409.89" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g23" x="176.49" y="445.89" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">戊</text>
+  <line id="g24" x1="144.58" y1="308.56" x2="228.27" y2="327.8" stroke="#3F607E" stroke-width="3" />
+  <polygon id="g25" points="238.99,330.26 223.33,334.56 226.78,319.55" fill="#3F607E" />
+  <rect id="g26" x="87.37" y="274.61" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g27" x="114.37" y="310.61" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">己</text>
+  <rect id="g28" x="243" y="305" width="68" height="68" rx="34" fill="#F7E6E6" />
+  <text id="g29" x="277" y="349" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="27" font-weight="700">甲</text>
+  <text id="g30" x="803" y="164" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">甲影响了谁？</text>
+  <line id="g31" x1="803" y1="300" x2="803" y2="260" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g32" points="803,249 810.7,263.3 795.3,263.3" fill="#9C3844" />
+  <rect id="g33" x="776" y="191" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g34" x="803" y="227" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">乙</text>
+  <line id="g35" x1="841.01" y1="330.26" x2="924.7" y2="311.02" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g36" points="935.42,308.56 923.21,319.26 919.76,304.26" fill="#9C3844" />
+  <rect id="g37" x="938.63" y="274.61" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g38" x="965.63" y="310.61" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">丙</text>
+  <line id="g39" x1="830.94" y1="366.21" x2="873.42" y2="407.59" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g40" points="881.3,415.26 865.69,410.8 876.43,399.77" fill="#9C3844" />
+  <rect id="g41" x="876.51" y="409.89" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g42" x="903.51" y="445.89" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">丁</text>
+  <line id="g43" x1="775.06" y1="366.21" x2="732.58" y2="407.59" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g44" points="724.7,415.26 729.57,399.77 740.31,410.8" fill="#9C3844" />
+  <rect id="g45" x="675.49" y="409.89" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g46" x="702.49" y="445.89" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">戊</text>
+  <line id="g47" x1="764.99" y1="330.26" x2="681.3" y2="311.02" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g48" points="670.58,308.56 686.24,304.26 682.79,319.26" fill="#9C3844" />
+  <rect id="g49" x="613.37" y="274.61" width="54" height="54" rx="27" fill="#E4EDF4" />
+  <text id="g50" x="640.37" y="310.61" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">己</text>
+  <rect id="g51" x="769" y="305" width="68" height="68" rx="34" fill="#F7E6E6" />
+  <text id="g52" x="803" y="349" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="27" font-weight="700">甲</text>
+  <line id="g53" x1="540" y1="138" x2="540" y2="476" stroke="#CBD4DD" stroke-width="2" />
+  <line id="g54" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g55" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">组内共 6 只鸡。每个方向涉及 5 位同伴，但对应的遗传效应来自不同个体。</text>
 </svg>
