@@ -42,34 +42,33 @@
   <rect x="78" y="266" width="678" height="252" rx="12" fill="#EBF1F7" id="g18" />
   <text id="t9" x="98" y="298" fill="#527DA6" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CRISPRcleanR（Nat Commun 2018）无监督算法流程与限制</text>
   <text id="t10" x="98" y="326" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 输入：不需要任何 SNP-array 或 WGS CNV 文件，仅需单组或少数细胞系原始计数；</text>
-  <text id="t11" x="98" y="355" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 按基因组 1–22 号染色体精确坐标串联全部 sgRNA，运行循环二元分段算法 **`CBS`**</text>
-  <text id="t12" x="98" y="384" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
-  <text id="t13" x="98" y="413" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 一旦检测连续几十个不同基因同步单边偏移，自动扣减整片平台中位数并还原出干净计数</text>
-  <text id="t14" x="98" y="442" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
-  <text id="t15" x="98" y="471" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **警戒边界**：窄幅扩增子恰好只藏着 `MYC / ERBB2` 真驱动基因时可能过矫正，必看</text>
-  <text id="t16" x="98" y="500" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">RNA 表达！</text>
-  <rect x="78" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g27" />
-  <text id="t17" x="98" y="570" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么 DepMap 用 Chronos（Genome Biol 2021）全面迭代替代了 CERES？</text>
-  <text id="t18" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 老代 CERES 对各细胞系拷贝数近似直线扣减且易被不同传代倍增代数带偏；</text>
-  <text id="t19" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• **Chronos** 建立明确的细胞群动力学微积分：纳入 **编辑效率延迟（Lag</text>
-  <text id="t20" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">~2–4 天）**、不同系</text>
-  <text id="t21" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  自身分裂速率差异、分段平滑曲线毒性和负二项极大似然计数拟合，极大兼顾高</text>
-  <text id="t22" x="98" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">敏与去噪！</text>
-  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g34" />
-  <text id="t23" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三大主流 CRISPR-KO 校正算法选型路标</text>
-  <rect x="872" y="332" width="618" height="54" rx="7" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g36" />
-  <text id="t24" x="888" y="355" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CRISPRcleanR（零 CNV 先验）</text>
-  <text id="t25" x="888" y="376" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">自建少株原代肿瘤细胞筛选、无配套 WGS 拷贝谱时的最佳立即可用方案</text>
-  <rect x="872" y="402" width="618" height="54" rx="7" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g39" />
-  <text id="t26" x="888" y="425" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CERES（初代多系线性模型）</text>
-  <text id="t27" x="888" y="446" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2017 年早期 DepMap 基准框架，在多时间点动态与局部过平滑方面略逊 Chronos</text>
-  <rect x="872" y="472" width="618" height="54" rx="7" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g42" />
-  <text id="t28" x="888" y="495" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Chronos（现代 DepMap 金标）</text>
-  <text id="t29" x="888" y="516" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨 50–1,000+ 癌细胞系联合拟合及多时间点纵向采样动力学最优解</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g45" />
-  <text id="t30" x="862" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">别把极低质量筛查系塞进跨样本联合模型拖水</text>
-  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 跑 Chronos 前务必先踢掉前文 CEG2/NEG1 分离 AUC 低于 0.75 的烂样本，防</text>
-  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">止噪声感染全队列全局参数！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g49" />
-  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Iorio et al., Nat Commun 2018 (CRISPRcleanR CBS); Dempster et al., Genome Biology 2021 (Chronos replaces CERES).</text>
+  <text id="t11" x="98" y="360" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 按基因组 1–22 号染色体精确坐标串联全部 sgRNA，运行循环二元分段算法 CBS；</text>
+  <text id="t12" x="98" y="394" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 一旦检测连续几十个不同基因同步单边偏移，自动扣减整片平台中位数并还原出干净计数</text>
+  <text id="t13" x="98" y="428" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <text id="t14" x="98" y="462" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 警戒边界：窄幅扩增子恰好只藏着 MYC / ERBB2 真驱动基因时可能过矫正，必看 RNA 表</text>
+  <text id="t15" x="98" y="496" fill="#25384B" font-size="15" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">达！</text>
+  <rect x="78" y="538" width="678" height="258" rx="12" fill="#E8F3F0" id="g26" />
+  <text id="t16" x="98" y="570" fill="#287F80" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">为什么 DepMap 用 Chronos（Genome Biol 2021）全面迭代替代了 CERES？</text>
+  <text id="t17" x="98" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 老代 CERES 对各细胞系拷贝数近似直线扣减且易被不同传代倍增代数带偏；</text>
+  <text id="t18" x="98" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• Chronos 建立明确的细胞群动力学微积分：纳入 编辑效率延迟（Lag ~2–4 天</text>
+  <text id="t19" x="98" y="650" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）、不同系</text>
+  <text id="t20" x="98" y="676" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  自身分裂速率差异、分段平滑曲线毒性和负二项极大似然计数拟合，极大兼顾高</text>
+  <text id="t21" x="98" y="702" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">敏与去噪！</text>
+  <rect x="842" y="266" width="678" height="286" rx="12" fill="#F6F0E3" id="g33" />
+  <text id="t22" x="862" y="298" fill="#795B25" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">三大主流 CRISPR-KO 校正算法选型路标</text>
+  <rect x="872" y="332" width="618" height="54" rx="7" fill="#EBF1F7" stroke="#527DA6" stroke-width="2" id="g35" />
+  <text id="t23" x="888" y="355" fill="#527DA6" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CRISPRcleanR（零 CNV 先验）</text>
+  <text id="t24" x="888" y="376" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">自建少株原代肿瘤细胞筛选、无配套 WGS 拷贝谱时的最佳立即可用方案</text>
+  <rect x="872" y="402" width="618" height="54" rx="7" fill="#F4F7F8" stroke="#596B79" stroke-width="2" id="g38" />
+  <text id="t25" x="888" y="425" fill="#596B79" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">CERES（初代多系线性模型）</text>
+  <text id="t26" x="888" y="446" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2017 年早期 DepMap 基准框架，在多时间点动态与局部过平滑方面略逊 Chronos</text>
+  <rect x="872" y="472" width="618" height="54" rx="7" fill="#E8F3F0" stroke="#287F80" stroke-width="2" id="g41" />
+  <text id="t27" x="888" y="495" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Chronos（现代 DepMap 金标）</text>
+  <text id="t28" x="888" y="516" fill="#25384B" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">跨 50–1,000+ 癌细胞系联合拟合及多时间点纵向采样动力学最优解</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F7ECE8" id="g44" />
+  <text id="t29" x="862" y="604" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">别把极低质量筛查系塞进跨样本联合模型拖水</text>
+  <text id="t30" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 跑 Chronos 前务必先踢掉前文 CEG2/NEG1 分离 AUC 低于 0.75 的烂样本，防</text>
+  <text id="t31" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">止噪声感染全队列全局参数！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g48" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Iorio et al., Nat Commun 2018 (CRISPRcleanR CBS); Dempster et al., Genome Biology 2021 (Chronos replaces CERES).</text>
 </svg>

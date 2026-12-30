@@ -74,13 +74,13 @@
   <rect x="842" y="266" width="678" height="252" rx="12" fill="#F7ECE8" id="g50" />
   <text id="t26" x="862" y="298" fill="#BE6F60" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">多区域取材（Multi-region）拆穿“单孔假主克隆”幻觉</text>
   <text id="t27" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 若仅取肿瘤顶部一小块穿刺孔，某只在顶部扩增占绝对优势的后期亚克隆会展</text>
-  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">现 `CCF = 1.0`；</text>
+  <text id="t28" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">现 CCF = 1.0；</text>
   <text id="t29" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 在 TRACERx 等多区联合建模下，一旦把底部与淋巴转移灶一并输入，那批局部</text>
   <text id="t30" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">“假主干”瞬间分离回落为地域专属分支！</text>
   <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g56" />
   <text id="t31" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">拒绝垃圾输入：低深低纯度不要硬算亚克隆数量</text>
-  <text id="t32" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当肿瘤纯度 `&lt; 15–20%` 或平均覆盖 `&lt; 40×` 时，`VAF` 统计方差跨越半个</text>
-  <text id="t33" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">横轴，拟合出来的多个“亚克隆山峰”多半纯属二项抽取抖动伪峰！</text>
+  <text id="t32" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 当肿瘤纯度 &lt; 15–20% 或平均覆盖 &lt; 40× 时，VAF 统计方差跨越半个横轴，</text>
+  <text id="t33" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">拟合出来的多个“亚克隆山峰”多半纯属二项抽取抖动伪峰！</text>
   <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
   <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Gillis &amp; Roth, BMC Bioinformatics 2020 (PyClone-VI variational inference for subclonal reconstruction).</text>
 </svg>

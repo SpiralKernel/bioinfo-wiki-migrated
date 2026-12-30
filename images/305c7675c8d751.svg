@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;changed&quot;:[&quot;A&quot;],&quot;update&quot;:[&quot;tableA&quot;,&quot;all&quot;],&quot;reuse&quot;:[&quot;tableB&quot;]}">
+  <title id="title">一个输入变了，哪些结果需要更新？</title>
+  <desc id="desc">示例中 A 和 B 各自生成一份统计表。只有 A 的输入发生了变化，重新计算 A 的统计表及依赖它的总表即可。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">一个输入变了，哪些结果需要更新？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="164" y="170" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="700">原始文件</text>
+  <text id="g8" x="516" y="170" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="700">各自统计</text>
+  <text id="g9" x="920" y="170" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="700">合并结果</text>
+  <rect id="g10" x="54" y="222" width="216" height="72" rx="12" fill="#F7E6E6" />
+  <text id="g11" x="162" y="267.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">A  已变</text>
+  <line id="g12" x1="280" y1="258" x2="377" y2="258" stroke="#9C3844" stroke-width="4" />
+  <polygon id="g13" points="390,258 373.1,267.1 373.1,248.9" fill="#9C3844" />
+  <rect id="g14" x="400" y="222" width="232" height="72" rx="12" fill="#F7E6E6" />
+  <text id="g15" x="516" y="267.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">表 A  重算</text>
+  <line id="g16" x1="646" y1="258" x2="792.97" y2="318.08" stroke="#9C3844" stroke-width="4" />
+  <polygon id="g17" points="805,323 785.91,325.03 792.8,308.18" fill="#9C3844" />
+  <rect id="g18" x="54" y="364" width="216" height="72" rx="12" fill="#E4EDF4" />
+  <text id="g19" x="162" y="409.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">B  未变</text>
+  <line id="g20" x1="280" y1="400" x2="377" y2="400" stroke="#3F607E" stroke-width="4" />
+  <polygon id="g21" points="390,400 373.1,409.1 373.1,390.9" fill="#3F607E" />
+  <rect id="g22" x="400" y="364" width="232" height="72" rx="12" fill="#E4EDF4" />
+  <text id="g23" x="516" y="409.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">表 B  复用</text>
+  <line id="g24" x1="646" y1="400" x2="792.97" y2="339.92" stroke="#3F607E" stroke-width="4" />
+  <polygon id="g25" points="805,335 792.8,349.82 785.91,332.97" fill="#3F607E" />
+  <rect id="g26" x="815" y="293" width="208" height="72" rx="12" fill="#F7E6E6" />
+  <text id="g27" x="919" y="338.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">总表  重算</text>
+  <text id="g28" x="540" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">假定规则、参数、环境不变，且已有输出完整可用。</text>
+  <line id="g29" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g30" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">顺着箭头看依赖。总表同时用到 A 和 B，其中一份更新就会影响总表。</text>
+</svg>

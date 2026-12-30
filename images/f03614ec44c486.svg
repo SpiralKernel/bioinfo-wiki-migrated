@@ -62,25 +62,19 @@
   <text id="t23" x="947" y="415.75757575757575" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">8</text>
   <line x1="962" y1="353.5151515151515" x2="1382" y2="353.5151515151515" stroke="#DFE7EC" stroke-width="1.5" id="g39" />
   <text id="t24" x="947" y="359.5151515151515" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">16</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g41" />
-  <text id="t25" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g43" />
-  <text id="t26" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g45" />
-  <text id="t27" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g47" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g48" />
-  <text id="t28" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">位点过滤规则</text>
-  <rect x="1045.6" y="385.1515151515151" width="68" height="80.84848484848487" rx="4" fill="#BE6F60" opacity="0.88" id="g50" />
-  <text id="t29" x="1079.6" y="377.1515151515151" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">裸卡 p≥0.75 (5–15%)</text>
-  <rect x="1213.6" y="458.969696969697" width="68" height="7.030303030303003" rx="4" fill="#287F80" opacity="0.88" id="g52" />
-  <text id="t30" x="1247.6" y="450.969696969697" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">诱饵定标 1% FLR</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g54" />
-  <text id="t31" x="862" y="604" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Decoy Amino Acid 诱饵校准全局 FLR（DeepFLR / PTMProphet）</text>
-  <text id="t32" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 原理：刻意把“正常真核生物几乎不被激酶稳定磷酸化的丙氨酸 A / 亮氨酸 L”</text>
-  <text id="t33" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  当作虚设候选受体一起搜库定域；统计过阈落中 A/L 的假位点比例，从而反算</text>
-  <text id="t34" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  需要把局部概率门槛抬高至多少（如 p ≥ 0.90–0.98）才真正锁死全局 1%</text>
-  <text id="t35" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">FLR！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g60" />
-  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Beausoleil et al., Nat Biotechnol 2006 (Ascore); Ramsbottom / DeepFLR / PTMProphet decoy-based FLR.</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g41" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g42" />
+  <text id="t25" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">位点过滤规则</text>
+  <rect x="1045.6" y="385.1515151515151" width="68" height="80.84848484848487" rx="4" fill="#BE6F60" opacity="0.88" id="g44" />
+  <text id="t26" x="1079.6" y="377.1515151515151" fill="#BE6F60" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">裸卡 p≥0.75 (5–15%)</text>
+  <rect x="1213.6" y="458.969696969697" width="68" height="7.030303030303003" rx="4" fill="#287F80" opacity="0.88" id="g46" />
+  <text id="t27" x="1247.6" y="450.969696969697" fill="#287F80" font-size="12" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">诱饵定标 1% FLR</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F6F0E3" id="g48" />
+  <text id="t28" x="862" y="604" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">Decoy Amino Acid 诱饵校准全局 FLR（DeepFLR / PTMProphet）</text>
+  <text id="t29" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 原理：刻意把“正常真核生物几乎不被激酶稳定磷酸化的丙氨酸 A / 亮氨酸 L”</text>
+  <text id="t30" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  当作虚设候选受体一起搜库定域；统计过阈落中 A/L 的假位点比例，从而反算</text>
+  <text id="t31" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  需要把局部概率门槛抬高至多少（如 p ≥ 0.90–0.98）才真正锁死全局 1%</text>
+  <text id="t32" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">FLR！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g54" />
+  <text id="t33" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Beausoleil et al., Nat Biotechnol 2006 (Ascore); Ramsbottom / DeepFLR / PTMProphet decoy-based FLR.</text>
 </svg>

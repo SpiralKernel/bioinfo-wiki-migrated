@@ -66,28 +66,22 @@
   <text id="t25" x="947" y="396.3478260869565" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">3</text>
   <line x1="962" y1="352.52173913043475" x2="1382" y2="352.52173913043475" stroke="#DFE7EC" stroke-width="1.5" id="g43" />
   <text id="t26" x="947" y="358.52173913043475" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">6</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g45" />
-  <text id="t27" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g47" />
-  <text id="t28" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g49" />
-  <text id="t29" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g51" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g52" />
-  <text id="t30" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">下游底物群体均值方向</text>
-  <line x1="962.0" y1="428.17391304347825" x2="1382.0" y2="428.17391304347825" stroke="#596B79" stroke-width="1.2" id="g54" />
-  <rect x="1028.4" y="380.2608695652174" width="52" height="47.913043478260875" rx="4" fill="#BE6F60" opacity="0.88" id="g55" />
-  <text id="t31" x="1054.4" y="372.2608695652174" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">mTOR (+3.4)</text>
-  <rect x="1154.4" y="424.39130434782606" width="52" height="3.7826086956521863" rx="4" fill="#596B79" opacity="0.88" id="g57" />
-  <text id="t32" x="1180.4" y="416.39130434782606" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">背景 (~0)</text>
-  <rect x="1280.4" y="428.17391304347825" width="52" height="25.217391304347814" rx="4" fill="#527DA6" opacity="0.88" id="g59" />
-  <text id="t33" x="1306.4" y="420.17391304347825" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GSK3β (-1.5)</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g61" />
-  <text id="t34" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">谨防“文献偏见”与单底物误推</text>
-  <text id="t35" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• PhosphoSitePlus 已知注释激酶仍存在热门通路偏向（冷门激酶底物极少）；</text>
-  <text id="t36" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• RoKAI 通过整合蛋白相互作用及协同磷酸化网弥补小底物数激酶效力；</text>
-  <text id="t37" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 始终先拿母蛋白校正后的 Δlog2FC 输入 KSEA，切忌用未校正原表算出假激活</text>
-  <text id="t38" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g67" />
-  <text id="t39" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Casado et al., Sci Signal 2013 (KSEA); Yilmaz et al., Nat Commun 2021 (RoKAI).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g46" />
+  <text id="t27" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">下游底物群体均值方向</text>
+  <line x1="962.0" y1="428.17391304347825" x2="1382.0" y2="428.17391304347825" stroke="#596B79" stroke-width="1.2" id="g48" />
+  <rect x="1028.4" y="380.2608695652174" width="52" height="47.913043478260875" rx="4" fill="#BE6F60" opacity="0.88" id="g49" />
+  <text id="t28" x="1054.4" y="372.2608695652174" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">mTOR (+3.4)</text>
+  <rect x="1154.4" y="424.39130434782606" width="52" height="3.7826086956521863" rx="4" fill="#596B79" opacity="0.88" id="g51" />
+  <text id="t29" x="1180.4" y="416.39130434782606" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">背景 (~0)</text>
+  <rect x="1280.4" y="428.17391304347825" width="52" height="25.217391304347814" rx="4" fill="#527DA6" opacity="0.88" id="g53" />
+  <text id="t30" x="1306.4" y="420.17391304347825" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">GSK3β (-1.5)</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g55" />
+  <text id="t31" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">谨防“文献偏见”与单底物误推</text>
+  <text id="t32" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• PhosphoSitePlus 已知注释激酶仍存在热门通路偏向（冷门激酶底物极少）；</text>
+  <text id="t33" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• RoKAI 通过整合蛋白相互作用及协同磷酸化网弥补小底物数激酶效力；</text>
+  <text id="t34" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 始终先拿母蛋白校正后的 Δlog2FC 输入 KSEA，切忌用未校正原表算出假激活</text>
+  <text id="t35" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t36" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Casado et al., Sci Signal 2013 (KSEA); Yilmaz et al., Nat Commun 2021 (RoKAI).</text>
 </svg>

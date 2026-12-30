@@ -59,29 +59,23 @@
   <text id="t20" x="947" y="419.94871794871796" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">35</text>
   <line x1="962" y1="361.8974358974359" x2="1382" y2="361.8974358974359" stroke="#DFE7EC" stroke-width="1.5" id="g36" />
   <text id="t21" x="947" y="367.8974358974359" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">70</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g38" />
-  <text id="t22" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1123.5384615384614" y1="466" x2="1123.5384615384614" y2="472" stroke="#596B79" stroke-width="1.5" id="g40" />
-  <text id="t23" x="1123.5384615384614" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1285.076923076923" y1="466" x2="1285.076923076923" y2="472" stroke="#596B79" stroke-width="1.5" id="g42" />
-  <text id="t24" x="1285.076923076923" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g44" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
-  <text id="t25" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">突变读段链方向分布对比</text>
-  <rect x="1014.6923076923076" y="436.2564102564103" width="40" height="29.743589743589723" rx="3" fill="#287F80" opacity="0.88" id="g47" />
-  <text id="t26" x="1034.6923076923076" y="428.2564102564103" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真正链:20</text>
-  <rect x="1103.5384615384614" y="437.7435897435897" width="40" height="28.256410256410277" rx="3" fill="#527DA6" opacity="0.88" id="g49" />
-  <text id="t27" x="1123.5384615384614" y="429.7435897435897" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真负链:19</text>
-  <rect x="1216.6153846153845" y="400.56410256410254" width="40" height="65.43589743589746" rx="3" fill="#BE6F60" opacity="0.88" id="g51" />
-  <text id="t28" x="1236.6153846153845" y="392.56410256410254" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">假正链:44</text>
-  <rect x="1305.4615384615386" y="466.0" width="40" height="4" rx="3" fill="#596B79" opacity="0.88" id="g53" />
-  <text id="t29" x="1325.4615384615386" y="458.0" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">负链:0 截杀</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g55" />
-  <text id="t30" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操流水线标准：lofreq call → lofreq filter</text>
-  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 如样本采用 ARTIC 扩增子，必须先过 ivar trim 再用 lofreq indelqual 赋</text>
-  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">indel 质；</text>
-  <text id="t33" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 运行 lofreq filter 自动执行多重校正与极端链偏倚过滤；</text>
-  <text id="t34" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 若存在超低频要求（&lt; 3%），务必叠加无扩增偏倚深度 + 技术双重复核验！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
-  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Wilm et al., Nucleic Acids Res 2012 (LoFreq Poisson-binomial caller &amp; strand bias filtering).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g38" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <text id="t22" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">突变读段链方向分布对比</text>
+  <rect x="1014.6923076923076" y="436.2564102564103" width="40" height="29.743589743589723" rx="3" fill="#287F80" opacity="0.88" id="g41" />
+  <text id="t23" x="1034.6923076923076" y="428.2564102564103" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真正链:20</text>
+  <rect x="1103.5384615384614" y="437.7435897435897" width="40" height="28.256410256410277" rx="3" fill="#527DA6" opacity="0.88" id="g43" />
+  <text id="t24" x="1123.5384615384614" y="429.7435897435897" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">真负链:19</text>
+  <rect x="1216.6153846153845" y="400.56410256410254" width="40" height="65.43589743589746" rx="3" fill="#BE6F60" opacity="0.88" id="g45" />
+  <text id="t25" x="1236.6153846153845" y="392.56410256410254" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">假正链:44</text>
+  <rect x="1305.4615384615386" y="466.0" width="40" height="4" rx="3" fill="#596B79" opacity="0.88" id="g47" />
+  <text id="t26" x="1325.4615384615386" y="458.0" fill="#596B79" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">负链:0 截杀</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g49" />
+  <text id="t27" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">实操流水线标准：lofreq call → lofreq filter</text>
+  <text id="t28" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">1. 如样本采用 ARTIC 扩增子，必须先过 ivar trim 再用 lofreq indelqual 赋</text>
+  <text id="t29" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">indel 质；</text>
+  <text id="t30" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">2. 运行 lofreq filter 自动执行多重校正与极端链偏倚过滤；</text>
+  <text id="t31" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">3. 若存在超低频要求（&lt; 3%），务必叠加无扩增偏倚深度 + 技术双重复核验！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g55" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Wilm et al., Nucleic Acids Res 2012 (LoFreq Poisson-binomial caller &amp; strand bias filtering).</text>
 </svg>

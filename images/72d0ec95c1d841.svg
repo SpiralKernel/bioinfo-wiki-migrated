@@ -60,25 +60,19 @@
   <text id="t22" x="947" y="414.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">6</text>
   <line x1="962" y1="350.0" x2="1382" y2="350.0" stroke="#DFE7EC" stroke-width="1.5" id="g37" />
   <text id="t23" x="947" y="356.0" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">12</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g39" />
-  <text id="t24" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g41" />
-  <text id="t25" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g43" />
-  <text id="t26" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g46" />
-  <text id="t27" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">控制层级对比</text>
-  <rect x="1035.2" y="456.3333333333333" width="72" height="9.666666666666686" rx="4" fill="#287F80" opacity="0.88" id="g48" />
-  <text id="t28" x="1071.2" y="448.3333333333333" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PSM层: 1.0%</text>
-  <rect x="1220.0" y="378.03333333333336" width="72" height="87.96666666666664" rx="4" fill="#BE6F60" opacity="0.88" id="g50" />
-  <text id="t29" x="1256.0" y="370.03333333333336" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">未控蛋白: 9.1%</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g52" />
-  <text id="t30" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">膨胀根源算例拆解：聚类不对称</text>
-  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 9,900 条真 PSM 高度集中归入 ≈ 1,000 个高可信真蛋白（每蛋白 ~10 条）；</text>
-  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 100 条随机乱撞假 PSM 互不相连，几乎每条各自独立捏造出 1 个假蛋白；</text>
-  <text id="t33" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 真实蛋白错判率 = 100 / (1,000 + 100) ≈ 9.1%（大队列更易飙破 20%–30%</text>
-  <text id="t34" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
-  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Elias &amp; Gygi, Nat Methods 2007; 必须执行 PSM / Peptide / Protein Group 三级独立 1% FDR。</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g39" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g40" />
+  <text id="t24" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">控制层级对比</text>
+  <rect x="1035.2" y="456.3333333333333" width="72" height="9.666666666666686" rx="4" fill="#287F80" opacity="0.88" id="g42" />
+  <text id="t25" x="1071.2" y="448.3333333333333" fill="#287F80" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">PSM层: 1.0%</text>
+  <rect x="1220.0" y="378.03333333333336" width="72" height="87.96666666666664" rx="4" fill="#BE6F60" opacity="0.88" id="g44" />
+  <text id="t26" x="1256.0" y="370.03333333333336" fill="#BE6F60" font-size="13" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">未控蛋白: 9.1%</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g46" />
+  <text id="t27" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">膨胀根源算例拆解：聚类不对称</text>
+  <text id="t28" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 9,900 条真 PSM 高度集中归入 ≈ 1,000 个高可信真蛋白（每蛋白 ~10 条）；</text>
+  <text id="t29" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 100 条随机乱撞假 PSM 互不相连，几乎每条各自独立捏造出 1 个假蛋白；</text>
+  <text id="t30" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 真实蛋白错判率 = 100 / (1,000 + 100) ≈ 9.1%（大队列更易飙破 20%–30%</text>
+  <text id="t31" x="862" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">）！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g52" />
+  <text id="t32" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Elias &amp; Gygi, Nat Methods 2007; 必须执行 PSM / Peptide / Protein Group 三级独立 1% FDR。</text>
 </svg>

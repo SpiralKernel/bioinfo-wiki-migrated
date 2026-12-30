@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;original_count&quot;:4,&quot;represented_count&quot;:2}">
+  <title id="title">组装里看见两条，原来就只有两条吗？</title>
+  <desc id="desc">四条不同染色体拷贝在一段相似区域被成对合并，示意拷贝数与组装表示数量的区别。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">组装里看见两条，原来就只有两条吗？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">概念示意</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="241" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">该区段实际有四份</text>
+  <text id="g8" x="838" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="27" font-weight="700">一种可能的塌陷结果</text>
+  <text id="g9" x="58" y="236" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">拷贝 1</text>
+  <rect id="g10" x="160" y="212" width="285" height="30" rx="6" fill="#3F607E" />
+  <rect id="g11" x="210" y="212" width="9" height="30" rx="0" fill="#FEFDFC" />
+  <line id="g12" x1="458" y1="227" x2="598" y2="264" stroke="#3F607E" stroke-width="3" />
+  <text id="g13" x="58" y="310" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">拷贝 2</text>
+  <rect id="g14" x="160" y="286" width="285" height="30" rx="6" fill="#3F607E" />
+  <rect id="g15" x="262" y="286" width="9" height="30" rx="0" fill="#FEFDFC" />
+  <line id="g16" x1="458" y1="301" x2="598" y2="264" stroke="#3F607E" stroke-width="3" />
+  <text id="g17" x="58" y="384" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">拷贝 3</text>
+  <rect id="g18" x="160" y="360" width="285" height="30" rx="6" fill="#9C3844" />
+  <rect id="g19" x="314" y="360" width="9" height="30" rx="0" fill="#FEFDFC" />
+  <line id="g20" x1="458" y1="375" x2="598" y2="412" stroke="#9C3844" stroke-width="3" />
+  <text id="g21" x="58" y="458" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">拷贝 4</text>
+  <rect id="g22" x="160" y="434" width="285" height="30" rx="6" fill="#9C3844" />
+  <rect id="g23" x="366" y="434" width="9" height="30" rx="0" fill="#FEFDFC" />
+  <line id="g24" x1="458" y1="449" x2="598" y2="412" stroke="#9C3844" stroke-width="3" />
+  <line id="g25" x1="598" y1="264" x2="656" y2="264" stroke="#3F607E" stroke-width="4" />
+  <polygon id="g26" points="669,264 652.1,273.1 652.1,254.9" fill="#3F607E" />
+  <rect id="g27" x="682" y="249" width="323" height="30" rx="6" fill="#3F607E" />
+  <text id="g28" x="843" y="322" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">表示 1</text>
+  <line id="g29" x1="598" y1="412" x2="656" y2="412" stroke="#9C3844" stroke-width="4" />
+  <polygon id="g30" points="669,412 652.1,421.1 652.1,402.9" fill="#9C3844" />
+  <rect id="g31" x="682" y="397" width="323" height="30" rx="6" fill="#9C3844" />
+  <text id="g32" x="843" y="470" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="700">表示 2</text>
+  <line id="g33" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g34" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">相似拷贝可能在组装结果中合并。序列很长或很连续，并不保证拷贝已经分开。</text>
+</svg>

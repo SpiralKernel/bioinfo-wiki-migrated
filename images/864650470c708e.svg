@@ -81,14 +81,14 @@
   <text id="t36" x="98" y="710" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">一举跨过 60%–80%！</text>
   <rect x="842" y="266" width="678" height="252" rx="12" fill="#F6F0E3" id="g58" />
   <text id="t37" x="862" y="298" fill="#795B25" font-size="20" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">分离功能（Separation-of-Function, SOF）与耐药扫描独特价值</text>
-  <text id="t38" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 全基因组 KO 把整个蛋白切没了；唯有碱基编辑 tiling 文库能在如 `BRCA1 /</text>
-  <text id="t39" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">53BP1`</text>
+  <text id="t38" x="862" y="326" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 全基因组 KO 把整个蛋白切没了；唯有碱基编辑 tiling 文库能在如 BRCA1 /</text>
+  <text id="t39" x="862" y="352" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">53BP1</text>
   <text id="t40" x="862" y="378" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  或激酶域内精密扫出“不破坏表达却专毁某一相互作用接口或阻断靶向药结合”</text>
   <text id="t41" x="862" y="404" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">的精确单点（SOF/GOF）！</text>
   <rect x="842" y="538" width="678" height="258" rx="12" fill="#F4F7F8" id="g64" />
   <text id="t42" x="862" y="570" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">文库必备特殊阴性对照：同义突变组 + 经典剪接位点阳性对照</text>
   <text id="t43" x="862" y="598" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 除了传统 NTC，碱基筛选池必加几百条已知破坏必需基因剪接供/受体位点</text>
-  <text id="t44" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">`Splice-site` 的真阳性 sgRNA 校准窗口真实工作活性！</text>
+  <text id="t44" x="862" y="624" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Splice-site 的真阳性 sgRNA 校准窗口真实工作活性！</text>
   <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g68" />
   <text id="t45" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hanna et al., Cell 2021 &amp; Cuella-Martin et al., Cell 2021 (Pooled BE screens, 4-8 nt window &amp; bystander flags).</text>
 </svg>

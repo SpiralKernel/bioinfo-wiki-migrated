@@ -70,24 +70,18 @@
   <text id="t26" x="947" y="422.8474576271186" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">50</text>
   <line x1="962" y1="367.6949152542373" x2="1382" y2="367.6949152542373" stroke="#DFE7EC" stroke-width="1.5" id="g47" />
   <text id="t27" x="947" y="373.6949152542373" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g49" />
-  <text id="t28" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g51" />
-  <text id="t29" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g53" />
-  <text id="t30" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g55" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g56" />
-  <text id="t31" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同一基因相同坐标的两条全长异构体</text>
-  <rect x="1045.6" y="444.3728813559322" width="68" height="21.62711864406782" rx="4" fill="#527DA6" opacity="0.88" id="g58" />
-  <text id="t32" x="1079.6" y="436.3728813559322" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">滞留异构体A: 22%</text>
-  <rect x="1213.6" y="393.2542372881356" width="68" height="72.74576271186442" rx="4" fill="#BE6F60" opacity="0.88" id="g60" />
-  <text id="t33" x="1247.6" y="385.2542372881356" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">短UTR异构体B: 74%</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g62" />
-  <text id="t34" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">最低覆盖深度门禁建议</text>
-  <text id="t35" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 为保证百分比计量比例采样标准误不发散，常规至少过滤 depth ≥ 20 reads</text>
-  <text id="t36" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
-  <text id="t37" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 对较低表达基因建议利用 m6Anet 的概率期望直接汇总跨样本置信区间！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g67" />
-  <text id="t38" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hendra et al., Nat Methods 2022 (m6Anet: MIL over DRACH sites predicting single-molecule stoichiometry).</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g49" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g50" />
+  <text id="t28" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">同一基因相同坐标的两条全长异构体</text>
+  <rect x="1045.6" y="444.3728813559322" width="68" height="21.62711864406782" rx="4" fill="#527DA6" opacity="0.88" id="g52" />
+  <text id="t29" x="1079.6" y="436.3728813559322" fill="#527DA6" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">滞留异构体A: 22%</text>
+  <rect x="1213.6" y="393.2542372881356" width="68" height="72.74576271186442" rx="4" fill="#BE6F60" opacity="0.88" id="g54" />
+  <text id="t30" x="1247.6" y="385.2542372881356" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">短UTR异构体B: 74%</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#F4F7F8" id="g56" />
+  <text id="t31" x="862" y="604" fill="#596B79" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">最低覆盖深度门禁建议</text>
+  <text id="t32" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 为保证百分比计量比例采样标准误不发散，常规至少过滤 depth ≥ 20 reads</text>
+  <text id="t33" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">；</text>
+  <text id="t34" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 对较低表达基因建议利用 m6Anet 的概率期望直接汇总跨样本置信区间！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g61" />
+  <text id="t35" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Hendra et al., Nat Methods 2022 (m6Anet: MIL over DRACH sites predicting single-molecule stoichiometry).</text>
 </svg>

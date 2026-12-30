@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;counts&quot;:[[800,200],[200,800]],&quot;change_pp&quot;:-60.00000000000001}">
+  <title id="title">基因总量相同，转录本比例却翻转了</title>
+  <desc id="desc">同一个基因有 A、B 两种转录本。两组总量都为 1000，A 的占比从 80% 变成 20%，B 相反。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">基因总量相同，转录本比例却翻转了</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="150" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="25" font-weight="400">转录本 A 和 B 在各组所占的比例</text>
+  <text id="g8" x="961" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="25" font-weight="400">总量</text>
+  <text id="g9" x="48" y="266" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">对照</text>
+  <rect id="g10" x="149" y="213" width="568" height="86" rx="0" fill="#3F607E" />
+  <text id="g11" x="433" y="266" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="26" font-weight="700">A  80%</text>
+  <text id="g12" x="433" y="335" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="400">800</text>
+  <rect id="g13" x="717" y="213" width="142" height="86" rx="0" fill="#9C3844" />
+  <text id="g14" x="788" y="266" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="26" font-weight="700">B  20%</text>
+  <text id="g15" x="788" y="335" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="400">200</text>
+  <text id="g16" x="961" y="266" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="29" font-weight="700">1,000</text>
+  <text id="g17" x="48" y="406" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">处理</text>
+  <rect id="g18" x="149" y="353" width="142" height="86" rx="0" fill="#3F607E" />
+  <text id="g19" x="220" y="406" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="26" font-weight="700">A  20%</text>
+  <text id="g20" x="220" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="400">200</text>
+  <rect id="g21" x="291" y="353" width="568" height="86" rx="0" fill="#9C3844" />
+  <text id="g22" x="575" y="406" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="26" font-weight="700">B  80%</text>
+  <text id="g23" x="575" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="400">800</text>
+  <text id="g24" x="961" y="406" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="29" font-weight="700">1,000</text>
+  <line id="g25" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g26" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">A 的占比下降了 60 个百分点。只有汇总数，无法判断这个差别是否显著。</text>
+</svg>

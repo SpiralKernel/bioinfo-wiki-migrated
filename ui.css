@@ -358,3 +358,47 @@ dialog::backdrop{background:#1a273d55;backdrop-filter:blur(5px)}
 @media(max-width:420px){
  .chapter-title:not(.short) h1{font-size:21px}
 }
+
+/* Guide, inline answers and figure notes. */
+.topic-heading,.intro-link{display:flex;align-items:center}
+.topic-heading{gap:16px}
+.intro-link{isolation:isolate;position:relative;overflow:hidden;gap:7px;padding:9px 15px;color:var(--red);background:#f3e7e4;border-radius:24px;font-size:14px;font-weight:630;transition:background .18s,transform .18s}
+.intro-link svg{width:17px;height:17px}
+.intro-link:hover{background:#ead5d2}
+.intro-link:active{transform:scale(.97)}
+.prose .study-note,.prose .long-code{margin:1.1em 0;background:#edf1f4;border-radius:16px;padding:0 1em}
+.prose .study-note summary,.prose .long-code summary{padding:.8em 0;color:#324e67;line-height:1.65}
+.prose .study-note summary:hover,.prose .long-code summary:hover{color:var(--red)}
+.prose .study-note[open],.prose .long-code[open]{padding-bottom:1px}
+.prose .study-note summary+*{margin-top:.1em}
+.prose .long-code{background:#f1efea}
+.prose .long-code .codebox{margin:0 -.6em .4em}
+.prose .note-tag{display:block;font-size:.9em;color:var(--navy);margin-top:.75em}
+.prose [data-note="warning"] .note-tag,.prose [data-note="caution"] .note-tag{color:var(--red)}
+.prose .note-tag+p{margin-top:.15em}
+.prose figure{margin:1.45em 0}
+.prose figcaption{font-size:.9em;line-height:1.78;margin:.75em .3em 0;color:#4b6074}
+.prose figcaption:before{content:"";display:inline-block;width:13px;height:3px;background:var(--red);margin-right:.55em;vertical-align:middle}
+.prose table th{word-break:normal}
+.prose td,.prose th{vertical-align:top}
+.prose table code{overflow-wrap:anywhere}
+.prose .tablewrap:focus-visible{outline-offset:2px}
+.prose .tablewrap{overscroll-behavior-x:contain}
+@media(max-width:625px){
+ .home .sectionbar{gap:6px}
+ .topic-heading{gap:10px}
+ .intro-link{font-size:13px;padding:8px 11px;gap:5px}
+ .intro-link svg{width:15px;height:15px}
+ .prose figure{margin:1.3em 0}
+ .prose figcaption{font-size:.92em}
+ .prose td,.prose th{padding:9px 10px}
+ .prose .tablewrap:has(tr>:nth-child(4)) :is(th,td){min-width:125px}
+}
+@media(max-width:355px){
+ .intro-link svg{display:none}
+ .topic-heading{gap:6px}
+ .sectionbar .topic-heading h2{font-size:20px}
+}
+@media print{
+ .prose details>*,.prose details::details-content{display:block!important;content-visibility:visible!important}
+}

@@ -65,26 +65,20 @@
   <text id="t24" x="947" y="382.7692307692308" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">100</text>
   <line x1="962" y1="358.9230769230769" x2="1382" y2="358.9230769230769" stroke="#DFE7EC" stroke-width="1.5" id="g42" />
   <text id="t25" x="947" y="364.9230769230769" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="end" font-weight="400">120</text>
-  <line x1="962.0" y1="466" x2="962.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g44" />
-  <text id="t26" x="962.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">0</text>
-  <line x1="1130.0" y1="466" x2="1130.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g46" />
-  <text id="t27" x="1130.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">1</text>
-  <line x1="1298.0" y1="466" x2="1298.0" y2="472" stroke="#596B79" stroke-width="1.5" id="g48" />
-  <text id="t28" x="1298.0" y="496" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">2</text>
-  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g50" />
-  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g51" />
-  <text id="t29" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Nextclade 综合总罚分 (QC Score)</text>
-  <rect x="1024.4" y="455.2923076923077" width="60" height="10.707692307692298" rx="4" fill="#287F80" opacity="0.88" id="g53" />
-  <text id="t30" x="1054.4" y="447.2923076923077" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">good (0–29)</text>
-  <rect x="1150.4" y="410.67692307692306" width="60" height="55.32307692307694" rx="4" fill="#795B25" opacity="0.88" id="g55" />
-  <text id="t31" x="1180.4" y="402.67692307692306" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">mediocre (30–99)</text>
-  <rect x="1276.4" y="363.38461538461536" width="60" height="102.61538461538464" rx="4" fill="#BE6F60" opacity="0.88" id="g57" />
-  <text id="t32" x="1306.4" y="355.38461538461536" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">bad (≥100 淘汰)</text>
-  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g59" />
-  <text id="t33" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">私有突变分型（Reversion vs Labeled vs Unlabeled）深度利用</text>
-  <text id="t34" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 如果一个样本私有突变里同时大量呈现“突然反祖变回最初武汉参考碱基</text>
-  <text id="t35" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  （Reversions）”，极强信号提示要么部分引物漏剪把旧参考碱基盖上去，</text>
-  <text id="t36" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  要么临床实验室里不小心混进了早年参考对照阳性管造成交叉污染！</text>
-  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g64" />
-  <text id="t37" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Aksamentov et al., J Open Source Softw 2021 (Nextclade); overallScore &lt;30 good, 30-99 mediocre, &gt;=100 bad.</text>
+  <line x1="962" y1="350" x2="962" y2="466" stroke="#596B79" stroke-width="1.5" id="g44" />
+  <line x1="962" y1="466" x2="1382" y2="466" stroke="#596B79" stroke-width="1.5" id="g45" />
+  <text id="t26" x="1172.0" y="531" fill="#596B79" font-size="18" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="400">Nextclade 综合总罚分 (QC Score)</text>
+  <rect x="1024.4" y="455.2923076923077" width="60" height="10.707692307692298" rx="4" fill="#287F80" opacity="0.88" id="g47" />
+  <text id="t27" x="1054.4" y="447.2923076923077" fill="#287F80" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">good (0–29)</text>
+  <rect x="1150.4" y="410.67692307692306" width="60" height="55.32307692307694" rx="4" fill="#795B25" opacity="0.88" id="g49" />
+  <text id="t28" x="1180.4" y="402.67692307692306" fill="#795B25" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">mediocre (30–99)</text>
+  <rect x="1276.4" y="363.38461538461536" width="60" height="102.61538461538464" rx="4" fill="#BE6F60" opacity="0.88" id="g51" />
+  <text id="t29" x="1306.4" y="355.38461538461536" fill="#BE6F60" font-size="11" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" font-weight="700">bad (≥100 淘汰)</text>
+  <rect x="842" y="572" width="678" height="224" rx="12" fill="#E8F3F0" id="g53" />
+  <text id="t30" x="862" y="604" fill="#287F80" font-size="21" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="700">私有突变分型（Reversion vs Labeled vs Unlabeled）深度利用</text>
+  <text id="t31" x="862" y="632" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">• 如果一个样本私有突变里同时大量呈现“突然反祖变回最初武汉参考碱基</text>
+  <text id="t32" x="862" y="658" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  （Reversions）”，极强信号提示要么部分引物漏剪把旧参考碱基盖上去，</text>
+  <text id="t33" x="862" y="684" fill="#25384B" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">  要么临床实验室里不小心混进了早年参考对照阳性管造成交叉污染！</text>
+  <line x1="48" y1="852" x2="1552" y2="852" stroke="#DFE7EC" stroke-width="1.5" id="g58" />
+  <text id="t34" x="54" y="886" fill="#596B79" font-size="17" font-family="Source Han Sans CN, Noto Sans SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="start" font-weight="400">Aksamentov et al., J Open Source Softw 2021 (Nextclade); overallScore &lt;30 good, 30-99 mediocre, &gt;=100 bad.</text>
 </svg>

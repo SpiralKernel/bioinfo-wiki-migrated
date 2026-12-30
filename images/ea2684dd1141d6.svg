@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;categories&quot;:[[20,30],[20,80]],&quot;unit&quot;:&quot;records&quot;}">
+  <title id="title">占比下降，数量也下降了吗？</title>
+  <desc id="desc">两份汇总记录中甲类都有 20 条。总记录从 50 变成 100，甲类所占比例从 40% 变成 20%。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">占比下降，数量也下降了吗？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="181" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">每个长度单位表示相同的记录数</text>
+  <text id="g8" x="946" y="169" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="25" font-weight="400">甲的占比</text>
+  <text id="g9" x="44" y="265" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">记录 1</text>
+  <rect id="g10" x="180" y="216" width="126" height="78" rx="0" fill="#3F607E" />
+  <rect id="g11" x="306" y="216" width="189" height="78" rx="0" fill="#F1ECE4" />
+  <text id="g12" x="243" y="264" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="25" font-weight="700">甲 20</text>
+  <text id="g13" x="400.5" y="264" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">其他 30</text>
+  <text id="g14" x="946" y="264" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="32" font-weight="700">40%</text>
+  <text id="g15" x="44" y="386" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">记录 2</text>
+  <rect id="g16" x="180" y="337" width="126" height="78" rx="0" fill="#3F607E" />
+  <rect id="g17" x="306" y="337" width="504" height="78" rx="0" fill="#F1ECE4" />
+  <text id="g18" x="243" y="385" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="25" font-weight="700">甲 20</text>
+  <text id="g19" x="558" y="385" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">其他 80</text>
+  <text id="g20" x="946" y="385" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="32" font-weight="700">20%</text>
+  <line id="g21" x1="180" y1="442" x2="180" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g22" x="180" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">0</text>
+  <line id="g23" x1="306" y1="442" x2="306" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g24" x="306" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">20</text>
+  <line id="g25" x1="432" y1="442" x2="432" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g26" x="432" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">40</text>
+  <line id="g27" x1="558" y1="442" x2="558" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g28" x="558" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">60</text>
+  <line id="g29" x1="684" y1="442" x2="684" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g30" x="684" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">80</text>
+  <line id="g31" x1="810" y1="442" x2="810" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g32" x="810" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">100</text>
+  <line id="g33" x1="180" y1="442" x2="810" y2="442" stroke="#526477" stroke-width="2" />
+  <line id="g34" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g35" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">甲的记录数没有变，变化的是分母。记录占比也不能直接当成环境中的绝对丰度。</text>
+</svg>

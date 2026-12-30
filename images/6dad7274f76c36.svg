@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="reading" data-model="{&quot;donors&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;runs&quot;:[&quot;A&quot;,&quot;A&quot;,&quot;B&quot;]}">
+  <title id="title">三份运行记录对应几份生物样本？</title>
+  <desc id="desc">一个项目中有两个独立供体，每个供体一份样本、一份文库。第一份文库有两次运行，第二份有一次。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">三份运行记录对应几份生物样本？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="162" y="168" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="27" font-weight="700">供体与样本</text>
+  <text id="g8" x="516" y="168" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="27" font-weight="700">文库（实验）</text>
+  <text id="g9" x="895" y="168" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="27" font-weight="700">测序运行</text>
+  <rect id="g10" x="55" y="236" width="216" height="68" rx="12" fill="#E4EDF4" />
+  <text id="g11" x="163" y="279.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">样本 A</text>
+  <line id="g12" x1="281" y1="270" x2="383" y2="270" stroke="#3F607E" stroke-width="4" />
+  <polygon id="g13" points="396,270 379.1,279.1 379.1,260.9" fill="#3F607E" />
+  <rect id="g14" x="406" y="236" width="220" height="68" rx="12" fill="#E4EDF4" />
+  <text id="g15" x="516" y="279.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">文库 A</text>
+  <line id="g16" x1="638" y1="270" x2="751.64" y2="233.02" stroke="#3F607E" stroke-width="4" />
+  <polygon id="g17" points="764,229 750.75,242.88 745.11,225.58" fill="#3F607E" />
+  <rect id="g18" x="774" y="197" width="234" height="64" rx="12" fill="#E4EDF4" />
+  <text id="g19" x="891" y="238.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">运行 1</text>
+  <line id="g20" x1="638" y1="270" x2="751.64" y2="306.98" stroke="#3F607E" stroke-width="4" />
+  <polygon id="g21" points="764,311 745.11,314.42 750.75,297.12" fill="#3F607E" />
+  <rect id="g22" x="774" y="279" width="234" height="64" rx="12" fill="#E4EDF4" />
+  <text id="g23" x="891" y="320.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">运行 2</text>
+  <rect id="g24" x="55" y="383" width="216" height="68" rx="12" fill="#F7E6E6" />
+  <text id="g25" x="163" y="426.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">样本 B</text>
+  <line id="g26" x1="281" y1="417" x2="383" y2="417" stroke="#9C3844" stroke-width="4" />
+  <polygon id="g27" points="396,417 379.1,426.1 379.1,407.9" fill="#9C3844" />
+  <rect id="g28" x="406" y="383" width="220" height="68" rx="12" fill="#F7E6E6" />
+  <text id="g29" x="516" y="426.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">文库 B</text>
+  <line id="g30" x1="638" y1="417" x2="751" y2="417" stroke="#9C3844" stroke-width="4" />
+  <polygon id="g31" points="764,417 747.1,426.1 747.1,407.9" fill="#9C3844" />
+  <rect id="g32" x="774" y="385" width="234" height="64" rx="12" fill="#F7E6E6" />
+  <text id="g33" x="891" y="426.1" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">运行 3</text>
+  <line id="g34" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g35" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">逐条追溯到供体。运行 1 和 2 来自同一份文库，两个供体共计两份独立样本。</text>
+</svg>
