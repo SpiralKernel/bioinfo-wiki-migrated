@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-03" data-model="{&quot;coordinates&quot;:[[2,0],[8,4],[4,0],[8,4]],&quot;target&quot;:[5,2],&quot;predictions&quot;:[[5,2],[5,1]]}">
+  <title id="title">加入第二个坐标，两个预测还能重合吗？</title>
+  <desc id="desc">两种方案的第一坐标都是 5，第二坐标分别是 2 和 1。目标在（5，2）。图中的两条线共享一个端点。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">加入第二个坐标，两个预测还能重合吗？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">几何类比</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="51" y="148" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">第二坐标</text>
+  <text id="g8" x="107" y="429" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0</text>
+  <line id="g9" x1="150" y1="422" x2="612" y2="422" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="5 6" />
+  <text id="g10" x="107" y="369" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">1</text>
+  <line id="g11" x1="150" y1="362" x2="612" y2="362" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="5 6" />
+  <text id="g12" x="107" y="309" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">2</text>
+  <line id="g13" x1="150" y1="302" x2="612" y2="302" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="5 6" />
+  <text id="g14" x="107" y="249" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">3</text>
+  <line id="g15" x1="150" y1="242" x2="612" y2="242" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="5 6" />
+  <text id="g16" x="107" y="189" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">4</text>
+  <line id="g17" x1="150" y1="182" x2="612" y2="182" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="5 6" />
+  <line id="g18" x1="150" y1="422" x2="612" y2="422" stroke="#526477" stroke-width="2" />
+  <line id="g19" x1="150" y1="422" x2="150" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g20" x="150" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1</text>
+  <line id="g21" x1="216" y1="422" x2="216" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g22" x="216" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2</text>
+  <line id="g23" x1="282" y1="422" x2="282" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g24" x="282" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">3</text>
+  <line id="g25" x1="348" y1="422" x2="348" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g26" x="348" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">4</text>
+  <line id="g27" x1="414" y1="422" x2="414" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g28" x="414" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">5</text>
+  <line id="g29" x1="480" y1="422" x2="480" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g30" x="480" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">6</text>
+  <line id="g31" x1="546" y1="422" x2="546" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g32" x="546" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">7</text>
+  <line id="g33" x1="612" y1="422" x2="612" y2="431" stroke="#526477" stroke-width="2" />
+  <text id="g34" x="612" y="461" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">8</text>
+  <text id="g35" x="390" y="499" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">第一坐标</text>
+  <line id="g36" x1="216" y1="422" x2="612" y2="182" stroke="#3F607E" stroke-width="4" />
+  <circle id="g37" cx="216" cy="422" r="8" fill="#3F607E" />
+  <text id="g38" x="197" y="400" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="22" font-weight="700">A</text>
+  <rect id="g39" x="403" y="291" width="22" height="22" rx="2" fill="#3F607E" />
+  <line id="g40" x1="348" y1="422" x2="612" y2="182" stroke="#9C3844" stroke-width="4" stroke-dasharray="9 7" />
+  <circle id="g41" cx="348" cy="422" r="8" fill="#9C3844" />
+  <text id="g42" x="329" y="400" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="22" font-weight="700">C</text>
+  <rect id="g43" x="403" y="351" width="22" height="22" rx="2" fill="#9C3844" />
+  <circle id="g44" cx="612" cy="182" r="9" fill="#203145" />
+  <text id="g45" x="612" y="161" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="22" font-weight="700">B、D</text>
+  <rect id="g46" x="677" y="172" width="342" height="128" rx="15" fill="#E4EDF4" />
+  <text id="g47" x="848" y="223.2" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">方案一 · 对上目标</text>
+  <text id="g48" x="848" y="271.84" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="32" font-weight="700">（5，2）</text>
+  <rect id="g49" x="677" y="333" width="342" height="128" rx="15" fill="#F7E6E6" />
+  <text id="g50" x="848" y="384.2" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">方案二 · 偏低 1</text>
+  <text id="g51" x="848" y="432.84" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="32" font-weight="700">（5，1）</text>
+  <line id="g52" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g53" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">这里只比较两种给定解释，暂时忽略测量误差。符合目标并不证明它是唯一的历史。</text>
+</svg>

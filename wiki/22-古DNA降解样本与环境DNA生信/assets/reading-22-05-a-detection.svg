@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-05" data-model="{&quot;p&quot;:0.5,&quot;trials&quot;:3,&quot;miss&quot;:0.125}">
+  <title id="title">鸟在湖区时，连续三次都错过的机会有多大？</title>
+  <desc id="desc">在场且每次独立、观察到的机会为二分之一时，三次观察有八种等可能的结果。只有最后一种从未看到鸟。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">鸟在湖区时，连续三次都错过的机会有多大？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="65" y="158" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">每列是一种观察记录</text>
+  <circle id="g8" cx="635" cy="149" r="10" fill="#3F607E" />
+  <text id="g9" x="658" y="158" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="23" font-weight="400">看到</text>
+  <line id="g10" x1="817" y1="149" x2="837" y2="149" stroke="#526477" stroke-width="4" />
+  <text id="g11" x="851" y="158" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="23" font-weight="400">没看到</text>
+  <rect id="g12" x="915" y="191" width="99" height="291" rx="13" fill="#F7E6E6" />
+  <text id="g13" x="63" y="245" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="24" font-weight="400">第 1 次</text>
+  <circle id="g14" cx="224" cy="236" r="13" fill="#3F607E" />
+  <circle id="g15" cx="330" cy="236" r="13" fill="#3F607E" />
+  <circle id="g16" cx="436" cy="236" r="13" fill="#3F607E" />
+  <circle id="g17" cx="542" cy="236" r="13" fill="#3F607E" />
+  <line id="g18" x1="636" y1="236" x2="660" y2="236" stroke="#526477" stroke-width="4" />
+  <line id="g19" x1="742" y1="236" x2="766" y2="236" stroke="#526477" stroke-width="4" />
+  <line id="g20" x1="848" y1="236" x2="872" y2="236" stroke="#526477" stroke-width="4" />
+  <line id="g21" x1="954" y1="236" x2="978" y2="236" stroke="#9C3844" stroke-width="4" />
+  <text id="g22" x="63" y="319" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="24" font-weight="400">第 2 次</text>
+  <circle id="g23" cx="224" cy="310" r="13" fill="#3F607E" />
+  <circle id="g24" cx="330" cy="310" r="13" fill="#3F607E" />
+  <line id="g25" x1="424" y1="310" x2="448" y2="310" stroke="#526477" stroke-width="4" />
+  <line id="g26" x1="530" y1="310" x2="554" y2="310" stroke="#526477" stroke-width="4" />
+  <circle id="g27" cx="648" cy="310" r="13" fill="#3F607E" />
+  <circle id="g28" cx="754" cy="310" r="13" fill="#3F607E" />
+  <line id="g29" x1="848" y1="310" x2="872" y2="310" stroke="#526477" stroke-width="4" />
+  <line id="g30" x1="954" y1="310" x2="978" y2="310" stroke="#9C3844" stroke-width="4" />
+  <text id="g31" x="63" y="393" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="24" font-weight="400">第 3 次</text>
+  <circle id="g32" cx="224" cy="384" r="13" fill="#3F607E" />
+  <line id="g33" x1="318" y1="384" x2="342" y2="384" stroke="#526477" stroke-width="4" />
+  <circle id="g34" cx="436" cy="384" r="13" fill="#3F607E" />
+  <line id="g35" x1="530" y1="384" x2="554" y2="384" stroke="#526477" stroke-width="4" />
+  <circle id="g36" cx="648" cy="384" r="13" fill="#3F607E" />
+  <line id="g37" x1="742" y1="384" x2="766" y2="384" stroke="#526477" stroke-width="4" />
+  <circle id="g38" cx="860" cy="384" r="13" fill="#3F607E" />
+  <line id="g39" x1="954" y1="384" x2="978" y2="384" stroke="#9C3844" stroke-width="4" />
+  <line id="g40" x1="192" y1="428" x2="896" y2="428" stroke="#3F607E" stroke-width="3" />
+  <text id="g41" x="538" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">7 种至少看到一次</text>
+  <text id="g42" x="966" y="464" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="23" font-weight="700">全漏</text>
+  <line id="g43" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g44" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">这里先假定鸟确实在场。每次看到的概率是 1/2，三次全漏的概率是 1/8。</text>
+</svg>

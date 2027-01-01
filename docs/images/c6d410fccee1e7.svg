@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="24-05" data-model="{&quot;first&quot;:[30,30,20,20],&quot;second&quot;:[27,23,27,23]}">
+  <title id="title">按第一次得分分组，第二次均值向中间靠拢</title>
+  <desc id="desc">甲乙第一次都得 30 分，丙丁都得 20 分。两组第二次的观测都为 27 分和 23 分，组内平均为 25 分。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">按第一次得分分组，第二次均值向中间靠拢</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="287" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="28" font-weight="700">首轮高分组 · 甲乙</text>
+  <text id="g8" x="793" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="28" font-weight="700">首轮低分组 · 丙丁</text>
+  <line id="g9" x1="540" y1="138" x2="540" y2="485" stroke="#CBD4DD" stroke-width="2" />
+  <line id="g10" x1="175" y1="320" x2="478" y2="320" stroke="#526477" stroke-width="2" stroke-dasharray="7 7" />
+  <line id="g11" x1="171" y1="225" x2="389" y2="282" stroke="#3F607E" stroke-width="3" />
+  <circle id="g12" cx="389" cy="282" r="8" fill="#3F607E" />
+  <text id="g13" x="412" y="290" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="24" font-weight="400">27</text>
+  <line id="g14" x1="171" y1="225" x2="389" y2="358" stroke="#3F607E" stroke-width="3" />
+  <rect id="g15" x="381" y="350" width="16" height="16" rx="2" fill="#3F607E" />
+  <text id="g16" x="412" y="366" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="24" font-weight="400">23</text>
+  <circle id="g17" cx="171" cy="225" r="10" fill="#3F607E" />
+  <text id="g18" x="147" y="234" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="26" font-weight="700">30</text>
+  <text id="g19" x="149" y="326" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="23" font-weight="700">25</text>
+  <text id="g20" x="171" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第一次</text>
+  <text id="g21" x="389" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第二次</text>
+  <line id="g22" x1="683" y1="320" x2="986" y2="320" stroke="#526477" stroke-width="2" stroke-dasharray="7 7" />
+  <line id="g23" x1="679" y1="415" x2="897" y2="282" stroke="#9C3844" stroke-width="3" />
+  <circle id="g24" cx="897" cy="282" r="8" fill="#9C3844" />
+  <text id="g25" x="920" y="290" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="24" font-weight="400">27</text>
+  <line id="g26" x1="679" y1="415" x2="897" y2="358" stroke="#9C3844" stroke-width="3" />
+  <rect id="g27" x="889" y="350" width="16" height="16" rx="2" fill="#9C3844" />
+  <text id="g28" x="920" y="366" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="24" font-weight="400">23</text>
+  <circle id="g29" cx="679" cy="415" r="10" fill="#9C3844" />
+  <text id="g30" x="655" y="424" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#9C3844" font-size="26" font-weight="700">20</text>
+  <text id="g31" x="657" y="326" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="23" font-weight="700">25</text>
+  <text id="g32" x="679" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第一次</text>
+  <text id="g33" x="897" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第二次</text>
+  <line id="g34" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g35" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">虚线是全体均值 25 分。例子假设稳定水平相同，实际复测时并不保证出现相同结果。</text>
+</svg>

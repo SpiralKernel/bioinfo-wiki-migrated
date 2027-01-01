@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-03" data-model="{&quot;coordinates&quot;:[2,8,4,8],&quot;weights&quot;:[[0.5,0.5],[0.75,0.25]],&quot;target&quot;:5}">
+  <title id="title">同一个目标值，能由两种组合得到</title>
+  <desc id="desc">甲方案把 2 和 8 各取一半。乙方案把 4 取四分之三，8 取四分之一。两者的加权均值都是 5。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一个目标值，能由两种组合得到</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">几何类比</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="64" y="219" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">方案一</text>
+  <line id="g8" x1="364" y1="210" x2="1018" y2="210" stroke="#3F607E" stroke-width="4" />
+  <circle id="g9" cx="364" cy="210" r="10" fill="#3F607E" />
+  <text id="g10" x="364" y="183" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="23" font-weight="400">A = 2</text>
+  <circle id="g11" cx="1018" cy="210" r="10" fill="#3F607E" />
+  <text id="g12" x="1018" y="183" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="23" font-weight="400">B = 8</text>
+  <rect id="g13" x="680" y="199" width="22" height="22" rx="2" fill="#203145" />
+  <text id="g14" x="690" y="261" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">A 占 50%   ·   B 占 50%</text>
+  <text id="g15" x="64" y="371" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">方案二</text>
+  <line id="g16" x1="582" y1="362" x2="1018" y2="362" stroke="#9C3844" stroke-width="4" />
+  <circle id="g17" cx="582" cy="362" r="10" fill="#9C3844" />
+  <text id="g18" x="582" y="335" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="23" font-weight="400">C = 4</text>
+  <circle id="g19" cx="1018" cy="362" r="10" fill="#9C3844" />
+  <text id="g20" x="1018" y="335" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="23" font-weight="400">D = 8</text>
+  <rect id="g21" x="680" y="351" width="22" height="22" rx="2" fill="#203145" />
+  <text id="g22" x="690" y="413" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="700">C 占 75%   ·   D 占 25%</text>
+  <text id="g23" x="691" y="160" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">目标 5</text>
+  <line id="g24" x1="255" y1="442" x2="1018" y2="442" stroke="#526477" stroke-width="2" />
+  <line id="g25" x1="255" y1="442" x2="255" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g26" x="255" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1</text>
+  <line id="g27" x1="364" y1="442" x2="364" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g28" x="364" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2</text>
+  <line id="g29" x1="473" y1="442" x2="473" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g30" x="473" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">3</text>
+  <line id="g31" x1="582" y1="442" x2="582" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g32" x="582" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">4</text>
+  <line id="g33" x1="691" y1="442" x2="691" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g34" x="691" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">5</text>
+  <line id="g35" x1="800" y1="442" x2="800" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g36" x="800" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">6</text>
+  <line id="g37" x1="909" y1="442" x2="909" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g38" x="909" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">7</text>
+  <line id="g39" x1="1018" y1="442" x2="1018" y2="451" stroke="#526477" stroke-width="2" />
+  <text id="g40" x="1018" y="481" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">8</text>
+  <line id="g41" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g42" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">方块是加权结果。仅凭第一坐标，两种解释都和目标一致。</text>
+</svg>

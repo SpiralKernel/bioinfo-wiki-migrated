@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="24-01" data-model="{&quot;weekly_counts&quot;:[[3,6,3,6],[6,3,6,3]],&quot;weekly_means&quot;:[4.5,4.5,4.5,4.5]}">
+  <title id="title">平均每周 4.5 枚，个体记录却在变</title>
+  <desc id="desc">两只母鸡每周各记录一次。甲在 3 枚和 6 枚间交替，乙的变化刚好相反。每周的均值都等于 4.5。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">平均每周 4.5 枚，个体记录却在变</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="54" y="152" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">每周产蛋数（枚）</text>
+  <text id="g8" x="125" y="435" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0</text>
+  <line id="g9" x1="161" y1="427" x2="746" y2="427" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 5" />
+  <text id="g10" x="125" y="375" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">1.5</text>
+  <line id="g11" x1="161" y1="367" x2="746" y2="367" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 5" />
+  <text id="g12" x="125" y="315" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">3</text>
+  <line id="g13" x1="161" y1="307" x2="746" y2="307" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 5" />
+  <text id="g14" x="125" y="255" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">4.5</text>
+  <line id="g15" x1="161" y1="247" x2="746" y2="247" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 5" />
+  <text id="g16" x="125" y="195" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">6</text>
+  <line id="g17" x1="161" y1="187" x2="746" y2="187" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 5" />
+  <line id="g18" x1="161" y1="427" x2="746" y2="427" stroke="#526477" stroke-width="2" />
+  <line id="g19" x1="161" y1="427" x2="161" y2="436" stroke="#526477" stroke-width="2" />
+  <text id="g20" x="161" y="466" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第 1 周</text>
+  <line id="g21" x1="356" y1="427" x2="356" y2="436" stroke="#526477" stroke-width="2" />
+  <text id="g22" x="356" y="466" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第 2 周</text>
+  <line id="g23" x1="551" y1="427" x2="551" y2="436" stroke="#526477" stroke-width="2" />
+  <text id="g24" x="551" y="466" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第 3 周</text>
+  <line id="g25" x1="746" y1="427" x2="746" y2="436" stroke="#526477" stroke-width="2" />
+  <text id="g26" x="746" y="466" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">第 4 周</text>
+  <line id="g27" x1="161" y1="307" x2="356" y2="187" stroke="#3F607E" stroke-width="4" />
+  <line id="g28" x1="356" y1="187" x2="551" y2="307" stroke="#3F607E" stroke-width="4" />
+  <line id="g29" x1="551" y1="307" x2="746" y2="187" stroke="#3F607E" stroke-width="4" />
+  <circle id="g30" cx="161" cy="307" r="10" fill="#3F607E" />
+  <circle id="g31" cx="356" cy="187" r="10" fill="#3F607E" />
+  <circle id="g32" cx="551" cy="307" r="10" fill="#3F607E" />
+  <circle id="g33" cx="746" cy="187" r="10" fill="#3F607E" />
+  <text id="g34" x="793" y="196" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="26" font-weight="700">甲 · 圆点</text>
+  <line id="g35" x1="161" y1="187" x2="356" y2="307" stroke="#9C3844" stroke-width="4" />
+  <line id="g36" x1="356" y1="307" x2="551" y2="187" stroke="#9C3844" stroke-width="4" />
+  <line id="g37" x1="551" y1="187" x2="746" y2="307" stroke="#9C3844" stroke-width="4" />
+  <rect id="g38" x="151" y="177" width="20" height="20" rx="2" fill="#9C3844" />
+  <rect id="g39" x="346" y="297" width="20" height="20" rx="2" fill="#9C3844" />
+  <rect id="g40" x="541" y="177" width="20" height="20" rx="2" fill="#9C3844" />
+  <rect id="g41" x="736" y="297" width="20" height="20" rx="2" fill="#9C3844" />
+  <text id="g42" x="793" y="316" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="26" font-weight="700">乙 · 方块</text>
+  <line id="g43" x1="161" y1="247" x2="356" y2="247" stroke="#203145" stroke-width="4" stroke-dasharray="10 9" />
+  <line id="g44" x1="356" y1="247" x2="551" y2="247" stroke="#203145" stroke-width="4" stroke-dasharray="10 9" />
+  <line id="g45" x1="551" y1="247" x2="746" y2="247" stroke="#203145" stroke-width="4" stroke-dasharray="10 9" />
+  <text id="g46" x="793" y="256" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">均值 · 虚线</text>
+  <line id="g47" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g48" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">8 条记录来自 2 只母鸡。只保留均值，就会丢掉方向相反的个体变化。</text>
+</svg>

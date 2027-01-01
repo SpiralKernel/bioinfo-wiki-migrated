@@ -18,9 +18,12 @@ const hash=s=>createHash('sha256').update(s).digest('hex').slice(0,14);
 const plain=s=>String(s).replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[`$*#>]/g,'').replace(/\s+/g,' ').trim();
 const byName=(a,b)=>a.localeCompare(b,'zh-CN',{numeric:true});
 const list=folder=>fs.readdirSync(path.join(source,folder),{withFileTypes:true}).filter(f=>!f.name.startsWith('.')&&!f.isSymbolicLink());
+// A private checkout may keep notes that must not enter the site, including its search index.
+const localNotesFile = path.join(here, 'local-only.json');
+const localNotes = new Set(fs.existsSync(localNotesFile) ? JSON.parse(read(localNotesFile)) : []);
 function pages(folder){
   return list(folder).flatMap(f=>f.isDirectory() ? (f.name==='assets'?[]:pages(folder+'/'+f.name)) :
-    f.name.endsWith('.md')&&f.name!=='README.md'?[folder+'/'+f.name]:[]);
+    f.name.endsWith('.md')&&f.name!=='README.md'&&!localNotes.has(folder+'/'+f.name)?[folder+'/'+f.name]:[]);
 }
 const md=new MarkdownIt({html:false,breaks:false});
 const esc=md.utils.escapeHtml;
@@ -147,6 +150,7 @@ function build(){
       const summary=plain(meta.summary||src.split('\n').find(l=>l.length>20&&!l.startsWith('#'))||'').replace(/^(本篇定位|核心定位|本章定位)\s*[：:]\s*/,'').slice(0,230);
       const row={id,group,title,category,aliases,summary,updated:meta.updated||'',order:index+1};
       if(!term&&meta.start===true)row.start=true;
+      if(!term && typeof meta.explore==='string')row.explore=meta.explore;
       items.push(row);routes.set(file,'read/'+id);input.set(id,{file,src});
       search[id]=plain(src).toLowerCase();
     }
@@ -180,7 +184,7 @@ function build(){
     icons[name]=read(path.join(vendor,'node_modules/lucide-static/icons',name+'.svg')).replace(/<!--[\s\S]*?-->/g,'').replace('<svg ','<svg aria-hidden="true" ');
   }
   write('icons.js','const icons='+JSON.stringify(icons)+';');
-  for(const f of ['index.html','ui.css','app.js','prints.js','mark.svg'])if(fs.existsSync(f))write(f,read(f));
+  for(const f of ['index.html','ui.css','app.js','prints.js','examples.js','mark.svg'])if(fs.existsSync(f))write(f,read(f));
   asset('katex/dist/katex.min.js','katex.min.js');asset('katex/dist/katex.min.css','katex.min.css');
   for(const f of fs.readdirSync(path.join(vendor,'node_modules/katex/dist/fonts')))if(f.endsWith('.woff2'))asset('katex/dist/fonts/'+f,'fonts/'+f);
   asset('mermaid/dist/mermaid.min.js','mermaid.min.js');

@@ -1,6 +1,6 @@
 # BioWiki · 中文生物信息学
 
-[从六个样本读懂一张结果表](https://spiralkernel.github.io/bioinfo-wiki-migrated/#read/17856bdc829d26)
+[从六个样本读懂一张结果表](https://spiralkernel.github.io/bioinfo-wiki-migrated/#read/17856bdc829d26)　·　[互动例题](https://spiralkernel.github.io/bioinfo-wiki-migrated/#examples)
 
 [在线阅读](https://spiralkernel.github.io/bioinfo-wiki-migrated/)　·　[专题目录](wiki/README.md)　·　[关键词库](wiki/关键词库/README.md)　·　[离线阅读包](https://github.com/SpiralKernel/bioinfo-wiki-migrated/archive/refs/heads/main.zip)
 
@@ -38,6 +38,11 @@
 | [19 · 免疫信息学与适应性免疫组库](wiki/19-免疫信息学与适应性免疫组库/README.md) | 7 | 19 |
 | [20 · CRISPR功能筛选与PerturbSeq](wiki/20-CRISPR功能筛选与PerturbSeq/README.md) | 6 | 18 |
 | [21 · 肿瘤体细胞基因组与精准肿瘤](wiki/21-肿瘤体细胞基因组与精准肿瘤/README.md) | 8 | 20 |
+| [22 · 古DNA降解样本与环境DNA生信](wiki/22-古DNA降解样本与环境DNA生信/README.md) | 6 | 12 |
+| [23 · 基因功能注释与通路富集](wiki/23-基因功能注释与通路富集/README.md) | 6 | 6 |
+| [24 · 纵向表型与缺失数据](wiki/24-纵向表型与缺失数据/README.md) | 6 | 6 |
+| [25 · 多研究整合与Meta分析](wiki/25-多研究整合与Meta分析/README.md) | 6 | 6 |
+| [26 · 预测模型验证与跨群体迁移](wiki/26-预测模型验证与跨群体迁移/README.md) | 6 | 6 |
 
 ## 维护
 

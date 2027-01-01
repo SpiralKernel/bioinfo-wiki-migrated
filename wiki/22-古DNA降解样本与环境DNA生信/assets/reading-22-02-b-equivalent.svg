@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-02" data-model="{&quot;records&quot;:[[&quot;全部原件&quot;,60,40],[&quot;目录记录&quot;,30,20]]}">
+  <title id="title">同样是六成，也可能没有比例偏移</title>
+  <desc id="desc">如果甲和乙原有 60 份和 40 份，两类都登记一半，目录里的 30 份和 20 份依旧保持原比例。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同样是六成，也可能没有比例偏移</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="149" y="167" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">档案范围</text>
+  <text id="g8" x="357" y="167" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">甲类</text>
+  <text id="g9" x="530" y="167" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">乙类</text>
+  <text id="g10" x="738" y="167" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">甲类占比</text>
+  <text id="g11" x="65" y="267" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">全部原件</text>
+  <text id="g12" x="357" y="266" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">60</text>
+  <text id="g13" x="530" y="266" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="29" font-weight="700">40</text>
+  <rect id="g14" x="630" y="239" width="244" height="36" rx="6" fill="#F1ECE4" />
+  <rect id="g15" x="630" y="239" width="146.4" height="36" rx="6" fill="#3F607E" />
+  <text id="g16" x="1016" y="267" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#9C3844" font-size="31" font-weight="700">60%</text>
+  <text id="g17" x="65" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">目录记录</text>
+  <text id="g18" x="357" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="29" font-weight="700">30</text>
+  <text id="g19" x="530" y="401" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="29" font-weight="700">20</text>
+  <rect id="g20" x="630" y="374" width="244" height="36" rx="6" fill="#F1ECE4" />
+  <rect id="g21" x="630" y="374" width="146.4" height="36" rx="6" fill="#3F607E" />
+  <text id="g22" x="1016" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#9C3844" font-size="31" font-weight="700">60%</text>
+  <line id="g23" x1="61" y1="322" x2="1017" y2="322" stroke="#CBD4DD" stroke-width="2" />
+  <line id="g24" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g25" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">只知道目录里甲类占 60%，无法区分原本就有六成，还是两类记录机会不同。</text>
+</svg>

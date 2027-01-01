@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="23-05" data-model="{&quot;members&quot;:&quot;ABCG&quot;,&quot;increments&quot;:[0.25,0.25,0.25,-0.25,-0.25,-0.25,0.25,-0.25],&quot;scores&quot;:[0,0.25,0.5,0.75,0.5,0.25,0.0,0.25,0.0]}">
+  <title id="title">从左到右读出一次富集得分</title>
+  <desc id="desc">排序为 A 到 H，成员为 A、B、C、G。每次命中加 0.25，未命中减 0.25。曲线在 C 达到正峰 0.75，最后回到零。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">从左到右读出一次富集得分</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">不加权示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <rect id="g7" x="215.45" y="152" width="297" height="261" rx="12" fill="#F7E6E6" />
+  <text id="g8" x="568" y="173" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="26" font-weight="700">前沿成员  A、B、C</text>
+  <text id="g9" x="568" y="215" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">G 在峰值之后才出现</text>
+  <line id="g10" x1="148" y1="395" x2="986" y2="395" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 6" />
+  <text id="g11" x="120" y="402" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0</text>
+  <line id="g12" x1="148" y1="326.5" x2="986" y2="326.5" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 6" />
+  <text id="g13" x="120" y="333.5" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0.25</text>
+  <line id="g14" x1="148" y1="258" x2="986" y2="258" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 6" />
+  <text id="g15" x="120" y="265" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0.5</text>
+  <line id="g16" x1="148" y1="189.5" x2="986" y2="189.5" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="6 6" />
+  <text id="g17" x="120" y="196.5" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0.75</text>
+  <line id="g18" x1="161" y1="395" x2="260" y2="326.5" stroke="#3F607E" stroke-width="4" />
+  <line id="g19" x1="260" y1="326.5" x2="359" y2="258" stroke="#3F607E" stroke-width="4" />
+  <line id="g20" x1="359" y1="258" x2="458" y2="189.5" stroke="#3F607E" stroke-width="4" />
+  <line id="g21" x1="458" y1="189.5" x2="557" y2="258" stroke="#3F607E" stroke-width="4" />
+  <line id="g22" x1="557" y1="258" x2="656" y2="326.5" stroke="#3F607E" stroke-width="4" />
+  <line id="g23" x1="656" y1="326.5" x2="755" y2="395" stroke="#3F607E" stroke-width="4" />
+  <line id="g24" x1="755" y1="395" x2="854" y2="326.5" stroke="#3F607E" stroke-width="4" />
+  <line id="g25" x1="854" y1="326.5" x2="953" y2="395" stroke="#3F607E" stroke-width="4" />
+  <circle id="g26" cx="161" cy="395" r="8" fill="#3F607E" />
+  <circle id="g27" cx="260" cy="326.5" r="8" fill="#3F607E" />
+  <circle id="g28" cx="359" cy="258" r="8" fill="#3F607E" />
+  <circle id="g29" cx="458" cy="189.5" r="8" fill="#3F607E" />
+  <circle id="g30" cx="557" cy="258" r="8" fill="#3F607E" />
+  <circle id="g31" cx="656" cy="326.5" r="8" fill="#3F607E" />
+  <circle id="g32" cx="755" cy="395" r="8" fill="#3F607E" />
+  <circle id="g33" cx="854" cy="326.5" r="8" fill="#3F607E" />
+  <circle id="g34" cx="953" cy="395" r="8" fill="#3F607E" />
+  <text id="g35" x="161" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">起点</text>
+  <rect id="g36" x="250" y="316.5" width="20" height="20" rx="2" fill="#9C3844" />
+  <text id="g37" x="260" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">A</text>
+  <rect id="g38" x="349" y="248" width="20" height="20" rx="2" fill="#9C3844" />
+  <text id="g39" x="359" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">B</text>
+  <rect id="g40" x="448" y="179.5" width="20" height="20" rx="2" fill="#9C3844" />
+  <text id="g41" x="458" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">C</text>
+  <text id="g42" x="557" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">D</text>
+  <text id="g43" x="656" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">E</text>
+  <text id="g44" x="755" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">F</text>
+  <rect id="g45" x="844" y="316.5" width="20" height="20" rx="2" fill="#9C3844" />
+  <text id="g46" x="854" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">G</text>
+  <text id="g47" x="953" y="465" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">H</text>
+  <line id="g48" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g49" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">方块表示命中，圆点表示其余位置。峰值的方向取决于基因是怎么排序的。</text>
+</svg>

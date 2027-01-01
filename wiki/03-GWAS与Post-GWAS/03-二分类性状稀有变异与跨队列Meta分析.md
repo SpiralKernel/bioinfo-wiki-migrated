@@ -4,7 +4,7 @@ topic: "03-GWAS与Post-GWAS"
 order: 3
 depth: "原理与实战工作流（含完整手算推导）"
 prerequisites: ["01. GWAS 基石：剂量编码、表型 RINT 预处理与混杂控制", "02. 混合模型、LOCO 近端污染与多位点 GWAS 架构"]
-updated: "2026-12-30"
+updated: "2027-01-01"
 aliases: ["二分类性状不平衡校正、稀有变异集合与 Meta 分析"]
 ---
 
@@ -191,3 +191,5 @@ metal metal_script.txt
 3. **Lee S, Emond MJ, Bamshad MJ, et al. (2012).** *Optimal unified approach for rare-variant association testing with application to small-sample case-control whole-exome sequencing studies (SKAT-O).* AJHG 91(2):224–237. DOI: [10.1016/j.ajhg.2012.06.007](https://doi.org/10.1016/j.ajhg.2012.06.007)
 4. **Willer CJ, Li Y, Abecasis GR (2010).** *METAL: fast and efficient meta-analysis of genomewide association scans.* Bioinformatics 26(17):2190–2191. DOI: [10.1093/bioinformatics/btq340](https://doi.org/10.1093/bioinformatics/btq340)
 5. **官方工具与规范**：[REGENIE Binary & Gene-based Tests](https://rgcgithub.github.io/regenie/options/) · [SAIGE Official Docs](https://saigegit.github.io/SAIGE-doc/) · [METAL Documentation](https://genome.sph.umich.edu/wiki/METAL_Documentation)
+
+**继续读**　[方向相反的两行结果，真的矛盾吗？](../25-多研究整合与Meta分析/01-方向相反的两行结果真的矛盾吗.md) · [怎样读森林图上的横线、方块和菱形？](../25-多研究整合与Meta分析/03-怎样读森林图上的横线方块和菱形.md)

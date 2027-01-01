@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="24-03" data-model="{&quot;records&quot;:[[[10,110],[12,106]],[[20,150],[22,146]]],&quot;centers&quot;:[[11,108],[21,148]],&quot;pooled_slope&quot;:3.769230769230769}">
+  <title id="title">同一果园内和果园之间，斜率方向相反</title>
+  <desc id="desc">每个果园在晴天数较多的那一年，单果重都轻了 4 克。比较两个果园的两年均值，晴天较多的果园却更重。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一果园内和果园之间，斜率方向相反</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="54" y="147" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">平均单果重（克）</text>
+  <text id="g8" x="112" y="439" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">100</text>
+  <line id="g9" x1="135" y1="432" x2="751" y2="432" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="5 6" />
+  <text id="g10" x="112" y="387" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">110</text>
+  <line id="g11" x1="135" y1="380" x2="751" y2="380" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="5 6" />
+  <text id="g12" x="112" y="335" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">120</text>
+  <line id="g13" x1="135" y1="328" x2="751" y2="328" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="5 6" />
+  <text id="g14" x="112" y="283" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">130</text>
+  <line id="g15" x1="135" y1="276" x2="751" y2="276" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="5 6" />
+  <text id="g16" x="112" y="231" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">140</text>
+  <line id="g17" x1="135" y1="224" x2="751" y2="224" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="5 6" />
+  <text id="g18" x="112" y="179" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">150</text>
+  <line id="g19" x1="135" y1="172" x2="751" y2="172" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="5 6" />
+  <line id="g20" x1="135" y1="432" x2="751" y2="432" stroke="#526477" stroke-width="2" />
+  <line id="g21" x1="179" y1="432" x2="179" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g22" x="179" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">10</text>
+  <line id="g23" x1="267" y1="432" x2="267" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g24" x="267" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">12</text>
+  <line id="g25" x1="355" y1="432" x2="355" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g26" x="355" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">14</text>
+  <line id="g27" x1="443" y1="432" x2="443" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g28" x="443" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">16</text>
+  <line id="g29" x1="531" y1="432" x2="531" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g30" x="531" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">18</text>
+  <line id="g31" x1="619" y1="432" x2="619" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g32" x="619" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">20</text>
+  <line id="g33" x1="707" y1="432" x2="707" y2="441" stroke="#526477" stroke-width="2" />
+  <text id="g34" x="707" y="471" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">22</text>
+  <text id="g35" x="823" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">晴天数（天）</text>
+  <line id="g36" x1="223" y1="390.4" x2="663" y2="182.4" stroke="#9C3844" stroke-width="4" stroke-dasharray="9 9" />
+  <line id="g37" x1="179" y1="380" x2="267" y2="400.8" stroke="#3F607E" stroke-width="4" />
+  <circle id="g38" cx="179" cy="380" r="8" fill="#3F607E" />
+  <circle id="g39" cx="267" cy="400.8" r="8" fill="#3F607E" />
+  <rect id="g40" x="214" y="381.4" width="18" height="18" rx="2" fill="#9C3844" />
+  <text id="g41" x="223" y="347.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="22" font-weight="700">果园A</text>
+  <line id="g42" x1="619" y1="172" x2="707" y2="192.8" stroke="#3F607E" stroke-width="4" />
+  <circle id="g43" cx="619" cy="172" r="8" fill="#3F607E" />
+  <circle id="g44" cx="707" cy="192.8" r="8" fill="#3F607E" />
+  <rect id="g45" x="654" y="173.4" width="18" height="18" rx="2" fill="#9C3844" />
+  <text id="g46" x="663" y="139.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="22" font-weight="700">果园B</text>
+  <line id="g47" x1="800" y1="214" x2="857" y2="214" stroke="#3F607E" stroke-width="4" />
+  <text id="g48" x="876" y="221" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="24" font-weight="700">园内</text>
+  <text id="g49" x="800" y="267" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="27" font-weight="700">−2 克 / 天</text>
+  <line id="g50" x1="800" y1="333" x2="857" y2="333" stroke="#9C3844" stroke-width="4" stroke-dasharray="8 7" />
+  <text id="g51" x="876" y="340" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="24" font-weight="700">园均值间</text>
+  <text id="g52" x="800" y="386" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="27" font-weight="700">+4 克 / 天</text>
+  <line id="g53" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g54" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">圆点是当年记录，方块是两年均值。两种斜率描述不同的比较，都不能单独证明因果。</text>
+</svg>

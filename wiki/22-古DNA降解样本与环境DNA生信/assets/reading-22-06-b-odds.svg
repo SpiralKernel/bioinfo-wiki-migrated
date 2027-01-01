@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-06" data-model="{&quot;likelihood_ratio&quot;:100,&quot;prior_denominators&quot;:[1,999],&quot;posterior&quot;:[0.9900990099009901,0.09099181073703366]}">
+  <title id="title">同一个似然比，两种不同的起点</title>
+  <desc id="desc">来源甲与乙的起始赔率为一比一或一比九百九十九。乘以 100 后，来自甲库的示例后验概率分别为百分之 99.01 和百分之 9.10。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一个似然比，两种不同的起点</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">档案例题</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="175" y="170" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">先验赔率</text>
+  <text id="g8" x="530" y="170" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">后验赔率</text>
+  <text id="g9" x="887" y="170" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">甲的后验概率</text>
+  <rect id="g10" x="57" y="215" width="219" height="77" rx="12" fill="#F1ECE4" />
+  <text id="g11" x="166.5" y="263.3" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">1 ∶ 1</text>
+  <line id="g12" x1="288" y1="264" x2="389" y2="264" stroke="#526477" stroke-width="3" />
+  <polygon id="g13" points="401,264 385.4,272.4 385.4,255.6" fill="#526477" />
+  <text id="g14" x="339" y="242" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="22" font-weight="400">× 100</text>
+  <rect id="g15" x="413" y="215" width="238" height="77" rx="12" fill="#E4EDF4" />
+  <text id="g16" x="532" y="263.3" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="28" font-weight="700">100 ∶ 1</text>
+  <line id="g17" x1="668" y1="254" x2="746" y2="254" stroke="#526477" stroke-width="3" />
+  <polygon id="g18" points="758,254 742.4,262.4 742.4,245.6" fill="#526477" />
+  <rect id="g19" x="770" y="215" width="235" height="77" rx="12" fill="#F7E6E6" />
+  <text id="g20" x="887.5" y="264" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="30" font-weight="700">99.01%</text>
+  <rect id="g21" x="57" y="360" width="219" height="77" rx="12" fill="#F1ECE4" />
+  <text id="g22" x="166.5" y="408.3" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">1 ∶ 999</text>
+  <line id="g23" x1="288" y1="409" x2="389" y2="409" stroke="#526477" stroke-width="3" />
+  <polygon id="g24" points="401,409 385.4,417.4 385.4,400.6" fill="#526477" />
+  <text id="g25" x="339" y="387" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="22" font-weight="400">× 100</text>
+  <rect id="g26" x="413" y="360" width="238" height="77" rx="12" fill="#E4EDF4" />
+  <text id="g27" x="532" y="408.3" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="28" font-weight="700">100 ∶ 999</text>
+  <line id="g28" x1="668" y1="399" x2="746" y2="399" stroke="#526477" stroke-width="3" />
+  <polygon id="g29" points="758,399 742.4,407.4 742.4,390.6" fill="#526477" />
+  <rect id="g30" x="770" y="360" width="235" height="77" rx="12" fill="#F7E6E6" />
+  <text id="g31" x="887.5" y="409" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="30" font-weight="700">9.10%</text>
+  <line id="g32" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g33" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">赔率的顺序均为甲比乙。只有这两个来源互斥且穷尽时，甲的概率才可这样换算。</text>
+</svg>

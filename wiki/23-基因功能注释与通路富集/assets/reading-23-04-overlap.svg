@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="23-04" data-model="{&quot;sets&quot;:[&quot;ABCDE&quot;,&quot;ABCFGH&quot;],&quot;hits&quot;:&quot;ABC&quot;,&quot;similarity&quot;:0.375}">
+  <title id="title">同一对条目，可以算出两个不同的重叠度</title>
+  <desc id="desc">只看命中的基因，甲乙两行都是 ABC。看全部成员，甲有 5 个，乙有 6 个，共享 3 个，并集 8 个。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一对条目，可以算出两个不同的重叠度</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="287" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="28" font-weight="700">只看命中的成员</text>
+  <text id="g8" x="793" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="28" font-weight="700">看条目的全部成员</text>
+  <line id="g9" x1="540" y1="138" x2="540" y2="485" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g10" x="92" y="250" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="26" font-weight="400">甲</text>
+  <rect id="g11" x="212" y="212" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g12" x="239" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">A</text>
+  <rect id="g13" x="273" y="212" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g14" x="300" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">B</text>
+  <rect id="g15" x="334" y="212" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g16" x="361" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">C</text>
+  <text id="g17" x="576" y="250" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="26" font-weight="400">甲</text>
+  <rect id="g18" x="636" y="212" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g19" x="663" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">A</text>
+  <rect id="g20" x="697" y="212" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g21" x="724" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">B</text>
+  <rect id="g22" x="758" y="212" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g23" x="785" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">C</text>
+  <rect id="g24" x="819" y="212" width="54" height="54" rx="12" fill="#E4EDF4" />
+  <text id="g25" x="846" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">D</text>
+  <rect id="g26" x="880" y="212" width="54" height="54" rx="12" fill="#E4EDF4" />
+  <text id="g27" x="907" y="247.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">E</text>
+  <text id="g28" x="92" y="346" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="26" font-weight="400">乙</text>
+  <rect id="g29" x="212" y="308" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g30" x="239" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">A</text>
+  <rect id="g31" x="273" y="308" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g32" x="300" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">B</text>
+  <rect id="g33" x="334" y="308" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g34" x="361" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">C</text>
+  <text id="g35" x="576" y="346" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="26" font-weight="400">乙</text>
+  <rect id="g36" x="636" y="308" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g37" x="663" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">A</text>
+  <rect id="g38" x="697" y="308" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g39" x="724" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">B</text>
+  <rect id="g40" x="758" y="308" width="54" height="54" rx="12" fill="#F7E6E6" />
+  <text id="g41" x="785" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">C</text>
+  <rect id="g42" x="819" y="308" width="54" height="54" rx="12" fill="#E4EDF4" />
+  <text id="g43" x="846" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">F</text>
+  <rect id="g44" x="880" y="308" width="54" height="54" rx="12" fill="#E4EDF4" />
+  <text id="g45" x="907" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">G</text>
+  <rect id="g46" x="941" y="308" width="54" height="54" rx="12" fill="#E4EDF4" />
+  <text id="g47" x="968" y="343.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">H</text>
+  <text id="g48" x="282" y="451" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="31" font-weight="700">3 ÷ 3 = 1</text>
+  <text id="g49" x="798" y="451" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="31" font-weight="700">3 ÷ 8 = 0.375</text>
+  <line id="g50" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g51" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">Jaccard 相似度用交集大小除以并集大小。红底表示共同命中的 A、B、C。</text>
+</svg>

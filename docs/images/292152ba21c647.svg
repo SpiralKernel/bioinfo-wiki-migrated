@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="23-03" data-model="{&quot;counts&quot;:[3,8],&quot;set_sizes&quot;:[4,40],&quot;N&quot;:100,&quot;n&quot;:20}">
+  <title id="title">圆面积表示命中数，富集倍数还要看背景</title>
+  <desc id="desc">甲命中 3 个，候选中占 15%，背景中占 4%。乙命中 8 个，候选中占 40%，背景中也占 40%。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">圆面积表示命中数，富集倍数还要看背景</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="71" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">候选中的比例</text>
+  <text id="g8" x="476" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="23" font-weight="400">面积 ∝ 命中数</text>
+  <line id="g9" x1="551" y1="138" x2="551" y2="479" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g10" x="598" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">候选占比 ÷ 背景占比</text>
+  <text id="g11" x="66" y="255" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="26" font-weight="700">甲</text>
+  <line id="g12" x1="142" y1="247" x2="482.5" y2="247" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="7 6" />
+  <circle id="g13" cx="244.15" cy="247" r="24.25" fill="#9C3844" />
+  <text id="g14" x="244.15" y="255" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="23" font-weight="700">3</text>
+  <text id="g15" x="596" y="255" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="27" font-weight="700">15%  ÷  4%</text>
+  <text id="g16" x="1012" y="255" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#9C3844" font-size="31" font-weight="700">3.75 倍</text>
+  <text id="g17" x="66" y="368" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="26" font-weight="700">乙</text>
+  <line id="g18" x1="142" y1="360" x2="482.5" y2="360" stroke="#CBD4DD" stroke-width="2" stroke-dasharray="7 6" />
+  <circle id="g19" cx="414.4" cy="360" r="39.6" fill="#3F607E" />
+  <text id="g20" x="414.4" y="368" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#FEFDFC" font-size="23" font-weight="700">8</text>
+  <text id="g21" x="596" y="368" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="27" font-weight="700">40%  ÷  40%</text>
+  <text id="g22" x="1012" y="368" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="31" font-weight="700">1 倍</text>
+  <line id="g23" x1="142" y1="430" x2="482.5" y2="430" stroke="#526477" stroke-width="2" />
+  <line id="g24" x1="142" y1="430" x2="142" y2="439" stroke="#526477" stroke-width="2" />
+  <text id="g25" x="142" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">0%</text>
+  <line id="g26" x1="210.1" y1="430" x2="210.1" y2="439" stroke="#526477" stroke-width="2" />
+  <text id="g27" x="210.1" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">10%</text>
+  <line id="g28" x1="278.2" y1="430" x2="278.2" y2="439" stroke="#526477" stroke-width="2" />
+  <text id="g29" x="278.2" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">20%</text>
+  <line id="g30" x1="346.3" y1="430" x2="346.3" y2="439" stroke="#526477" stroke-width="2" />
+  <text id="g31" x="346.3" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">30%</text>
+  <line id="g32" x1="414.4" y1="430" x2="414.4" y2="439" stroke="#526477" stroke-width="2" />
+  <text id="g33" x="414.4" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">40%</text>
+  <line id="g34" x1="482.5" y1="430" x2="482.5" y2="439" stroke="#526477" stroke-width="2" />
+  <text id="g35" x="482.5" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">50%</text>
+  <text id="g36" x="599" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">本图颜色仅区分甲、乙</text>
+  <line id="g37" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g38" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">乙命中数更多，但相对背景并没有增加。两行的候选总数都是 20。</text>
+</svg>

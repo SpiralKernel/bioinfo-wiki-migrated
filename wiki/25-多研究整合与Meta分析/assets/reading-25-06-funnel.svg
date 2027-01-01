@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="25-06" data-model="{&quot;effects&quot;:[-3,-1,1,3,-0.5,0.5],&quot;se&quot;:[2,2,2,2,0.5,0.5],&quot;missing&quot;:[-3,-1],&quot;observed_mean&quot;:1.0,&quot;observed_pooled&quot;:0.11764705882352941}">
+  <title id="title">如果两项研究不可见，汇总结果会怎样？</title>
+  <desc id="desc">横轴是单果重均值差，越靠上标准误越小。左下的两个空心点是教学中假定不可见的研究，现实中通常不知道这些点在哪里。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">如果两项研究不可见，汇总结果会怎样？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="56" y="148" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">标准误（克），越小越靠上</text>
+  <text id="g8" x="74" y="191" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="21" font-weight="400">0</text>
+  <line id="g9" x1="110.2" y1="184" x2="599.8" y2="184" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="6 6" />
+  <text id="g10" x="74" y="246.5" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="21" font-weight="400">0.5</text>
+  <line id="g11" x1="110.2" y1="239.5" x2="599.8" y2="239.5" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="6 6" />
+  <text id="g12" x="74" y="302" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="21" font-weight="400">1</text>
+  <line id="g13" x1="110.2" y1="295" x2="599.8" y2="295" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="6 6" />
+  <text id="g14" x="74" y="357.5" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="21" font-weight="400">1.5</text>
+  <line id="g15" x1="110.2" y1="350.5" x2="599.8" y2="350.5" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="6 6" />
+  <text id="g16" x="74" y="413" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="21" font-weight="400">2</text>
+  <line id="g17" x1="110.2" y1="406" x2="599.8" y2="406" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="6 6" />
+  <line id="g18" x1="355" y1="184" x2="355" y2="437" stroke="#526477" stroke-width="2" />
+  <circle id="g19" cx="151" cy="406" r="12" stroke="#9C3844" stroke-width="4" fill="#FEFDFC" />
+  <circle id="g20" cx="287" cy="406" r="12" stroke="#9C3844" stroke-width="4" fill="#FEFDFC" />
+  <circle id="g21" cx="423" cy="406" r="12" fill="#3F607E" />
+  <circle id="g22" cx="559" cy="406" r="12" fill="#3F607E" />
+  <circle id="g23" cx="321" cy="239.5" r="12" fill="#3F607E" />
+  <circle id="g24" cx="389" cy="239.5" r="12" fill="#3F607E" />
+  <line id="g25" x1="110.2" y1="436" x2="599.8" y2="436" stroke="#526477" stroke-width="2" />
+  <line id="g26" x1="151" y1="436" x2="151" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g27" x="151" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">-3</text>
+  <line id="g28" x1="219" y1="436" x2="219" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g29" x="219" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">-2</text>
+  <line id="g30" x1="287" y1="436" x2="287" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g31" x="287" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">-1</text>
+  <line id="g32" x1="355" y1="436" x2="355" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g33" x="355" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">0</text>
+  <line id="g34" x1="423" y1="436" x2="423" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g35" x="423" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1</text>
+  <line id="g36" x1="491" y1="436" x2="491" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g37" x="491" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2</text>
+  <line id="g38" x1="559" y1="436" x2="559" y2="445" stroke="#526477" stroke-width="2" />
+  <text id="g39" x="559" y="475" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">3</text>
+  <text id="g40" x="681" y="153" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">均值差（克）</text>
+  <circle id="g41" cx="693" cy="202" r="10" fill="#3F607E" />
+  <text id="g42" x="718" y="210" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="23" font-weight="400">实心 · 观察到 4 项</text>
+  <circle id="g43" cx="693" cy="258" r="9" stroke="#9C3844" stroke-width="3" fill="#FEFDFC" />
+  <text id="g44" x="718" y="265" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="23" font-weight="400">空心 · 假定缺失 2 项</text>
+  <line id="g45" x1="677" y1="301" x2="1016" y2="301" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g46" x="681" y="346" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">按逆方差加权</text>
+  <text id="g47" x="681" y="404" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">六项合并    0 克</text>
+  <text id="g48" x="681" y="457" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="25" font-weight="700">可见四项  +0.118 克</text>
+  <line id="g49" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g50" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">横轴的零点表示两种果实平均重量相同。仅凭不对称，不能认定存在发表偏倚。</text>
+</svg>

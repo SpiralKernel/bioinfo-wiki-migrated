@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="25-01" data-model="{&quot;reported&quot;:[6,-0.004],&quot;scale&quot;:[1,1000],&quot;direction&quot;:[1,-1],&quot;contrast_g&quot;:[6,4],&quot;se_g&quot;:[2,1]}">
+  <title id="title">先把两个差值放在同一个方向和单位上</title>
+  <desc id="desc">甲报告 A 减 B 为 6 克。乙报告 B 减 A 为负 0.004 千克，换成克是负 4，再交换方向即为正 4。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">先把两个差值放在同一个方向和单位上</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="203" y="166" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">报告值</text>
+  <text id="g8" x="541" y="166" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">统一为克</text>
+  <text id="g9" x="884" y="166" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="26" font-weight="400">都用 A 减 B</text>
+  <text id="g10" x="51" y="260" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="23" font-weight="700">甲</text>
+  <rect id="g11" x="93" y="218" width="246" height="66" rx="12" fill="#F1ECE4" />
+  <text id="g12" x="216" y="259.05" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="23" font-weight="700">A − B   6 g</text>
+  <line id="g13" x1="358" y1="251" x2="403" y2="251" stroke="#526477" stroke-width="3" />
+  <polygon id="g14" points="413,251 400,258 400,244" fill="#526477" />
+  <rect id="g15" x="430" y="218" width="225" height="66" rx="12" fill="#E4EDF4" />
+  <text id="g16" x="542.5" y="259.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">A − B   6 g</text>
+  <line id="g17" x1="669" y1="251" x2="718" y2="251" stroke="#526477" stroke-width="3" />
+  <polygon id="g18" points="728,251 715,258 715,244" fill="#526477" />
+  <rect id="g19" x="746" y="218" width="277" height="66" rx="12" fill="#F7E6E6" />
+  <text id="g20" x="884.5" y="260.45" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="27" font-weight="700">+6 g</text>
+  <text id="g21" x="884" y="323" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="22" font-weight="400">标准误  2 g</text>
+  <text id="g22" x="51" y="400" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="23" font-weight="700">乙</text>
+  <rect id="g23" x="93" y="358" width="246" height="66" rx="12" fill="#F1ECE4" />
+  <text id="g24" x="216" y="399.05" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="23" font-weight="700">B − A   −0.004 kg</text>
+  <line id="g25" x1="358" y1="391" x2="403" y2="391" stroke="#526477" stroke-width="3" />
+  <polygon id="g26" points="413,391 400,398 400,384" fill="#526477" />
+  <rect id="g27" x="430" y="358" width="225" height="66" rx="12" fill="#E4EDF4" />
+  <text id="g28" x="542.5" y="399.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">B − A   −4 g</text>
+  <line id="g29" x1="669" y1="391" x2="718" y2="391" stroke="#526477" stroke-width="3" />
+  <polygon id="g30" points="728,391 715,398 715,384" fill="#526477" />
+  <rect id="g31" x="746" y="358" width="277" height="66" rx="12" fill="#F7E6E6" />
+  <text id="g32" x="884.5" y="400.45" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="27" font-weight="700">+4 g</text>
+  <text id="g33" x="884" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="22" font-weight="400">标准误  1 g</text>
+  <line id="g34" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g35" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">改变单位也要换算标准误。交换参照组时，差值变号，标准误保持非负。</text>
+</svg>

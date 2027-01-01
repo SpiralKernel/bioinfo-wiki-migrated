@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-04" data-model="{&quot;sources&quot;:[&quot;远坡&quot;,&quot;近岸&quot;],&quot;scale&quot;:&quot;schematic&quot;}">
+  <title id="title">湖中的植物记录，可能来自多远？</title>
+  <desc id="desc">近岸草木和远处山坡上的植物都有机会留下线索。图中路径仅说明潜在范围，不能据此推算真实来源距离或贡献比例。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">湖中的植物记录，可能来自多远？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">范围示意</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <polygon id="g7" points="54,350 54,269 156,190 337,314 456,326 539,360 737,408 912,358 1026,320 1026,478 54,478" fill="#F1ECE4" />
+  <polygon id="g8" points="506,344 959,344 879,387 746,417 591,398" fill="#BBD2E0" />
+  <path id="g9" d="M526 389 Q704 477 920 383 M545 421 Q704 487 895 424" stroke="#998E7B" stroke-width="4" fill="none" />
+  <line id="g10" x1="112" y1="238" x2="112" y2="179" stroke="#3F607E" stroke-width="4" />
+  <line id="g11" x1="98" y1="199" x2="112" y2="179" stroke="#3F607E" stroke-width="5" />
+  <line id="g12" x1="126" y1="199" x2="112" y2="179" stroke="#3F607E" stroke-width="5" />
+  <line id="g13" x1="96" y1="210" x2="112" y2="190" stroke="#3F607E" stroke-width="5" />
+  <line id="g14" x1="128" y1="210" x2="112" y2="190" stroke="#3F607E" stroke-width="5" />
+  <line id="g15" x1="94" y1="221" x2="112" y2="201" stroke="#3F607E" stroke-width="5" />
+  <line id="g16" x1="130" y1="221" x2="112" y2="201" stroke="#3F607E" stroke-width="5" />
+  <line id="g17" x1="167" y1="204" x2="167" y2="152" stroke="#3F607E" stroke-width="4" />
+  <line id="g18" x1="153" y1="172" x2="167" y2="152" stroke="#3F607E" stroke-width="5" />
+  <line id="g19" x1="181" y1="172" x2="167" y2="152" stroke="#3F607E" stroke-width="5" />
+  <line id="g20" x1="151" y1="183" x2="167" y2="163" stroke="#3F607E" stroke-width="5" />
+  <line id="g21" x1="183" y1="183" x2="167" y2="163" stroke="#3F607E" stroke-width="5" />
+  <line id="g22" x1="149" y1="194" x2="167" y2="174" stroke="#3F607E" stroke-width="5" />
+  <line id="g23" x1="185" y1="194" x2="167" y2="174" stroke="#3F607E" stroke-width="5" />
+  <line id="g24" x1="233" y1="251" x2="233" y2="197" stroke="#3F607E" stroke-width="4" />
+  <line id="g25" x1="219" y1="217" x2="233" y2="197" stroke="#3F607E" stroke-width="5" />
+  <line id="g26" x1="247" y1="217" x2="233" y2="197" stroke="#3F607E" stroke-width="5" />
+  <line id="g27" x1="217" y1="228" x2="233" y2="208" stroke="#3F607E" stroke-width="5" />
+  <line id="g28" x1="249" y1="228" x2="233" y2="208" stroke="#3F607E" stroke-width="5" />
+  <line id="g29" x1="215" y1="239" x2="233" y2="219" stroke="#3F607E" stroke-width="5" />
+  <line id="g30" x1="251" y1="239" x2="233" y2="219" stroke="#3F607E" stroke-width="5" />
+  <line id="g31" x1="369" y1="317" x2="369" y2="266" stroke="#3F607E" stroke-width="4" />
+  <line id="g32" x1="355" y1="286" x2="369" y2="266" stroke="#3F607E" stroke-width="5" />
+  <line id="g33" x1="383" y1="286" x2="369" y2="266" stroke="#3F607E" stroke-width="5" />
+  <line id="g34" x1="353" y1="297" x2="369" y2="277" stroke="#3F607E" stroke-width="5" />
+  <line id="g35" x1="385" y1="297" x2="369" y2="277" stroke="#3F607E" stroke-width="5" />
+  <line id="g36" x1="351" y1="308" x2="369" y2="288" stroke="#3F607E" stroke-width="5" />
+  <line id="g37" x1="387" y1="308" x2="369" y2="288" stroke="#3F607E" stroke-width="5" />
+  <line id="g38" x1="406" y1="321" x2="406" y2="256" stroke="#3F607E" stroke-width="4" />
+  <line id="g39" x1="392" y1="276" x2="406" y2="256" stroke="#3F607E" stroke-width="5" />
+  <line id="g40" x1="420" y1="276" x2="406" y2="256" stroke="#3F607E" stroke-width="5" />
+  <line id="g41" x1="390" y1="287" x2="406" y2="267" stroke="#3F607E" stroke-width="5" />
+  <line id="g42" x1="422" y1="287" x2="406" y2="267" stroke="#3F607E" stroke-width="5" />
+  <line id="g43" x1="388" y1="298" x2="406" y2="278" stroke="#3F607E" stroke-width="5" />
+  <line id="g44" x1="424" y1="298" x2="406" y2="278" stroke="#3F607E" stroke-width="5" />
+  <line id="g45" x1="458" y1="328" x2="458" y2="278" stroke="#3F607E" stroke-width="4" />
+  <line id="g46" x1="444" y1="298" x2="458" y2="278" stroke="#3F607E" stroke-width="5" />
+  <line id="g47" x1="472" y1="298" x2="458" y2="278" stroke="#3F607E" stroke-width="5" />
+  <line id="g48" x1="442" y1="309" x2="458" y2="289" stroke="#3F607E" stroke-width="5" />
+  <line id="g49" x1="474" y1="309" x2="458" y2="289" stroke="#3F607E" stroke-width="5" />
+  <line id="g50" x1="440" y1="320" x2="458" y2="300" stroke="#3F607E" stroke-width="5" />
+  <line id="g51" x1="476" y1="320" x2="458" y2="300" stroke="#3F607E" stroke-width="5" />
+  <line id="g52" x1="983" y1="334" x2="983" y2="269" stroke="#3F607E" stroke-width="4" />
+  <line id="g53" x1="969" y1="289" x2="983" y2="269" stroke="#3F607E" stroke-width="5" />
+  <line id="g54" x1="997" y1="289" x2="983" y2="269" stroke="#3F607E" stroke-width="5" />
+  <line id="g55" x1="967" y1="300" x2="983" y2="280" stroke="#3F607E" stroke-width="5" />
+  <line id="g56" x1="999" y1="300" x2="983" y2="280" stroke="#3F607E" stroke-width="5" />
+  <line id="g57" x1="965" y1="311" x2="983" y2="291" stroke="#3F607E" stroke-width="5" />
+  <line id="g58" x1="1001" y1="311" x2="983" y2="291" stroke="#3F607E" stroke-width="5" />
+  <text id="g59" x="278" y="174" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">远坡</text>
+  <text id="g60" x="490" y="256" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="700">近岸</text>
+  <line id="g61" x1="319" y1="190" x2="342" y2="184.61" stroke="#9C3844" stroke-width="3" />
+  <line id="g62" x1="365" y1="180.44" x2="388" y2="177.49" stroke="#9C3844" stroke-width="3" />
+  <line id="g63" x1="411" y1="175.76" x2="434" y2="175.25" stroke="#9C3844" stroke-width="3" />
+  <line id="g64" x1="457" y1="175.96" x2="480" y2="177.89" stroke="#9C3844" stroke-width="3" />
+  <line id="g65" x1="503" y1="181.04" x2="526" y2="185.41" stroke="#9C3844" stroke-width="3" />
+  <line id="g66" x1="549" y1="191" x2="572" y2="197.81" stroke="#9C3844" stroke-width="3" />
+  <line id="g67" x1="595" y1="205.84" x2="618" y2="215.09" stroke="#9C3844" stroke-width="3" />
+  <line id="g68" x1="641" y1="225.56" x2="664" y2="237.24" stroke="#9C3844" stroke-width="3" />
+  <line id="g69" x1="687" y1="250.15" x2="710" y2="264.28" stroke="#9C3844" stroke-width="3" />
+  <line id="g70" x1="733" y1="279.63" x2="756" y2="296.2" stroke="#9C3844" stroke-width="3" />
+  <line id="g71" x1="779" y1="313.99" x2="795.06" y2="327.27" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g72" points="802,333 788.97,330.4 796.99,320.69" fill="#9C3844" />
+  <line id="g73" x1="498" y1="276" x2="506.29" y2="272.32" stroke="#9C3844" stroke-width="3" />
+  <line id="g74" x1="514.57" y1="269.28" x2="522.86" y2="266.88" stroke="#9C3844" stroke-width="3" />
+  <line id="g75" x1="531.14" y1="265.12" x2="539.43" y2="263.99" stroke="#9C3844" stroke-width="3" />
+  <line id="g76" x1="547.71" y1="263.51" x2="556" y2="263.67" stroke="#9C3844" stroke-width="3" />
+  <line id="g77" x1="564.29" y1="264.46" x2="572.57" y2="265.9" stroke="#9C3844" stroke-width="3" />
+  <line id="g78" x1="580.86" y1="267.97" x2="589.14" y2="270.69" stroke="#9C3844" stroke-width="3" />
+  <line id="g79" x1="597.43" y1="274.04" x2="605.71" y2="278.03" stroke="#9C3844" stroke-width="3" />
+  <line id="g80" x1="614" y1="282.67" x2="622.29" y2="287.94" stroke="#9C3844" stroke-width="3" />
+  <line id="g81" x1="630.57" y1="293.85" x2="638.86" y2="300.4" stroke="#9C3844" stroke-width="3" />
+  <line id="g82" x1="647.14" y1="307.59" x2="655.43" y2="315.42" stroke="#9C3844" stroke-width="3" />
+  <line id="g83" x1="663.71" y1="323.89" x2="665.94" y2="326.34" stroke="#9C3844" stroke-width="3" />
+  <polygon id="g84" points="672,333 659.47,328.58 668.79,320.11" fill="#9C3844" />
+  <text id="g85" x="735" y="380" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="23" font-weight="700">湖水</text>
+  <text id="g86" x="77" y="445" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">湖底不同层位可保存不同时期的材料</text>
+  <line id="g87" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g88" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">两条虚线只表示可能的来源。缺少其他证据时，无法从记录倒推植物距湖岸的距离。</text>
+</svg>

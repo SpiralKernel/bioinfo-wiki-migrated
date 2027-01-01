@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="23-01" data-model="{&quot;mappings&quot;:[&quot;A&quot;,&quot;A&quot;,&quot;B&quot;,&quot;C/D&quot;,&quot;—&quot;,&quot;E&quot;,&quot;F&quot;,&quot;G&quot;],&quot;retained&quot;:[&quot;A&quot;,&quot;B&quot;,&quot;E&quot;,&quot;F&quot;,&quot;G&quot;]}">
+  <title id="title">8 行编号，经过映射还剩几个基因？</title>
+  <desc id="desc">x1 和 x2 都指向 A。x4 对应 C 或 D，x5 没有对应项。本例只保留目标唯一的原始记录，再按目标去重。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">8 行编号，经过映射还剩几个基因？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="58" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="25" font-weight="400">原始编号</text>
+  <text id="g8" x="58" y="287" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="25" font-weight="400">匹配目标</text>
+  <text id="g9" x="259" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x1</text>
+  <line id="g10" x1="259" y1="195" x2="259" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g11" points="259,237 252,224 266,224" fill="#526477" />
+  <rect id="g12" x="216" y="246" width="86" height="61" rx="12" fill="#E4EDF4" />
+  <text id="g13" x="259" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="27" font-weight="700">A</text>
+  <text id="g14" x="361" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x2</text>
+  <line id="g15" x1="361" y1="195" x2="361" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g16" points="361,237 354,224 368,224" fill="#526477" />
+  <rect id="g17" x="318" y="246" width="86" height="61" rx="12" fill="#E4EDF4" />
+  <text id="g18" x="361" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="27" font-weight="700">A</text>
+  <text id="g19" x="463" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x3</text>
+  <line id="g20" x1="463" y1="195" x2="463" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g21" points="463,237 456,224 470,224" fill="#526477" />
+  <rect id="g22" x="420" y="246" width="86" height="61" rx="12" fill="#E4EDF4" />
+  <text id="g23" x="463" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="27" font-weight="700">B</text>
+  <text id="g24" x="565" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x4</text>
+  <line id="g25" x1="565" y1="195" x2="565" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g26" points="565,237 558,224 572,224" fill="#526477" />
+  <rect id="g27" x="522" y="246" width="86" height="61" rx="12" fill="#F7E6E6" />
+  <text id="g28" x="565" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="27" font-weight="700">C/D</text>
+  <text id="g29" x="667" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x5</text>
+  <line id="g30" x1="667" y1="195" x2="667" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g31" points="667,237 660,224 674,224" fill="#526477" />
+  <rect id="g32" x="624" y="246" width="86" height="61" rx="12" fill="#F7E6E6" />
+  <text id="g33" x="667" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="27" font-weight="700">—</text>
+  <text id="g34" x="769" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x6</text>
+  <line id="g35" x1="769" y1="195" x2="769" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g36" points="769,237 762,224 776,224" fill="#526477" />
+  <rect id="g37" x="726" y="246" width="86" height="61" rx="12" fill="#E4EDF4" />
+  <text id="g38" x="769" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="27" font-weight="700">E</text>
+  <text id="g39" x="871" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x7</text>
+  <line id="g40" x1="871" y1="195" x2="871" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g41" points="871,237 864,224 878,224" fill="#526477" />
+  <rect id="g42" x="828" y="246" width="86" height="61" rx="12" fill="#E4EDF4" />
+  <text id="g43" x="871" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="27" font-weight="700">F</text>
+  <text id="g44" x="973" y="177" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">x8</text>
+  <line id="g45" x1="973" y1="195" x2="973" y2="227" stroke="#526477" stroke-width="2.7" />
+  <polygon id="g46" points="973,237 966,224 980,224" fill="#526477" />
+  <rect id="g47" x="930" y="246" width="86" height="61" rx="12" fill="#E4EDF4" />
+  <text id="g48" x="973" y="285.95" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="27" font-weight="700">G</text>
+  <text id="g49" x="305" y="356" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="23" font-weight="400">两行指向同一个 A</text>
+  <text id="g50" x="680" y="356" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="23" font-weight="400">一行有歧义，一行未匹配</text>
+  <line id="g51" x1="52" y1="383" x2="1028" y2="383" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g52" x="57" y="456" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">保留的 5 个基因</text>
+  <rect id="g53" x="326" y="413" width="58" height="58" rx="12" fill="#E4EDF4" />
+  <text id="g54" x="355" y="450.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">A</text>
+  <rect id="g55" x="391" y="413" width="58" height="58" rx="12" fill="#E4EDF4" />
+  <text id="g56" x="420" y="450.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">B</text>
+  <rect id="g57" x="456" y="413" width="58" height="58" rx="12" fill="#E4EDF4" />
+  <text id="g58" x="485" y="450.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">E</text>
+  <rect id="g59" x="521" y="413" width="58" height="58" rx="12" fill="#E4EDF4" />
+  <text id="g60" x="550" y="450.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">F</text>
+  <rect id="g61" x="586" y="413" width="58" height="58" rx="12" fill="#E4EDF4" />
+  <text id="g62" x="615" y="450.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">G</text>
+  <text id="g63" x="1010" y="456" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="23" font-weight="400">6 条记录，1 个重复目标</text>
+  <line id="g64" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g65" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">先问每行能否确定一个目标，再问多少行指向同一个目标。</text>
+</svg>

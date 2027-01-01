@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-04" data-model="{&quot;observed&quot;:[[1,1,0],[0,1,1],[0,1,1]],&quot;plants&quot;:[&quot;松&quot;,&quot;桦&quot;,&quot;柳&quot;]}">
+  <title id="title">三份记录里，哪些植物都出现过？</title>
+  <desc id="desc">花粉见松和桦。大化石与沉积物中的植物 DNA 都见桦和柳。只有桦同时出现在三份记录中。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">三份记录里，哪些植物都出现过？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="493" y="173" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">松</text>
+  <text id="g8" x="689" y="173" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">桦</text>
+  <text id="g9" x="885" y="173" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="28" font-weight="700">柳</text>
+  <rect id="g10" x="613" y="191" width="152" height="263" rx="12" fill="#F7E6E6" />
+  <text id="g11" x="69" y="246" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">花粉</text>
+  <circle id="g12" cx="493" cy="238" r="13" fill="#3F607E" />
+  <rect id="g13" x="676" y="225" width="26" height="26" rx="2" fill="#9C3844" />
+  <line id="g14" x1="873" y1="238" x2="897" y2="238" stroke="#526477" stroke-width="3" />
+  <text id="g15" x="69" y="329" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">植物大化石</text>
+  <line id="g16" x1="481" y1="321" x2="505" y2="321" stroke="#526477" stroke-width="3" />
+  <rect id="g17" x="676" y="308" width="26" height="26" rx="2" fill="#9C3844" />
+  <circle id="g18" cx="885" cy="321" r="13" fill="#3F607E" />
+  <text id="g19" x="69" y="412" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">沉积物植物 DNA</text>
+  <line id="g20" x1="481" y1="404" x2="505" y2="404" stroke="#526477" stroke-width="3" />
+  <rect id="g21" x="676" y="391" width="26" height="26" rx="2" fill="#9C3844" />
+  <circle id="g22" cx="885" cy="404" r="13" fill="#3F607E" />
+  <text id="g23" x="533" y="484" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="22" font-weight="400">有色符号表示见到记录，短线表示这一栏没有记录</text>
+  <line id="g24" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g25" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">桦在三类记录中都出现过。几类证据可能共享来源，不能简单按三个独立样本计数。</text>
+</svg>

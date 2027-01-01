@@ -1,9 +1,11 @@
 ---
 title: "现代生物信息学 Wiki（通用知识库）"
-updated: "2026-12-21"
+updated: "2027-01-01"
 ---
 
 # 现代生物信息学 Wiki
+
+[从六个样本读懂一张结果表](00-公共基座/实验设计与统计基础/从六个样本读懂一张结果表.md)　·　[互动例题](https://spiralkernel.github.io/bioinfo-wiki-migrated/#examples)
 
 面向生物信息学学习者与科研工作者的通用中文知识库。采用 **「主干长文（原理 + 工作流）× 关键词库」** 的双层架构，以可读性、数理直觉、可复现配图与工程严谨性为核心标准，逐条专题打穿，不堆砌碎片短页。
 
@@ -13,7 +15,7 @@ updated: "2026-12-21"
 
 | 模块 | 定位与覆盖内容 | 状态 |
 |---|---|---|
-| **[00-公共基座](00-公共基座/README.md)** | 坐标/格式/图与同源映射、文本流与稀疏存储、统计功效/RRM反应规范/极偏斜校正、容器/HPC/GPU管线与防泄漏 | **已完成（18 篇）** |
+| **[00-公共基座](00-公共基座/README.md)** | 坐标/格式/图与同源映射、文本流与稀疏存储、统计功效/RRM反应规范/极偏斜校正、容器/HPC/GPU管线与防泄漏 | **已完成（19 篇）** |
 | **[01-测序技术与基因组变异](01-测序技术与基因组变异/README.md)** | 一二三代测序原理、建库与质控、SNV/Indel、SV/CNV/PAV、STR/TE、VCF 后处理与注释 | **已完成（7 / 7 篇）** |
 | **[02-群体遗传与选择信号](02-群体遗传与选择信号/README.md)** | 等位频率、HWE、漂变与多样性、LD 衰减、PCA/祖源、$F_{ST}$/ROH、选择扫描、群体历史与基因流/ARG | **已完成（7 / 7 篇）** |
 | **[03-GWAS 与 Post-GWAS](03-GWAS与Post-GWAS/README.md)** | 剂量与 RINT、LMM/LOCO、FarmCPU/BLINK、二分类 Firth/SPA、SKAT、COJO/SuSiE、coloc/SMR/TWAS、MAGMA/S-LDSC/跨祖源 PRS | **已完成（7 / 7 篇）** |
@@ -35,6 +37,11 @@ updated: "2026-12-21"
 | **[19-免疫信息学与适应性免疫组库](19-免疫信息学与适应性免疫组库/README.md)** | `OptiType / arcasHLA` `4-digit` 与 `LOHHLA` 免疫逃逸、`MiXCR / TRUST4` 与 `AIRR`、`Immcantation Change-O` `SHM` 与 `Dandelion`、`NetMHCpan-4.1` `EL %Rank`、`GLIPH2 / TCRdist`、肿瘤新抗原与 TME 解卷积/空间免疫生态 | **已完成（7 / 7 篇）** |
 | **[20-CRISPR 功能筛选与 Perturb-seq](20-CRISPR功能筛选与PerturbSeq/README.md)** | `KO / CRISPRi / CRISPRa` 与 `500× / Gini < 0.2`、`MAGeCK RRA/MLE` 与 `BAGEL2`、`CNV` `DSB` 毒性与 `CRISPRcleanR / Chronos`、`CROP-seq / Mixscape / SCEPTRE`、`DMS Enrich2` 与 `ACMG OddsPath`、碱基先导 `Sensor` 文库 | **已完成（6 / 6 篇）** |
 | **[21-肿瘤体细胞基因组与精准肿瘤](21-肿瘤体细胞基因组与精准肿瘤/README.md)** | `Mutect2 PoN` 与 `FFPE` 偏倚、`ASCAT/PURPLE` 与 `PyClone-VI CCF`、`COSMIC/SigProfiler`、`Chromothripsis/ecDNA`、`TMB/MSI/HRD`、`cfDNA Duplex UMI/ichorCNA`、单细胞克隆 `InferCNV/Numbat` 与临床 RNA 融合/`PGx` | **已完成（8 / 8 篇）** |
+| **[22-古DNA降解样本与环境DNA生信](22-古DNA降解样本与环境DNA生信/README.md)** | 一段古 DNA 有多老，能从长短判断吗？ | 6 篇 |
+| **[23-基因功能注释与通路富集](23-基因功能注释与通路富集/README.md)** | 从基因编号到功能注释，八行记录代表几个基因？ | 6 篇 |
+| **[24-纵向表型与缺失数据](24-纵向表型与缺失数据/README.md)** | 平均曲线平直，每个个体都很稳定吗？ | 6 篇 |
+| **[25-多研究整合与Meta分析](25-多研究整合与Meta分析/README.md)** | 方向相反的两行结果，真的矛盾吗？ | 6 篇 |
+| **[26-预测模型验证与跨群体迁移](26-预测模型验证与跨群体迁移/README.md)** | 曲线穿过所有训练点，预测就一定准吗？ | 6 篇 |
 | **[关键词库](关键词库/README.md)** | 测序原理、仪器厂商、数据格式、变异概念、群体遗传、GWAS、多组学、基因组预测、序列与演化、调控与因果、结构与设计、宏基因组、空间与多模态、生物大模型、T2T 与泛基因组、蛋鸡遗传育种、表观与 3D 染色质、质谱蛋白与代谢组、病毒流行病学、全长与表观转录、系统生物与代谢建模、免疫信息学与组库、CRISPR 功能筛选与扰动、肿瘤体细胞与精准肿瘤及统计工程词卡 | **持续扩展（441 张完成）** |
 
 ---

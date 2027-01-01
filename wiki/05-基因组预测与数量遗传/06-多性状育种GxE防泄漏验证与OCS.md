@@ -4,7 +4,7 @@ topic: "05-基因组预测与数量遗传"
 order: 6
 depth: "原理与实战工作流（含完整手算推导）"
 prerequisites: ["02. 系谱 BLUP、Henderson 混合模型方程与 EBV 准确率", "03. GBLUP 与 RR-BLUP 等价性：基因组关系矩阵构建与调校"]
-updated: "2026-12-30"
+updated: "2027-01-01"
 aliases: ["多性状评估、G×E 交互、育种验证与最优贡献选择（OCS）"]
 ---
 
@@ -213,3 +213,5 @@ solve_ocs <- function(ebv, K_pd, is_male, penalty_lambda = 5.0, max_contrib = 0.
 3. **Meuwissen THE (1997).** *Maximizing the response of selection with a predefined rate of inbreeding.* Journal of Animal Science 75(4):934–940. DOI: [10.2527/1997.754934x](https://doi.org/10.2527/1997.754934x)
 4. **Wientjes YCJ, Bijma P, Veerkamp RF, Calus MPL (2016).** *An equation to predict the accuracy of genomic values by combining data from multiple traits, populations, or environments.* Genetics 202(2):799–823. DOI: [10.1534/genetics.115.183269](https://doi.org/10.1534/genetics.115.183269)
 5. **官方工具与规范**：[OptiSel R Package (OCS)](https://cran.r-project.org/web/packages/OptiSel/) · [sommer Multi-trait Vignettes](https://cran.r-project.org/web/packages/sommer/)
+
+**继续读**　[要去新牧场预测，该按牛只分，还是按牧场分？](../26-预测模型验证与跨群体迁移/02-要去新牧场预测该按牛只分还是按牧场分.md) · [换个群体，误差变大是谁变了？](../26-预测模型验证与跨群体迁移/06-换个群体误差变大是谁变了.md)
