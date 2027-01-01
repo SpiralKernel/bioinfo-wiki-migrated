@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="24-04" data-model="{&quot;times&quot;:[1,2,3,10],&quot;readings&quot;:[10,10,10,18],&quot;areas&quot;:[10.0,10.0,98.0],&quot;mean&quot;:12,&quot;twa&quot;:13.11111111111111}">
+  <title id="title">同样四次记录，跨过的时间却不一样</title>
+  <desc id="desc">前三天的读数都是 10，第 10 天为 18。假设相邻记录之间呈直线变化，三个梯形面积为 10、10、98。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同样四次记录，跨过的时间却不一样</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="65" y="155" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">可溶性固形物读数（°Bx）</text>
+  <polygon id="g8" points="120,429 120,289 185,289 185,429" fill="#F1ECE4" />
+  <text id="g9" x="152.5" y="383" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">10</text>
+  <polygon id="g10" points="185,429 185,289 250,289 250,429" fill="#E4EDF4" />
+  <text id="g11" x="217.5" y="383" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">10</text>
+  <polygon id="g12" points="250,429 250,289 705,177 705,429" fill="#F7E6E6" />
+  <text id="g13" x="477.5" y="383" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="700">98</text>
+  <text id="g14" x="99" y="437" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0</text>
+  <text id="g15" x="99" y="297" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">10</text>
+  <line id="g16" x1="120" y1="289" x2="705" y2="289" stroke="#CBD4DD" stroke-width="1.8" stroke-dasharray="6 8" />
+  <text id="g17" x="99" y="185" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">18</text>
+  <line id="g18" x1="120" y1="177" x2="705" y2="177" stroke="#CBD4DD" stroke-width="1.8" stroke-dasharray="6 8" />
+  <line id="g19" x1="120" y1="289" x2="185" y2="289" stroke="#3F607E" stroke-width="4" stroke-dasharray="10 8" />
+  <line id="g20" x1="185" y1="289" x2="250" y2="289" stroke="#3F607E" stroke-width="4" stroke-dasharray="10 8" />
+  <line id="g21" x1="250" y1="289" x2="705" y2="177" stroke="#3F607E" stroke-width="4" stroke-dasharray="10 8" />
+  <circle id="g22" cx="120" cy="289" r="8" fill="#3F607E" />
+  <circle id="g23" cx="185" cy="289" r="8" fill="#3F607E" />
+  <circle id="g24" cx="250" cy="289" r="8" fill="#3F607E" />
+  <circle id="g25" cx="705" cy="177" r="8" fill="#3F607E" />
+  <line id="g26" x1="120" y1="429" x2="705" y2="429" stroke="#526477" stroke-width="2" />
+  <line id="g27" x1="120" y1="429" x2="120" y2="438" stroke="#526477" stroke-width="2" />
+  <text id="g28" x="120" y="468" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1</text>
+  <line id="g29" x1="185" y1="429" x2="185" y2="438" stroke="#526477" stroke-width="2" />
+  <text id="g30" x="185" y="468" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2</text>
+  <line id="g31" x1="250" y1="429" x2="250" y2="438" stroke="#526477" stroke-width="2" />
+  <text id="g32" x="250" y="468" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">3</text>
+  <line id="g33" x1="705" y1="429" x2="705" y2="438" stroke="#526477" stroke-width="2" />
+  <text id="g34" x="705" y="468" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">10</text>
+  <text id="g35" x="415" y="469" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">观测日</text>
+  <rect id="g36" x="751" y="155" width="277" height="135" rx="15" fill="#E4EDF4" />
+  <text id="g37" x="889.5" y="209" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">按 4 次记录平均</text>
+  <text id="g38" x="889.5" y="260.3" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="32" font-weight="700">12 °Bx</text>
+  <rect id="g39" x="751" y="319" width="277" height="135" rx="15" fill="#F7E6E6" />
+  <text id="g40" x="889.5" y="373" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">按 9 天平均</text>
+  <text id="g41" x="889.5" y="424.3" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="32" font-weight="700">13.11 °Bx</text>
+  <line id="g42" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g43" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">色块中的数字是面积（°Bx·天）。虚线表示插值假设，中间几天没有实测读数。</text>
+</svg>

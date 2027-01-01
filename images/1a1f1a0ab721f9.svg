@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="26-06" data-model="{&quot;shares&quot;:[[0.8,0.2],[0.2,0.8],[0.2,0.8]],&quot;conditional_mae&quot;:[[10,30],[10,30],[10,40]],&quot;mae&quot;:[14.0,26.0,34.0]}">
+  <title id="title">构成和分层误差，分别让总体误差增加多少？</title>
+  <desc id="desc">旧区平地占八成，平均绝对误差为 14 千克。按新区平地两成的构成重算是 26 千克，再将坡地误差升至 40 千克就得到 34 千克。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">构成和分层误差，分别让总体误差增加多少？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="65" y="153" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">地块构成</text>
+  <text id="g8" x="452" y="153" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">平地 / 坡地误差</text>
+  <text id="g9" x="1012" y="153" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="24" font-weight="400">加权均值（千克）</text>
+  <text id="g10" x="62" y="221" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="24" font-weight="700">旧区</text>
+  <circle id="g11" cx="199" cy="214" r="8" fill="#3F607E" />
+  <circle id="g12" cx="222" cy="214" r="8" fill="#3F607E" />
+  <circle id="g13" cx="245" cy="214" r="8" fill="#3F607E" />
+  <circle id="g14" cx="268" cy="214" r="8" fill="#3F607E" />
+  <circle id="g15" cx="291" cy="214" r="8" fill="#3F607E" />
+  <circle id="g16" cx="314" cy="214" r="8" fill="#3F607E" />
+  <circle id="g17" cx="337" cy="214" r="8" fill="#3F607E" />
+  <circle id="g18" cx="360" cy="214" r="8" fill="#3F607E" />
+  <rect id="g19" x="375" y="206" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g20" x="398" y="206" width="16" height="16" rx="2" fill="#9C3844" />
+  <text id="g21" x="542" y="222" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">10  /  30</text>
+  <rect id="g22" x="694" y="203" width="98" height="22" rx="4" fill="#3F607E" />
+  <text id="g23" x="1010" y="223" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="26" font-weight="700">14</text>
+  <text id="g24" x="701" y="276" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">增加 12 千克</text>
+  <text id="g25" x="62" y="330" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="24" font-weight="700">换构成</text>
+  <circle id="g26" cx="199" cy="323" r="8" fill="#3F607E" />
+  <circle id="g27" cx="222" cy="323" r="8" fill="#3F607E" />
+  <rect id="g28" x="237" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g29" x="260" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g30" x="283" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g31" x="306" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g32" x="329" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g33" x="352" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g34" x="375" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g35" x="398" y="315" width="16" height="16" rx="2" fill="#9C3844" />
+  <text id="g36" x="542" y="331" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">10  /  30</text>
+  <rect id="g37" x="694" y="312" width="182" height="22" rx="4" fill="#3F607E" />
+  <text id="g38" x="1010" y="332" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="26" font-weight="700">26</text>
+  <text id="g39" x="701" y="385" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="22" font-weight="400">增加 8 千克</text>
+  <text id="g40" x="62" y="439" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="24" font-weight="700">再换误差</text>
+  <circle id="g41" cx="199" cy="432" r="8" fill="#3F607E" />
+  <circle id="g42" cx="222" cy="432" r="8" fill="#3F607E" />
+  <rect id="g43" x="237" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g44" x="260" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g45" x="283" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g46" x="306" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g47" x="329" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g48" x="352" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g49" x="375" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <rect id="g50" x="398" y="424" width="16" height="16" rx="2" fill="#9C3844" />
+  <text id="g51" x="542" y="440" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">10  /  40</text>
+  <rect id="g52" x="694" y="421" width="238" height="22" rx="4" fill="#9C3844" />
+  <text id="g53" x="1010" y="441" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="26" font-weight="700">34</text>
+  <line id="g54" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g55" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">圆点代表平地，方块代表坡地，每个符号是 10 块地。这里先换构成，再改坡地误差。</text>
+</svg>

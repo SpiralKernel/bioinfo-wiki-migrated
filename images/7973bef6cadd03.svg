@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="23-02" data-model="{&quot;N&quot;:[100,1000],&quot;K&quot;:20,&quot;n&quot;:20,&quot;k&quot;:4,&quot;expected&quot;:[4.0,0.4],&quot;upper_tail&quot;:[0.6083707627216484,0.0004606145622322949]}">
+  <title id="title">候选名单相同，预期命中数为什么变了？</title>
+  <desc id="desc">可检验背景中有 20/100 属于甲类，预期命中 4 个。全库中只有 20/1000 属于甲类，预期命中 0.4 个。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">候选名单相同，预期命中数为什么变了？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="64" y="161" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="27" font-weight="700">20 个候选中实际命中 4 个</text>
+  <text id="g8" x="1008" y="161" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="23" font-weight="400">横条是期望值，红线是实际值</text>
+  <text id="g9" x="62" y="239" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">可检验基因</text>
+  <text id="g10" x="62" y="276" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">甲类 20 / 100</text>
+  <rect id="g11" x="304" y="225" width="408" height="40" rx="4" fill="#B7C9D8" />
+  <text id="g12" x="731" y="254" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="26" font-weight="700">4</text>
+  <text id="g13" x="1007" y="254" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="28" font-weight="700">富集 1 倍</text>
+  <text id="g14" x="62" y="345" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">物种全库</text>
+  <text id="g15" x="62" y="382" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">甲类 20 / 1000</text>
+  <rect id="g16" x="304" y="331" width="40.8" height="40" rx="4" fill="#B7C9D8" />
+  <text id="g17" x="363.8" y="360" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="26" font-weight="700">0.4</text>
+  <text id="g18" x="1007" y="360" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#9C3844" font-size="28" font-weight="700">富集 10 倍</text>
+  <line id="g19" x1="712" y1="198" x2="712" y2="398" stroke="#9C3844" stroke-width="5" />
+  <line id="g20" x1="304" y1="416" x2="814" y2="416" stroke="#526477" stroke-width="2" />
+  <line id="g21" x1="304" y1="416" x2="304" y2="425" stroke="#526477" stroke-width="2" />
+  <text id="g22" x="304" y="455" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">0</text>
+  <line id="g23" x1="406" y1="416" x2="406" y2="425" stroke="#526477" stroke-width="2" />
+  <text id="g24" x="406" y="455" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1</text>
+  <line id="g25" x1="508" y1="416" x2="508" y2="425" stroke="#526477" stroke-width="2" />
+  <text id="g26" x="508" y="455" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2</text>
+  <line id="g27" x1="610" y1="416" x2="610" y2="425" stroke="#526477" stroke-width="2" />
+  <text id="g28" x="610" y="455" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">3</text>
+  <line id="g29" x1="712" y1="416" x2="712" y2="425" stroke="#526477" stroke-width="2" />
+  <text id="g30" x="712" y="455" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">4</text>
+  <line id="g31" x1="814" y1="416" x2="814" y2="425" stroke="#526477" stroke-width="2" />
+  <text id="g32" x="814" y="455" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">5</text>
+  <text id="g33" x="1007" y="453" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">命中数（个）</text>
+  <line id="g34" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g35" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">新增的 900 个基因没有成为候选的机会，却改变了比较的基准。</text>
+</svg>

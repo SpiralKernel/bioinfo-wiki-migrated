@@ -263,6 +263,73 @@ function plate(el,id){
       }
     }
     break;
+  case 22: {
+    // Strata in a lake core, with gaps in the sediment record.
+    for(let j=0;j<29;j++){
+      const ridge=(x)=>20+j*4.2+6.2*sin(x/28+j*.042)+2.4*cos(x/12+j*.13);
+      const col=j===5||j===6||j===19?red:j>18?navy:j>10?sea:j>6?peach:gray;
+      for(let i=0;i<73;i++){
+        const x=20+i*2.24+jitter()*.74;
+        if(rand()<.062)continue;
+        dot(x,ridge(x)+jitter()*1.3,.55+rand()*1.19,col,.54+rand()*.43)
+      }
+    }
+    break
+  }
+  case 23: {
+    // A pair of partially shared sets.
+    const centers=[[75,75],[122,86]],r=53;
+    for(let j=0;j<23;j++)for(let i=0;i<30;i++){
+      const x=15+5.92*i+(j%2)*2.96,y=19+5.52*j;
+      const [a,b]=centers.map(([u,v])=>Math.hypot(x-u,y-v)<r);
+      if(!a&&!b)continue;
+      dot(x,y,a&&b?2.38:1.68,a&&b?red:a?navy:sea,a&&b?.98:.71+rand()*.2)
+    }
+    centers.forEach(([x,y],j)=>line(seq(91,i=>[x+r*cos(i*PI/45),y+r*sin(i*PI/45)]),j?sea:navy,.8,.62))
+    break
+  }
+  case 24: {
+    // Individual trajectories about a common level.
+    for(let j=0;j<23;j++){
+      const high=j<12, col=high?sea:red;
+      const offset=jitter()*10, amp=30+rand()*17,phase=jitter()*.18;
+      const point=t=>[20+t*161,80+offset+(high?-1:1)*amp*cos(t*2.35*PI+phase)];
+      line(seq(101,i=>point(i/100)),col,j%6===0?1.8:.86,j%6===0?.88:.22);
+      if(j%6===0)for(let k=0;k<6;k++)dot(...point(k/5),2.4,col)
+    }
+    for(let j=0;j<14;j++)line([[19+j*12,80],[26+j*12,80]],navy,1.45,.78)
+    break
+  }
+  case 25: {
+    for(let j=0;j<16;j++)line([[86,11+j*8.6],[86,15+j*8.6]],gray,1.25);
+    const rows=[[73,41,7],[116,47,5],[126,34,9],[106,25,13],[82,37,8],[132,40,7],[113,19,15]];
+    rows.forEach(([x,w,s],j)=>{
+      const y=22+15.7*j,col=j%3?navy:sea;
+      line([[x-w,y],[x+w,y]],col,1.7,.92);
+      c.globalAlpha=.98;c.fillStyle=col;c.fillRect(x-s/2,y-s/2,s,s)
+    });
+    line([[24,127],[178,127]],gray,.8,.74);
+    c.globalAlpha=.97;c.fillStyle=red;c.beginPath();
+    for(const p of [[85,140],[109,132],[133,140],[109,148]])c.lineTo(...p);
+    c.closePath();c.fill();
+    break
+  }
+  case 26: {
+    for(let j=0;j<=6;j++){
+      line([[33+j*21,17],[33+j*21,143]],gray,.65,.5);
+      line([[33,17+j*21],[159,17+j*21]],gray,.65,.5)
+    }
+    for(let j=0;j<12;j++)line([[33+j*10.5,143-j*10.5],[39+j*10.5,137-j*10.5]],navy,1.7);
+    for(let j=0;j<310;j++){
+      const u=rand(),v=.14+.71*u+jitter()*.18;
+      dot(33+126*u,143-126*v,.55+rand()*1.23,sea,.5)
+    }
+    const curve=seq(51,i=>[33+126*i/50,143-126*(.14+.71*i/50)]);
+    line(curve,red,2.5);
+    for(let j=0;j<6;j++)dot(...curve[10*j],3.8,red);
+    break
+  }
+
   default:
     for(let i=0;i<940;i++){
       const k=i%5,x=[55,92,142,117,69][k]+jitter()*35,y=[90,111,65,42,49][k]+jitter()*26;

@@ -70,7 +70,9 @@ const captions=[
  '质谱检索 · 蛋白定量 · 代谢物鉴定','基因组分型 · 谱系 · 分子钟',
  '全长转录本 · RNA 修饰 · 翻译效率','代谢网络 · 通量分析 · 动态模型',
  'HLA · 免疫组库 · 新抗原','功能筛选 · 单细胞扰动 · 效应评估',
- '体细胞变异 · 克隆演化 · 液体活检'
+ '体细胞变异 · 克隆演化 · 液体活检','古生态 · 保存偏差 · 证据概率',
+ 'GO · 背景基因集 · GSEA','个体曲线 · 失访 · 多重插补',
+ '森林图 · 研究权重 · 异质性','外部验证 · 校准 · 分布漂移'
 ];
 function cards(){
   return topics.map(t=>`<a href="${topicUrl(t.id)}" class="topic-card">
@@ -81,6 +83,7 @@ function cards(){
 }
 function home(){
   const start=items.find(i=>i.start);
+  const tryIt=items.some(i=>i.explore)?'<a class="intro-link example-link" href="#examples"><span class="example-mark" aria-hidden="true"><i></i><i></i><i></i></span>互动例题</a>':'';
   const intro=start?'<a class="intro-link" href="'+readUrl(start)+'" title="'+safe(start.title)+'">'+ic('book-open')+'入门导读</a>':'';
   main.innerHTML=`<div class="frame home">
     <section class="hero"><canvas data-coast aria-hidden="true"></canvas>
@@ -89,7 +92,7 @@ function home(){
     <div class="stats"><a href="#topics">${topics.length} 个专题</a><i></i>${items.length-terms.length} 篇文章<i></i><a href="#terms">${terms.length} 个词条</a><i></i><a href="#images">${images.length} 张插图</a></div>
     <button class="search-trigger" data-act="search">${ic('search')}<span>搜索文章、关键词或插图</span><kbd>${/Mac/.test(navigator.platform)?'⌘':'Ctrl'} K</kbd></button>
     </div></section>
-    <section id="topics"><div class="sectionbar"><div class="topic-heading"><h2>专题目录</h2>${intro}</div>
+    <section id="topics"><div class="sectionbar"><div class="topic-heading"><h2>专题目录</h2><div class="study-links">${intro}${tryIt}</div></div>
     <div class="switch" role="group" aria-label="专题视图">${button('grid','grid-2x2','网格视图')}${button('list','list','列表视图')}</div></div>
     <div class="cards">${cards()}</div></section></div>`;
   view(memory.view,false);Prints.draw(main)
@@ -126,6 +129,16 @@ function rows(arr,number=false){
   return arr.map(i=>`<div class="row"><a href="${readUrl(i)}">
     ${number?'<b>'+pad(i.order)+'</b>':''}
     <div>${number?'':'<small>'+safe(label(i))+'</small>'}<h3>${safe(i.title)}</h3></div></a>${saveBtn(i)}</div>`).join('')
+}
+function examplesPage(){
+  const list=items.filter(i=>i.explore);
+  main.innerHTML=`<div class="frame narrow exercise-index">${crumb('专题目录')}
+    <div class="exercise-banner"><div><h1>互动例题<em>.</em></h1>
+      <p>拖动滑块，看看换一个条件，结论会不会变。</p></div>${art('24')}</div>
+    <div class="exercise-rows">${list.map(i=>`<a href="${readUrl(i)}/try" class="exercise-item">
+      ${art(i.group)}<div><small>${safe(label(i))}</small><h2>${safe(i.title)}</h2></div>${ic('arrow-right')}</a>`).join('')}</div>
+    </div>`;
+  Prints.draw(main)
 }
 function topicPage(t){
   const lessons=group(t.id),sub=[...new Set(lessons.map(i=>i.category))];
@@ -348,6 +361,7 @@ async function reader(i,run){
      cap.remove();if(!wrap.textContent.trim()&&!wrap.children.length)wrap.remove()
    }
  });
+ if (i.explore && typeof FieldExamples!=='undefined') FieldExamples.mount(i.explore,prose,readUrl(i));
  const diagrams=$$('.diagram',prose);
  if(diagrams.length){
    await loadScript('mermaid.min.js');
@@ -476,6 +490,7 @@ async function render(e){
  let title='';
  try{
    if(kind==='home'){home();if(hash==='#topics')$('#topics').scrollIntoView()}
+   else if(kind==='examples'){title='互动例题';examplesPage()}
    else if(kind==='topic'&&topic(key)){title=topic(key).title;topicPage(topic(key))}
    else if(kind==='terms'||kind==='images'){title=kind==='terms'?'关键词库':'插图库';library(kind==='images',key)}
    else if(['saved','recent'].includes(kind)){title=kind==='saved'?'我的收藏':'阅读记录';historyPage(kind)}

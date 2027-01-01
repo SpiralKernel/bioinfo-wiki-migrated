@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="26-04" data-model="{&quot;groups&quot;:[[0.2,6,20],[0.8,12,20]],&quot;group_brier&quot;:[0.22000000000000003,0.28],&quot;overall_brier&quot;:0.25}">
+  <title id="title">报出 80% 的那一组，实际有多少地块倒伏？</title>
+  <desc id="desc">两组各有 20 块地，预测 20% 的一组实际 6 块倒伏，预测 80% 的一组实际 12 块倒伏。点偏离等值线的距离是这组的观测差。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">报出 80% 的那一组，实际有多少地块倒伏？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="67" y="144" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">实际发生比例</text>
+  <text id="g8" x="116" y="442" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">0%</text>
+  <line id="g9" x1="143" y1="435" x2="528" y2="435" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="7 7" />
+  <text id="g10" x="116" y="391" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">20%</text>
+  <line id="g11" x1="143" y1="384" x2="528" y2="384" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="7 7" />
+  <text id="g12" x="116" y="340" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">40%</text>
+  <line id="g13" x1="143" y1="333" x2="528" y2="333" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="7 7" />
+  <text id="g14" x="116" y="289" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">60%</text>
+  <line id="g15" x1="143" y1="282" x2="528" y2="282" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="7 7" />
+  <text id="g16" x="116" y="238" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">80%</text>
+  <line id="g17" x1="143" y1="231" x2="528" y2="231" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="7 7" />
+  <text id="g18" x="116" y="187" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">100%</text>
+  <line id="g19" x1="143" y1="180" x2="528" y2="180" stroke="#CBD4DD" stroke-width="1.5" stroke-dasharray="7 7" />
+  <line id="g20" x1="143" y1="435" x2="528" y2="180" stroke="#526477" stroke-width="3" stroke-dasharray="8 6" />
+  <line id="g21" x1="143" y1="435" x2="528" y2="435" stroke="#526477" stroke-width="2" />
+  <line id="g22" x1="143" y1="435" x2="143" y2="444" stroke="#526477" stroke-width="2" />
+  <text id="g23" x="143" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">0%</text>
+  <line id="g24" x1="220" y1="435" x2="220" y2="444" stroke="#526477" stroke-width="2" />
+  <text id="g25" x="220" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">20%</text>
+  <line id="g26" x1="297" y1="435" x2="297" y2="444" stroke="#526477" stroke-width="2" />
+  <text id="g27" x="297" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">40%</text>
+  <line id="g28" x1="374" y1="435" x2="374" y2="444" stroke="#526477" stroke-width="2" />
+  <text id="g29" x="374" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">60%</text>
+  <line id="g30" x1="451" y1="435" x2="451" y2="444" stroke="#526477" stroke-width="2" />
+  <text id="g31" x="451" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">80%</text>
+  <line id="g32" x1="528" y1="435" x2="528" y2="444" stroke="#526477" stroke-width="2" />
+  <text id="g33" x="528" y="474" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">100%</text>
+  <text id="g34" x="342" y="500" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="21" font-weight="400">预测概率</text>
+  <line id="g35" x1="220" y1="384" x2="220" y2="358.5" stroke="#3F607E" stroke-width="4" />
+  <circle id="g36" cx="220" cy="358.5" r="10" fill="#3F607E" />
+  <text id="g37" x="617" y="185" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">预测 20%  ·  实际 6 / 20 = 30%</text>
+  <circle id="g38" cx="639" cy="231" r="11" fill="#3F607E" />
+  <circle id="g39" cx="677" cy="231" r="11" fill="#3F607E" />
+  <circle id="g40" cx="715" cy="231" r="11" fill="#3F607E" />
+  <circle id="g41" cx="753" cy="231" r="11" fill="#3F607E" />
+  <circle id="g42" cx="791" cy="231" r="11" fill="#3F607E" />
+  <circle id="g43" cx="829" cy="231" r="11" fill="#3F607E" />
+  <circle id="g44" cx="867" cy="231" r="11" fill="#D4DCE3" />
+  <circle id="g45" cx="905" cy="231" r="11" fill="#D4DCE3" />
+  <circle id="g46" cx="943" cy="231" r="11" fill="#D4DCE3" />
+  <circle id="g47" cx="981" cy="231" r="11" fill="#D4DCE3" />
+  <circle id="g48" cx="639" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g49" cx="677" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g50" cx="715" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g51" cx="753" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g52" cx="791" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g53" cx="829" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g54" cx="867" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g55" cx="905" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g56" cx="943" cy="268" r="11" fill="#D4DCE3" />
+  <circle id="g57" cx="981" cy="268" r="11" fill="#D4DCE3" />
+  <line id="g58" x1="451" y1="231" x2="451" y2="282" stroke="#9C3844" stroke-width="4" />
+  <rect id="g59" x="441" y="272" width="20" height="20" rx="2" fill="#9C3844" />
+  <text id="g60" x="617" y="351" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="25" font-weight="700">预测 80%  ·  实际 12 / 20 = 60%</text>
+  <rect id="g61" x="628" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g62" x="666" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g63" x="704" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g64" x="742" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g65" x="780" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g66" x="818" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g67" x="856" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g68" x="894" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g69" x="932" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g70" x="970" y="386" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g71" x="628" y="423" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g72" x="666" y="423" width="22" height="22" rx="2" fill="#9C3844" />
+  <rect id="g73" x="704" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g74" x="742" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g75" x="780" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g76" x="818" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g77" x="856" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g78" x="894" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g79" x="932" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <rect id="g80" x="970" y="423" width="22" height="22" rx="2" fill="#D4DCE3" />
+  <line id="g81" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g82" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">每个符号代表一块地，深色表示发生倒伏。小组内的观察比例会有抽样波动。</text>
+</svg>

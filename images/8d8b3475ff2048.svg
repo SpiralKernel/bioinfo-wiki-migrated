@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="24-02" data-model="{&quot;baseline&quot;:[20,20,40,40],&quot;followup&quot;:[null,null,40,40],&quot;available&quot;:[30,40]}">
+  <title id="title">两只羊没有第二次记录，均值就高了 10 千克</title>
+  <desc id="desc">第一月四只羊的体重分别是 20、20、40、40 千克。第二月只看到仍然各为 40 千克的两只羊。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">两只羊没有第二次记录，均值就高了 10 千克</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="121" y="164" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">编号</text>
+  <text id="g8" x="336" y="164" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">第一月</text>
+  <text id="g9" x="575" y="164" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="400">第二月</text>
+  <text id="g10" x="121" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">A</text>
+  <rect id="g11" x="250" y="193" width="172" height="47" rx="12" fill="#E4EDF4" />
+  <text id="g12" x="336" y="224.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">20 kg</text>
+  <rect id="g13" x="489" y="193" width="172" height="47" rx="12" fill="#F1ECE4" />
+  <text id="g14" x="575" y="224.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">缺测</text>
+  <text id="g15" x="121" y="286" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">B</text>
+  <rect id="g16" x="250" y="254" width="172" height="47" rx="12" fill="#E4EDF4" />
+  <text id="g17" x="336" y="285.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">20 kg</text>
+  <rect id="g18" x="489" y="254" width="172" height="47" rx="12" fill="#F1ECE4" />
+  <text id="g19" x="575" y="285.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">缺测</text>
+  <text id="g20" x="121" y="347" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">C</text>
+  <rect id="g21" x="250" y="315" width="172" height="47" rx="12" fill="#E4EDF4" />
+  <text id="g22" x="336" y="346.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">40 kg</text>
+  <line id="g23" x1="424" y1="338" x2="486" y2="338" stroke="#3F607E" stroke-width="2" />
+  <rect id="g24" x="489" y="315" width="172" height="47" rx="12" fill="#E4EDF4" />
+  <text id="g25" x="575" y="346.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">40 kg</text>
+  <text id="g26" x="121" y="408" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">D</text>
+  <rect id="g27" x="250" y="376" width="172" height="47" rx="12" fill="#E4EDF4" />
+  <text id="g28" x="336" y="407.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">40 kg</text>
+  <line id="g29" x1="424" y1="399" x2="486" y2="399" stroke="#3F607E" stroke-width="2" />
+  <rect id="g30" x="489" y="376" width="172" height="47" rx="12" fill="#E4EDF4" />
+  <text id="g31" x="575" y="407.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">40 kg</text>
+  <line id="g32" x1="59" y1="441" x2="670" y2="441" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g33" x="121" y="482" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">当月均值</text>
+  <text id="g34" x="336" y="482" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">30 kg</text>
+  <text id="g35" x="575" y="482" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">40 kg</text>
+  <rect id="g36" x="710" y="152" width="310" height="143" rx="15" fill="#F7E6E6" />
+  <text id="g37" x="865" y="209.2" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">不同名单的均值差</text>
+  <text id="g38" x="865" y="263.54" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="32" font-weight="700">+10 kg</text>
+  <rect id="g39" x="710" y="328" width="310" height="143" rx="15" fill="#E4EDF4" />
+  <text id="g40" x="865" y="385.2" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">C、D 平均变化</text>
+  <text id="g41" x="865" y="439.54" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="32" font-weight="700">0 kg</text>
+  <line id="g42" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g43" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">缺测的体重没有记为 0。要估计全群的变化，还需要说明缺测者的情况。</text>
+</svg>

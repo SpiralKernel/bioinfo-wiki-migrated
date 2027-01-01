@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-01" data-model="{&quot;years_before_present&quot;:[[1800,2200],[900,1200]]}">
+  <title id="title">把长度信息和年代依据分开读</title>
+  <desc id="desc">与两组遗存相伴的材料有不同的年代范围。甲距今约 1800 至 2200 年，乙约 900 至 1200 年。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">把长度信息和年代依据分开读</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="63" y="161" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="24" font-weight="400">同层材料</text>
+  <text id="g8" x="1008" y="161" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="23" font-weight="400">距今年数 · 左侧更早</text>
+  <text id="g9" x="62" y="253" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="26" font-weight="700">甲组</text>
+  <line id="g10" x1="290" y1="244" x2="1010" y2="244" stroke="#CBD4DD" stroke-width="2" />
+  <rect id="g11" x="350" y="233" width="120" height="22" rx="5" fill="#3F607E" />
+  <text id="g12" x="410" y="215" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="23" font-weight="700">1800 至 2200 年</text>
+  <text id="g13" x="62" y="367" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#9C3844" font-size="26" font-weight="700">乙组</text>
+  <line id="g14" x1="290" y1="358" x2="1010" y2="358" stroke="#CBD4DD" stroke-width="2" />
+  <rect id="g15" x="650" y="347" width="90" height="22" rx="5" fill="#9C3844" />
+  <text id="g16" x="695" y="329" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="23" font-weight="700">900 至 1200 年</text>
+  <line id="g17" x1="290" y1="423" x2="1010" y2="423" stroke="#526477" stroke-width="2" />
+  <line id="g18" x1="290" y1="423" x2="290" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g19" x="290" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2400</text>
+  <line id="g20" x1="410" y1="423" x2="410" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g21" x="410" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">2000</text>
+  <line id="g22" x1="530" y1="423" x2="530" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g23" x="530" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1600</text>
+  <line id="g24" x1="650" y1="423" x2="650" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g25" x="650" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">1200</text>
+  <line id="g26" x1="770" y1="423" x2="770" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g27" x="770" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">800</text>
+  <line id="g28" x1="890" y1="423" x2="890" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g29" x="890" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">400</text>
+  <line id="g30" x1="1010" y1="423" x2="1010" y2="432" stroke="#526477" stroke-width="2" />
+  <text id="g31" x="1010" y="462" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">0</text>
+  <line id="g32" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g33" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">这些区间来自示例中的伴随材料。能否代表目标遗存的年代，要看两者的关系。</text>
+</svg>

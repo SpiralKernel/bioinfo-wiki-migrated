@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="23-06" data-model="{&quot;sets&quot;:[[10,5],[5,3],[5,2]],&quot;upper_tail&quot;:[0.025464546427043124,0.053202761892010786,0.26054655539191623],&quot;N&quot;:100,&quot;n&quot;:20}">
+  <title id="title">成员没有变，拆成两个条目后会怎样？</title>
+  <desc id="desc">甲库的大类有十个成员，其中五个被选中。乙库把它分为两个不重叠的小类，分别选中三个和两个。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">成员没有变，拆成两个条目后会怎样？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="55" y="200" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">甲库 · 大类</text>
+  <rect id="g8" x="259" y="177" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g9" cx="315" cy="191" r="14" fill="#ABBCCC" />
+  <rect id="g10" x="343" y="177" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g11" cx="399" cy="191" r="14" fill="#ABBCCC" />
+  <rect id="g12" x="427" y="177" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g13" cx="483" cy="191" r="14" fill="#ABBCCC" />
+  <rect id="g14" x="511" y="177" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g15" cx="567" cy="191" r="14" fill="#ABBCCC" />
+  <circle id="g16" cx="609" cy="191" r="14" fill="#ABBCCC" />
+  <rect id="g17" x="637" y="177" width="28" height="28" rx="2" fill="#9C3844" />
+  <text id="g18" x="805" y="200" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="26" font-weight="700">5 / 10</text>
+  <text id="g19" x="1014" y="200" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="23" font-weight="400">P = 0.0255</text>
+  <text id="g20" x="55" y="325" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">乙库 · 子类一</text>
+  <rect id="g21" x="259" y="302" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g22" cx="315" cy="316" r="14" fill="#ABBCCC" />
+  <rect id="g23" x="343" y="302" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g24" cx="399" cy="316" r="14" fill="#ABBCCC" />
+  <rect id="g25" x="427" y="302" width="28" height="28" rx="2" fill="#9C3844" />
+  <text id="g26" x="805" y="325" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="26" font-weight="700">3 / 5</text>
+  <text id="g27" x="1014" y="325" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="23" font-weight="400">P = 0.0532</text>
+  <text id="g28" x="55" y="441" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="25" font-weight="700">乙库 · 子类二</text>
+  <circle id="g29" cx="483" cy="432" r="14" fill="#ABBCCC" />
+  <rect id="g30" x="511" y="418" width="28" height="28" rx="2" fill="#9C3844" />
+  <circle id="g31" cx="567" cy="432" r="14" fill="#ABBCCC" />
+  <circle id="g32" cx="609" cy="432" r="14" fill="#ABBCCC" />
+  <rect id="g33" x="637" y="418" width="28" height="28" rx="2" fill="#9C3844" />
+  <text id="g34" x="805" y="441" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="26" font-weight="700">2 / 5</text>
+  <text id="g35" x="1014" y="441" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#203145" font-size="23" font-weight="400">P = 0.2605</text>
+  <line id="g36" x1="48" y1="248" x2="1030" y2="248" stroke="#CBD4DD" stroke-width="2" />
+  <line id="g37" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g38" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">方块是命中成员。三行都以 100 个基因为背景，候选 20 个，右列是单侧原始 P 值。</text>
+</svg>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="26-02" data-model="{&quot;observed&quot;:[18,22,38,42],&quot;predictions&quot;:[[22,18,42,38],[40,40,20,20]],&quot;mae&quot;:[4,20]}">
+  <title id="title">同一批牛，为什么两种验证的误差差了五倍？</title>
+  <desc id="desc">按个体留出时，用同场另一头牛的记录预测。按场留出时，训练里没有这个牧场，只能用另一场的均值。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一批牛，为什么两种验证的误差差了五倍？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="287" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="28" font-weight="700">已见牧场的新牛</text>
+  <text id="g8" x="793" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="28" font-weight="700">从未见过的牧场</text>
+  <line id="g9" x1="540" y1="138" x2="540" y2="485" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g10" x="119" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">A1</text>
+  <rect id="g11" x="72" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g12" x="119" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">18</text>
+  <line id="g13" x1="119" y1="315" x2="119" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g14" points="119,347 112.7,335.3 125.3,335.3" fill="#526477" />
+  <rect id="g15" x="72" y="355" width="94" height="53" rx="12" fill="#E4EDF4" />
+  <text id="g16" x="119" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">22</text>
+  <text id="g17" x="231" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">A2</text>
+  <rect id="g18" x="184" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g19" x="231" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">22</text>
+  <line id="g20" x1="231" y1="315" x2="231" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g21" points="231,347 224.7,335.3 237.3,335.3" fill="#526477" />
+  <rect id="g22" x="184" y="355" width="94" height="53" rx="12" fill="#E4EDF4" />
+  <text id="g23" x="231" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">18</text>
+  <text id="g24" x="343" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">B1</text>
+  <rect id="g25" x="296" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g26" x="343" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">38</text>
+  <line id="g27" x1="343" y1="315" x2="343" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g28" points="343,347 336.7,335.3 349.3,335.3" fill="#526477" />
+  <rect id="g29" x="296" y="355" width="94" height="53" rx="12" fill="#E4EDF4" />
+  <text id="g30" x="343" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">42</text>
+  <text id="g31" x="455" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">B2</text>
+  <rect id="g32" x="408" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g33" x="455" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">42</text>
+  <line id="g34" x1="455" y1="315" x2="455" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g35" points="455,347 448.7,335.3 461.3,335.3" fill="#526477" />
+  <rect id="g36" x="408" y="355" width="94" height="53" rx="12" fill="#E4EDF4" />
+  <text id="g37" x="455" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">38</text>
+  <text id="g38" x="286" y="470" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="26" font-weight="700">平均绝对误差  4 千克</text>
+  <text id="g39" x="622" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">A1</text>
+  <rect id="g40" x="575" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g41" x="622" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">18</text>
+  <line id="g42" x1="622" y1="315" x2="622" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g43" points="622,347 615.7,335.3 628.3,335.3" fill="#526477" />
+  <rect id="g44" x="575" y="355" width="94" height="53" rx="12" fill="#F7E6E6" />
+  <text id="g45" x="622" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">40</text>
+  <text id="g46" x="734" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">A2</text>
+  <rect id="g47" x="687" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g48" x="734" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">22</text>
+  <line id="g49" x1="734" y1="315" x2="734" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g50" points="734,347 727.7,335.3 740.3,335.3" fill="#526477" />
+  <rect id="g51" x="687" y="355" width="94" height="53" rx="12" fill="#F7E6E6" />
+  <text id="g52" x="734" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">40</text>
+  <text id="g53" x="846" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">B1</text>
+  <rect id="g54" x="799" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g55" x="846" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">38</text>
+  <line id="g56" x1="846" y1="315" x2="846" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g57" points="846,347 839.7,335.3 852.3,335.3" fill="#526477" />
+  <rect id="g58" x="799" y="355" width="94" height="53" rx="12" fill="#F7E6E6" />
+  <text id="g59" x="846" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">20</text>
+  <text id="g60" x="958" y="225" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="24" font-weight="700">B2</text>
+  <rect id="g61" x="911" y="250" width="94" height="54" rx="12" fill="#F1ECE4" />
+  <text id="g62" x="958" y="285.4" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">42</text>
+  <line id="g63" x1="958" y1="315" x2="958" y2="338" stroke="#526477" stroke-width="2" />
+  <polygon id="g64" points="958,347 951.7,335.3 964.3,335.3" fill="#526477" />
+  <rect id="g65" x="911" y="355" width="94" height="53" rx="12" fill="#F7E6E6" />
+  <text id="g66" x="958" y="390.25" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="25" font-weight="700">20</text>
+  <text id="g67" x="789" y="470" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="26" font-weight="700">平均绝对误差  20 千克</text>
+  <line id="g68" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g69" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">上排是实际单日奶量，下排是各自被留出时的预测（千克）。两种分法检验不同的用途。</text>
+</svg>

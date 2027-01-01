@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="26-05" data-model="{&quot;counts&quot;:[[8,19,2,171],[32,16,8,144]],&quot;order&quot;:[&quot;TP&quot;,&quot;FP&quot;,&quot;FN&quot;,&quot;TN&quot;]}">
+  <title id="title">同一条预警规则，报警中有几成是真的？</title>
+  <desc id="desc">第一园 27 次预警中有 8 棵树确实异常，第二园 48 次预警中有 32 棵。两园的灵敏度都为 80%，特异度都为 90%。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">同一条预警规则，报警中有几成是真的？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">教学示例</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="287" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="28" font-weight="700">甲园 · 异常率 5%</text>
+  <text id="g8" x="793" y="162" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="28" font-weight="700">乙园 · 异常率 20%</text>
+  <line id="g9" x1="540" y1="138" x2="540" y2="485" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g10" x="286" y="230" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="400">8 棵真异常   +   19 棵误报</text>
+  <rect id="g11" x="100" y="271" width="372" height="41" rx="6" fill="#F1ECE4" />
+  <rect id="g12" x="100" y="271" width="110.22" height="41" rx="6" fill="#3F607E" />
+  <text id="g13" x="286" y="383" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="36" font-weight="700">8 / 27 = 29.6%</text>
+  <text id="g14" x="286" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">另有 2 棵异常树未报警</text>
+  <text id="g15" x="790" y="230" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="400">32 棵真异常   +   16 棵误报</text>
+  <rect id="g16" x="604" y="271" width="372" height="41" rx="6" fill="#F1ECE4" />
+  <rect id="g17" x="604" y="271" width="248" height="41" rx="6" fill="#9C3844" />
+  <text id="g18" x="790" y="383" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="36" font-weight="700">32 / 48 = 66.7%</text>
+  <text id="g19" x="790" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">另有 8 棵异常树未报警</text>
+  <line id="g20" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g21" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">横条的整段代表本园所有报警。深色段的比例是精确率，分母不是园里全部 200 棵树。</text>
+</svg>

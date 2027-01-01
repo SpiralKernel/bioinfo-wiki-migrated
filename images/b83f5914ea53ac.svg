@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-06" data-model="{&quot;probability&quot;:[0.5,0.005],&quot;LR&quot;:100.0}">
+  <title id="title">先假设来源，再看标记出现的机会</title>
+  <desc id="desc">若来自甲库，出现标记的概率为 50%。若来自乙库，概率为 0.5%。这两种条件下的概率相除为 100。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">先假设来源，再看标记出现的机会</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">档案例题</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g7" x="60" y="163" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#526477" font-size="23" font-weight="400">假设来源</text>
+  <text id="g8" x="1013" y="163" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="23" font-weight="400">出现标记的概率</text>
+  <text id="g9" x="65" y="249" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="400">来自甲库</text>
+  <rect id="g10" x="246" y="221" width="531" height="40" rx="0" fill="#3F607E" />
+  <text id="g11" x="1011" y="250" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#3F607E" font-size="29" font-weight="700">50%</text>
+  <text id="g12" x="65" y="368" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="26" font-weight="400">来自乙库</text>
+  <rect id="g13" x="246" y="340" width="5.31" height="40" rx="0" fill="#9C3844" />
+  <text id="g14" x="1011" y="369" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#9C3844" font-size="29" font-weight="700">0.5%</text>
+  <line id="g15" x1="246" y1="424" x2="777" y2="424" stroke="#526477" stroke-width="2" />
+  <line id="g16" x1="246" y1="424" x2="246" y2="433" stroke="#526477" stroke-width="2" />
+  <text id="g17" x="246" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">0%</text>
+  <line id="g18" x1="352.2" y1="424" x2="352.2" y2="433" stroke="#526477" stroke-width="2" />
+  <text id="g19" x="352.2" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">10%</text>
+  <line id="g20" x1="458.4" y1="424" x2="458.4" y2="433" stroke="#526477" stroke-width="2" />
+  <text id="g21" x="458.4" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">20%</text>
+  <line id="g22" x1="564.6" y1="424" x2="564.6" y2="433" stroke="#526477" stroke-width="2" />
+  <text id="g23" x="564.6" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">30%</text>
+  <line id="g24" x1="670.8" y1="424" x2="670.8" y2="433" stroke="#526477" stroke-width="2" />
+  <text id="g25" x="670.8" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">40%</text>
+  <line id="g26" x1="777" y1="424" x2="777" y2="433" stroke="#526477" stroke-width="2" />
+  <text id="g27" x="777" y="463" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#526477" font-size="23" font-weight="400">50%</text>
+  <line id="g28" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g29" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">在两个来源假设下观察到这项标记的概率之比为 100。此时还没有计算来源的概率。</text>
+</svg>

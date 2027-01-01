@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600" role="img" aria-labelledby="title desc" data-series="fieldnotes" data-chapter="22-05" data-model="{&quot;total&quot;:800,&quot;prevalence&quot;:0.4,&quot;missed&quot;:40.0,&quot;absent&quot;:480.0,&quot;posterior&quot;:0.07692307692307693}">
+  <title id="title">三次都没看到，仍然有鸟的可能性呢？</title>
+  <desc id="desc">800 座湖中，期望 320 座有鸟，480 座无鸟。按示例模型，有鸟却没看到的约 40 座。因此在没看到鸟的湖中，有鸟的概率为 40/520。</desc>
+  <rect id="g2" x="0" y="0" width="1080" height="600" rx="0" fill="#FEFDFC" />
+  <rect id="g3" x="46" y="44" width="8" height="36" rx="4" fill="#9C3844" />
+  <text id="g4" x="74" y="75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#203145" font-size="34" font-weight="700">三次都没看到，仍然有鸟的可能性呢？</text>
+  <text id="g5" x="1030" y="72" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="end" fill="#526477" font-size="22" font-weight="400">期望座数</text>
+  <line id="g6" x1="48" y1="108" x2="1032" y2="108" stroke="#CBD4DD" stroke-width="2" />
+  <rect id="g7" x="46" y="262" width="180" height="81" rx="12" fill="#F1ECE4" />
+  <text id="g8" x="136" y="311.6" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="26" font-weight="700">800 座湖</text>
+  <line id="g9" x1="228" y1="302" x2="316.18" y2="214.74" stroke="#526477" stroke-width="2" />
+  <polygon id="g10" points="324,207 319.25,222.53 308.42,211.59" fill="#526477" />
+  <rect id="g11" x="332" y="175" width="208" height="66" rx="12" fill="#E4EDF4" />
+  <text id="g12" x="436" y="216.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="25" font-weight="700">有鸟  320</text>
+  <line id="g13" x1="228" y1="302" x2="316.8" y2="404.68" stroke="#526477" stroke-width="2" />
+  <polygon id="g14" points="324,413 308.82,407.22 320.47,397.15" fill="#526477" />
+  <rect id="g15" x="332" y="381" width="208" height="66" rx="12" fill="#F1ECE4" />
+  <text id="g16" x="436" y="422.75" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="25" font-weight="700">无鸟  480</text>
+  <line id="g17" x1="548" y1="207" x2="656.48" y2="172.07" stroke="#526477" stroke-width="2" />
+  <polygon id="g18" points="666,169 655.77,179.65 651.48,166.32" fill="#526477" />
+  <rect id="g19" x="677" y="139" width="322" height="63" rx="12" fill="#E4EDF4" />
+  <text id="g20" x="838" y="178.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#3F607E" font-size="24" font-weight="700">至少一次看到   280</text>
+  <line id="g21" x1="548" y1="207" x2="658.02" y2="289.98" stroke="#526477" stroke-width="2" />
+  <polygon id="g22" points="666,296 651.41,293.76 659.84,282.58" fill="#526477" />
+  <rect id="g23" x="677" y="266" width="322" height="63" rx="12" fill="#F7E6E6" />
+  <text id="g24" x="838" y="305.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="24" font-weight="700">有鸟却漏掉      40</text>
+  <line id="g25" x1="548" y1="413" x2="656" y2="413" stroke="#526477" stroke-width="2" />
+  <polygon id="g26" points="666,413 653,420 653,406" fill="#526477" />
+  <rect id="g27" x="677" y="383" width="322" height="63" rx="12" fill="#F1ECE4" />
+  <text id="g28" x="838" y="422.9" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#203145" font-size="24" font-weight="700">无鸟也没看到   480</text>
+  <line id="g29" x1="655" y1="234" x2="1011" y2="234" stroke="#9C3844" stroke-width="2" stroke-dasharray="7 7" />
+  <text id="g30" x="836" y="488" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#9C3844" font-size="23" font-weight="700">没看到的共 520 座</text>
+  <line id="g31" x1="48" y1="513" x2="1032" y2="513" stroke="#CBD4DD" stroke-width="2" />
+  <text id="g32" x="48" y="564" font-family="Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, sans-serif" text-anchor="start" fill="#3F607E" font-size="25" font-weight="700">在没有假阳性的前提下，分母是没看到鸟的 520 座湖。40 ÷ 520 约为 7.7%。</text>
+</svg>
