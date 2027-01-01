@@ -82,9 +82,6 @@ function cards(){
     <div class="arrow">${ic('arrow-up-right')}</div></a>`).join('')
 }
 function home(){
-  const start=items.find(i=>i.start);
-  const tryIt=items.some(i=>i.explore)?'<a class="intro-link example-link" href="#examples"><span class="example-mark" aria-hidden="true"><i></i><i></i><i></i></span>互动例题</a>':'';
-  const intro=start?'<a class="intro-link" href="'+readUrl(start)+'" title="'+safe(start.title)+'">'+ic('book-open')+'入门导读</a>':'';
   main.innerHTML=`<div class="frame home">
     <section class="hero"><canvas data-coast aria-hidden="true"></canvas>
     <div class="hero-text"><div class="eyebrow">BIOINFORMATICS</div>
@@ -92,7 +89,7 @@ function home(){
     <div class="stats"><a href="#topics">${topics.length} 个专题</a><i></i>${items.length-terms.length} 篇文章<i></i><a href="#terms">${terms.length} 个词条</a><i></i><a href="#images">${images.length} 张插图</a></div>
     <button class="search-trigger" data-act="search">${ic('search')}<span>搜索文章、关键词或插图</span><kbd>${/Mac/.test(navigator.platform)?'⌘':'Ctrl'} K</kbd></button>
     </div></section>
-    <section id="topics"><div class="sectionbar"><div class="topic-heading"><h2>专题目录</h2><div class="study-links">${intro}${tryIt}</div></div>
+    <section id="topics"><div class="sectionbar"><h2>专题目录</h2>
     <div class="switch" role="group" aria-label="专题视图">${button('grid','grid-2x2','网格视图')}${button('list','list','列表视图')}</div></div>
     <div class="cards">${cards()}</div></section></div>`;
   view(memory.view,false);Prints.draw(main)
@@ -416,7 +413,7 @@ const actions={
 // Use a clipped layer so touch feedback never alters the button label or icon.
 document.addEventListener('pointerdown',e=>{
  if(e.button!==0 || !e.isPrimary || !canMove())return;
- const host=e.target.closest('.back,.intro-link,.switch button,.search-trigger,.topic-card,.save,.readtools button,.suggest button');
+ const host=e.target.closest('.back,.switch button,.search-trigger,.topic-card,.save,.readtools button,.suggest button');
  if(!host)return;
  const box=host.getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top;
  const r=Math.hypot(Math.max(x,box.width-x),Math.max(y,box.height-y));
