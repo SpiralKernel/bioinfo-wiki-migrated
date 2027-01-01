@@ -1,12 +1,13 @@
 ---
-title: "临床 RNA 融合基因检测 Arriba / STAR-Fusion 与药物基因组学 PGx"
+title: "RNA 融合信号和用药证据之间还差什么？"
+aliases: ["临床 RNA 融合基因检测 Arriba / STAR-Fusion 与药物基因组学 PGx"]
 topic: "21-肿瘤体细胞基因组与精准肿瘤"
-updated: "2026-12-30"
+updated: "2027-01-01"
 ---
 
-# `08｜临床 RNA 融合基因检测`：`Arriba / STAR-Fusion` 与药物基因组学 `PGx`
+# RNA 融合信号和用药证据之间还差什么？
 
-> **本篇定位**：[专题二十一第 01–07 篇](05-临床肿瘤免疫标志物TMB_MSI与HRD临床基因疤痕.md) 覆盖了体细胞突变、克隆演化与伴随诊断标志物，但肿瘤精准用药落地还缺最后两块直接决定处方生死的拼图：**① 靶向激酶基因融合（Gene Fusions）**——它是 `EML4-ALK`、`NTRK1/2/3`、`RET`、`ROS1` 与 `BCR-ABL1` 靶向酪氨酸激酶抑制剂（TKI）的核心指征，且常因内含子过大而在 DNA Panel 中漏检，必须靠临床 `RNA-seq` 捕获；**② 药物基因组学（Pharmacogenomics, `PGx`）**——决定化疗药（如氟尿嘧啶 `DPYD`、伊立替康 `UGT1A1`、硫嘌呤 `TPMT/NUDT15`）与他莫昔芬（`CYP2D6`）是救命良药还是致命骨髓抑制毒药！
+> 读报告时，把“检测记录是什么”“作者怎样解释它”“是否有适用于这类患者的临床证据”分开。融合信号和药物基因组学信息可以同时出现在报告里，但它们回答的问题不同。
 
 ---
 
@@ -31,18 +32,18 @@ updated: "2026-12-30"
 *先读第一行的观察事实，再检查报告对另外两个问题提供了什么依据。候选融合、蛋白功能与临床意义应分别说明。*
 
 > [!CAUTION]
-> **检出“融合名称” $\neq$ 可以开靶向药！**
-> 哪怕 `Arriba` 报出 `confidence = high` 的 `EML4-ALK` 或 `ETV6-NTRK3`，临床报告签发前必须人工复核两项生物物理铁律：
+> **检出“融合名称” $\neq$ 可以开靶向药。**
+> 哪怕 `Arriba` 报出 `confidence = high` 的 `EML4-ALK` 或 `ETV6-NTRK3`，临床报告签发前必须人工复核两项生物物理原则：
 > 1. **是否保持正确阅读框（`In-frame`）**：如果 3' 伴侣基因（如 `ALK / NTRK / RET / ABL1`）发生移码（`Out-of-frame`）并在激酶区上游遭遇提前终止密码子，根本翻译不出完整激酶蛋白；
-> 2. **功能激酶结构域（Tyrosine Kinase Domain）是否完整保留**：以经典 `EML4-ALK` 为例，断点必须位于 `ALK` 基因 **第 20 号外显子激酶结构域上游**（常见融合为 `EML4 exon 13 / 6` 接 `ALK exon 20`），使 5' `EML4` 的卷曲螺旋二聚化结构域驱动 3' `ALK` 激酶持续自磷酸化激活！若出现反方向 `ALK-EML4` 互惠融合且切丢了激酶催化区，属于**不可用药的非功能性副产物**！
+> 2. **功能激酶结构域（Tyrosine Kinase Domain）是否完整保留**：以经典 `EML4-ALK` 为例，断点必须位于 `ALK` 基因 **第 20 号外显子激酶结构域上游**（常见融合为 `EML4 exon 13 / 6` 接 `ALK exon 20`），使 5' `EML4` 的卷曲螺旋二聚化结构域驱动 3' `ALK` 激酶持续自磷酸化激活。若出现反方向 `ALK-EML4` 互惠融合且切丢了激酶催化区，属于**不可用药的非功能性副产物**。
 
 ---
 
-## 三、药物基因组学（`PGx`）：星号等位基因（Star Alleles）与 `CYP2D6/2D7` 雷区
+## 三、药物基因组学（`PGx`）：星号等位基因（Star Alleles）与 `CYP2D6/2D7` 误区
 
 肿瘤临床常用细胞毒药物与辅助用药的安全窗极窄：携带 **`DPYD`** 功能缺失变异的患者接受常规剂量 `5-FU / 卡培他滨` 可引发致命中性粒细胞减少与黏膜炎；**`UGT1A1*28/*6`** 显著增加伊立替康严重腹泻/骨髓抑制风险；**`TPMT / NUDT15`** 决定巯嘌呤类剂量；**`CYP2D6`** 则负责把前药他莫昔芬活化为活性代谢物 Endoxifen。
 
-* **星号等位基因（Star Alleles）与定相（Phasing）**：`PGx` 不用单个 SNP 下结论，而是把同一条染色体上顺式连锁的多个变异打包定义为单倍型（如 `*1` 正常功能、`*4` 无功能、`*10` 降功能），再组成二倍体型（Diplotype，如 `*1/*4`）。**未定相的常规 VCF 致命坑**：若某患者同时检出两个杂合功能缺失变异，它们在顺式（同一条染色体 `*X/*1` $\implies$ 正常/中代谢）与反式（分居两条染色体 `*A/*B` $\implies$ **彻底慢代谢 PM**）的临床用药决策截然相反！
+* **星号等位基因（Star Alleles）与定相（Phasing）**：`PGx` 不用单个 SNP 下结论，而是把同一条染色体上顺式连锁的多个变异打包定义为单倍型（如 `*1` 正常功能、`*4` 无功能、`*10` 降功能），再组成二倍体型（Diplotype，如 `*1/*4`）。**未定相的常规 VCF 严重误区**：若某患者同时检出两个杂合功能缺失变异，它们在顺式（同一条染色体 `*X/*1` $\implies$ 正常/中代谢）与反式（分居两条染色体 `*A/*B` $\implies$ **彻底慢代谢 PM**）的临床用药决策截然相反。
 
 | 核心 PGx 基因 | 关键肿瘤相关药物 | 高风险星号等位 / 变异示例 | 主要临床风险与 CPIC 干预方向 |
 |---|---|---|---|
@@ -51,13 +52,13 @@ updated: "2026-12-30"
 | **`TPMT / NUDT15`** | 6-巯基嘌呤（6-MP）、硫唑嘌呤 | `TPMT*3A/*3C`、`NUDT15*3`（东亚高频） | 严重且延迟性骨髓抑制；纯合无功能需降至标准剂量的 `10%` 或换药 |
 | **`CYP2D6`** | 他莫昔芬（Tamoxifen）、镇痛药 | `*4`、`*5`（全删）、`*10`、`*36+*10`、`*2xN` | 慢代谢（PM）无法充分活化他莫昔芬（考虑芳香化酶抑制剂）；超快代谢（UM）慎用可待因/曲马多 |
 * **生信最臭名昭著的硬骨头——`CYP2D6` 与高同源假基因 `CYP2D7`**：
-  `CYP2D6` 紧邻序列一致性高达 **`> 94%`** 的无功能假基因 `CYP2D7`。常规短读 `BWA + GATK` 在该区域大量读段 `MAPQ = 0` 被丢弃或错配，更无法识别全基因缺失（`*5`）、多拷贝串联扩增（`*1x2 / *2x3`）以及 **`CYP2D6/CYP2D7` 杂交重组体**（如东亚人群高频的 **`*36+*10`** 串联杂交与欧洲高频 **`*68+*4`**）！因此 **`PharmCAT` 绝不直接拿普通 VCF 推断 `CYP2D6`**，而是强制要求先用专用结构分型工具 **`Aldy`（Numanagić et al., 2018）/ `PyPGx`（Lee et al., 2022）/ `Cyrius`** 从原始 `BAM` 深度与特异差异位点解出 `CYP2D6` 二倍体型，再导入 **`PharmCAT`** 对接 **`CPIC` 指南**（Caudle et al., 2020）翻译成标准代谢表型。
+  `CYP2D6` 紧邻序列一致性高达 **`> 94%`** 的无功能假基因 `CYP2D7`。常规短读 `BWA + GATK` 在该区域大量读段 `MAPQ = 0` 被丢弃或错配，更无法识别全基因缺失（`*5`）、多拷贝串联扩增（`*1x2 / *2x3`）以及 **`CYP2D6/CYP2D7` 杂交重组体**（如东亚人群高频的 **`*36+*10`** 串联杂交与欧洲高频 **`*68+*4`**）。因此 **`PharmCAT` 绝不直接拿普通 VCF 推断 `CYP2D6`**，而是强制要求先用专用结构分型工具 **`Aldy`（Numanagić et al., 2018）/ `PyPGx`（Lee et al., 2022）/ `Cyrius`** 从原始 `BAM` 深度与特异差异位点解出 `CYP2D6` 二倍体型，再导入 **`PharmCAT`** 对接 **`CPIC` 指南**（Caudle et al., 2020）翻译成标准代谢表型。
 
 ### 3.1 手算算例：`CYP2D6` 活性分（Activity Score, `AS`）到 CPIC 代谢表型映射
 按 CPIC/DPWG 2020 统一共识：`*1/*2` 正常等位分值 = `1.0`；`*10`（东亚常见降功能） = `0.25`；`*9/*17/*41` = `0.5`；`*4/*5/*36` 无功能 = `0.0`。
 * 若 `Aldy` 从 WGS BAM 检出某东亚患者为 **`CYP2D6 *10/*36+*10`**：
   * 左单倍型 `*10` 分值 = `0.25`；右单倍型为串联杂交 `*36`（`0.0`）+ `*10`（`0.25`）= `0.25`；
-  * 总活性分 $\text{AS} = 0.25 + 0.25 = \mathbf{0.50}$ $\implies$ 落入 `0 < AS ≤ 1.0` 区间，判定为 **中间代谢型（IM, Intermediate Metabolizer）**！（表型划档：`AS = 0` 为 **PM 慢代谢**；`0 < AS ≤ 1.0` 为 **IM 中代谢**；`1.25 ≤ AS ≤ 2.25` 为 **NM 正常代谢**；`AS > 2.25` 如 `*1/*2x3` 为 **UM 超快代谢**）。
+  * 总活性分 $\text{AS} = 0.25 + 0.25 = \mathbf{0.50}$ $\implies$ 落入 `0 < AS ≤ 1.0` 区间，判定为 **中间代谢型（IM, Intermediate Metabolizer）**。（表型划档：`AS = 0` 为 **PM 慢代谢**；`0 < AS ≤ 1.0` 为 **IM 中代谢**；`1.25 ≤ AS ≤ 2.25` 为 **NM 正常代谢**；`AS > 2.25` 如 `*1/*2x3` 为 **UM 超快代谢**）。
 
 ---
 
@@ -98,14 +99,14 @@ pharmcat -vcf prep_out/patient01_germline.preprocessed.vcf.bgz \
 
 ---
 
-## 五、临床融合检测与 `PGx` 高频排障自查表 & 参考文献
+## 五、临床融合检测与 `PGx` 高频问题汇总 & 参考文献
 
 | 临床 / 生信警报场景 | 根因排查 | 工程修正方案 |
 |---|---|---|
 | `STAR` 跑完后 `Arriba` 输出空表且无任何嵌合读段 | `STAR` 漏加 `--chimSegmentMin 10` 与 `--chimOutType WithinBAM HardClip`，嵌合记录未写入 BAM | 严格按 `Arriba` 官方参数模板重跑 `STAR`，避免使用默认的仅输出 `Chimeric.out.junction` 模式 |
 | 临床样本检出 `ALK / RET` 融合，但患者口服 TKI 毫无应答 | 报告只写了基因对名称，未核查 `reading_frame = in-frame` 及 `retained_protein_domains` 是否包含激酶区 | 强制审查 `Arriba` 的 `reading_frame`、`retained_protein_domains` 列及 `draw_fusions.R` 断点结构域图 |
 | `PharmCAT` 报 `CYP2D6` 未调用或东亚患者大量错判为普通 `*10/*10` | 直接用普通短读 VCF 忽略了 `CYP2D7` 假基因串扰与 `*36+*10` 杂交/拷贝数变异 | 必须由 `Aldy / PyPGx / Cyrius` 直接从 `BAM` 完成 `CYP2D6` 结构分型后经 `-po` 传入 `PharmCAT` |
-| 用纯肿瘤样本 VCF 跑 `PharmCAT` 导致 `DPYD / TPMT` 误报纯合慢代谢 | 肿瘤体细胞染色体 `LOH` 删掉了正常等位基因，掩盖了患者真实的种系肝脏代谢基因型！ | **`PGx` 必须使用正常对照（外周血/口腔拭子种系 DNA）**，严禁拿存在大尺度 LOH 的肿瘤组织替代！ |
+| 用纯肿瘤样本 VCF 跑 `PharmCAT` 导致 `DPYD / TPMT` 误报纯合慢代谢 | 肿瘤体细胞染色体 `LOH` 删掉了正常等位基因，掩盖了患者真实的种系肝脏代谢基因型。 | **`PGx` 必须使用正常对照（外周血/口腔拭子种系 DNA）**，严禁拿存在大尺度 LOH 的肿瘤组织替代。 |
 
 ### 参考文献
 1. **Uhrig S, Ellermann J, Walther T, et al. (2021).** *Accurate and efficient detection of gene fusions from RNA sequencing data (Arriba).* Genome Research 31(3):448–460.
@@ -114,3 +115,12 @@ pharmcat -vcf prep_out/patient01_germline.preprocessed.vcf.bgz \
 4. **Numanagić I, Malikić S, Ford M, et al. (2018).** *Allelic decomposition and exact genotyping of highly polymorphic and structurally variant genes (Aldy).* Nature Communications 9:828.
 5. **Lee SB, Shin JY, Kwon NJ, Kim C, Seo JS (2022).** *ClinPharmSeq: A targeted sequencing panel for clinical pharmacogenetics implementation (PyPGx).* PLOS One 17(11):e0277112.
 6. **Caudle KE, Sangkuhl K, Whirl-Carrillo M, et al. (2020).** *Standardizing CYP2D6 genotype to phenotype translation: consensus recommendations from CPIC and DPWG.* Clinical and Translational Science 13(1):116–124.
+
+> [!question]- 同一个基因名出现在两份报告里，就意味着可以套用相同结论吗？
+> 基因名只提供部分信息。具体变化、证据来源和适用人群都可能不同，个人用药需要由诊疗团队评估。
+
+延伸阅读　[美国国家癌症研究所关于生物标志物检测的说明](https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment)
+
+相关基础　[从六个样本读懂一张结果表](../00-公共基座/实验设计与统计基础/从六个样本读懂一张结果表.md)
+
+相关文章　[TMB、MSI 和 HRD 分别在描述什么？](05-临床肿瘤免疫标志物TMB_MSI与HRD临床基因疤痕.md)

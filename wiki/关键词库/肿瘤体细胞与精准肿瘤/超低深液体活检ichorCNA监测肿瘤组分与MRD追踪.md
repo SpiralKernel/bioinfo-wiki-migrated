@@ -2,12 +2,12 @@
 title: "超低深液体活检：ichorCNA 监测肿瘤组分与 MRD 追踪"
 tags: [ichorCNA, ULP-WGS, 肿瘤组分, 液体活检]
 topic: "21-肿瘤体细胞基因组与精准肿瘤"
-updated: "2026-12-20"
+updated: "2027-01-01"
 ---
 
 # 超低深液体活检：`ichorCNA` 监测肿瘤组分与 `MRD` 追踪
 
-> **核心定位**：**`ichorCNA`（Adalsteinsson et al., *Nat Commun* 2017）** 不用原发瘤组织先验信息、也免昂贵超深捕获，仅依托低廉 **`~0.1×` 超低深度全基因组 (`ULP-WGS`)** 即可准确量化血浆中晚期 **`Tumor Fraction (≥ 3%)`** 与宏观拷贝变化！
+> **核心定位**：**`ichorCNA`（Adalsteinsson et al., *Nat Commun* 2017）** 不用原发瘤组织先验信息、也免昂贵超深捕获，仅依托低廉 **`~0.1×` 超低深度全基因组 (`ULP-WGS`)** 即可准确量化血浆中晚期 **`Tumor Fraction (≥ 3%)`** 与宏观拷贝变化。
 
 ## 建模原理与适用敏感界限
 

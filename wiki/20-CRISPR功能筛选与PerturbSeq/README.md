@@ -1,29 +1,23 @@
 ---
 title: "20. CRISPR 功能筛选与 Perturb-seq 专题导航"
 topic: "20-CRISPR功能筛选与PerturbSeq"
-updated: "2026-12-20"
+updated: "2027-01-01"
 ---
 
 # 专题二十：CRISPR 功能筛选、Perturb-seq 与变异效应图谱
 
-本专题聚焦 **高通量功能基因组因果扰动（`Pooled CRISPR Screens + Perturb-seq + DMS/MAVE + Base/Prime Editing`）** 的实验设计与生信统计核心——打通从基因组尺度混合文库建库、`MAGeCK / BAGEL2 / Chronos` 计数建模与 `CNV` 基因独立毒性的去伪、到单细胞微扰 `Perturb-seq` 逃逸检测、蛋白质深层突变扫描临床 `OddsPath` 校准及碱基/先导编辑传感器文库的完整闭环，共 **6 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
+读筛选结果时，先说清比较对象和统计单位。接下来的例子分别讨论排名、共同背景、单细胞数据和变异效应图。
 
-> **跨专题衔接**：大规模批量差异检验的负二项广义线性模型基础见[专题四第 02 篇](../04-转录组与多组学定量/02-差异表达设计矩阵效应收缩与富集分析.md)；单细胞多模态整合与扰动基因程序表征见[专题十第 04 篇](../10-空间组学与单细胞多模态整合/04-单细胞多组学联合表征WNN与RNA_ATAC模态桥接.md)。
+## 文章目录
 
----
-
-## 长文阅读主线（6 篇）
-
-| 序号 | 篇目 | 核心解决的问题 | 状态 |
-|---:|---|---|---|
-| 01 | [`CRISPR` 筛选模式对比、`500×` 文库均匀度质控与 `sgRNA` 设计](01-CRISPR筛选原理Knockout与CRISPRi_a及文库设计.md) | `CRISPR KO / CRISPRi / CRISPRa` 机制与表型窗口差异；为什么混合文库全程死卡 **`300–500×` 覆盖度** 与低 `Gini < 0.1–0.2`；`Azimuth` 在靶活性 vs `CFD` 脱靶惩罚及 `4–6` 条独立 `sgRNA/基因` | **已完成（3 张配图）** |
-| 02 | [富集枯竭检验：`MAGeCK RRA / MLE` 与 `BAGEL2` 贝叶斯因子](02-富集枯竭检验MAGeCK_RRA_MLE与BAGEL2.md) | **`MAGeCK`（Li et al., *Genome Biol* 2014）** 负二项均值-方差建模、稳健排序聚合 `RRA` 及多时间点广义线性 `MLE` `Beta` 分数；**`BAGEL2`（Kim & Hart, *Genome Med* 2021）** 基于核心必备/非必备金标准集计算 `Bayes Factor` 与 `PR-AUC` 质控 | **已完成（3 张配图）** |
-| 03 | [拷贝数假阳性偏倚：`CRISPRcleanR` 与 `Chronos` 动力学纠偏](03-基因独立假阳性CNV扩增偏倚与Chronos_CRISPRcleanR.md) | 为何高拷贝扩增区在 `CRISPR KO` 下哪怕切非编码区也触发多 `DSB` 周期阻滞造假必杀信号；**`CRISPRcleanR`（Iorio 2018）** 染色体坐标滑动段无参校正与 **`Chronos`（Dempster, *Genome Biol* 2021）** 细胞动力学模型 | **已完成（3 张配图）** |
-| 04 | [单细胞微扰：`CROP-seq`、`Mixscape` 逃逸与 `SCEPTRE` 零校准](04-单细胞扰动PerturbSeq_CROPseq与Mixscape_SCEPTRE.md) | `Feature Barcoding` 直接捕获 vs **`CROP-seq`（Datlinger, *Nat Methods* 2017）** Pol II 3′ UTR 巧妙设计；**`Mixscape`（Papalexi, *Nat Genet* 2021）** GMM 分离未扰动“逃逸细胞”；**`SCEPTRE`（Barry, *Genome Biol* 2021）** 条件重抽样消除稀疏混杂假阳性 | **已完成（3 张配图）** |
-| 05 | [深层突变扫描 `DMS / MAVE`、`Enrich2` 与 `ACMG` 临床校准](05-深层突变扫描DMS_MAVE_Enrich2与ACMG临床校准.md) | 饱和突变构建全蛋白适应度景观；**`Enrich2`（Rubin, *Genome Biol* 2017）** 多时间点加权最小二乘回归与跨重复随机效应整合；**ClinGen SVI（Brnich 2019）** 基于已知致病/良性基准校准 `OddsPath` 赋予 `PS3/BS3` | **已完成（3 张配图）** |
-| 06 | [碱基与先导编辑筛选：`ABE / CBE` 旁观者与 `Sensor` 传感器](06-碱基与先导编辑筛选ABE_CBE_pegRNA与Sensor文库.md) | 无 `DSB` 碱基编辑器 **`CBE (C→T)` / `ABE (A→G)`（Hanna & Cuella-Martin, *Cell* 2021）** 编辑窗（`4–8 nt`）与旁观者突变混淆；先导编辑 `pegRNA（PBS + RTT）` 及 **`cis Sensor` 传感器文库** 实测真实编辑率纠偏 | **已完成（3 张配图）** |
-
----
+| 篇目 | 读完后试着回答 |
+| --- | --- |
+| [功能筛选图中的变化是相对谁而言？](01-CRISPR筛选原理Knockout与CRISPRi_a及文库设计.md) | 把甲减乙换成乙减甲，原来的结果变了吗？ |
+| [怎样区分筛选结果中的效应、排名和显著性？](02-富集枯竭检验MAGeCK_RRA_MLE与BAGEL2.md) | 排第一的条目一定比排第二的变化大很多吗？ |
+| [拷贝数差异怎样影响筛选结果的解释？](03-基因独立假阳性CNV扩增偏倚与Chronos_CRISPRcleanR.md) | 相邻的五个条目方向一致，算五次独立重复吗？ |
+| [单细胞扰动图里，细胞数和样本数差在哪？](04-单细胞扰动PerturbSeq_CROPseq与Mixscape_SCEPTRE.md) | 一位供体贡献了九成的点，整体均值更接近谁？ |
+| [怎样读变异效应图上的颜色和分数？](05-深层突变扫描DMS_MAVE_Enrich2与ACMG临床校准.md) | 两篇文章都把一个格子涂成深红色，数值就接近吗？ |
+| [编辑结果表里，计划和观测怎样对应？](06-碱基与先导编辑筛选ABE_CBE_pegRNA与Sensor文库.md) | 两张表分别写了 80% 和 60%，可以直接相减吗？ |
 
 ## 本专题配套关键词库（18 张词卡）
 

@@ -2,14 +2,14 @@
 title: "集成系综预测（Ensemble Modeling）与最优实验设计"
 aliases: ["Ensemble Modeling", "MCMC Posterior", "Optimal Experimental Design", "95% prediction band"]
 topic: "系统生物学与代谢建模"
-updated: "2026-12-19"
+updated: "2027-01-01"
 ---
 
 # 集成系综预测（`Ensemble Modeling`）与最优实验设计
 
 ## 一句话本质
 
-绝不可只把优化器吐出的单组最优参数点当标准答案发表！**集成系综建模（Ensemble / Bayesian MCMC）** 保留全数符合 `95%` 拟合界面的几百上千组参数样本并集体传导仿真至新条件产出预测置信包络带；再按新场景方差发散最大的敏感向量（`FIM`）指明最省试剂的加密采样或干预实验。
+绝不可只把优化器吐出的单组最优参数点当标准答案发表。**集成系综建模（Ensemble / Bayesian MCMC）** 保留全数符合 `95%` 拟合界面的几百上千组参数样本并集体传导仿真至新条件产出预测置信包络带；再按新场景方差发散最大的敏感向量（`FIM`）指明最省试剂的加密采样或干预实验。
 
 ## 关联概念与延伸阅读
 

@@ -2,7 +2,7 @@
 title: "临床功能证据：ACMG PS3 / BS3 与 OddsPath 贝叶斯校准"
 tags: [ACMG, PS3, BS3, OddsPath, ClinGen]
 topic: "20-CRISPR功能筛选与PerturbSeq"
-updated: "2026-12-20"
+updated: "2027-01-01"
 ---
 
 # 临床功能证据：`ACMG PS3 / BS3` 与 `OddsPath` 贝叶斯校准
@@ -20,7 +20,7 @@ updated: "2026-12-20"
 ## 实操避坑准则
 
 * **验证集合独立充足性**：计算 `OddsPath` 的验证集绝对不能由筛选图谱自己划分界线后反手自证；应引入来自 `ClinVar`（无冲突断言 ≥2 星）及人群高频率独立良性参照（通常每侧建议 **至少 `≥ 11–12` 个**）。
-* **灰区（Indeterminate）必须留白**：不要硬把全部连续得分为两半一刀切；处于同义正常线与无义致病线重叠中间的变异，临床判读必标为 `Indeterminate`，绝不赋予 `PS3` 或 `BS3`！
+* **灰区（Indeterminate）必须留白**：不要硬把全部连续得分为两半一刀切；处于同义正常线与无义致病线重叠中间的变异，临床判读必标为 `Indeterminate`，绝不赋予 `PS3` 或 `BS3`。
 
 ## 关联条目
 

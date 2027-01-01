@@ -2,7 +2,7 @@
 title: "基因编辑筛选：CRISPR-KO、CRISPRi 与 CRISPRa 机制差异"
 tags: [CRISPR, CRISPRi, CRISPRa, 功能基因组]
 topic: "20-CRISPR功能筛选与PerturbSeq"
-updated: "2026-12-20"
+updated: "2027-01-01"
 ---
 
 # 基因编辑筛选：`CRISPR-KO`、`CRISPRi` 与 `CRISPRa` 机制差异
@@ -15,7 +15,7 @@ updated: "2026-12-20"
 2. **`CRISPRi`（`dCas9-KRAB` / `Zim3`）**：完全失活切割活性，被 `sgRNA` 引导至 **`TSS -50 ~ +300 bp`**（主峰 `+25 ~ +100 bp`），借助异染色质抑制标志 `H3K9me3` 物理闭锁启动子或远端增强子。完全避免 `DSB` 毒性及部分基因复制重排干扰，是调控 **`lncRNA` 与增强子功能筛选** 的唯一首选。
 3. **`CRISPRa`（`dCas9-VP64 / VPR / SAM`）**：靶向 **`TSS -400 ~ -50 bp`** 强力招募 `Pol II`，逆向解锁体细胞内原先完全沉睡（Silent）的基因与冗余功能家族成员，发现常规敲除永远测不到的耐药驱动（Gain-of-Function）。
 
-## 工程避坑指南
+## 工程常见误区
 
 * 在同一基因组位点并存双向启动子（间隔 `< 1 kb`）时，`CRISPRi` 极易同步拉低相邻的反向伴生基因，须结合表达方向核验归因。
 * 若基因拥有多条替代启动子，`CRISPRi` 必须精准瞄准目标细胞系正在活跃使用的主转录本 `TSS`。

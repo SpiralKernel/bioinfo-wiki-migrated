@@ -1,31 +1,25 @@
 ---
 title: "21. 肿瘤体细胞基因组与精准肿瘤 专题导航"
 topic: "21-肿瘤体细胞基因组与精准肿瘤"
-updated: "2026-12-21"
+updated: "2027-01-01"
 ---
 
 # 专题二十一：肿瘤体细胞基因组、突变特征与精准肿瘤学
 
-本专题聚焦 **肿瘤体细胞基因组与临床精准肿瘤学（`Somatic Genomics, Clonality, Signatures, Structural Catastrophes, Liquid Biopsy, scCNA & Clinical Fusions/PGx`）** 的全链路定量方法——拆解配对/单肿瘤体细胞突变与 `FFPE` 伪影清洗、纯度倍性校正 `CCF` 与亚克隆演化重构、`COSMIC SBS/DBS/ID` 突变特征提取、染色体碎裂 `Chromothripsis` 与染色体外环状 **`ecDNA`** 架构、`TMB / MSI / HRD` 临床伴随诊断边界、超低频液体活检 **`Duplex UMI + ichorCNA`** 监测，并延伸至单细胞肿瘤克隆推断（`InferCNV / CopyKAT / Numbat`）、临床 RNA 融合基因（`Arriba / STAR-Fusion`）与药物基因组学（`PGx`），共 **8 篇核心长文**、**18 张对称关键词卡片**与 **18 张出版级 SVG 配图**。
+从一条观测到对疾病的解释，中间有多步推断。这里用八类常见的研究图表，说明每一步能回答什么、还缺什么证据。
 
-> **跨专题衔接**：小变异与结构变异底层检测机理见[专题一第 04 篇](../01-测序技术与基因组变异/04-基因组变异全景与小变异检测.md)与[专题一第 05 篇](../01-测序技术与基因组变异/05-结构变异CNV与PAV.md)；`HLA LOHHLA` 等位丢失与临床肿瘤新抗原疫苗设计见[专题十九第 01 篇](../19-免疫信息学与适应性免疫组库/01-HLA高多态分型OptiType_arcasHLA与LOHHLA缺失.md)与[专题十九第 06 篇](../19-免疫信息学与适应性免疫组库/06-肿瘤新抗原疫苗筛选全流程与未表达突变假阳性.md)。
+## 文章目录
 
----
-
-## 长文阅读主线（8 篇）
-
-| 序号 | 篇目 | 核心解决的问题 | 状态 |
-|---:|---|---|---|
-| 01 | [体细胞变异检测：`Mutect2`、配对 `PoN` 与 `FFPE` 脱氨伪影](01-体细胞变异检测Mutect2配对PoN与FFPE脱氨伪影.md) | 为何不能直接套用种系单倍型算子 `HaplotypeCaller` 找癌症体细胞突变；**`Mutect2`**（Cibulskis 2013）对数似然与 `40+` 样本 `PoN`、`CalculateContamination` 污染监控及 `FFPE` 脱氨（`C>T`）与 `8-oxoG`（`C>A`）方向偏倚 **`LearnReadOrientationModel`** | **已完成（3 张配图）** |
-| 02 | [肿瘤纯度与倍性：`ASCAT / PURPLE` 与 `PyClone-VI` 亚克隆重建](02-肿瘤纯度倍性ASCAT_PURPLE与亚克隆PyCloneVI.md) | **`ASCAT`（Van Loo, *PNAS* 2010）与 `PURPLE`（Priestley 2019）** 从 `BAF` 和 `LogR` 联合估纯度 `Purity` 与倍性 `Ploidy`；将误导人的裸测 `VAF` 准确还原成 **`CCF`**；**`PyClone-VI`（Gillis & Roth 2020）** 变分推断重构肿瘤克隆进化树 | **已完成（3 张配图）** |
-| 03 | [体细胞突变特征：`COSMIC SBS/DBS/ID` 与 `SigProfiler` 提取](03-体细胞突变特征COSMIC_SBS_DBS_ID与SigProfiler.md) | **`COSMIC v3`（Alexandrov, *Nature* 2020）** 96 三联体 `SBS` / 78 `DBS` / 83 `ID` 标准矩阵；**`SigProfilerExtractor`（Islam 2022）** `de novo NMF` 与最小余弦分解 `Refitting`（避免小样本过拟合塞进无关虚假病因特征） | **已完成（3 张配图）** |
-| 04 | [基因组灾难事件：`Chromothripsis` 与环状 `ecDNA` 重构](04-基因组灾难事件Chromothripsis与环状ecDNA解析.md) | **`ShatterSeek`（Cortés-Ciriano, *Nat Genet* 2020）** 判别局部拷贝数双态振荡、断裂聚簇与方向随机的 **`Chromothripsis`**；**`AmpliconArchitect`（Deshpande 2019）** 依据拷贝感知断点图区分致死耐药 **`ecDNA` 环** vs `BFB` | **已完成（3 张配图）** |
-| 05 | [临床分子标志物：`TMB`、`MSI` 与 `HRD` 基因疤痕及 `HRDetect`](05-临床肿瘤免疫标志物TMB_MSI与HRD临床基因疤痕.md) | **`TMB ≥ 10 mut/Mb`**（FDA 泛癌指征）面临 `Panel` 小靶区方差与 `FFPE` 虚高坑；**`MSIsensor`（Niu 2014）** 定标 `dMMR/MSI-H`；同源重组缺陷 **`HRD ≥ 42` (`LOH + TAI + LST`)** 与全基因组 **`HRDetect`（Davies 2017）** | **已完成（3 张配图）** |
-| 06 | [液体活检：`cfDNA / ctDNA` 双链 `UMI` 与 `ichorCNA` 追踪](06-液体活检cfDNA_ctDNA双链UMI与ichorCNA低深监测.md) | 识别 **`167 bp` 正常核小体 vs `145 bp` `ctDNA`** 片段组分布；**`Duplex UMI` 双链分子条形码** 将错误率压破 `< 10⁻⁵–10⁻⁶` 捕捉 `< 0.1% VAF` 及警惕 **克隆造血 `CHIP` 假阳**；**`ichorCNA`（Adalsteinsson 2017）** 约 `0.1× ULP-WGS` 无先验定量肿瘤组分 | **已完成（3 张配图）** |
-| 07 | [单细胞肿瘤克隆推断：`InferCNV`、`CopyKAT` 与拷贝数异质性](07-单细胞肿瘤克隆推断InferCNV_CopyKAT与拷贝数异质性.md) | `InferCNV / CopyKAT` 滑动窗口平滑与同组织正常二倍体参考铁律；**`Numbat`（Gao 2023）** 联合定相 `BAF` + 表达 HMM 区分 `cnLOH` 与真二倍体；`scDNA-seq` 解耦遗传亚克隆与非遗传转录可塑性 | **已完成** |
-| 08 | [临床 RNA 融合基因检测：`Arriba / STAR-Fusion` 与药物基因组学 `PGx`](08-临床RNA融合基因检测Arriba_STARFusion与药物基因组学PGx.md) | `STAR-Fusion / Arriba` 分裂与跨对读段证据分级、通读/假基因/RT 伪影清洗、框内与激酶结构域保留核查（`EML4-ALK / NTRK / BCR-ABL1`）；`CYP2D6/2D7` 杂交重组陷阱与 **`Aldy / PyPGx / PharmCAT`** 对接 CPIC 代谢分型 | **已完成** |
-
----
+| 篇目 | 读完后试着回答 |
+| --- | --- |
+| [肿瘤样本中读到的差异，都来自肿瘤吗？](01-体细胞变异检测Mutect2配对PoN与FFPE脱氨伪影.md) | 两列记录不同，能看出差异是在什么时候出现的吗？ |
+| [肿瘤纯度、倍性和亚克隆比例有什么区别？](02-肿瘤纯度倍性ASCAT_PURPLE与亚克隆PyCloneVI.md) | 四分之一的读段带有某种差异，能直接写成四分之一的细胞吗？ |
+| [突变特征图能告诉我们多少病因信息？](03-体细胞突变特征COSMIC_SBS_DBS_ID与SigProfiler.md) | 拟合结果里出现某种特征，能据此还原一个人的暴露史吗？ |
+| [染色体重排图能还原事件的先后吗？](04-基因组灾难事件Chromothripsis与环状ecDNA解析.md) | 图上从左到右排列的片段，就是发生变化的时间顺序吗？ |
+| [TMB、MSI 和 HRD 分别在描述什么？](05-临床肿瘤免疫标志物TMB_MSI与HRD临床基因疤痕.md) | 报告里一项结果和某种治疗有关，就能确定个人会获益吗？ |
+| [液体活检中的“未检出”意味着什么？](06-液体活检cfDNA_ctDNA双链UMI与ichorCNA低深监测.md) | 一份报告写着“未检出”，可以改写成“完全没有”吗？ |
+| [单细胞热图上的色块能代表肿瘤克隆吗？](07-单细胞肿瘤克隆推断InferCNV_CopyKAT与拷贝数异质性.md) | 换个排列顺序，色块变得更整齐，证据就更强了吗？ |
+| [RNA 融合信号和用药证据之间还差什么？](08-临床RNA融合基因检测Arriba_STARFusion与药物基因组学PGx.md) | 同一个基因名出现在两份报告里，就意味着可以套用相同结论吗？ |
 
 ## 本专题配套关键词库（18 张词卡）
 

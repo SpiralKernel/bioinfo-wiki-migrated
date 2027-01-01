@@ -3,7 +3,7 @@ title: "用 Snakemake 管理环境和任务依赖"
 topic: "00-公共基座"
 subtopic: "生信计算与工程规范"
 depth: "工程架构、环境锁定与调度排错"
-updated: "2026-12-30"
+updated: "2027-01-01"
 aliases: ["环境隔离与 Snakemake 可复现工作流"]
 ---
 
@@ -27,8 +27,8 @@ project_root/
 ```
 
 > **Linux 与集群作业三条保命守则**：
-> 1. **Shell 脚本首行必加 `set -euo pipefail`**（遇到任何一步返回非零退出码、未定义变量、管道中间段崩溃立刻停机报错！绝不允许第 1 步崩溃了空文件继续流入第 2 步造假输出！）；
-> 2. **绝不写出不带检查的 `rm -rf $WORK_DIR/*`**：如果 `$WORK_DIR` 忘了赋值，展开就是 `rm -rf /*`！应始终写 `"${WORK_DIR:?}"` 强制非空校验，或者只在脚本内操作局部 `mktemp -d`；
+> 1. **Shell 脚本首行必加 `set -euo pipefail`**（遇到任何一步返回非零退出码、未定义变量、管道中间段崩溃立刻停机报错。绝不允许第 1 步崩溃了空文件继续流入第 2 步造假输出。）；
+> 2. **绝不写出不带检查的 `rm -rf $WORK_DIR/*`**：如果 `$WORK_DIR` 忘了赋值，展开就是 `rm -rf /*`。应始终写 `"${WORK_DIR:?}"` 强制非空校验，或者只在脚本内操作局部 `mktemp -d`；
 > 3. **永远不要把所有生信软件装进同一个全局 Conda `base`**：Conda 依赖冲突一碰就炸。原则是**按步骤拆轻量专环境**（如 `envs/qc.yaml` 仅放 `fastp/fastqc`、`envs/quant.yaml` 放 `star/subread`），并在配置文件锁定精确版本号（`star=2.7.11b` 而非不写版本）。
 
 ---
@@ -52,9 +52,9 @@ flowchart LR
   AL --> ALL
 ```
 
-* **通配符与单方向约定**：`rule all` 列出全部样本的目标路径，中间规则只管把 `{sample}` 输入变成 `{sample}` 输出。**切勿在输入和输出里写完全无法互相确定的孤立通配符**！
-* **避免半截假完结文件陷阱**：如果作业跑到一半被集群超内存杀掉（OOM Kill），系统里可能留下一个只有 `12 KB` 却名字叫 `S01.bam` 的坏文件，普通脚本误以为已完成而跳过！`Snakemake` 仅对它追踪记录的半截未完成产物（`incomplete` marker）可通过 **`snakemake --rerun-incomplete`** 自动触发重跑（且强烈建议下游关键步骤加 `samtools quickcheck` 兜底！）。
-* **环境锁定（`--sdm conda`）与 `--executor slurm` 解耦**：在项目根目录执行，在笔记本上用 `snakemake --cores 4 --sdm conda`（Snakemake 8+ 推荐，旧版 7 为 `--use-conda`）先带 `--dry-run -n` 看执行计划；上集群切至 `--executor slurm --jobs 50 --sdm conda`（需安装官方 `snakemake-executor-plugin-slurm`），分析规则代码一行不用改！
+* **通配符与单方向约定**：`rule all` 列出全部样本的目标路径，中间规则只管把 `{sample}` 输入变成 `{sample}` 输出。**切勿在输入和输出里写完全无法互相确定的孤立通配符**。
+* **避免半截假完结文件陷阱**：如果作业跑到一半被集群超内存杀掉（OOM Kill），系统里可能留下一个只有 `12 KB` 却名字叫 `S01.bam` 的坏文件，普通脚本误以为已完成而跳过。`Snakemake` 仅对它追踪记录的半截未完成产物（`incomplete` marker）可通过 **`snakemake --rerun-incomplete`** 自动触发重跑（且强烈建议下游关键步骤加 `samtools quickcheck` 兜底。）。
+* **环境锁定（`--sdm conda`）与 `--executor slurm` 解耦**：在项目根目录执行，在笔记本上用 `snakemake --cores 4 --sdm conda`（Snakemake 8+ 推荐，旧版 7 为 `--use-conda`）先带 `--dry-run -n` 看执行计划；上集群切至 `--executor slurm --jobs 50 --sdm conda`（需安装官方 `snakemake-executor-plugin-slurm`），分析规则代码一行不用改。
 
 ---
 

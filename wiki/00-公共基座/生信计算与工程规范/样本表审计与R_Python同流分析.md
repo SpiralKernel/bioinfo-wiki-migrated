@@ -3,7 +3,7 @@ title: "样本表核对与 R、Python 结果复核"
 topic: "00-公共基座"
 subtopic: "生信计算与工程规范"
 depth: "元数据契约与跨语言精确核对"
-updated: "2026-12-30"
+updated: "2027-01-01"
 aliases: ["样本表审计与 R / Python 同流分析"]
 ---
 
@@ -32,8 +32,8 @@ aliases: ["样本表审计与 R / Python 同流分析"]
 |---|---|---|---|
 | **标准差用什么分母** | [R 的 sd](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/sd.html) 默认除以 `n − 1` 再开方 | [NumPy 的 std](https://numpy.org/doc/stable/reference/generated/numpy.std.html) 默认除以 `n`，pandas 的 Series.std 通常默认除以 `n − 1` | 对 1、2、3、4，分别得到 $\sqrt{5/3}\approx1.2910$（方差 1.6667）和 $\sqrt{5/4}\approx1.1180$（方差 1.2500）。核对 NumPy 的 `ddof` |
 | **坐标索引起点与切片** | **`1-based` 闭区间**（`x[1:3]` 取第 1、2、3 个元素） | **`0-based` 半开**（`x[0:3]` 取前 3 个，**不包含下标 3**） | 循环切基因组或重编号交界最易差 1 个位置 |
-| **分类变量参照基线** | `factor()` 按**字母表排序**定参考水平（如 `"Case"` 比 `"Control"` 字母靠前而反被当成对照！） | `statsmodels` / `patsy` `C(...)` 默认按排序或首次出现定基线 | 不显式指定 **`relevel(group, ref = "Control")`**（或 `C(group, Treatment("Control"))`），正负 `log2FC` **整组正反颠倒**！ |
-| **数据框/矩阵单列切片降维** | `mat[, idx]` 当 `length(idx)==1` 时会静默退化成无维度向量！ | `DataFrame[["col"]]` 保 2D，`df["col"]` 成 1D `Series`；NumPy 切一列成 1D | R 中取列/子集永远加 **`drop = FALSE`**，防单样品或单 SNP 脚本崩溃 |
+| **分类变量参照基线** | `factor()` 按**字母表排序**定参考水平（如 `"Case"` 比 `"Control"` 字母靠前而反被当成对照。） | `statsmodels` / `patsy` `C(...)` 默认按排序或首次出现定基线 | 不显式指定 **`relevel(group, ref = "Control")`**（或 `C(group, Treatment("Control"))`），正负 `log2FC` **整组正反颠倒**。 |
+| **数据框/矩阵单列切片降维** | `mat[, idx]` 当 `length(idx)==1` 时会静默退化成无维度向量。 | `DataFrame[["col"]]` 保 2D，`df["col"]` 成 1D `Series`；NumPy 切一列成 1D | R 中取列/子集永远加 **`drop = FALSE`**，防单样品或单 SNP 脚本崩溃 |
 | **舍入四舍五入规则** | **`round(2.5) = 2`（IEC 60559 银行家四舍六入五成双）** | Python 内置 **`round(2.5) = 2`** 同属四舍六入五成双（而部分工具或手算常用五入） | 对比检验统计量看满高精度浮点而非过早取整 |
 
 ![相同四个数用 3 或 4 作分母，得到两种标准差](../assets/reading-00-standard-deviation.svg)

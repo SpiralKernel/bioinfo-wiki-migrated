@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-30"
+updated: "2027-01-01"
 aliases: ["容器化 Docker / Apptainer 与 HPC 集群（SLURM / I/O / 内存基准）工程"]
 ---
 
@@ -33,7 +33,7 @@ apptainer exec --containall --bind /scratch/project_a:/data \
 ```
 
 > [!CAUTION]
-> **永远警惕隐藏的环境渗漏**：如果不加 `--containall`（或 `--cleanenv`），`Apptainer` 会把宿主机的 `$HOME` 目录及里面的 `.Rprofile`、`~/.local/lib/python...` 偷偷自动挂载并注入容器，导致明明换了纯净容器却还在加载宿主机里那个崩溃的旧版 R 包！
+> **永远警惕隐藏的环境渗漏**：如果不加 `--containall`（或 `--cleanenv`），`Apptainer` 会把宿主机的 `$HOME` 目录及里面的 `.Rprofile`、`~/.local/lib/python...` 偷偷自动挂载并注入容器，导致明明换了纯净容器却还在加载宿主机里那个崩溃的旧版 R 包。
 
 ---
 
@@ -44,8 +44,8 @@ apptainer exec --containall --bind /scratch/project_a:/data \
 ### 1. `--ntasks`（`-n`）vs `--cpus-per-task`（`-c`）致命混用与线程超订
 
 * **`--cpus-per-task=8`（简称 `-c 8`）**：向单颗节点申请 `8` 个物理核给**同 `1` 个共享内存多线程程序**（如 `STAR --runThreadN 8`、`bwa mem -t 8`）；
-* **`--ntasks=4`（简称 `-n 4`）**：专为 `MPI` 跨节点并行设计！如果没用 `mpirun` 却错把申请核数写成了 `-n 8` 并执行普通串行脚本，`SLURM` 单纯划出了 8 个槽位但你的脚本只跑了 `1` 个进程（白白空耗 7 核配额），或者配合 `srun` 时同时起 `8` 份一模一样的程序把同一输出文件踩烂！
-* **线程乘法超订（Oversubscription）**：用多进程脚本（如 `--cpus-per-task=16` 下 Python `ProcessPool(workers=16)`）而未限制底层数值库线程环境变量时，每个 Python 进程调用 NumPy/OpenBLAS 又默认再拉起 `16` 个线程 $\implies \mathbf{16 \times 16 = 256}$ 个线程在 `16` 个核上疯狂争抢上下文切换，算力反降为串行水平的十分之一！
+* **`--ntasks=4`（简称 `-n 4`）**：专为 `MPI` 跨节点并行设计。如果没用 `mpirun` 却错把申请核数写成了 `-n 8` 并执行普通串行脚本，`SLURM` 单纯划出了 8 个槽位但你的脚本只跑了 `1` 个进程（白白空耗 7 核配额），或者配合 `srun` 时同时起 `8` 份一模一样的程序把同一输出文件踩烂。
+* **线程乘法超订（Oversubscription）**：用多进程脚本（如 `--cpus-per-task=16` 下 Python `ProcessPool(workers=16)`）而未限制底层数值库线程环境变量时，每个 Python 进程调用 NumPy/OpenBLAS 又默认再拉起 `16` 个线程 $\implies \mathbf{16 \times 16 = 256}$ 个线程在 `16` 个核上疯狂争抢上下文切换，算力反降为串行水平的十分之一。
   ```bash
   # 在一切多进程生信脚本开头显式封死底层线性代数库自动多线程膨胀：
   export OMP_NUM_THREADS=1
@@ -61,7 +61,7 @@ apptainer exec --containall --bind /scratch/project_a:/data \
 sacct -j <JOBID> --format=JobID,JobName,State,ExitCode,Elapsed,ReqMem,MaxRSS
 ```
 
-| 异常状态 / 退出码 | 底层系统本质含义 | 实战排雷与调优动作 |
+| 异常状态 / 退出码 | 底层系统本质含义 | 实战辨析与调优动作 |
 |---|---|---|
 | **`OUT_OF_MEMORY` / Exit `137`** | `128 + 9 (SIGKILL)`：进程触及 SLURM cgroup 内存上限被内核强杀 | 绝不能盲目喊“程序有 Bug”；查 `MaxRSS` 对照 `ReqMem` 并预留 **20%–30% 安全余量**（例如人参考基因组 `STAR` 索引常驻约 `32 GB` $\implies$ 申请 `--mem=44G`） |
 | **`TIMEOUT` / Exit `140`** | 超出 `--time` 墙钟上限被强行中断 | 严防因默认壁钟 1 小时导致比对跑至 95% 被砍；对长任务优先拆分按染色体并发并配置断点续跑 |

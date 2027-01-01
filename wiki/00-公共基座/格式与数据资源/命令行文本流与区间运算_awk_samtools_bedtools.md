@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-30"
+updated: "2027-01-01"
 aliases: ["命令行高效文本流与区间运算：grep/awk/jq、samtools/bcftools 与 bedtools"]
 ---
 
@@ -14,13 +14,13 @@ aliases: ["命令行高效文本流与区间运算：grep/awk/jq、samtools/bcft
 ## 一、`awk / grep / jq` 实战安全守则：别让默认空白分割毁掉注释列
 
 1. **永远锁定 `awk` 的制表符分隔符**：
-   默认状态下，`awk '{print $1, $9}'` 会按**任意连续空格或制表符**切分！一旦处理 `GTF/GFF3` 第 9 列属性字段（如 `gene_name "HLA-A"; transcript_biotype "protein_coding";` 中自带空格），不指定 `-F'\t'` 会直接把一列炸裂成十几列！
+   默认状态下，`awk '{print $1, $9}'` 会按**任意连续空格或制表符**切分。一旦处理 `GTF/GFF3` 第 9 列属性字段（如 `gene_name "HLA-A"; transcript_biotype "protein_coding";` 中自带空格），不指定 `-F'\t'` 会直接把一列炸裂成十几列。
    ```bash
    # 严格指定输入/输出分隔符为制表符，只提取外显子长度并排除注释头行
    awk -F'\t' -v OFS='\t' '!/^#/ && $3=="exon" {print $1, $4-1, $5, $7}' genes.gtf
    ```
 2. **`grep` 匹配染色体的前前缀碰撞**：
-   `grep "^chr1"` 会同时把 **`chr1`、`chr10`、`chr11` … `chr19`** 全部捞出来！精确匹配必须在结尾加制表符（`$'\t'`）或在 `grep -Fw` / `awk '$1=="chr1"'` 中使用严格字符串相等判断。
+   `grep "^chr1"` 会同时把 **`chr1`、`chr10`、`chr11` … `chr19`** 全部捞出来。精确匹配必须在结尾加制表符（`$'\t'`）或在 `grep -Fw` / `awk '$1=="chr1"'` 中使用严格字符串相等判断。
 3. **JSON/API 元数据解析用 `jq` 替代脆弱正则**：
    处理空间组学 `scalefactors_json.json`、ENCODE 元数据或 Workflow 审计日志时，用 `jq -r '.spot_diameter_fullres'` 直接抽取严格 JSON 字段，绝不对多行嵌套 JSON 使用脆弱的 `grep + sed`。
 
